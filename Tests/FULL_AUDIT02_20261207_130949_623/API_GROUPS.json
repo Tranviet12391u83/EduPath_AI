@@ -1,0 +1,384 @@
+{
+  "Authentication": [
+    {
+      "method": "POST",
+      "path": "/api/k14/auth/login",
+      "summary": "Login",
+      "tags": [
+        "K14 Authentication"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/k14/auth/logout",
+      "summary": "Logout",
+      "tags": [
+        "K14 Authentication"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/auth/me",
+      "summary": "Me",
+      "tags": [
+        "K14 Authentication"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/register",
+      "summary": "Register Student",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    }
+  ],
+  "Student Profile": [
+    {
+      "method": "POST",
+      "path": "/academic/analyze",
+      "summary": "Academic Analyze",
+      "tags": [
+        "Academic Intelligence"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/data/advisors/me/students",
+      "summary": "Assigned Students",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/data/advisors/me/students/{student_id}/history",
+      "summary": "Advisor Student History",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/data/students/me",
+      "summary": "My Student Profile",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/data/students/{student_id}",
+      "summary": "Get Student",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/simple/advisors/students",
+      "summary": "Advisor Students",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress",
+      "summary": "Share Progress",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress/status",
+      "summary": "Student Progress Status",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress/stop",
+      "summary": "Stop Sharing",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/register",
+      "summary": "Register Student",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    }
+  ],
+  "AI Analysis": [
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}/skills",
+      "summary": "Get Skills",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/eaut/cluster",
+      "summary": "Predict Eaut Cluster",
+      "tags": [
+        "EAUT K-Means Experimental"
+      ]
+    }
+  ],
+  "Roadmap": [
+    {
+      "method": "POST",
+      "path": "/api/eaut/multimajor/{major_id}/roadmap",
+      "summary": "Major Roadmap",
+      "tags": [
+        "EAUT Multi-Major"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/contract/{major_id}",
+      "summary": "Contract",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/eaut/v25/roadmap/generate",
+      "summary": "Generate",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/goals/{major_id}",
+      "summary": "Goals",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/majors",
+      "summary": "Majors",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/status",
+      "summary": "Status",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/eaut/v25/roadmap/validate",
+      "summary": "Validate",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/eaut/it/roadmap",
+      "summary": "Create It Roadmap",
+      "tags": [
+        "EAUT IT"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/eaut/thermal/roadmap",
+      "summary": "Create Thermal Roadmap",
+      "tags": [
+        "EAUT - Thermal Roadmap"
+      ]
+    }
+  ],
+  "Progress": [
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress",
+      "summary": "Share Progress",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress/status",
+      "summary": "Student Progress Status",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/simple/students/progress/stop",
+      "summary": "Stop Sharing",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    }
+  ],
+  "Advisor": [
+    {
+      "method": "GET",
+      "path": "/api/k14/data/advisors/me/students",
+      "summary": "Assigned Students",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/k14/data/advisors/me/students/{student_id}/history",
+      "summary": "Advisor Student History",
+      "tags": [
+        "K14 Protected Student Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/simple/advisors/students",
+      "summary": "Advisor Students",
+      "tags": [
+        "Simple Student & Advisor"
+      ]
+    }
+  ],
+  "Major Catalog": [
+    {
+      "method": "GET",
+      "path": "/api/eaut/multimajor/majors",
+      "summary": "List Majors",
+      "tags": [
+        "EAUT Multi-Major"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/eaut/multimajor/{major_id}/analyze",
+      "summary": "Analyze Major",
+      "tags": [
+        "EAUT Multi-Major"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/multimajor/{major_id}/questions",
+      "summary": "Major Questions",
+      "tags": [
+        "EAUT Multi-Major"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/eaut/multimajor/{major_id}/roadmap",
+      "summary": "Major Roadmap",
+      "tags": [
+        "EAUT Multi-Major"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/programs",
+      "summary": "Get Eaut Programs",
+      "tags": [
+        "EAUT Programs"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors",
+      "summary": "Get Majors",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}",
+      "summary": "Get Major",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}/bundle",
+      "summary": "Get Bundle",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}/careers",
+      "summary": "Get Careers",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}/skills",
+      "summary": "Get Skills",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/contract/{major_id}",
+      "summary": "Contract",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/goals/{major_id}",
+      "summary": "Goals",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/roadmap/majors",
+      "summary": "Majors",
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ]
+    }
+  ],
+  "Recommendation": [
+    {
+      "method": "GET",
+      "path": "/api/eaut/v25/majors/{identifier}/careers",
+      "summary": "Get Careers",
+      "tags": [
+        "EduPath V25 Unified Data"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/careers",
+      "summary": "Careers",
+      "tags": []
+    }
+  ]
+}

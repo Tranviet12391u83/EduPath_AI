@@ -1,0 +1,2402 @@
+[
+  {
+    "Major": "IT",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "IT",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MECH",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "AUTO",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "THERMAL",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CONTROL",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ELECTRIC",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "CIVIL",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BUSINESS",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "MARKETING",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "BANKING",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "LAW",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "ENGLISH",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "HOTEL",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "TOURISM",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "PHARMACY",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 4,
+    "WeeklyHours": 1,
+    "ActiveTasks": 8,
+    "DeferredTasks": 4,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 4,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 4,
+    "WeeklyHours": 5,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 4,
+    "WeeklyHours": 10,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 4,
+    "WeeklyHours": 40,
+    "ActiveTasks": 12,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 8,
+    "WeeklyHours": 1,
+    "ActiveTasks": 16,
+    "DeferredTasks": 8,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 8,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 8,
+    "WeeklyHours": 5,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 8,
+    "WeeklyHours": 10,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 8,
+    "WeeklyHours": 40,
+    "ActiveTasks": 24,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 12,
+    "WeeklyHours": 1,
+    "ActiveTasks": 24,
+    "DeferredTasks": 12,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 12,
+    "WeeklyHours": 1.5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 12,
+    "WeeklyHours": 5,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 12,
+    "WeeklyHours": 10,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  },
+  {
+    "Major": "NURSING",
+    "Weeks": 12,
+    "WeeklyHours": 40,
+    "ActiveTasks": 36,
+    "DeferredTasks": 0,
+    "HTTP": 200
+  }
+]

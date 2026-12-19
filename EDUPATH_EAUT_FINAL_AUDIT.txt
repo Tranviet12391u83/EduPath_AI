@@ -1,0 +1,193 @@
+===== EDUPATH EAUT FINAL AUDIT =====
+Mode: READ ONLY
+Main dashboard: eaut.html
+
+===== FILE: eaut.html =====
+TOTAL LINES: 336
+L8:     <link rel="stylesheet" href="css/eaut.css">
+L9:     <link rel="stylesheet" href="css/eaut_personal_dashboard.css">
+L10:     <link rel="stylesheet" href="css/eaut_minimal_purple.css">
+L11: <link rel="stylesheet" href="css/eaut_roadmap_timeline.css">
+L12: <link rel="stylesheet" href="css/eaut_dark_mode_fix.css">
+L13: <link rel="stylesheet" href="css/eaut_ui_unified_v2.css">
+L14: <link rel="stylesheet" href="css/eaut_roadmap_visual_v3.css">
+L15: <link rel="stylesheet" href="css/eaut_dark_refinement_v31.css">
+L16: <link rel="stylesheet" href="css/eaut_buttons_v32.css">
+L17:     <link rel="stylesheet" href="css/eaut_page_transitions_v1.css">
+L22:     <a href="#home" data-page="home"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span class="ep-nav-label">Trang chủ</span></a>
+L23:     <a href="#profile" data-page="profile"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span class="ep-nav-label">Hồ sơ</span></a>
+L24:     <a href="#analysis" data-page="analysis"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 2 6-7"/><path d="M17 6h3v3"/></svg><span class="ep-nav-label">Phân tích AI</span></a>
+L25:     <a href="#roadmap" data-page="roadmap"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><path d="m7.5 16.5 3-3m3-3 3-3"/></svg><span class="ep-nav-label">Lộ trình</span></a>
+L26:     <a href="#progress" data-page="progress"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg><span class="ep-nav-label">Tiến độ</span></a>
+L27:     <a href="#about" data-page="about"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg><span class="ep-nav-label">Giới thiệu</span></a>
+L94:                 <strong id="dashboardProgressPercent">--%</strong>
+L103:         <div class="eaut-dashboard-progress">
+L104:             <div id="dashboardProgressBar"
+L105:                  role="progressbar"
+L119: <section id="studentProfileSection"
+L123: <div id="profileUpdateActions" style="margin-top: 16px;" hidden>
+L124:     <button id="updateProfileButton" type="button" disabled>
+L128: <div id="profileUpdateSection" hidden></div>
+L151: <button id="resumeRoadmapButton"
+L182:                 <label for="roadmapDuration">Thời lượng lộ trình</label>
+L183:                 <select id="roadmapDuration" required>
+L200:         <section id="thermalRoadmapResult"
+L231:                 <label for="itRoadmapDuration">Thời lượng lộ trình</label>
+L232:                 <select id="itRoadmapDuration" required>
+L248:         <section id="itRoadmapResult"
+L261:     <script src="js/eaut_student_profile.js"></script>
+L262: <script src="js/eaut_profile_ui.js"></script>
+L263: <script src="js/eaut_profile_update.js"></script>
+L264: <script src="js/eaut_profile_update_controller.js"></script>
+L265: <script src="js/eaut_profile_controller.js"></script>
+L266: <script src="js/eaut.js"></script>
+L267:     <script src="js/eaut_progress.js"></script>
+L268:     <script src="js/eaut_progress_summary.js"></script>
+L269:     <script src="js/eaut_roadmap_store.js"></script>
+L270: <script src="js/eaut_form.js"></script>
+L271:     <script src="js/eaut_it_form.js"></script>
+L273: <script id="eaut-resume-button-handler">
+L274: document.addEventListener("DOMContentLoaded", () => {
+L275:     const button = document.getElementById("resumeRoadmapButton");
+L276:     const majorSelect = document.getElementById("majorSelect");
+L277:     const status = document.getElementById("statusMessage");
+L286:         const store = window.EduPathRoadmapStore;
+L299:     button.addEventListener("click", () => {
+L321:     majorSelect.addEventListener("change", updateResumeButton);
+L326:     <script src="js/eaut_dashboard_controller.js"></script>
+L327:     <script src="js/eaut_dashboard_ui.js"></script>
+L328: <script src="js/eaut_theme.js" defer></script>
+L329: <script src="js/eaut_roadmap_timeline.js" defer></script>
+L330: <script src="js/eaut_roadmap_timeline_auto.js" defer></script>
+L331: <script src="js/eaut_roadmap_progress_sync.js" defer></script>
+L332: <script src="js/eaut_spa_navigation.js"></script>
+L333: <script src="js/eaut_academic_integration.js"></script>
+L334: <script src="js/eaut_academic_student_form.js"></script>
+
+===== FILE: js\eaut_spa_navigation.js =====
+TOTAL LINES: 268
+L6:     const main = document.querySelector("main.eaut-container");
+L7:     const nav = document.getElementById("epMainNav");
+L15:         "home", "profile", "analysis",
+L16:         "roadmap", "progress", "about"
+L19:     const byId = id => document.getElementById(id);
+L28:         profile: [
+L29:             byId("studentProfileSection"),
+L30:             byId("profileUpdateActions"),
+L31:             byId("profileUpdateSection")
+L37:                 el.querySelector("h1,h2,h3")?.textContent
+L43:         roadmap: [
+L44:             byId("thermalRoadmapResult"),
+L45:             byId("itRoadmapResult")
+L49:     // 21E.1M.5D.2: Move existing assessments to Roadmap.
+L51:     groups.roadmap = [
+L53:         ...groups.roadmap
+L84:                     Risk Prediction và
+L85:                     K-Means Student Clustering.
+L167:         progress: {
+L196:         const current = main.dataset.epActivePage;
+L208:             main.classList.remove("ep-page-exiting");
+L213:         main.classList.add("ep-page-exiting");
+L217:             main.classList.remove("ep-page-exiting");
+L226:         nav.querySelectorAll("a[data-page]").forEach(link => {
+L242:     nav.addEventListener("click", event => {
+L251:     window.addEventListener("popstate", () => {
+L255:     window.addEventListener("hashchange", () => {
+L261:         getCurrentPage: () => main.dataset.epActivePage,
+
+===== FILE: js\eaut_dashboard_controller.js =====
+TOTAL LINES: 94
+L6:             const profileAPI = window.EduPathStudentProfile;
+L8:             if (!profileAPI ||
+L9:                 typeof profileAPI.load !== "function") {
+L13:             const profile = profileAPI.load();
+L15:             if (!profile ||
+L16:                 !["IT", "THERMAL"].includes(profile.major)) {
+L20:             return profile.major;
+L28:                     status: "NO_PROFILE",
+L35:                 window.EduPathProgressSummary;
+L65:                     status: "NO_ROADMAP",
+
+===== FILE: js\eaut_dashboard_ui.js =====
+TOTAL LINES: 224
+L9:             const section = document.getElementById(
+L20:                 major: document.getElementById(
+L23:                 total: document.getElementById(
+L26:                 completed: document.getElementById(
+L29:                 percent: document.getElementById(
+L30:                     "dashboardProgressPercent"
+L32:                 nextWeek: document.getElementById(
+L35:                 progressBar: document.getElementById(
+L36:                     "dashboardProgressBar"
+L38:                 status: document.getElementById(
+L59:                 elements.progressBar.style.width = "0%";
+L60:                 elements.progressBar.setAttribute(
+L126:             elements.progressBar.style.width =
+L129:             elements.progressBar.setAttribute(
+L146:     // EDUPATH_DASHBOARD_PROGRESS_SYNC_V1
+L147:     window.addEventListener(
+L148:         "edupath:progress-updated",
+L176:                         "[EduPath Dashboard] Progress sync incomplete"
+L181:                     "[EduPath Dashboard] Progress sync failed:",
+L216:         document.addEventListener(
+
+===== FILE: js\eaut_academic_integration.js =====
+TOTAL LINES: 146
+L4:     const page = document.getElementById("epAIAnalysisPage");
+L6:     if (!page || document.getElementById("academicSection")) {
+L7:         console.error("[Academic Integration] Invalid page state");
+L12:     section.id = "academicSection";
+L13:     section.className = "ep-academic-module";
+L19:             Risk Prediction và K-Means.
+L22:         <div class="ep-academic-panel academic-box">
+L25:             <label for="academicRiskInput">
+L26:                 Risk data (JSON)
+L28:             <textarea id="academicRiskInput"
+L30:                 placeholder="Nhập JSON Risk đầy đủ"></textarea>
+L32:             <label for="academicClusterInput">
+L33:                 Cluster data (JSON)
+L35:             <textarea id="academicClusterInput"
+L38:             <button id="academicAnalyzeButton"
+L43:             <p id="academicError" role="alert"></p>
+L46:         <div class="ep-academic-panel academic-box">
+L47:             <h3>2. Risk Prediction</h3>
+L48:             <div id="academicRiskResult">
+L51:             <div id="academicProbabilityResult"></div>
+L54:         <div class="ep-academic-panel academic-box">
+L55:             <h3>3. K-Means Clustering</h3>
+L56:             <div id="academicClusterResult">
+L65:     style.id = "epAcademicIntegrationStyle";
+L67:         .ep-academic-module {
+L70:         .ep-academic-panel {
+L78:         .ep-academic-module label {
+L83:         .ep-academic-module textarea {
+L92:         #academicAnalyzeButton {
+L101:         #academicError {
+L104:         #academicRiskResult,
+L105:         #academicClusterResult {
+L114:         "js/academic_form.js",
+L115:         "js/academic.js",
+L116:         "js/academic_risk_chart.js",
+L117:         "js/academic_cluster_chart.js"
+L133:         window.EduPathAcademicIntegration = {
+L138:         console.log("[Academic Integration] READY");
+L142:         console.error("[Academic Integration]", error);
+L143:         document.getElementById("academicError").textContent =
+
+===== FILE: css\eaut_page_transitions_v1.css =====
+TOTAL LINES: 102
+L24:     > [data-ep-page="home"],
+L25: main.eaut-container[data-ep-active-page="profile"]
+L26:     > [data-ep-page="profile"],
+L28:     > [data-ep-page="analysis"],
+L29: main.eaut-container[data-ep-active-page="roadmap"]
+L30:     > [data-ep-page="roadmap"],
+L31: main.eaut-container[data-ep-active-page="progress"]
+L32:     > [data-ep-page="progress"],
+L34:     > [data-ep-page="about"] {
+L65:     main.eaut-container > [data-ep-page] {
+L92: main.eaut-container.ep-page-exiting
+L93:     > [data-ep-page] {
+L98:     main.eaut-container.ep-page-exiting
+L99:         > [data-ep-page] {
+

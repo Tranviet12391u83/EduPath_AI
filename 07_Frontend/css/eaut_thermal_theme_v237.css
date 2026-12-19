@@ -1,0 +1,109 @@
+/* EduPath AI V1.8.8.23.7 - THERMAL THEME */
+
+html[data-ep-theme="dark"] {
+  --ep237-card: #202d43;
+  --ep237-inner: #293951;
+  --ep237-detail: #24334b;
+  --ep237-title: #f3f6ff;
+  --ep237-text: #c0cee3;
+  --ep237-border: #40516d;
+  --ep237-track: #394a65;
+  --ep237-accent: #8175e8;
+}
+
+html[data-ep-theme="light"] {
+  --ep237-card: #ffffff;
+  --ep237-inner: #f0f5ff;
+  --ep237-detail: #ffffff;
+  --ep237-title: #17243b;
+  --ep237-text: #52627a;
+  --ep237-border: #dce5f2;
+  --ep237-track: #dbe5f5;
+  --ep237-accent: #3266eb;
+}
+
+.thermal-week-card,
+.thermal-overall-progress {
+  background: var(--ep237-card) !important;
+  color: var(--ep237-text) !important;
+  border: 1px solid var(--ep237-border) !important;
+  border-radius: 20px !important;
+}
+
+.thermal-week-progress,
+.thermal-assessment-box {
+  background: var(--ep237-inner) !important;
+  color: var(--ep237-text) !important;
+  border: 1px solid var(--ep237-border) !important;
+}
+
+.thermal-assessment-detail {
+  background: var(--ep237-detail) !important;
+  color: var(--ep237-text) !important;
+  border: 1px solid var(--ep237-border) !important;
+}
+
+html[data-ep-theme="dark"] .thermal-week-card > div:not(.thermal-week-progress) {
+  background-color: var(--ep237-inner) !important;
+  border-color: var(--ep237-border) !important;
+}
+
+.thermal-week-card h1,
+.thermal-week-card h2,
+.thermal-week-card h3,
+.thermal-week-card h4,
+.thermal-week-card strong,
+.thermal-overall-progress h1,
+.thermal-overall-progress h2,
+.thermal-overall-progress h3,
+.thermal-overall-progress h4,
+.thermal-assessment-box strong,
+.thermal-assessment-detail strong {
+  color: var(--ep237-title) !important;
+}
+
+.thermal-week-card p,
+.thermal-week-card span,
+.thermal-week-card label,
+.thermal-overall-progress p,
+.thermal-overall-progress span,
+.thermal-assessment-box p,
+.thermal-assessment-detail p {
+  color: var(--ep237-text) !important;
+}
+
+html[data-ep-theme="dark"] .thermal-week-card label {
+  background: var(--ep237-detail) !important;
+  color: var(--ep237-title) !important;
+  border-color: var(--ep237-border) !important;
+}
+
+html[data-ep-theme="dark"] .thermal-week-progress,
+html[data-ep-theme="dark"] .thermal-overall-progress {
+  background: var(--ep237-inner) !important;
+  color: var(--ep237-title) !important;
+}
+
+.thermal-week-card input[type="checkbox"] {
+  accent-color: var(--ep237-accent);
+}
+
+.thermal-week-progress progress,
+.thermal-overall-progress progress {
+  accent-color: var(--ep237-accent);
+}
+
+/* Header: keep navigation readable */
+#epMainNav {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+#epMainNav > * {
+  flex-shrink: 0 !important;
+}

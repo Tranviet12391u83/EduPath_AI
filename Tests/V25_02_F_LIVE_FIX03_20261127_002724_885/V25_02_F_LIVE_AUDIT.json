@@ -1,0 +1,587 @@
+{
+  "Version": "25.02.F.LIVE",
+  "Status": "PASS",
+  "Pass": 114,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 114,
+  "MajorsVerified": 20,
+  "RoadmapsGenerated": 40,
+  "LiveBackendVerified": true,
+  "FrontendProxyVerified": true,
+  "FrontendUIConnected": false,
+  "SyntheticDataOnly": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_F_LIVE_FIX03_20261127_002724_885",
+  "Tests": [
+    {
+      "Name": "Source installation checkpoint",
+      "Status": "PASS",
+      "Detail": "2781"
+    },
+    {
+      "Name": "Total API paths",
+      "Status": "PASS",
+      "Detail": "38"
+    },
+    {
+      "Name": "New roadmap API paths",
+      "Status": "PASS",
+      "Detail": "6"
+    },
+    {
+      "Name": "Existing API paths",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Live OpenAPI semantic equivalence",
+      "Status": "PASS",
+      "Detail": "{'ExpectedPaths': 38, 'LivePaths': 38, 'RawChangedPaths': 2, 'SemanticChangedPaths': 0, 'GlobalMetadataEqual': True, 'SecuritySchemesEqual': True, 'RawDifferences': ['/api/eaut/v25/roadmap/generate', '/api/eaut/v25/roadmap/validate'], 'SemanticDifferences': []}"
+    },
+    {
+      "Name": "Backend roadmap status",
+      "Status": "PASS",
+      "Detail": "200"
+    },
+    {
+      "Name": "Backend roadmap majors",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backend existing unified data",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backend existing programs",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Frontend Proxy roadmap status",
+      "Status": "PASS",
+      "Detail": "200"
+    },
+    {
+      "Name": "Frontend Proxy roadmap majors",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Frontend Proxy existing unified data",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Frontend Proxy existing programs",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "IT proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "IT backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "IT roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "IT no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MECH proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MECH backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MECH roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MECH no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "AUTO proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "AUTO backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "AUTO roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "AUTO no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "THERMAL proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "THERMAL backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "THERMAL roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "THERMAL no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CONTROL proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CONTROL backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CONTROL roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CONTROL no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ELECTRIC proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ELECTRIC backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ELECTRIC roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ELECTRIC no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CIVIL proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CIVIL backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CIVIL roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "CIVIL no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_BUSINESS proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_BUSINESS backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_BUSINESS roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_BUSINESS no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_NUTRITION proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_NUTRITION backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_NUTRITION roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "FOOD_NUTRITION no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BUSINESS proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BUSINESS backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BUSINESS roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BUSINESS no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MARKETING proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MARKETING backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MARKETING roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "MARKETING no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BANKING proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BANKING backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BANKING roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "BANKING no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ACCOUNTING proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ACCOUNTING backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ACCOUNTING roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ACCOUNTING no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "LAW proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "LAW backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "LAW roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "LAW no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ENGLISH proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ENGLISH backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ENGLISH roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "ENGLISH no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HOTEL proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HOTEL backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HOTEL roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HOTEL no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "TOURISM proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "TOURISM backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "TOURISM roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "TOURISM no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "PHARMACY proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "PHARMACY backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "PHARMACY roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "PHARMACY no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "NURSING proxy validation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "NURSING backend/proxy equality",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "NURSING roadmap structure",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "NURSING no student data saved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "All 20 majors verified",
+      "Status": "PASS",
+      "Detail": "20"
+    },
+    {
+      "Name": "40 live roadmap responses",
+      "Status": "PASS",
+      "Detail": "40"
+    },
+    {
+      "Name": "Frontend HTML matches source",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backend unknown major rejected",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backend invalid input rejected",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Proxy unknown major rejected",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Proxy invalid input rejected",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_data_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_data_router_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_roadmap_input_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_engine_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_multimajor_engine.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 01_Data/config/it_plan_generator.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 01_Data/config/thermal_plan_generator.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/eaut.html",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Installed router matches tested source",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "JupyterLab responds",
+      "Status": "PASS",
+      "Detail": "302"
+    }
+  ]
+}

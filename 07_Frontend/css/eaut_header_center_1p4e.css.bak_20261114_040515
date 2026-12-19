@@ -1,0 +1,83 @@
+/* EDUPATH HEADER FINAL 1P4E */
+/* Three real header children: brand, nav, theme */
+
+@media (min-width: 1450px) {
+  .eaut-header {
+    display: grid !important;
+    grid-template-columns:
+      minmax(0, 1fr)
+      max-content
+      minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  .eaut-header #epBrandAccountGroup {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-self: start !important;
+    position: static !important;
+    margin: 0 !important;
+    order: initial !important;
+  }
+
+  .eaut-header #epMainNav {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: center !important;
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+    width: max-content !important;
+    max-width: none !important;
+    order: initial !important;
+  }
+
+  .eaut-header #epThemeToggle {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    position: static !important;
+    margin: 0 !important;
+    order: initial !important;
+  }
+
+  .eaut-header #epHeaderSpacer1P4C {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1449px) {
+  .eaut-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+  }
+
+  .eaut-header #epBrandAccountGroup {
+    order: 0 !important;
+    margin: 0 !important;
+  }
+
+  .eaut-header #epMainNav {
+    order: 1 !important;
+    position: static !important;
+    transform: none !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+  }
+
+  .eaut-header #epThemeToggle {
+    order: 2 !important;
+    margin-left: auto !important;
+  }
+
+  .eaut-header #epHeaderSpacer1P4C {
+    display: none !important;
+  }
+}

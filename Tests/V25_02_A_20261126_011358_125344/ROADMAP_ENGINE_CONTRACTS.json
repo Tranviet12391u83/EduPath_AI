@@ -1,0 +1,58 @@
+{
+  "IT_ENGINE": {
+    "load_json": {
+      "Signature": "filename",
+      "Line": 8,
+      "EndLine": 10
+    },
+    "generate_it_plan": {
+      "Signature": "scores, it10, it11, it12, weekly_hours, duration",
+      "Line": 13,
+      "EndLine": 225
+    }
+  },
+  "THERMAL_ENGINE": {
+    "load_json": {
+      "Signature": "filename",
+      "Line": 9,
+      "EndLine": 11
+    },
+    "generate_thermal_plan": {
+      "Signature": "scores, t10, t11, t12, weekly_hours, duration",
+      "Line": 14,
+      "EndLine": 200
+    }
+  },
+  "MULTI_MAJOR_ENGINE": {
+    "load_json": {
+      "Signature": "path",
+      "Line": 10,
+      "EndLine": 11
+    },
+    "get_supported_majors": {
+      "Signature": "",
+      "Line": 13,
+      "EndLine": 19
+    },
+    "get_major_data": {
+      "Signature": "major_id",
+      "Line": 21,
+      "EndLine": 43
+    },
+    "analyze_skills": {
+      "Signature": "major_id, answers: Dict[str, int]",
+      "Line": 45,
+      "EndLine": 113
+    },
+    "recommend": {
+      "Signature": "major_id, answers",
+      "Line": 115,
+      "EndLine": 140
+    },
+    "generate_roadmap": {
+      "Signature": "major_id, answers, duration_weeks=8",
+      "Line": 142,
+      "EndLine": 198
+    }
+  }
+}

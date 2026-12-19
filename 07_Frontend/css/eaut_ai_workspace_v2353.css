@@ -1,0 +1,268 @@
+/* EDUPATH AI WORKSPACE V23.53.C3 */
+
+#ep-ai-shortcuts-v2348 {
+    padding: 13px !important;
+    border-radius: 18px !important;
+    box-sizing: border-box;
+    max-height: calc(100vh - 220px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+#ep2353c-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px !important;
+}
+
+#ep2353c-navigation .ep-nav-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 0 14px;
+    border-bottom: 1px solid rgba(128,128,128,.2);
+}
+
+#ep2353c-navigation .ep-nav-logo {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: rgba(119,112,239,.17);
+    color: #a99aff;
+}
+
+#ep2353c-navigation .ep-nav-header strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+}
+
+#ep2353c-navigation .ep-nav-header small {
+    display: block;
+    font-size: 10px;
+    opacity: .65;
+    margin-top: 3px;
+}
+
+#ep2353c-navigation .ep-nav-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+#ep2353c-navigation .ep-nav-group-title {
+    font-size: 9px;
+    font-weight: 650;
+    letter-spacing: .65px;
+    text-transform: uppercase;
+    opacity: .58;
+    padding: 9px 7px 5px;
+}
+
+#ep2353c-navigation button {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start !important;
+    gap: 9px !important;
+    width: 100%;
+    padding: 10px 9px !important;
+    margin: 0 !important;
+    min-height: 37px !important;
+    border: 1px solid transparent;
+    border-radius: 9px !important;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    font-size: 12px !important;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background .18s ease,color .18s ease;
+}
+
+#ep2353c-navigation button svg {
+    flex-shrink: 0;
+    opacity: .8;
+}
+
+#ep2353c-navigation button .ep-nav-label {
+    flex: 1;
+    line-height: 1.4;
+}
+
+#ep2353c-navigation button[data-active="true"] {
+    background: rgba(119,112,239,.17) !important;
+    border-color: rgba(119,112,239,.22) !important;
+    font-weight: 650 !important;
+}
+
+#ep2353c-navigation button[data-active="true"]::after {
+    content: "";
+    position: absolute;
+    right: 3px;
+    top: 25%;
+    height: 50%;
+    width: 3px;
+    border-radius: 4px;
+    background: #9988ff;
+}
+
+#ep2353c-navigation button:hover {
+    background: rgba(119,112,239,.1);
+}
+
+#ep2353c-navigation .ep-nav-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    padding: 13px 5px 2px;
+    margin-top: 4px;
+    border-top: 1px solid rgba(128,128,128,.2);
+}
+
+#ep2353c-navigation .ep-nav-online {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #d4a72c;
+    flex-shrink: 0;
+}
+
+#ep2353c-navigation .ep-nav-online[data-ready="true"] {
+    background: #32c997;
+    box-shadow: 0 0 7px rgba(50,201,151,.35);
+}
+
+html[data-ep-theme="dark"] #ep-ai-shortcuts-v2348 {
+    background: #232939 !important;
+    border: 1px solid #3b4355 !important;
+    color: #d6dce9 !important;
+}
+
+html[data-ep-theme="light"] #ep-ai-shortcuts-v2348 {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #475569 !important;
+}
+
+html[data-ep-theme="dark"]
+#ep2353c-navigation button[data-active="true"] {
+    color: #c7c2ff;
+}
+
+html[data-ep-theme="light"]
+#ep2353c-navigation button[data-active="true"],
+html[data-ep-theme="light"]
+#ep2353c-navigation .ep-nav-logo {
+    color: #6258d9;
+}
+
+/* UNIFIED AI LAYOUT */
+
+#epAIAnalysisPage {
+    --ep-ai-surface: #ffffff;
+    --ep-ai-inner: #f8fafc;
+    --ep-ai-border: #e2e8f0;
+    --ep-ai-text: #1e293b;
+    --ep-ai-muted: #64748b;
+}
+
+html[data-ep-theme="dark"] #epAIAnalysisPage {
+    --ep-ai-surface: #272d3d;
+    --ep-ai-inner: #222737;
+    --ep-ai-border: #3b4356;
+    --ep-ai-text: #edf0f7;
+    --ep-ai-muted: #aab5c9;
+}
+
+#epAIAnalysisPage .ep2353c-target {
+    scroll-margin-top: 135px;
+}
+
+#epAIAnalysisPage .ep2353c-unified-panel {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    margin-block: 20px !important;
+    border-radius: 18px !important;
+    border-color: var(--ep-ai-border) !important;
+}
+
+#epAIAnalysisPage .ep2353c-unified-panel > h2 {
+    font-size: 21px !important;
+    line-height: 1.45;
+    font-weight: 700;
+    letter-spacing: -.3px;
+    margin-bottom: 12px;
+    color: var(--ep-ai-text);
+}
+
+#epAIAnalysisPage .ep2353c-unified-panel > p {
+    line-height: 1.7;
+}
+
+#epAIAnalysisPage .ep2353c-probability-card {
+    background: var(--ep-ai-inner) !important;
+    color: var(--ep-ai-text) !important;
+    border: 1px solid var(--ep-ai-border) !important;
+    border-radius: 14px !important;
+}
+
+#epAIAnalysisPage .ep2353c-probability-card h2,
+#epAIAnalysisPage .ep2353c-probability-card h3,
+#epAIAnalysisPage .ep2353c-probability-card h4,
+#epAIAnalysisPage .ep2353c-probability-card strong {
+    color: var(--ep-ai-text) !important;
+}
+
+#epAIAnalysisPage .ep2353c-probability-card p,
+#epAIAnalysisPage .ep2353c-probability-card summary {
+    color: var(--ep-ai-muted) !important;
+}
+
+#epAIAnalysisPage .ep2353c-probability-card pre {
+    background: var(--ep-ai-surface) !important;
+    color: var(--ep-ai-text) !important;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+#epAIAnalysisPage #academicRiskResult,
+#epAIAnalysisPage #academicClusterResult {
+    background: var(--ep-ai-inner) !important;
+    color: var(--ep-ai-text) !important;
+    border-radius: 12px !important;
+    border-color: var(--ep-ai-border) !important;
+}
+
+#epAIAnalysisPage #academicRiskInput,
+#epAIAnalysisPage #academicClusterInput {
+    background: var(--ep-ai-inner) !important;
+    color: var(--ep-ai-text) !important;
+    border: 1px solid var(--ep-ai-border) !important;
+    border-radius: 12px !important;
+}
+
+#ep2353c-navigation button:focus-visible,
+#epAIAnalysisPage .ep2353c-unified-panel button:focus-visible {
+    outline: 2px solid #9385ff;
+    outline-offset: 3px;
+}
+
+@media(max-width:768px) {
+    #epAIAnalysisPage .ep2353c-unified-panel {
+        margin-block: 14px !important;
+        border-radius: 14px !important;
+    }
+
+    #epAIAnalysisPage .ep2353c-unified-panel > h2 {
+        font-size: 18px !important;
+    }
+}

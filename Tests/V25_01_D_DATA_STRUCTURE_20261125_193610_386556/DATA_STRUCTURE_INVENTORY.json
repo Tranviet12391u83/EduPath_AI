@@ -1,0 +1,3303 @@
+[
+  {
+    "File": "01_Data/config/eaut_accounting_questions.json",
+    "Bytes": 2136,
+    "SHA256": "f936a51248b6bc312f9e2e63bd0177b53364fbce3ef04d24750923b88b50b2c6",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ACCOUNTING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_accounting_skill_rules.json",
+    "Bytes": 4249,
+    "SHA256": "971bd63cd115918a9f2cbd0e67f3bb7605c5060cdd95048682f5ccf4cac658ad",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ACCOUNTING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_auto_questions.json",
+    "Bytes": 2065,
+    "SHA256": "c5c5541f7c4050374a0af73116c4f80eebc30cdd677d8dffcc0113675f878e25",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "AUTO"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_auto_skill_rules.json",
+    "Bytes": 4269,
+    "SHA256": "3315f7a6f0ac36a9857d0ce5f724b81638f86b3034427d30e4b8dd13a9422627",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "AUTO"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_banking_questions.json",
+    "Bytes": 2113,
+    "SHA256": "d04a5ba9bd119524d9a17ddb1e4a6047cf3310a7e75fd7d55f6370dc4b475ebb",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "BANKING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_banking_skill_rules.json",
+    "Bytes": 4284,
+    "SHA256": "7cb37db2671cd2068594778c5a45ec42be73193ac527113edfb022ded3c411fc",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "BANKING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_business_questions.json",
+    "Bytes": 2107,
+    "SHA256": "d66a5ba70c148bab4cf5e4a7f854a04080dc40f85df718cafc1be49ce4563b2e",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "BUSINESS"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_business_skill_rules.json",
+    "Bytes": 4245,
+    "SHA256": "86f9bca3390a6083e6cb0e8e8209c18f35a2284b07d21ffe55dd2ee4ec0953b4",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "BUSINESS"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_civil_questions.json",
+    "Bytes": 2053,
+    "SHA256": "96ebe1f0b9522c69351ee0632292554d7ba1558cea48e048e895a3480536aad7",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "CIVIL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_civil_skill_rules.json",
+    "Bytes": 4218,
+    "SHA256": "18fa90582dc10751ba5d07d6066d309d80c2855d346c68d8c0d387cdfbefe7ea",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "CIVIL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_common_questions.json",
+    "Bytes": 5338,
+    "SHA256": "a4c78aa7b723a2dac2770f122098d68df466106f51c7f7342c2333ae894429b9",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 23,
+      "TopLevelKeys": [],
+      "Objects": 24,
+      "Arrays": 10,
+      "Scalars": 195,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "id": {
+          "STR": 23
+        },
+        "group": {
+          "STR": 23
+        },
+        "label": {
+          "STR": 23
+        },
+        "type": {
+          "STR": 23
+        },
+        "options": {
+          "ARRAY": 9
+        },
+        "required": {
+          "BOOL": 23
+        },
+        "source": {
+          "STR": 23
+        },
+        "min": {
+          "INT": 10
+        },
+        "max": {
+          "INT": 7
+        },
+        "show_if": {
+          "OBJECT": 1
+        },
+        "question": {
+          "STR": 1
+        },
+        "equals": {
+          "STR": 1
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_control_questions.json",
+    "Bytes": 2100,
+    "SHA256": "55189637312881c91befc8fb693e5c6327ea51c01ad7ed34f359f2c156a0df19",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "CONTROL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_control_skill_rules.json",
+    "Bytes": 4258,
+    "SHA256": "3be4cc97a98ccaba910b7be1974bbdc9bae1b54250c684ff7c92a9095a5989cf",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "CONTROL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_electric_questions.json",
+    "Bytes": 2093,
+    "SHA256": "257b65fd75b1f1dd384338525a8d071512637726a44295d904b82b4f14bda03e",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ELECTRIC"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_electric_skill_rules.json",
+    "Bytes": 4217,
+    "SHA256": "ef05983cb2eecec990e11a83b11367552ebf83b512fd5ea194c0c22ed0e4e122",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ELECTRIC"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_english_questions.json",
+    "Bytes": 2049,
+    "SHA256": "e62e01ded7f66dbcf146f1e08043a06027ae15462549ec6c767f04a18c3138e3",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ENGLISH"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_english_skill_rules.json",
+    "Bytes": 4156,
+    "SHA256": "208c3738e59e3ebdf8223e4292c3726b147c95f7cfaf93dabc0bcfd78843910f",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "ENGLISH"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_business_questions.json",
+    "Bytes": 2241,
+    "SHA256": "aef4ec305f0cb22a64d5ebdafd0503b3bc3993a9a816b7f184a310120fb9b89c",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD_BUSINESS"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_business_skill_rules.json",
+    "Bytes": 4378,
+    "SHA256": "1082587897a06063ce9f9279ccedbd2ccd9bf16c966ea136a1336b337bab4944",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD_BUSINESS"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_nutrition_questions.json",
+    "Bytes": 2256,
+    "SHA256": "57a267a3dd2482f35736f0850b1c8aa8756e4c1acba05a5768841546c9b9a6d9",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD_NUTRITION"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_nutrition_skill_rules.json",
+    "Bytes": 4381,
+    "SHA256": "00d4709ede83578baf05a6ea5859dc5a098554bb4fc28553f2c73bd9e44b316d",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD_NUTRITION"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_questions.json",
+    "Bytes": 2045,
+    "SHA256": "3dbe04b575f2581d8e31a1a8500e5212d68314c49dab2ef6e2ded62cacd26d24",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_food_skill_rules.json",
+    "Bytes": 4229,
+    "SHA256": "7e37462240e893776f51d49e8c98fcad40c0d56755a5f3f5ec4041d0d8743f13",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "FOOD"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_hotel_questions.json",
+    "Bytes": 2088,
+    "SHA256": "bb247f36d84e1f2862541e8293d54afcd6c3b8c04975b572a3a8418d5a7587dc",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "HOTEL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_hotel_skill_rules.json",
+    "Bytes": 4288,
+    "SHA256": "3b0d58cf321a729993db5493258a4343eb91a8164361f13c1088af57c67dac52",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "HOTEL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_it_goal_mapping.json",
+    "Bytes": 1952,
+    "SHA256": "91c43d55a829f3468338171d08737fa116691f3a65dc570ae0c633d29e2899ae",
+    "Categories": [
+      "GOAL_MAPPING"
+    ],
+    "ExplicitMajorIds": [
+      "IT"
+    ],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 8,
+      "TopLevelKeys": [
+        "IT10",
+        "IT11",
+        "IT12",
+        "description",
+        "major_id",
+        "status",
+        "unmapped_goals",
+        "version"
+      ],
+      "Objects": 5,
+      "Arrays": 17,
+      "Scalars": 44,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 1,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "description": {
+          "STR": 1
+        },
+        "IT10": {
+          "OBJECT": 1
+        },
+        "IT11": {
+          "OBJECT": 1
+        },
+        "IT12": {
+          "OBJECT": 1
+        },
+        "unmapped_goals": {
+          "OBJECT": 1
+        },
+        "Chưa xác định": {
+          "STR": 1,
+          "ARRAY": 1
+        },
+        "Lập trình": {
+          "ARRAY": 1
+        },
+        "Cơ sở dữ liệu": {
+          "ARRAY": 1
+        },
+        "Phát triển Web": {
+          "ARRAY": 1
+        },
+        "Mạng máy tính": {
+          "ARRAY": 1
+        },
+        "Trí tuệ nhân tạo": {
+          "ARRAY": 1
+        },
+        "Công nghệ phần mềm": {
+          "ARRAY": 1
+        },
+        "Củng cố kiến thức nền tảng": {
+          "ARRAY": 1
+        },
+        "Xây dựng dự án thực hành": {
+          "ARRAY": 1
+        },
+        "Nâng cao kỹ năng lập trình": {
+          "ARRAY": 1
+        },
+        "Chuẩn bị thực tập": {
+          "ARRAY": 1
+        },
+        "Chuẩn bị việc làm": {
+          "ARRAY": 1
+        },
+        "Phát triển phần mềm và Web": {
+          "ARRAY": 1
+        },
+        "Trí tuệ nhân tạo và Khoa học dữ liệu": {
+          "ARRAY": 1
+        },
+        "Mạng máy tính và An toàn thông tin": {
+          "ARRAY": 1
+        },
+        "Cơ sở dữ liệu và Hệ thống thông tin": {
+          "ARRAY": 1
+        },
+        "Kiểm thử và Công nghệ phần mềm": {
+          "ARRAY": 1
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_it_learning_assessments.json",
+    "Bytes": 20847,
+    "SHA256": "98518b222fe325e7523d92d10b7afc9a453c73713980216fa09ef16dd3e0dccf",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [
+      "IT"
+    ],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 4,
+      "TopLevelKeys": [
+        "major_id",
+        "skills",
+        "status",
+        "version"
+      ],
+      "Objects": 47,
+      "Arrays": 9,
+      "Scalars": 192,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 5,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "skills": {
+          "OBJECT": 1
+        },
+        "IT01": {
+          "OBJECT": 1
+        },
+        "IT02": {
+          "OBJECT": 1
+        },
+        "IT03": {
+          "OBJECT": 1
+        },
+        "IT04": {
+          "OBJECT": 1
+        },
+        "IT05": {
+          "OBJECT": 1
+        },
+        "IT06": {
+          "OBJECT": 1
+        },
+        "IT07": {
+          "OBJECT": 1
+        },
+        "IT08": {
+          "OBJECT": 1
+        },
+        "IT09": {
+          "OBJECT": 1
+        },
+        "skill_name": {
+          "STR": 9
+        },
+        "topics": {
+          "ARRAY": 9
+        },
+        "topic": {
+          "STR": 36
+        },
+        "learning_objective": {
+          "STR": 36
+        },
+        "learning_activity": {
+          "STR": 36
+        },
+        "deliverable": {
+          "STR": 36
+        },
+        "assessment_criteria": {
+          "STR": 36
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_it_questions.json",
+    "Bytes": 4222,
+    "SHA256": "ad503ae64a981f47cd642877d882055e878da5ee02374832076002c702900fed",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 12,
+      "TopLevelKeys": [],
+      "Objects": 12,
+      "Arrays": 4,
+      "Scalars": 95,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "id": {
+          "STR": 12
+        },
+        "group": {
+          "STR": 12
+        },
+        "label": {
+          "STR": 12
+        },
+        "type": {
+          "STR": 12
+        },
+        "options": {
+          "ARRAY": 3
+        },
+        "required": {
+          "BOOL": 12
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_it_roadmaps_4_8_12.json",
+    "Bytes": 93322,
+    "SHA256": "65a569a8207c2f26fdccc40ee641f5c4f3253ca0a0210b20b06b56a10a8d27d3",
+    "Categories": [
+      "ROADMAP"
+    ],
+    "ExplicitMajorIds": [
+      "IT"
+    ],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 5,
+      "TopLevelKeys": [
+        "assessment_type",
+        "major_id",
+        "roadmaps",
+        "status",
+        "version"
+      ],
+      "Objects": 236,
+      "Arrays": 27,
+      "Scalars": 1093,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 6,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "assessment_type": {
+          "STR": 1
+        },
+        "roadmaps": {
+          "OBJECT": 1
+        },
+        "IT01": {
+          "OBJECT": 1
+        },
+        "IT02": {
+          "OBJECT": 1
+        },
+        "IT03": {
+          "OBJECT": 1
+        },
+        "IT04": {
+          "OBJECT": 1
+        },
+        "IT05": {
+          "OBJECT": 1
+        },
+        "IT06": {
+          "OBJECT": 1
+        },
+        "IT07": {
+          "OBJECT": 1
+        },
+        "IT08": {
+          "OBJECT": 1
+        },
+        "IT09": {
+          "OBJECT": 1
+        },
+        "skill_name": {
+          "STR": 9
+        },
+        "durations": {
+          "OBJECT": 9
+        },
+        "4": {
+          "ARRAY": 9
+        },
+        "8": {
+          "ARRAY": 9
+        },
+        "12": {
+          "ARRAY": 9
+        },
+        "week": {
+          "INT": 216
+        },
+        "topic": {
+          "STR": 216
+        },
+        "phase": {
+          "INT": 216
+        },
+        "activity": {
+          "STR": 216
+        },
+        "deliverable": {
+          "STR": 216
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_it_skill_rules.json",
+    "Bytes": 4475,
+    "SHA256": "7bd22acfd4784cea0d1b111181b6f91d92eb4572b26817c19f757592154ec3af",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_law_questions.json",
+    "Bytes": 2033,
+    "SHA256": "7774a7b62be58f0cb64c72ec77dbc6cb73998a130e1b0942b650aa793c688fcb",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "LAW"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_law_skill_rules.json",
+    "Bytes": 4232,
+    "SHA256": "450689ec9561fcd903c277a5594b7d6124ce12413134b5d73d1c259d3ab97615",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "LAW"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_majors.json",
+    "Bytes": 3020,
+    "SHA256": "04c71226a7f996167a7c93bc4aff96753e6030bfb5fb37d6253c4f837c9bb5df",
+    "Categories": [
+      "CATALOG"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 20,
+      "TopLevelKeys": [],
+      "Objects": 20,
+      "Arrays": 1,
+      "Scalars": 80,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 20
+        },
+        "name": {
+          "STR": 20
+        },
+        "group": {
+          "STR": 20
+        },
+        "active": {
+          "BOOL": 20
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_marketing_questions.json",
+    "Bytes": 2127,
+    "SHA256": "8034c33da1ab8c5524cae480450891c1abf0cb338a30ba2a3a407f385acc68bd",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "MARKETING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_marketing_skill_rules.json",
+    "Bytes": 4258,
+    "SHA256": "11d5c99f2458e401a90d1967374d146c3adb999f47cec52baeec1d7c78fe8813",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "MARKETING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_mech_questions.json",
+    "Bytes": 2021,
+    "SHA256": "bb535c041cda24c022a3f15c989dd96907e6a859fbb57e13456a9097a866db80",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "MECH"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_mech_skill_rules.json",
+    "Bytes": 4181,
+    "SHA256": "d923ccb90c28ee8cf5c0f306c63c6be11a1f5c41e1ded84451e0c6a70a536b48",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "MECH"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_nursing_questions.json",
+    "Bytes": 2138,
+    "SHA256": "35b41e1875bd5893af33a8e8dc95bb22c91bf47e2846c6f80b2bfedd31cedd46",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "NURSING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_nursing_skill_rules.json",
+    "Bytes": 4334,
+    "SHA256": "d6a79f9c4f9bacc87351290f808af8d842da48f5239d4709a8ad62d4419217dc",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "NURSING"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_pharmacy_questions.json",
+    "Bytes": 2084,
+    "SHA256": "0fde9c57e6c2d31bf500cc209996282987ff313be153e5a145880b708c2c9cff",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "PHARMACY"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_pharmacy_skill_rules.json",
+    "Bytes": 4199,
+    "SHA256": "07d0850adf9b9e585cd25ab4c80d75b3415f46651166e7a8d4001790e5702df3",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "PHARMACY"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Bytes": 12753,
+    "SHA256": "48ca5549dd7e5ff0d82cc98490761ca77082f028cedf195145b50a3f3597d04a",
+    "Categories": [
+      "SKILLS",
+      "ROADMAP"
+    ],
+    "ExplicitMajorIds": [
+      "THERMAL"
+    ],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 5,
+      "TopLevelKeys": [
+        "assessment_type",
+        "major_id",
+        "roadmaps",
+        "status",
+        "version"
+      ],
+      "Objects": 47,
+      "Arrays": 9,
+      "Scalars": 166,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 5,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "assessment_type": {
+          "STR": 1
+        },
+        "roadmaps": {
+          "OBJECT": 1
+        },
+        "T01": {
+          "OBJECT": 1
+        },
+        "T02": {
+          "OBJECT": 1
+        },
+        "T03": {
+          "OBJECT": 1
+        },
+        "T04": {
+          "OBJECT": 1
+        },
+        "T05": {
+          "OBJECT": 1
+        },
+        "T06": {
+          "OBJECT": 1
+        },
+        "T07": {
+          "OBJECT": 1
+        },
+        "T08": {
+          "OBJECT": 1
+        },
+        "T09": {
+          "OBJECT": 1
+        },
+        "skill_name": {
+          "STR": 9
+        },
+        "duration_weeks": {
+          "INT": 9
+        },
+        "weeks": {
+          "ARRAY": 9
+        },
+        "week": {
+          "INT": 36
+        },
+        "topic": {
+          "STR": 36
+        },
+        "activity": {
+          "STR": 36
+        },
+        "deliverable": {
+          "STR": 36
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_goal_mapping.json",
+    "Bytes": 1579,
+    "SHA256": "614e6738e834781550c5fa79ee4550a0b035e632a14077f2b92bf0045a068f41",
+    "Categories": [
+      "GOAL_MAPPING"
+    ],
+    "ExplicitMajorIds": [
+      "THERMAL"
+    ],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 8,
+      "TopLevelKeys": [
+        "T10",
+        "T11",
+        "T12",
+        "description",
+        "major_id",
+        "status",
+        "unmapped_goals",
+        "version"
+      ],
+      "Objects": 5,
+      "Arrays": 17,
+      "Scalars": 38,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 2,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "description": {
+          "STR": 1
+        },
+        "T10": {
+          "OBJECT": 1
+        },
+        "T11": {
+          "OBJECT": 1
+        },
+        "T12": {
+          "OBJECT": 1
+        },
+        "unmapped_goals": {
+          "OBJECT": 1
+        },
+        "Tiếng Anh chuyên ngành": {
+          "STR": 1,
+          "ARRAY": 1
+        },
+        "Tính toán nhiệt": {
+          "ARRAY": 1
+        },
+        "Đọc bản vẽ kỹ thuật": {
+          "ARRAY": 1
+        },
+        "Thiết kế HVAC": {
+          "ARRAY": 1
+        },
+        "Vận hành và bảo trì": {
+          "ARRAY": 1
+        },
+        "An toàn kỹ thuật": {
+          "ARRAY": 1
+        },
+        "Củng cố kiến thức cơ sở": {
+          "ARRAY": 1
+        },
+        "Nâng cao kỹ năng thực hành": {
+          "ARRAY": 1
+        },
+        "Học thiết kế và tính toán": {
+          "ARRAY": 1
+        },
+        "Chuẩn bị thực tập": {
+          "ARRAY": 1
+        },
+        "Chuẩn bị việc làm": {
+          "ARRAY": 1
+        },
+        "Điều hòa không khí và thông gió": {
+          "ARRAY": 1
+        },
+        "Hệ thống lạnh công nghiệp": {
+          "ARRAY": 1
+        },
+        "Thiết kế hệ thống HVAC": {
+          "ARRAY": 1
+        },
+        "Bảo trì và vận hành thiết bị": {
+          "ARRAY": 1
+        },
+        "Năng lượng và tiết kiệm năng lượng": {
+          "ARRAY": 1
+        },
+        "Chưa xác định": {
+          "ARRAY": 1
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_learning_assessments.json",
+    "Bytes": 23435,
+    "SHA256": "f6cfc5ea6917d64ab2ec248d482fc58e6fb24d2d4395c04c9fc87de73067c6ce",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [
+      "THERMAL"
+    ],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 4,
+      "TopLevelKeys": [
+        "major_id",
+        "skills",
+        "status",
+        "version"
+      ],
+      "Objects": 47,
+      "Arrays": 9,
+      "Scalars": 192,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 5,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "skills": {
+          "OBJECT": 1
+        },
+        "T01": {
+          "OBJECT": 1
+        },
+        "T02": {
+          "OBJECT": 1
+        },
+        "T03": {
+          "OBJECT": 1
+        },
+        "T04": {
+          "OBJECT": 1
+        },
+        "T05": {
+          "OBJECT": 1
+        },
+        "T06": {
+          "OBJECT": 1
+        },
+        "T07": {
+          "OBJECT": 1
+        },
+        "T08": {
+          "OBJECT": 1
+        },
+        "T09": {
+          "OBJECT": 1
+        },
+        "skill_name": {
+          "STR": 9
+        },
+        "topics": {
+          "ARRAY": 9
+        },
+        "topic": {
+          "STR": 36
+        },
+        "learning_objective": {
+          "STR": 36
+        },
+        "learning_activity": {
+          "STR": 36
+        },
+        "deliverable": {
+          "STR": 36
+        },
+        "assessment_criteria": {
+          "STR": 36
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_questions.json",
+    "Bytes": 3348,
+    "SHA256": "f1f6ef5257d15bd20abd861aa5360179c2c327672343d414d71f7b3e635e85b7",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 12,
+      "TopLevelKeys": [],
+      "Objects": 12,
+      "Arrays": 4,
+      "Scalars": 95,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "id": {
+          "STR": 12
+        },
+        "group": {
+          "STR": 12
+        },
+        "label": {
+          "STR": 12
+        },
+        "type": {
+          "STR": 12
+        },
+        "options": {
+          "ARRAY": 3
+        },
+        "required": {
+          "BOOL": 12
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_roadmap_templates.json",
+    "Bytes": 5989,
+    "SHA256": "86eb73ded9e1b0792b97ba3c3b53018f32e026bc5e5b1e83fd547f91b71bd345",
+    "Categories": [
+      "ROADMAP"
+    ],
+    "ExplicitMajorIds": [
+      "THERMAL"
+    ],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 7,
+      "TopLevelKeys": [
+        "assessment_type",
+        "durations",
+        "major_id",
+        "skill_id",
+        "skill_name",
+        "status",
+        "version"
+      ],
+      "Objects": 26,
+      "Arrays": 3,
+      "Scalars": 102,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 4,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "skill_id": {
+          "STR": 1
+        },
+        "skill_name": {
+          "STR": 1
+        },
+        "assessment_type": {
+          "STR": 1
+        },
+        "durations": {
+          "OBJECT": 1
+        },
+        "4": {
+          "ARRAY": 1
+        },
+        "8": {
+          "ARRAY": 1
+        },
+        "12": {
+          "ARRAY": 1
+        },
+        "week": {
+          "INT": 24
+        },
+        "topic": {
+          "STR": 24
+        },
+        "activity": {
+          "STR": 24
+        },
+        "deliverable": {
+          "STR": 24
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_roadmaps_4_8_12.json",
+    "Bytes": 76812,
+    "SHA256": "abc4a02eb29e9825c83179afd0816b44e35dc7404407a2767f98b1d4435add9e",
+    "Categories": [
+      "ROADMAP"
+    ],
+    "ExplicitMajorIds": [
+      "THERMAL"
+    ],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 5,
+      "TopLevelKeys": [
+        "assessment_type",
+        "major_id",
+        "roadmaps",
+        "status",
+        "version"
+      ],
+      "Objects": 236,
+      "Arrays": 27,
+      "Scalars": 1093,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 6,
+      "FieldTypes": {
+        "major_id": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "status": {
+          "STR": 1
+        },
+        "assessment_type": {
+          "STR": 1
+        },
+        "roadmaps": {
+          "OBJECT": 1
+        },
+        "T01": {
+          "OBJECT": 1
+        },
+        "T02": {
+          "OBJECT": 1
+        },
+        "T03": {
+          "OBJECT": 1
+        },
+        "T04": {
+          "OBJECT": 1
+        },
+        "T05": {
+          "OBJECT": 1
+        },
+        "T06": {
+          "OBJECT": 1
+        },
+        "T07": {
+          "OBJECT": 1
+        },
+        "T08": {
+          "OBJECT": 1
+        },
+        "T09": {
+          "OBJECT": 1
+        },
+        "skill_name": {
+          "STR": 9
+        },
+        "durations": {
+          "OBJECT": 9
+        },
+        "4": {
+          "ARRAY": 9
+        },
+        "8": {
+          "ARRAY": 9
+        },
+        "12": {
+          "ARRAY": 9
+        },
+        "week": {
+          "INT": 216
+        },
+        "topic": {
+          "STR": 216
+        },
+        "phase": {
+          "INT": 216
+        },
+        "activity": {
+          "STR": 216
+        },
+        "deliverable": {
+          "STR": 216
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_skill_rules.json",
+    "Bytes": 3496,
+    "SHA256": "2f0261ea9342500e6288dbf812ec5dd9a497f7711c6e70b56c0ddc09988e726f",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_tourism_questions.json",
+    "Bytes": 2107,
+    "SHA256": "e0e433b2ca987bfa25ae939f5f7ebaf600fdd6cd3b906bd49df25e7130772cf1",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "TOURISM"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 9,
+      "Arrays": 1,
+      "Scalars": 63,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 9
+        },
+        "group": {
+          "STR": 9
+        },
+        "label": {
+          "STR": 9
+        },
+        "type": {
+          "STR": 9
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        },
+        "required": {
+          "BOOL": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/config/eaut_tourism_skill_rules.json",
+    "Bytes": 4272,
+    "SHA256": "dff5b1e44a58925526fc86c8c7f1540574c0ce3f5aee34a52a309b3976c50f10",
+    "Categories": [
+      "SKILLS"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "TOURISM"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 9,
+      "TopLevelKeys": [],
+      "Objects": 18,
+      "Arrays": 10,
+      "Scalars": 90,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "question_id": {
+          "STR": 9
+        },
+        "skill": {
+          "STR": 9
+        },
+        "score_range": {
+          "ARRAY": 9
+        },
+        "priority_rule": {
+          "OBJECT": 9
+        },
+        "suggested_activity": {
+          "STR": 9
+        },
+        "1": {
+          "STR": 9
+        },
+        "2": {
+          "STR": 9
+        },
+        "3": {
+          "STR": 9
+        },
+        "4": {
+          "STR": 9
+        },
+        "5": {
+          "STR": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/eaut/eaut_student_schema_v1.json",
+    "Bytes": 2566,
+    "SHA256": "044e969dd308e48069ddfa093179f928e4f5bd3e7e19d03438c8c99d58eff992",
+    "Categories": [
+      "OTHER"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 9,
+      "TopLevelKeys": [
+        "allowed_consent",
+        "allowed_majors",
+        "allowed_sources",
+        "columns",
+        "description",
+        "numeric_ranges",
+        "schema_name",
+        "training_policy",
+        "version"
+      ],
+      "Objects": 3,
+      "Arrays": 10,
+      "Scalars": 37,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "schema_name": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "description": {
+          "STR": 1
+        },
+        "columns": {
+          "ARRAY": 1
+        },
+        "allowed_majors": {
+          "ARRAY": 1
+        },
+        "allowed_sources": {
+          "ARRAY": 1
+        },
+        "allowed_consent": {
+          "ARRAY": 1
+        },
+        "numeric_ranges": {
+          "OBJECT": 1
+        },
+        "training_policy": {
+          "OBJECT": 1
+        },
+        "require_real_data": {
+          "BOOL": 1
+        },
+        "require_consent": {
+          "BOOL": 1
+        },
+        "exclude_synthetic": {
+          "BOOL": 1
+        },
+        "exclude_unknown": {
+          "BOOL": 1
+        },
+        "semester": {
+          "ARRAY": 1
+        },
+        "gpa_4": {
+          "ARRAY": 1
+        },
+        "credits_earned": {
+          "ARRAY": 1
+        },
+        "credits_expected": {
+          "ARRAY": 1
+        },
+        "study_hours_per_week": {
+          "ARRAY": 1
+        },
+        "attendance_rate": {
+          "ARRAY": 1
+        }
+      }
+    }
+  },
+  {
+    "File": "01_Data/eaut/eaut_student_schema_v2.json",
+    "Bytes": 3561,
+    "SHA256": "1e49904480f7657658ef6c6a1332fcaf208bbf1fb339740b1b62c063c489f044",
+    "Categories": [
+      "OTHER"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [],
+    "Structure": {
+      "RootType": "OBJECT",
+      "RootSize": 13,
+      "TopLevelKeys": [
+        "allowed_academic_warning",
+        "allowed_consent",
+        "allowed_majors",
+        "allowed_sources",
+        "columns",
+        "credit_definition",
+        "date_format",
+        "description",
+        "numeric_ranges",
+        "risk_training_status",
+        "schema_name",
+        "training_policy",
+        "version"
+      ],
+      "Objects": 4,
+      "Arrays": 12,
+      "Scalars": 51,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "schema_name": {
+          "STR": 1
+        },
+        "version": {
+          "STR": 1
+        },
+        "description": {
+          "STR": 1
+        },
+        "columns": {
+          "ARRAY": 1
+        },
+        "allowed_majors": {
+          "ARRAY": 1
+        },
+        "allowed_sources": {
+          "ARRAY": 1
+        },
+        "allowed_consent": {
+          "ARRAY": 1
+        },
+        "numeric_ranges": {
+          "OBJECT": 1
+        },
+        "training_policy": {
+          "OBJECT": 1
+        },
+        "allowed_academic_warning": {
+          "ARRAY": 1
+        },
+        "credit_definition": {
+          "OBJECT": 1
+        },
+        "date_format": {
+          "STR": 1
+        },
+        "risk_training_status": {
+          "STR": 1
+        },
+        "credits_earned": {
+          "STR": 1,
+          "ARRAY": 1
+        },
+        "credits_expected": {
+          "STR": 1,
+          "ARRAY": 1
+        },
+        "require_real_data": {
+          "BOOL": 1
+        },
+        "require_consent": {
+          "BOOL": 1
+        },
+        "exclude_synthetic": {
+          "BOOL": 1
+        },
+        "exclude_unknown": {
+          "BOOL": 1
+        },
+        "semester": {
+          "ARRAY": 1
+        },
+        "gpa_4": {
+          "ARRAY": 1
+        },
+        "study_hours_per_week": {
+          "ARRAY": 1
+        },
+        "attendance_rate": {
+          "ARRAY": 1
+        },
+        "failed_courses": {
+          "ARRAY": 1
+        }
+      }
+    }
+  },
+  {
+    "File": "07_Frontend/data/eaut_it_questions.json",
+    "Bytes": 4222,
+    "SHA256": "ad503ae64a981f47cd642877d882055e878da5ee02374832076002c702900fed",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "IT"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 12,
+      "TopLevelKeys": [],
+      "Objects": 12,
+      "Arrays": 4,
+      "Scalars": 95,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "id": {
+          "STR": 12
+        },
+        "group": {
+          "STR": 12
+        },
+        "label": {
+          "STR": 12
+        },
+        "type": {
+          "STR": 12
+        },
+        "options": {
+          "ARRAY": 3
+        },
+        "required": {
+          "BOOL": 12
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        }
+      }
+    }
+  },
+  {
+    "File": "07_Frontend/data/eaut_majors.json",
+    "Bytes": 3020,
+    "SHA256": "04c71226a7f996167a7c93bc4aff96753e6030bfb5fb37d6253c4f837c9bb5df",
+    "Categories": [
+      "CATALOG"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 20,
+      "TopLevelKeys": [],
+      "Objects": 20,
+      "Arrays": 1,
+      "Scalars": 80,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 2,
+      "FieldTypes": {
+        "id": {
+          "STR": 20
+        },
+        "name": {
+          "STR": 20
+        },
+        "group": {
+          "STR": 20
+        },
+        "active": {
+          "BOOL": 20
+        }
+      }
+    }
+  },
+  {
+    "File": "07_Frontend/data/eaut_thermal_questions.json",
+    "Bytes": 3348,
+    "SHA256": "f1f6ef5257d15bd20abd861aa5360179c2c327672343d414d71f7b3e635e85b7",
+    "Categories": [
+      "ASSESSMENT"
+    ],
+    "ExplicitMajorIds": [],
+    "FilenameMajorCandidates": [
+      "THERMAL"
+    ],
+    "Structure": {
+      "RootType": "ARRAY",
+      "RootSize": 12,
+      "TopLevelKeys": [],
+      "Objects": 12,
+      "Arrays": 4,
+      "Scalars": 95,
+      "Nulls": 0,
+      "EmptyObjects": 0,
+      "EmptyArrays": 0,
+      "MaxDepth": 3,
+      "FieldTypes": {
+        "id": {
+          "STR": 12
+        },
+        "group": {
+          "STR": 12
+        },
+        "label": {
+          "STR": 12
+        },
+        "type": {
+          "STR": 12
+        },
+        "options": {
+          "ARRAY": 3
+        },
+        "required": {
+          "BOOL": 12
+        },
+        "min": {
+          "INT": 9
+        },
+        "max": {
+          "INT": 9
+        }
+      }
+    }
+  }
+]

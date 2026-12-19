@@ -1,0 +1,7 @@
+{
+  "HTTPStatus": 401,
+  "Diagnosis": "AUTHENTICATION_REJECTED",
+  "RetryAfter": null,
+  "CredentialsExported": false,
+  "TokenExported": false
+}

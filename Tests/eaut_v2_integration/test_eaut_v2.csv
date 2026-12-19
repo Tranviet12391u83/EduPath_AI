@@ -1,0 +1,5 @@
+﻿student_id,major,semester,academic_year,assessment_date,gpa_4,credits_earned,credits_expected,failed_courses,academic_warning,study_hours_per_week,attendance_rate,data_source,consent_status
+TEST_001,IT,5,2026-2027,2026-11-12,3.2,85,80,1,none,15,90,synthetic,unknown
+TEST_002,THERMAL,5,2026-2027,2026-11-12,4.5,70,80,2,warning,12,85,synthetic,unknown
+TEST_003,IT,6,2026-2027,2026-11-12,3.5,95,90,0,none,20,95,synthetic,unknown
+TEST_004,IT,5,2026-2027,2026-11-12,2.8,75,80,1,none,10,80,real,no

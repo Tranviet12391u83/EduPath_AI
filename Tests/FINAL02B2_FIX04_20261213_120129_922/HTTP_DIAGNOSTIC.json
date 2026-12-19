@@ -1,0 +1,7 @@
+{
+  "HTTPStatus": 200,
+  "Diagnosis": "AUTHENTICATION_SUCCESS",
+  "RetryAfter": null,
+  "CredentialsExported": false,
+  "TokenExported": false
+}

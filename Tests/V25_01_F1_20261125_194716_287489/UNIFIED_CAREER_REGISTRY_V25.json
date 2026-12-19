@@ -1,0 +1,659 @@
+{
+  "SchemaVersion": "1.0",
+  "Version": "25.01.F.1",
+  "Status": "PARTIAL_STAGING",
+  "RegistryMajors": 20,
+  "MajorsWithCareerSources": 2,
+  "TotalOptions": 34,
+  "ProductionInstalled": false,
+  "Records": [
+    {
+      "career_uid": "5e2ebfced98e73bae1193fc25893d79b651c235453026ba26de322c2d7e553cc",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Phát triển phần mềm và Web",
+      "skill_rule_uids": [
+        "IT:IT01",
+        "IT:IT02",
+        "IT:IT05",
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT01",
+        "IT02",
+        "IT05",
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "a3b4adce3c6e154d0c607d6cf9ef2a5571c7b421b1dd318d29f3114166a0685d",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Trí tuệ nhân tạo và Khoa học dữ liệu",
+      "skill_rule_uids": [
+        "IT:IT01",
+        "IT:IT03",
+        "IT:IT04",
+        "IT:IT09"
+      ],
+      "source_skill_ids": [
+        "IT01",
+        "IT03",
+        "IT04",
+        "IT09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "7786a31911c4558f4e78345951b4a2c055d7e65e152b84fabf78fb4afb502251",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Mạng máy tính và An toàn thông tin",
+      "skill_rule_uids": [
+        "IT:IT06",
+        "IT:IT07",
+        "IT:IT01"
+      ],
+      "source_skill_ids": [
+        "IT06",
+        "IT07",
+        "IT01"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "e2ce455472c19b49af9311e3241d995b9b44a19eb3f89337f996a123d862a03a",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Cơ sở dữ liệu và Hệ thống thông tin",
+      "skill_rule_uids": [
+        "IT:IT04",
+        "IT:IT01",
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT04",
+        "IT01",
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "162ee1826cb415ef67c546a9fa0dd6f38f866a203e353b4f6a8fd3c3d97b4404",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Kiểm thử và Công nghệ phần mềm",
+      "skill_rule_uids": [
+        "IT:IT08",
+        "IT:IT01",
+        "IT:IT02"
+      ],
+      "source_skill_ids": [
+        "IT08",
+        "IT01",
+        "IT02"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "f99389ea14f8be446d85e09fb6e2f1e834914039d590fef8cbf021fc124bc8dd",
+      "major_id": "IT",
+      "question_id": "IT10",
+      "category": "CAREER_DIRECTION",
+      "label": "Chưa xác định",
+      "skill_rule_uids": [],
+      "source_skill_ids": [],
+      "mapping_status": "UNMAPPED",
+      "unmapped_reason": "UNDECIDED_NO_CAREER_BONUS",
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "a319e0f7a1fcb1e1969d82f05ec6f569f5fd043dcc512ab24fa5cdd6442eef49",
+      "major_id": "IT",
+      "question_id": "IT11",
+      "category": "LEARNING_GOAL",
+      "label": "Củng cố kiến thức nền tảng",
+      "skill_rule_uids": [
+        "IT:IT01",
+        "IT:IT03",
+        "IT:IT04"
+      ],
+      "source_skill_ids": [
+        "IT01",
+        "IT03",
+        "IT04"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "474b09a04103b1e42d71abbe1b222e5fd5f56e0c14f7ecf27cf6d0af520c05a6",
+      "major_id": "IT",
+      "question_id": "IT11",
+      "category": "LEARNING_GOAL",
+      "label": "Xây dựng dự án thực hành",
+      "skill_rule_uids": [
+        "IT:IT02",
+        "IT:IT05",
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT02",
+        "IT05",
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "afe29c9825e9515c6af813026b9dd6c10c6aeccd8684a155777b41eca99d425d",
+      "major_id": "IT",
+      "question_id": "IT11",
+      "category": "LEARNING_GOAL",
+      "label": "Nâng cao kỹ năng lập trình",
+      "skill_rule_uids": [
+        "IT:IT01",
+        "IT:IT02",
+        "IT:IT03"
+      ],
+      "source_skill_ids": [
+        "IT01",
+        "IT02",
+        "IT03"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "f42d838e26cbe610dbf036d1fcb2cef4c92a9f2bf1339ca026cab885ba9c1cbe",
+      "major_id": "IT",
+      "question_id": "IT11",
+      "category": "LEARNING_GOAL",
+      "label": "Chuẩn bị thực tập",
+      "skill_rule_uids": [
+        "IT:IT05",
+        "IT:IT04",
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT05",
+        "IT04",
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "8aea3d2a449fc3ca87c777084f43eff4dc8ce1bec0bacb069a29e561e2664ec3",
+      "major_id": "IT",
+      "question_id": "IT11",
+      "category": "LEARNING_GOAL",
+      "label": "Chuẩn bị việc làm",
+      "skill_rule_uids": [
+        "IT:IT02",
+        "IT:IT05",
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT02",
+        "IT05",
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "616dfce1415bfb3b132b5f11d9f60cb3ef2bc0387305c6eea1c5e217240f991d",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Lập trình",
+      "skill_rule_uids": [
+        "IT:IT01",
+        "IT:IT02"
+      ],
+      "source_skill_ids": [
+        "IT01",
+        "IT02"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "9dd4481027639c197a7005e4e553935c7f18e9086026808304ee5f09f41212a3",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Cơ sở dữ liệu",
+      "skill_rule_uids": [
+        "IT:IT04"
+      ],
+      "source_skill_ids": [
+        "IT04"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "b09847ecbf1c1a708d93a9d9e9ec326cfdfbc49d9d4c7cd41bac82a41ac53681",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Phát triển Web",
+      "skill_rule_uids": [
+        "IT:IT05"
+      ],
+      "source_skill_ids": [
+        "IT05"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "ff6398e8df1c96859429292df958f20db70bc4e2a6d6a0eea4852677a17ec792",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Mạng máy tính",
+      "skill_rule_uids": [
+        "IT:IT06"
+      ],
+      "source_skill_ids": [
+        "IT06"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "023797339b0085ed75d68ec81327b4f3674a9d5a0dc8f9db122674d6b38edb01",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Trí tuệ nhân tạo",
+      "skill_rule_uids": [
+        "IT:IT09"
+      ],
+      "source_skill_ids": [
+        "IT09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "bfa74fcc3dcc8ac83f12342bfed78a76e955acb62f1c496eb7ebbd1b92259a4a",
+      "major_id": "IT",
+      "question_id": "IT12",
+      "category": "SKILL_PRIORITY",
+      "label": "Công nghệ phần mềm",
+      "skill_rule_uids": [
+        "IT:IT08"
+      ],
+      "source_skill_ids": [
+        "IT08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "draft",
+      "source_file": "01_Data/config/eaut_it_goal_mapping.json"
+    },
+    {
+      "career_uid": "fd44151937261e01ad6e46e9ce1367fccd35218ea6be14a6b3aac56360ba3dd4",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Điều hòa không khí và thông gió",
+      "skill_rule_uids": [
+        "THERMAL:T05",
+        "THERMAL:T07"
+      ],
+      "source_skill_ids": [
+        "T05",
+        "T07"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "ee994d49c153c3cabb3bacd938e87c03c9493e5d9fce17f73550a724e067a0c2",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Hệ thống lạnh công nghiệp",
+      "skill_rule_uids": [
+        "THERMAL:T04",
+        "THERMAL:T08"
+      ],
+      "source_skill_ids": [
+        "T04",
+        "T08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "5a924d357678508a7572fab89b86748e9c7f773a678e5f99c0d9b091f9beec13",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Thiết kế hệ thống HVAC",
+      "skill_rule_uids": [
+        "THERMAL:T05",
+        "THERMAL:T07"
+      ],
+      "source_skill_ids": [
+        "T05",
+        "T07"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "f0ba5fc1039e4a3af2405370ef5c735a69dcd331f62628b608abbd5f9a364ef2",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Bảo trì và vận hành thiết bị",
+      "skill_rule_uids": [
+        "THERMAL:T08",
+        "THERMAL:T09"
+      ],
+      "source_skill_ids": [
+        "T08",
+        "T09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "25e89e7a46f5fc0adc8c0b838825c24cdfc53c7b1ea5ab6d65b5bae99282fe4a",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Năng lượng và tiết kiệm năng lượng",
+      "skill_rule_uids": [
+        "THERMAL:T01",
+        "THERMAL:T02",
+        "THERMAL:T06"
+      ],
+      "source_skill_ids": [
+        "T01",
+        "T02",
+        "T06"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "69aa6f0de024a9abdc0c505147b52c06102535af644a3f169c6a276734e75eac",
+      "major_id": "THERMAL",
+      "question_id": "T10",
+      "category": "CAREER_DIRECTION",
+      "label": "Chưa xác định",
+      "skill_rule_uids": [],
+      "source_skill_ids": [],
+      "mapping_status": "UNMAPPED",
+      "unmapped_reason": "UNDECIDED_NO_CAREER_BONUS",
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "d4c5896117e1e48e599d9069bcc85efa33180ee967b638ff424ffd23a93bc80b",
+      "major_id": "THERMAL",
+      "question_id": "T11",
+      "category": "LEARNING_GOAL",
+      "label": "Củng cố kiến thức cơ sở",
+      "skill_rule_uids": [
+        "THERMAL:T01",
+        "THERMAL:T02",
+        "THERMAL:T03"
+      ],
+      "source_skill_ids": [
+        "T01",
+        "T02",
+        "T03"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "a0edc9137410d58fb7554d5aa8776e42e26914de4a940339c6fcfa5f0ce523e4",
+      "major_id": "THERMAL",
+      "question_id": "T11",
+      "category": "LEARNING_GOAL",
+      "label": "Nâng cao kỹ năng thực hành",
+      "skill_rule_uids": [
+        "THERMAL:T07",
+        "THERMAL:T08",
+        "THERMAL:T09"
+      ],
+      "source_skill_ids": [
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "1bab77045ac5e474600e67fe2ef74ae2ca7252757bf5096be2987ba404a9c667",
+      "major_id": "THERMAL",
+      "question_id": "T11",
+      "category": "LEARNING_GOAL",
+      "label": "Học thiết kế và tính toán",
+      "skill_rule_uids": [
+        "THERMAL:T02",
+        "THERMAL:T05",
+        "THERMAL:T07"
+      ],
+      "source_skill_ids": [
+        "T02",
+        "T05",
+        "T07"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "fb75711f1a375f53ff7d26eabd7035e6446137710ab8bedaa7b73028c7530a67",
+      "major_id": "THERMAL",
+      "question_id": "T11",
+      "category": "LEARNING_GOAL",
+      "label": "Chuẩn bị thực tập",
+      "skill_rule_uids": [
+        "THERMAL:T07",
+        "THERMAL:T08",
+        "THERMAL:T09"
+      ],
+      "source_skill_ids": [
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "d7e6b7b685f525bfe96548ef3b36c40a7921789659e467c426c263ab60ecb9e5",
+      "major_id": "THERMAL",
+      "question_id": "T11",
+      "category": "LEARNING_GOAL",
+      "label": "Chuẩn bị việc làm",
+      "skill_rule_uids": [
+        "THERMAL:T05",
+        "THERMAL:T08",
+        "THERMAL:T09"
+      ],
+      "source_skill_ids": [
+        "T05",
+        "T08",
+        "T09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "60bd283ee97afa2b889d4a541bbaf565f95e8896a59a02adfe548e661bf123ee",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "Tính toán nhiệt",
+      "skill_rule_uids": [
+        "THERMAL:T01",
+        "THERMAL:T02"
+      ],
+      "source_skill_ids": [
+        "T01",
+        "T02"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "6802dec078cbbcee4a3eb8c5adbb5ca1c26d230ba6700e793d8dc31058fe4eb5",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "Đọc bản vẽ kỹ thuật",
+      "skill_rule_uids": [
+        "THERMAL:T07"
+      ],
+      "source_skill_ids": [
+        "T07"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "d0dbefe7d62d85c7e3e6ae7f8733dfb5d8992ae22c4f8c7600774376bd5b263c",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "Thiết kế HVAC",
+      "skill_rule_uids": [
+        "THERMAL:T05",
+        "THERMAL:T07"
+      ],
+      "source_skill_ids": [
+        "T05",
+        "T07"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "6f8e4d5fb301207ac36b55abb94c70af9c30efa12566024688a1254bfed81e59",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "Vận hành và bảo trì",
+      "skill_rule_uids": [
+        "THERMAL:T08"
+      ],
+      "source_skill_ids": [
+        "T08"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "41c42d4fb56919c4afc1e9040cb0fd8fc1c2de19615c9ba90de87e410d6846b4",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "An toàn kỹ thuật",
+      "skill_rule_uids": [
+        "THERMAL:T09"
+      ],
+      "source_skill_ids": [
+        "T09"
+      ],
+      "mapping_status": "MAPPED",
+      "unmapped_reason": null,
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    },
+    {
+      "career_uid": "3c968b6b0fc5a211e344c5e4b361bacb95686a5380fa99869610c6a9e516dc33",
+      "major_id": "THERMAL",
+      "question_id": "T12",
+      "category": "SKILL_PRIORITY",
+      "label": "Tiếng Anh chuyên ngành",
+      "skill_rule_uids": [],
+      "source_skill_ids": [],
+      "mapping_status": "UNMAPPED",
+      "unmapped_reason": "Chưa có kỹ năng tiếng Anh chuyên ngành trong bộ T01-T09",
+      "source_status": "prototype",
+      "source_file": "01_Data/config/eaut_thermal_goal_mapping.json"
+    }
+  ]
+}

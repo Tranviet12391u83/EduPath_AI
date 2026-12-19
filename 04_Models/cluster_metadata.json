@@ -1,0 +1,14 @@
+{
+    "0": {
+        "name": "Academic Disengagement / High Risk",
+        "support": "Intensive Support"
+    },
+    "1": {
+        "name": "Regular Academic Progress",
+        "support": "Standard Support"
+    },
+    "2": {
+        "name": "High-Load Successful Progress",
+        "support": "Advanced / High-Load Support"
+    }
+}

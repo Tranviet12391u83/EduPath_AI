@@ -1,0 +1,1140 @@
+[
+  {
+    "path": "07_Frontend\\js\\eaut_assessment_bridge_v25.js",
+    "lines": 297,
+    "matches": {
+      "GOAL_CHOICES": 2,
+      "ASSESSMENT": 6,
+      "ROADMAP": 6,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 3,
+      "SPA": 2
+    },
+    "score": 6
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_controller_v25.js",
+    "lines": 438,
+    "matches": {
+      "ASSESSMENT": 1,
+      "ROADMAP": 23,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 4,
+      "SPA": 3,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 6
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_store_v25.js",
+    "lines": 1321,
+    "matches": {
+      "ASSESSMENT": 7,
+      "ROADMAP": 40,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 3,
+      "SPA": 4,
+      "LOCAL_STORAGE": 4
+    },
+    "score": 6
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "lines": 3667,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 34,
+      "STUDENT_PROFILE": 4,
+      "ADVISOR": 209,
+      "SPA": 5,
+      "LOCAL_STORAGE": 32
+    },
+    "score": 6
+  },
+  {
+    "path": "07_Frontend\\backups\\21E_1K_13A\\eaut_it_form.js",
+    "lines": 790,
+    "matches": {
+      "LEGACY_IT": 1,
+      "ASSESSMENT": 2,
+      "ROADMAP": 37,
+      "PROGRESS": 37,
+      "STUDENT_PROFILE": 1
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\backups\\21E_1M_5D_2\\eaut_spa_navigation.js",
+    "lines": 144,
+    "matches": {
+      "ASSESSMENT": 2,
+      "ROADMAP": 4,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\backups\\21E_1M_5D_3A\\eaut_spa_navigation.js",
+    "lines": 152,
+    "matches": {
+      "ASSESSMENT": 3,
+      "ROADMAP": 7,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\backups\\eaut_spa_before_fix_20261111_164700.js",
+    "lines": 268,
+    "matches": {
+      "ASSESSMENT": 3,
+      "ROADMAP": 7,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\backups\\eaut_spa_before_UI2C_20261110_174945.js",
+    "lines": 239,
+    "matches": {
+      "ASSESSMENT": 3,
+      "ROADMAP": 7,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_auto_analysis_v2353.js",
+    "lines": 527,
+    "matches": {
+      "ASSESSMENT": 1,
+      "ROADMAP": 1,
+      "PROGRESS": 4,
+      "STUDENT_PROFILE": 1,
+      "SPA": 3
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_it_form.js",
+    "lines": 805,
+    "matches": {
+      "LEGACY_IT": 1,
+      "ASSESSMENT": 2,
+      "ROADMAP": 38,
+      "PROGRESS": 37,
+      "STUDENT_PROFILE": 1
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_learning_details_v24.js",
+    "lines": 760,
+    "matches": {
+      "ASSESSMENT": 2,
+      "ROADMAP": 21,
+      "PROGRESS": 2,
+      "THEME": 3,
+      "SPA": 3
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_personalized_recommendations_v2353.js",
+    "lines": 516,
+    "matches": {
+      "ASSESSMENT": 1,
+      "ROADMAP": 8,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 1
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_session_1p4f.js",
+    "lines": 297,
+    "matches": {
+      "STUDENT_PROFILE": 2,
+      "ADVISOR": 1,
+      "THEME": 2,
+      "SPA": 2,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_page_v25.js",
+    "lines": 377,
+    "matches": {
+      "ROADMAP": 21,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 3,
+      "SPA": 8,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_renderer_v25.js",
+    "lines": 607,
+    "matches": {
+      "ASSESSMENT": 3,
+      "ROADMAP": 14,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 5,
+      "SPA": 2
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_spa_navigation.js",
+    "lines": 269,
+    "matches": {
+      "ASSESSMENT": 3,
+      "ROADMAP": 7,
+      "PROGRESS": 2,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 5
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_v2_storage.js",
+    "lines": 217,
+    "matches": {
+      "ASSESSMENT": 1,
+      "STUDENT_PROFILE": 2,
+      "SPA": 2,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_account_isolation_v25.js",
+    "lines": 158,
+    "matches": {
+      "ROADMAP": 2,
+      "PROGRESS": 3,
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_account_ui_1p3e.js",
+    "lines": 277,
+    "matches": {
+      "STUDENT_PROFILE": 3,
+      "THEME": 2,
+      "SPA": 1,
+      "LOCAL_STORAGE": 10
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_demo_1p4k8.js",
+    "lines": 208,
+    "matches": {
+      "ADVISOR": 23,
+      "THEME": 2,
+      "SPA": 4,
+      "LOCAL_STORAGE": 4
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_daily_tasks_v1.js",
+    "lines": 186,
+    "matches": {
+      "ROADMAP": 6,
+      "PROGRESS": 7,
+      "STUDENT_PROFILE": 1,
+      "SPA": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form.js",
+    "lines": 652,
+    "matches": {
+      "LEGACY_THERMAL": 1,
+      "ASSESSMENT": 18,
+      "ROADMAP": 27,
+      "PROGRESS": 87
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_overall_progress_20261102_010351.js",
+    "lines": 497,
+    "matches": {
+      "LEGACY_THERMAL": 1,
+      "ASSESSMENT": 18,
+      "ROADMAP": 7,
+      "PROGRESS": 77
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_week_progress_20261102_010140.js",
+    "lines": 427,
+    "matches": {
+      "LEGACY_THERMAL": 1,
+      "ASSESSMENT": 18,
+      "ROADMAP": 7,
+      "PROGRESS": 34
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_home_layout_v1.js",
+    "lines": 172,
+    "matches": {
+      "ROADMAP": 2,
+      "PROGRESS": 18,
+      "SPA": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_home_sticky_summary_v1.js",
+    "lines": 163,
+    "matches": {
+      "ROADMAP": 6,
+      "PROGRESS": 1,
+      "SPA": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_intelligent_analysis_v2352.js",
+    "lines": 588,
+    "matches": {
+      "ASSESSMENT": 1,
+      "ROADMAP": 1,
+      "PROGRESS": 10,
+      "STUDENT_PROFILE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_learning_analytics_v1.js",
+    "lines": 332,
+    "matches": {
+      "ROADMAP": 10,
+      "PROGRESS": 9,
+      "STUDENT_PROFILE": 2,
+      "SPA": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+    "lines": 418,
+    "matches": {
+      "ROADMAP": 20,
+      "PROGRESS": 11,
+      "SPA": 3,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_mm_progress_v1.js",
+    "lines": 250,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 23,
+      "SPA": 2,
+      "LOCAL_STORAGE": 3
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+    "lines": 296,
+    "matches": {
+      "ROADMAP": 21,
+      "PROGRESS": 8,
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 10
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_dashboard_v1.js",
+    "lines": 218,
+    "matches": {
+      "ROADMAP": 2,
+      "PROGRESS": 20,
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+    "lines": 307,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 27,
+      "SPA": 2,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_unified_v1.js",
+    "lines": 147,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 6,
+      "SPA": 2,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_writer_v25.js",
+    "lines": 566,
+    "matches": {
+      "ROADMAP": 7,
+      "PROGRESS": 24,
+      "SPA": 1,
+      "LOCAL_STORAGE": 8
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_cleanup_v24.js",
+    "lines": 273,
+    "matches": {
+      "ROADMAP": 13,
+      "STUDENT_PROFILE": 1,
+      "THEME": 1,
+      "SPA": 3
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+    "lines": 378,
+    "matches": {
+      "ROADMAP": 9,
+      "PROGRESS": 4,
+      "STUDENT_PROFILE": 1,
+      "SPA": 3
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_duration_ui_v25.js",
+    "lines": 414,
+    "matches": {
+      "ASSESSMENT": 4,
+      "ROADMAP": 3,
+      "THEME": 1,
+      "SPA": 3
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+    "lines": 979,
+    "matches": {
+      "ROADMAP": 33,
+      "PROGRESS": 9,
+      "THEME": 2,
+      "SPA": 6
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_skill_gap_v1.js",
+    "lines": 55,
+    "matches": {
+      "ASSESSMENT": 1,
+      "ROADMAP": 2,
+      "PROGRESS": 1,
+      "SPA": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_skill_overview_v1.js",
+    "lines": 84,
+    "matches": {
+      "ROADMAP": 6,
+      "PROGRESS": 7,
+      "STUDENT_PROFILE": 1,
+      "SPA": 1
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_smart_tasks_v2353.js",
+    "lines": 570,
+    "matches": {
+      "ROADMAP": 2,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 1,
+      "SPA": 3
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_unified_major_selector_v2.js",
+    "lines": 214,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 3,
+      "SPA": 2,
+      "LOCAL_STORAGE": 5
+    },
+    "score": 4
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_a4_navigation.js",
+    "lines": 118,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 1,
+      "SPA": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_v2_restore.js",
+    "lines": 170,
+    "matches": {
+      "STUDENT_PROFILE": 2,
+      "SPA": 2,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_alerts_1p4k12.js",
+    "lines": 413,
+    "matches": {
+      "PROGRESS": 14,
+      "ADVISOR": 15,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_dashboard_fix_1p4k107.js",
+    "lines": 47,
+    "matches": {
+      "ADVISOR": 7,
+      "SPA": 2,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_header_1p4k9.js",
+    "lines": 65,
+    "matches": {
+      "ADVISOR": 12,
+      "SPA": 1,
+      "LOCAL_STORAGE": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_management_1p4k11.js",
+    "lines": 412,
+    "matches": {
+      "PROGRESS": 11,
+      "ADVISOR": 20,
+      "LOCAL_STORAGE": 5
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ai_dashboard_v2348.js",
+    "lines": 305,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 7,
+      "SPA": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ai_workspace_alignment_v24.js",
+    "lines": 572,
+    "matches": {
+      "ROADMAP": 7,
+      "THEME": 1,
+      "SPA": 9
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ai_workspace_v2353.js",
+    "lines": 533,
+    "matches": {
+      "ASSESSMENT": 1,
+      "THEME": 1,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_dashboard_controller.js",
+    "lines": 94,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 1,
+      "STUDENT_PROFILE": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_vi_fix_20261101_165636.js",
+    "lines": 319,
+    "matches": {
+      "LEGACY_THERMAL": 1,
+      "ASSESSMENT": 1,
+      "ROADMAP": 6
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_learning_recommendations_v1.js",
+    "lines": 61,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 6,
+      "SPA": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_learning_timeline_v24.js",
+    "lines": 443,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 16,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+    "lines": 301,
+    "matches": {
+      "ROADMAP": 6,
+      "PROGRESS": 8,
+      "SPA": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_mm_roadmap_autorestore_v1.js",
+    "lines": 214,
+    "matches": {
+      "ROADMAP": 6,
+      "SPA": 2,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress.js",
+    "lines": 156,
+    "matches": {
+      "ROADMAP": 8,
+      "PROGRESS": 13,
+      "LOCAL_STORAGE": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_contract_v25.js",
+    "lines": 228,
+    "matches": {
+      "ROADMAP": 17,
+      "PROGRESS": 36,
+      "STUDENT_PROFILE": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_scope_guard_v25.js",
+    "lines": 326,
+    "matches": {
+      "ROADMAP": 3,
+      "PROGRESS": 6,
+      "SPA": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_stable_v24.js",
+    "lines": 828,
+    "matches": {
+      "ROADMAP": 1,
+      "PROGRESS": 42,
+      "SPA": 6
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_store_v25.js",
+    "lines": 398,
+    "matches": {
+      "ROADMAP": 11,
+      "PROGRESS": 28,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_tasks_v25.js",
+    "lines": 669,
+    "matches": {
+      "ROADMAP": 6,
+      "PROGRESS": 22,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_progress_sync_v21.js",
+    "lines": 226,
+    "matches": {
+      "ROADMAP": 14,
+      "PROGRESS": 2,
+      "SPA": 4
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_restore_v25.js",
+    "lines": 503,
+    "matches": {
+      "ROADMAP": 25,
+      "STUDENT_PROFILE": 1,
+      "SPA": 5
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_tasks_v25.js",
+    "lines": 587,
+    "matches": {
+      "ROADMAP": 10,
+      "PROGRESS": 20,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_timeline.js",
+    "lines": 220,
+    "matches": {
+      "ASSESSMENT": 2,
+      "ROADMAP": 10,
+      "PROGRESS": 15
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_student_cohort_1p4k13c1.js",
+    "lines": 487,
+    "matches": {
+      "ADVISOR": 39,
+      "SPA": 1,
+      "LOCAL_STORAGE": 8
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_student_route_fix_1p4k13c2.js",
+    "lines": 80,
+    "matches": {
+      "ADVISOR": 3,
+      "SPA": 2,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_task_filter_v24.js",
+    "lines": 495,
+    "matches": {
+      "ROADMAP": 8,
+      "PROGRESS": 2,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_thermal_live_sync_v16.js",
+    "lines": 194,
+    "matches": {
+      "ROADMAP": 5,
+      "PROGRESS": 10,
+      "SPA": 3
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_unified_assessment_v2350.js",
+    "lines": 240,
+    "matches": {
+      "ASSESSMENT": 5,
+      "ROADMAP": 2,
+      "STUDENT_PROFILE": 4
+    },
+    "score": 3
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "lines": 421,
+    "matches": {
+      "PROGRESS": 2,
+      "ADVISOR": 4
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_a45_student_tools.js",
+    "lines": 257,
+    "matches": {
+      "PROGRESS": 1,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_student_form.js",
+    "lines": 339,
+    "matches": {
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_dashboard_1p4k10.js",
+    "lines": 254,
+    "matches": {
+      "ADVISOR": 9,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_advisor_history_1p4k13.js",
+    "lines": 446,
+    "matches": {
+      "ADVISOR": 15,
+      "LOCAL_STORAGE": 4
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_api_20261101_165520.js",
+    "lines": 177,
+    "matches": {
+      "ASSESSMENT": 2,
+      "ROADMAP": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_utf8_fix_20261101_165247.js",
+    "lines": 177,
+    "matches": {
+      "ASSESSMENT": 2,
+      "ROADMAP": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_major_identity_v24.js",
+    "lines": 209,
+    "matches": {
+      "ROADMAP": 1,
+      "SPA": 3
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ml_integration_v2352.js",
+    "lines": 646,
+    "matches": {
+      "STUDENT_PROFILE": 2,
+      "SPA": 1
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_multimajor_ui_v1.js",
+    "lines": 376,
+    "matches": {
+      "MULTI_MAJOR": 1,
+      "ROADMAP": 12
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_role_visibility_1p4b.js",
+    "lines": 32,
+    "matches": {
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_roles_1p2.js",
+    "lines": 11,
+    "matches": {
+      "STUDENT_PROFILE": 1,
+      "ADVISOR": 1
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_analytics_v25.js",
+    "lines": 256,
+    "matches": {
+      "ROADMAP": 5,
+      "PROGRESS": 12
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_progress_summary.js",
+    "lines": 91,
+    "matches": {
+      "ROADMAP": 4,
+      "PROGRESS": 10
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_progress_sync.js",
+    "lines": 136,
+    "matches": {
+      "ROADMAP": 7,
+      "PROGRESS": 8
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_store.js",
+    "lines": 184,
+    "matches": {
+      "ROADMAP": 19,
+      "LOCAL_STORAGE": 6
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_student_profile.js",
+    "lines": 128,
+    "matches": {
+      "STUDENT_PROFILE": 2,
+      "LOCAL_STORAGE": 4
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_student_profile_route_1p4k115.js",
+    "lines": 87,
+    "matches": {
+      "STUDENT_PROFILE": 6,
+      "SPA": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_task_completion_v25.js",
+    "lines": 346,
+    "matches": {
+      "ROADMAP": 9,
+      "PROGRESS": 18
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_theme.js",
+    "lines": 109,
+    "matches": {
+      "THEME": 4,
+      "LOCAL_STORAGE": 2
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_v2_csv_export_controller.js",
+    "lines": 115,
+    "matches": {
+      "STUDENT_PROFILE": 1,
+      "LOCAL_STORAGE": 1
+    },
+    "score": 2
+  },
+  {
+    "path": "07_Frontend\\backups\\profile_update_activation_20261104_003748_128\\eaut.js",
+    "lines": 126,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\academic_cluster_chart.js",
+    "lines": 277,
+    "matches": {
+      "PROGRESS": 2
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\academic_cluster_explanation.js",
+    "lines": 258,
+    "matches": {
+      "PROGRESS": 2
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut.js",
+    "lines": 145,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_dashboard_v2349.js",
+    "lines": 382,
+    "matches": {
+      "SPA": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_v2_extension.js",
+    "lines": 105,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ai_sidebar_route_fix_v2352.js",
+    "lines": 63,
+    "matches": {
+      "SPA": 3
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_dashboard_ui.js",
+    "lines": 224,
+    "matches": {
+      "PROGRESS": 11
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_multimajor_results_v1.js",
+    "lines": 136,
+    "matches": {
+      "ROADMAP": 6
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_controller.js",
+    "lines": 60,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_ui.js",
+    "lines": 133,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_update.js",
+    "lines": 148,
+    "matches": {
+      "STUDENT_PROFILE": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_profile_update_controller.js",
+    "lines": 149,
+    "matches": {
+      "STUDENT_PROFILE": 2
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_roadmap_timeline_auto.js",
+    "lines": 92,
+    "matches": {
+      "ROADMAP": 7
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_skill_analytics_v2351.js",
+    "lines": 498,
+    "matches": {
+      "ASSESSMENT": 2
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_unified_roadmap_api_v25.js",
+    "lines": 209,
+    "matches": {
+      "ROADMAP": 14
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_v2_csv_exporter.js",
+    "lines": 91,
+    "matches": {
+      "ASSESSMENT": 1
+    },
+    "score": 1
+  },
+  {
+    "path": "07_Frontend\\js\\skill_explanation.js",
+    "lines": 233,
+    "matches": {
+      "ROADMAP": 4
+    },
+    "score": 1
+  }
+]

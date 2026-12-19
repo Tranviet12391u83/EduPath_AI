@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "NURSING01",
+    "skill": "Giải phẫu sinh lý",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Giải phẫu sinh lý; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING02",
+    "skill": "Điều dưỡng cơ bản",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Điều dưỡng cơ bản; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING03",
+    "skill": "Kiểm soát nhiễm khuẩn",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Kiểm soát nhiễm khuẩn; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING04",
+    "skill": "Chăm sóc người bệnh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Chăm sóc người bệnh; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING05",
+    "skill": "Dược lý cơ bản",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Dược lý cơ bản; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING06",
+    "skill": "Giao tiếp điều dưỡng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Giao tiếp điều dưỡng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING07",
+    "skill": "Đánh giá tình trạng người bệnh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Đánh giá tình trạng người bệnh; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING08",
+    "skill": "Quản lý chăm sóc",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Quản lý chăm sóc; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "NURSING09",
+    "skill": "Đạo đức điều dưỡng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Đạo đức điều dưỡng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  }
+]

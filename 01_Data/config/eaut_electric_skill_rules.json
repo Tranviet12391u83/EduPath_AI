@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "ELECTRIC01",
+    "skill": "Mạch điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Mạch điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC02",
+    "skill": "Điện tử tương tự",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Điện tử tương tự; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC03",
+    "skill": "Điện tử số",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Điện tử số; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC04",
+    "skill": "Máy điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Máy điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC05",
+    "skill": "Hệ thống cung cấp điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Hệ thống cung cấp điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC06",
+    "skill": "Vi điều khiển",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Vi điều khiển; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC07",
+    "skill": "Thiết kế mạch điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Thiết kế mạch điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC08",
+    "skill": "Đo lường điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Đo lường điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "ELECTRIC09",
+    "skill": "An toàn điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về An toàn điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  }
+]

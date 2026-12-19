@@ -1,0 +1,63 @@
+[
+  {
+    "CandidateCode": "IT",
+    "OriginalCodes": [
+      "IT"
+    ],
+    "CandidateNames": [],
+    "SourceCount": 12,
+    "Sources": [
+      "01_Data\\backups\\it_before_216_roadmap_20261102_150917_261965\\eaut_it_roadmaps_4_8_12.json",
+      "01_Data\\backups\\it_before_36_topics_20261102_150318_665824\\eaut_it_learning_assessments.json",
+      "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_learning_assessments.json",
+      "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_roadmaps_4_8_12.json",
+      "01_Data\\backups\\it_roadmap_before_deliverable_20261102_014041\\eaut_it_roadmaps_4_8_12.json",
+      "01_Data\\backups\\it_text_fix_20261102_134732\\eaut_it_goal_mapping.json",
+      "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_learning_assessments.json",
+      "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_roadmaps_4_8_12.json",
+      "01_Data\\backups\\it_unicode_repair_20261102_140608\\eaut_it_goal_mapping.json",
+      "01_Data\\config\\eaut_it_goal_mapping.json",
+      "01_Data\\config\\eaut_it_learning_assessments.json",
+      "01_Data\\config\\eaut_it_roadmaps_4_8_12.json"
+    ],
+    "EvidenceCount": 24,
+    "Status": "CODE_ONLY",
+    "OfficialConfirmed": false
+  },
+  {
+    "CandidateCode": "THERMAL",
+    "OriginalCodes": [
+      "THERMAL"
+    ],
+    "CandidateNames": [],
+    "SourceCount": 23,
+    "Sources": [
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_all_skill_roadmaps.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_goal_mapping.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmap_templates.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmaps_4_8_12.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_all_skill_roadmaps.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_goal_mapping.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmap_templates.json",
+      "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmaps_4_8_12.json",
+      "01_Data\\config\\eaut_thermal_all_skill_roadmaps.json",
+      "01_Data\\config\\eaut_thermal_goal_mapping.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.backup_20261101_192046.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T02_20261101_194919.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T03_20261101_222713.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T04_20261101_222847.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T05_20261101_223435.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T06_20261101_224146.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T07_20261101_224408.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T08_20261101_224640.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_T09_20261101_224938.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.before_unicode_fix_20261101_193059.json",
+      "01_Data\\config\\eaut_thermal_learning_assessments.json",
+      "01_Data\\config\\eaut_thermal_roadmap_templates.json",
+      "01_Data\\config\\eaut_thermal_roadmaps_4_8_12.json"
+    ],
+    "EvidenceCount": 46,
+    "Status": "CODE_ONLY",
+    "OfficialConfirmed": false
+  }
+]

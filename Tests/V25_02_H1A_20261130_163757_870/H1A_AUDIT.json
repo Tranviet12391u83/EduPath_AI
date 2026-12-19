@@ -1,0 +1,14 @@
+﻿{
+    "Version":  "25.02.H.1.A",
+    "Status":  "PASS",
+    "Pass":  10,
+    "Warn":  0,
+    "Fail":  0,
+    "Total":  10,
+    "JavaScriptFiles":  112,
+    "ProgressMatches":  16,
+    "StorageMatches":  80,
+    "SourceModified":  false,
+    "DatabaseWriteRequested":  false,
+    "OutputPath":  "D:\\EduPath_AI\\Tests\\V25_02_H1A_20261130_163757_870"
+}

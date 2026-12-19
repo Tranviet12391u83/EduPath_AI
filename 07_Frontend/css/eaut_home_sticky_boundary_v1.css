@@ -1,0 +1,69 @@
+/* ===== EDUPATH_HOME_STICKY_BOUNDARY_V1 =====
+ * Fix for 1I_LAYOUT_A sidebars covering the full-width summary/footer.
+ * Wrappers provide the sticky containment boundary at the end of grid row 2.
+ * Existing theme, metrics, links, SPA and Roadmap storage are unchanged.
+ */
+html[data-ep-theme] main.eaut-container.ep-home-six-zone[data-ep-active-page="home"] > .ep-hsb-boundary {
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  overflow: visible;
+  box-sizing: border-box;
+}
+@media (min-width: 1221px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeLeftStickyBoundary {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeRightStickyBoundary {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > .ep-hsb-boundary > .ep-hl-aside {
+    position: sticky !important;
+    top: var(--ep-hls-top, 94px) !important;
+    align-self: start;
+    max-height: calc(100vh - var(--ep-hls-top, 94px) - 12px);
+    max-height: calc(100dvh - var(--ep-hls-top, 94px) - 12px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    z-index: 1;
+  }
+}
+@media (min-width: 901px) and (max-width: 1220px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeLeftStickyBoundary {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeRightStickyBoundary {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}
+@media (max-width: 900px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeLeftStickyBoundary {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeRightStickyBoundary {
+    grid-column: 1;
+    grid-row: 4;
+  }
+}
+@media (max-width: 1220px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > .ep-hsb-boundary > .ep-hl-aside {
+    position: relative !important;
+    top: auto !important;
+    max-height: none;
+    overflow: hidden;
+    width: 100%;
+  }
+}
+/* Non-Home SPA pages: new containers are never visible. */
+html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page]:not([data-ep-active-page="home"]) > .ep-hsb-boundary {
+  display: none !important;
+}
+/* ===== END EDUPATH_HOME_STICKY_BOUNDARY_V1 ===== */

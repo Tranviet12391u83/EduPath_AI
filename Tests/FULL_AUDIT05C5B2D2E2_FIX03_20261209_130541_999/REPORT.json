@@ -1,0 +1,113 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B2D2E2_FIX03",
+    "Status":  "PASS",
+    "Passed":  23,
+    "Failed":  0,
+    "Total":  23,
+    "Sandbox":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "ModifiedFile":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX\\js\\eaut_academic_student_form.js",
+    "BackupFile":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2E2_FIX03_20261209_130541_999\\eaut_academic_student_form.js",
+    "OriginalSHA256":  "AA10791262A8256232859D3C4978E7A3CB33CD14D03D24BBCD2A549D0FE253E0",
+    "PatchedSHA256":  "B8D37A6FF3E609BD36968065520EAD753B04C9961E2F23D1300CC696F95A609F",
+    "SyntaxVerified":  false,
+    "RuntimeVerified":  false,
+    "ProductionModified":  false,
+    "SQLiteModified":  false,
+    "V2Modified":  false,
+    "RestoreModified":  false,
+    "ControllerModified":  false,
+    "Checks":  [
+                   {
+                       "Check":  "Sandbox checkpoint found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox directory exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All required files exist",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox path isolated",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original source backed up",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Guard not already installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exact submit handler located",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V2 generation guard present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V2 connection guard present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original source preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Guard inserted exactly once",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Current form identity guard present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Detached form guard present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Active session guard present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patched source installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source hash changed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protected unchanged: edupath_k14.sqlite3",
+                       "Status":  "PASS"
+                   }
+               ]
+}

@@ -1,0 +1,158 @@
+{
+  "stage": "FULL_AUDIT03",
+  "status": "PASS",
+  "passed": 6,
+  "total": 6,
+  "checks": [
+    {
+      "check": "Database exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Read-only connection",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "SQLite integrity",
+      "status": "PASS",
+      "detail": "['ok']"
+    },
+    {
+      "check": "SQLite quick check",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Foreign key integrity",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "Table inventory",
+      "status": "PASS",
+      "detail": "Tables=11"
+    }
+  ],
+  "warnings": [],
+  "tables": 11,
+  "columns": 53,
+  "foreign_key_violations": 0,
+  "baseline_status": "LOADED",
+  "baseline_differences": [
+    {
+      "table": "accounts",
+      "type": "COMPARISON",
+      "old_rows": 2,
+      "new_rows": 2,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "advisor_student_assignments",
+      "type": "COMPARISON",
+      "old_rows": 1,
+      "new_rows": 1,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "advisors",
+      "type": "COMPARISON",
+      "old_rows": 1,
+      "new_rows": 1,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "auth_login_limits",
+      "type": "COMPARISON",
+      "old_rows": 1,
+      "new_rows": 1,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "auth_sessions",
+      "type": "COMPARISON",
+      "old_rows": 27,
+      "new_rows": 27,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "consultation_history",
+      "type": "COMPARISON",
+      "old_rows": 0,
+      "new_rows": 0,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "eaut_program_catalog",
+      "type": "COMPARISON",
+      "old_rows": 20,
+      "new_rows": 20,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "simple_student_progress",
+      "type": "COMPARISON",
+      "old_rows": 1,
+      "new_rows": 1,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "simple_student_registry",
+      "type": "COMPARISON",
+      "old_rows": 2,
+      "new_rows": 2,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "student_progress",
+      "type": "COMPARISON",
+      "old_rows": 0,
+      "new_rows": 0,
+      "row_delta": 0,
+      "schema_changed": false
+    },
+    {
+      "table": "students",
+      "type": "COMPARISON",
+      "old_rows": 1,
+      "new_rows": 1,
+      "row_delta": 0,
+      "schema_changed": false
+    }
+  ],
+  "journal_mode": "delete",
+  "sidecars": [
+    {
+      "suffix": "-wal",
+      "exists": false,
+      "size": 0
+    },
+    {
+      "suffix": "-shm",
+      "exists": false,
+      "size": 0
+    },
+    {
+      "suffix": "-journal",
+      "exists": false,
+      "size": 0
+    }
+  ],
+  "sqlite_before": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "sqlite_after": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "sqlite_hash_unchanged": true,
+  "source_modified": false,
+  "database_write_commands_sent": false,
+  "student_records_exported": false,
+  "browser_storage_tested": false
+}

@@ -1,0 +1,85 @@
+﻿{
+    "Version":  "PYTHON_RECOVERY_FIX4",
+    "VerifiedAt":  "2026-11-26T21:24:34.3960002+07:00",
+    "Pass":  15,
+    "Warn":  0,
+    "Fail":  0,
+    "Total":  15,
+    "Tests":  [
+                  {
+                      "Name":  "Port 8000",
+                      "Status":  "PASS",
+                      "Detail":  "Service listener"
+                  },
+                  {
+                      "Name":  "Port 5501",
+                      "Status":  "PASS",
+                      "Detail":  "Service listener"
+                  },
+                  {
+                      "Name":  "Port 8888",
+                      "Status":  "PASS",
+                      "Detail":  "Service listener"
+                  },
+                  {
+                      "Name":  "Backend Health",
+                      "Status":  "PASS",
+                      "Detail":  "HTTP 200"
+                  },
+                  {
+                      "Name":  "Total API paths",
+                      "Status":  "PASS",
+                      "Detail":  "32/32"
+                  },
+                  {
+                      "Name":  "V25 API paths",
+                      "Status":  "PASS",
+                      "Detail":  "6/6"
+                  },
+                  {
+                      "Name":  "Repository status",
+                      "Status":  "PASS",
+                      "Detail":  "ready"
+                  },
+                  {
+                      "Name":  "Major registry",
+                      "Status":  "PASS",
+                      "Detail":  "20/20"
+                  },
+                  {
+                      "Name":  "Skill rules",
+                      "Status":  "PASS",
+                      "Detail":  "180/180"
+                  },
+                  {
+                      "Name":  "Career options",
+                      "Status":  "PASS",
+                      "Detail":  "34/34"
+                  },
+                  {
+                      "Name":  "Career pending majors",
+                      "Status":  "PASS",
+                      "Detail":  "18/18"
+                  },
+                  {
+                      "Name":  "No synthetic roadmaps",
+                      "Status":  "PASS",
+                      "Detail":  "False"
+                  },
+                  {
+                      "Name":  "Frontend HTML",
+                      "Status":  "PASS",
+                      "Detail":  "HTTP 200"
+                  },
+                  {
+                      "Name":  "Frontend API Proxy",
+                      "Status":  "PASS",
+                      "Detail":  "20/20 programs"
+                  },
+                  {
+                      "Name":  "JupyterLab HTTP",
+                      "Status":  "PASS",
+                      "Detail":  "HTTP 200"
+                  }
+              ]
+}

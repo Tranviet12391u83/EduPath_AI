@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "CIVIL01",
+    "skill": "Cơ học kết cấu",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Cơ học kết cấu; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL02",
+    "skill": "Vật liệu xây dựng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Vật liệu xây dựng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL03",
+    "skill": "Trắc địa",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Trắc địa; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL04",
+    "skill": "Kết cấu bê tông cốt thép",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Kết cấu bê tông cốt thép; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL05",
+    "skill": "Nền móng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Nền móng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL06",
+    "skill": "Đọc bản vẽ xây dựng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Đọc bản vẽ xây dựng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL07",
+    "skill": "Dự toán công trình",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Dự toán công trình; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL08",
+    "skill": "Quản lý thi công",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Quản lý thi công; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "CIVIL09",
+    "skill": "An toàn xây dựng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về An toàn xây dựng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  }
+]

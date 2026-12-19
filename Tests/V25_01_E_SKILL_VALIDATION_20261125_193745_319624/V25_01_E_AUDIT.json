@@ -1,0 +1,366 @@
+{
+  "Version": "25.01.E",
+  "Status": "WARN",
+  "Pass": 82,
+  "Warn": 3,
+  "Fail": 0,
+  "Total": 85,
+  "RegistryMajors": 20,
+  "SkillSourceFiles": 21,
+  "DetectedRecords": 9,
+  "SkillRecordCandidates": 0,
+  "MajorsWithValidSkillShapes": 0,
+  "MajorsWithExplicitOwnership": 0,
+  "SkillIssues": 0,
+  "IssueTypes": {},
+  "UnclassifiedSources": 20,
+  "CanonicalSkillSourcesConfirmed": false,
+  "RuntimeAllMajorsVerified": false,
+  "ProductionSchemaInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_E_SKILL_VALIDATION_20261125_193745_319624",
+  "Tests": [
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Inventory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Matrix_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Version_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_55_JSON_Parsed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_55_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Matrix_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Matrix_Major_IDs_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Source_Candidates_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_accounting_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_accounting_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_auto_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_auto_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_banking_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_banking_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_business_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_business_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_civil_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_civil_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_control_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_control_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_electric_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_electric_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_english_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_english_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_food_business_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_food_business_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_food_nutrition_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_food_nutrition_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_food_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_food_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_hotel_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_hotel_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_it_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_it_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_law_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_law_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_marketing_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_marketing_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_mech_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_mech_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_nursing_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_nursing_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_pharmacy_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_pharmacy_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_thermal_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_thermal_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Exists_01_Data/config/eaut_tourism_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_SHA256_01_Data/config/eaut_tourism_skill_rules.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Source_Inspection_Completed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Record_Candidates_Detected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Matrix_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Matrix_Complete_ID_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Majors_Valid_Skill_Shapes_Found",
+      "Status": "WARN"
+    },
+    {
+      "Test": "All_Majors_Explicit_Ownership_Found",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Candidate_Record_Issues_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unclassified_Skill_Sources_Absent",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Export_SKILL_SOURCE_INVENTORY.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_RECORD_CANDIDATES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_SKILL_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_DATA_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_FIELD_PROFILE.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_UNCLASSIFIED_SOURCES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Matrix_CSV_20_Rows",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Inventory_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Matrix_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_55_JSON_Source_Hashes_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

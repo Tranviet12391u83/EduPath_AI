@@ -1,0 +1,622 @@
+{
+  "IT": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "IT",
+      "program_code": "EAUT001",
+      "engine": "LEGACY",
+      "required_score_ids": [
+        "IT01",
+        "IT02",
+        "IT03",
+        "IT04",
+        "IT05",
+        "IT06",
+        "IT07",
+        "IT08",
+        "IT09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "LEGACY_ENGINE_VALIDATION_REQUIRED"
+    }
+  },
+  "MECH": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "MECH",
+      "program_code": "EAUT002",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "MECH01",
+        "MECH02",
+        "MECH03",
+        "MECH04",
+        "MECH05",
+        "MECH06",
+        "MECH07",
+        "MECH08",
+        "MECH09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "AUTO": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "AUTO",
+      "program_code": "EAUT003",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "AUTO01",
+        "AUTO02",
+        "AUTO03",
+        "AUTO04",
+        "AUTO05",
+        "AUTO06",
+        "AUTO07",
+        "AUTO08",
+        "AUTO09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "THERMAL": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "THERMAL",
+      "program_code": "EAUT004",
+      "engine": "LEGACY",
+      "required_score_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "LEGACY_ENGINE_VALIDATION_REQUIRED"
+    }
+  },
+  "CONTROL": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "CONTROL",
+      "program_code": "EAUT005",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "CONTROL01",
+        "CONTROL02",
+        "CONTROL03",
+        "CONTROL04",
+        "CONTROL05",
+        "CONTROL06",
+        "CONTROL07",
+        "CONTROL08",
+        "CONTROL09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ELECTRIC": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "ELECTRIC",
+      "program_code": "EAUT006",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "ELECTRIC01",
+        "ELECTRIC02",
+        "ELECTRIC03",
+        "ELECTRIC04",
+        "ELECTRIC05",
+        "ELECTRIC06",
+        "ELECTRIC07",
+        "ELECTRIC08",
+        "ELECTRIC09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "CIVIL": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "CIVIL",
+      "program_code": "EAUT007",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "CIVIL01",
+        "CIVIL02",
+        "CIVIL03",
+        "CIVIL04",
+        "CIVIL05",
+        "CIVIL06",
+        "CIVIL07",
+        "CIVIL08",
+        "CIVIL09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "FOOD",
+      "program_code": "EAUT008",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "FOOD01",
+        "FOOD02",
+        "FOOD03",
+        "FOOD04",
+        "FOOD05",
+        "FOOD06",
+        "FOOD07",
+        "FOOD08",
+        "FOOD09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD_BUSINESS": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "FOOD_BUSINESS",
+      "program_code": "EAUT009",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "FOOD_BUSINESS01",
+        "FOOD_BUSINESS02",
+        "FOOD_BUSINESS03",
+        "FOOD_BUSINESS04",
+        "FOOD_BUSINESS05",
+        "FOOD_BUSINESS06",
+        "FOOD_BUSINESS07",
+        "FOOD_BUSINESS08",
+        "FOOD_BUSINESS09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD_NUTRITION": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "FOOD_NUTRITION",
+      "program_code": "EAUT010",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "FOOD_NUTRITION01",
+        "FOOD_NUTRITION02",
+        "FOOD_NUTRITION03",
+        "FOOD_NUTRITION04",
+        "FOOD_NUTRITION05",
+        "FOOD_NUTRITION06",
+        "FOOD_NUTRITION07",
+        "FOOD_NUTRITION08",
+        "FOOD_NUTRITION09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "BUSINESS": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "BUSINESS",
+      "program_code": "EAUT011",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "BUSINESS01",
+        "BUSINESS02",
+        "BUSINESS03",
+        "BUSINESS04",
+        "BUSINESS05",
+        "BUSINESS06",
+        "BUSINESS07",
+        "BUSINESS08",
+        "BUSINESS09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "MARKETING": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "MARKETING",
+      "program_code": "EAUT012",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "MARKETING01",
+        "MARKETING02",
+        "MARKETING03",
+        "MARKETING04",
+        "MARKETING05",
+        "MARKETING06",
+        "MARKETING07",
+        "MARKETING08",
+        "MARKETING09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "BANKING": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "BANKING",
+      "program_code": "EAUT013",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "BANKING01",
+        "BANKING02",
+        "BANKING03",
+        "BANKING04",
+        "BANKING05",
+        "BANKING06",
+        "BANKING07",
+        "BANKING08",
+        "BANKING09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ACCOUNTING": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "ACCOUNTING",
+      "program_code": "EAUT014",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "ACCOUNTING01",
+        "ACCOUNTING02",
+        "ACCOUNTING03",
+        "ACCOUNTING04",
+        "ACCOUNTING05",
+        "ACCOUNTING06",
+        "ACCOUNTING07",
+        "ACCOUNTING08",
+        "ACCOUNTING09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "LAW": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "LAW",
+      "program_code": "EAUT015",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "LAW01",
+        "LAW02",
+        "LAW03",
+        "LAW04",
+        "LAW05",
+        "LAW06",
+        "LAW07",
+        "LAW08",
+        "LAW09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ENGLISH": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "ENGLISH",
+      "program_code": "EAUT016",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "ENGLISH01",
+        "ENGLISH02",
+        "ENGLISH03",
+        "ENGLISH04",
+        "ENGLISH05",
+        "ENGLISH06",
+        "ENGLISH07",
+        "ENGLISH08",
+        "ENGLISH09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "HOTEL": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "HOTEL",
+      "program_code": "EAUT017",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "HOTEL01",
+        "HOTEL02",
+        "HOTEL03",
+        "HOTEL04",
+        "HOTEL05",
+        "HOTEL06",
+        "HOTEL07",
+        "HOTEL08",
+        "HOTEL09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "TOURISM": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "TOURISM",
+      "program_code": "EAUT018",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "TOURISM01",
+        "TOURISM02",
+        "TOURISM03",
+        "TOURISM04",
+        "TOURISM05",
+        "TOURISM06",
+        "TOURISM07",
+        "TOURISM08",
+        "TOURISM09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "PHARMACY": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "PHARMACY",
+      "program_code": "EAUT019",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "PHARMACY01",
+        "PHARMACY02",
+        "PHARMACY03",
+        "PHARMACY04",
+        "PHARMACY05",
+        "PHARMACY06",
+        "PHARMACY07",
+        "PHARMACY08",
+        "PHARMACY09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "NURSING": {
+    "status": "success",
+    "contract": {
+      "schema_version": "1.0",
+      "major_id": "NURSING",
+      "program_code": "EAUT020",
+      "engine": "MULTI_MAJOR",
+      "required_score_ids": [
+        "NURSING01",
+        "NURSING02",
+        "NURSING03",
+        "NURSING04",
+        "NURSING05",
+        "NURSING06",
+        "NURSING07",
+        "NURSING08",
+        "NURSING09"
+      ],
+      "score_min": 1,
+      "score_max": 5,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "weekly_hours_min": 1,
+      "weekly_hours_max": 40,
+      "weekly_hours_step": 0.5,
+      "goal_choices_policy": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  }
+}

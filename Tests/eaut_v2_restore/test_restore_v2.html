@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>EAUT V2 Restore Test</title>
+</head>
+<body>
+<h2>EAUT V2 — Isolated Restore Test</h2>
+<pre id="results">Running tests...</pre>
+
+<script>
+const memory = Object.create(null);
+
+const fakeStorage = {
+    getItem(key) {
+        return Object.prototype.hasOwnProperty.call(memory, key)
+            ? memory[key] : null;
+    },
+    setItem(key, value) {
+        memory[key] = String(value);
+    }
+};
+
+Object.defineProperty(window, "localStorage", {
+    configurable: true,
+    value: fakeStorage
+});
+
+let currentProfile = {
+    studentId: "TEST_V2_001",
+    major: "IT"
+};
+
+window.EduPathStudentProfile = {
+    load() {
+        return currentProfile;
+    }
+};
+
+const fieldNames = [
+    "academic_year",
+    "credits_expected",
+    "failed_courses",
+    "academic_warning",
+    "study_hours_per_week",
+    "attendance_rate",
+    "data_source",
+    "consent_status"
+];
+
+const values = {
+    academic_year: "2026-2027",
+    credits_expected: "80",
+    failed_courses: "1",
+    academic_warning: "none",
+    study_hours_per_week: "15",
+    attendance_rate: "90",
+    data_source: "synthetic",
+    consent_status: "unknown"
+};
+
+function createForm() {
+    const old = document.getElementById(
+        "epStudentAcademicDataForm"
+    );
+    if (old) old.remove();
+
+    const form = document.createElement("form");
+    form.id = "epStudentAcademicDataForm";
+
+    const base = {
+        semester: "5",
+        gpa: "3.2",
+        credits: "85"
+    };
+
+    for (const [name, value] of Object.entries(base)) {
+        const input = document.createElement("input");
+        input.name = name;
+        input.value = value;
+        form.appendChild(input);
+    }
+
+    const fieldset = document.createElement("fieldset");
+    fieldset.id = "epAcademicV2Fields";
+
+    for (const name of fieldNames) {
+        const input = document.createElement("input");
+        input.name = name;
+        input.value = values[name];
+        fieldset.appendChild(input);
+    }
+
+    form.appendChild(fieldset);
+    document.body.appendChild(form);
+    return form;
+}
+
+function loadScript(src) {
+    return new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = src;
+        script.onload = resolve;
+        script.onerror = reject;
+        document.body.appendChild(script);
+    });
+}
+
+(async () => {
+    const results = [];
+
+    function check(name, passed) {
+        results.push({ name, passed: Boolean(passed) });
+    }
+
+    try {
+        const form = createForm();
+
+        const v1Key = "edupath_academic_form_v1_TEST_V2_001_IT";
+        const v2Key = "edupath_academic_v2_TEST_V2_001_IT";
+
+        const v1Value = '{"version":1,"test":"preserve"}';
+        fakeStorage.setItem(v1Key, v1Value);
+
+        await loadScript(
+            "../../07_Frontend/js/eaut_academic_v2_storage.js"
+        );
+
+        const button = document.getElementById(
+            "epAcademicV2Save"
+        );
+
+        if (!button) {
+            throw new Error("Save button unavailable");
+        }
+
+        button.click();
+
+        const saved = fakeStorage.getItem(v2Key);
+        check("T1 Record saved", !!saved);
+
+        for (const name of fieldNames) {
+            form.elements.namedItem(name).value = "";
+        }
+
+        await loadScript(
+            "../../07_Frontend/js/eaut_academic_v2_restore.js"
+        );
+
+        check(
+            "T2 Eight fields restored",
+            fieldNames.every(name =>
+                form.elements.namedItem(name).value !== ""
+            )
+        );
+
+        check(
+            "T3 Values match",
+            fieldNames.every(name =>
+                form.elements.namedItem(name).value === values[name]
+            )
+        );
+
+        currentProfile = {
+            studentId: "TEST_OTHER",
+            major: "IT"
+        };
+
+        for (const name of fieldNames) {
+            form.elements.namedItem(name).value = "";
+        }
+
+        await loadScript(
+            "../../07_Frontend/js/eaut_academic_v2_restore.js"
+        );
+
+        check(
+            "T4 Other profile not restored",
+            fieldNames.every(name =>
+                form.elements.namedItem(name).value === ""
+            )
+        );
+
+        check(
+            "T5 V1 preserved",
+            fakeStorage.getItem(v1Key) === v1Value
+        );
+
+        check(
+            "T6 Fake storage active",
+            window.localStorage === fakeStorage
+        );
+
+    } catch (error) {
+        console.error(error);
+        results.push({
+            name: "Unexpected error: " + error.message,
+            passed: false
+        });
+    }
+
+    const passed = results.filter(r => r.passed).length;
+
+    console.table(results);
+    console.log(
+        "PASS:", passed,
+        "FAIL:", results.length - passed
+    );
+
+    document.getElementById("results").textContent =
+        results.map(r =>
+            (r.passed ? "PASS: " : "FAIL: ") + r.name
+        ).join("\n") +
+        "\n\nTOTAL: " + passed + "/" + results.length;
+})();
+</script>
+</body>
+</html>

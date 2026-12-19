@@ -1,0 +1,228 @@
+{
+    "success":  true,
+    "student_id":  "DEMO-SKILL-001",
+    "career_goal":  "Data Analyst",
+    "career_goal_vi":  "ChuyÃªn viÃªn phÃ¢n tÃ­ch dá»¯ liá»u",
+    "skill_gaps":  [
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "power_bi",
+                           "current_score":  30.0,
+                           "required_score":  75,
+                           "gap":  45.0,
+                           "priority":  "Critical",
+                           "priority_weight":  5,
+                           "learning_rank":  1
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "data_visualization",
+                           "current_score":  35.0,
+                           "required_score":  75,
+                           "gap":  40.0,
+                           "priority":  "Critical",
+                           "priority_weight":  5,
+                           "learning_rank":  2
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "statistics",
+                           "current_score":  40.0,
+                           "required_score":  70,
+                           "gap":  30.0,
+                           "priority":  "High",
+                           "priority_weight":  4,
+                           "learning_rank":  3
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "python",
+                           "current_score":  45.0,
+                           "required_score":  70,
+                           "gap":  25.0,
+                           "priority":  "High",
+                           "priority_weight":  4,
+                           "learning_rank":  4
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "machine_learning",
+                           "current_score":  20.0,
+                           "required_score":  40,
+                           "gap":  20.0,
+                           "priority":  "Medium",
+                           "priority_weight":  3,
+                           "learning_rank":  5
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "problem_solving",
+                           "current_score":  55.0,
+                           "required_score":  70,
+                           "gap":  15.0,
+                           "priority":  "Medium",
+                           "priority_weight":  3,
+                           "learning_rank":  6
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "sql",
+                           "current_score":  70.0,
+                           "required_score":  80,
+                           "gap":  10.0,
+                           "priority":  "Low",
+                           "priority_weight":  2,
+                           "learning_rank":  7
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "communication",
+                           "current_score":  60.0,
+                           "required_score":  65,
+                           "gap":  5.0,
+                           "priority":  "Low",
+                           "priority_weight":  2,
+                           "learning_rank":  8
+                       },
+                       {
+                           "student_id":  "DEMO-SKILL-001",
+                           "career_goal":  "Data Analyst",
+                           "skill":  "english",
+                           "current_score":  65.0,
+                           "required_score":  60,
+                           "gap":  0.0,
+                           "priority":  "No Gap",
+                           "priority_weight":  1,
+                           "learning_rank":  9
+                       }
+                   ],
+    "learning_path":  [
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "power_bi",
+                              "current_score":  30.0,
+                              "required_score":  75,
+                              "gap":  45.0,
+                              "priority":  "Critical",
+                              "learning_level":  "Foundation",
+                              "recommendation":  "Power BI interface, data import and basic charts",
+                              "learning_step":  1,
+                              "recommendation_vi":  "LÃ m quen Power BI, nháº­p dá»¯ liá»u vÃ  táº¡o biá»u Äá» cÆ¡ báº£n."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "data_visualization",
+                              "current_score":  35.0,
+                              "required_score":  75,
+                              "gap":  40.0,
+                              "priority":  "Critical",
+                              "learning_level":  "Foundation",
+                              "recommendation":  "Basic chart selection and visualization principles",
+                              "learning_step":  2,
+                              "recommendation_vi":  "Há»c cÃ¡ch lá»±a chá»n biá»u Äá» vÃ  cÃ¡c nguyÃªn táº¯c trá»±c quan hÃ³a cÆ¡ báº£n."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "statistics",
+                              "current_score":  40.0,
+                              "required_score":  70,
+                              "gap":  30.0,
+                              "priority":  "High",
+                              "learning_level":  "Intermediate",
+                              "recommendation":  "Probability distributions, correlation and hypothesis testing",
+                              "learning_step":  3,
+                              "recommendation_vi":  "Há»c phÃ¢n phá»i xÃ¡c suáº¥t, tÆ°Æ¡ng quan vÃ  kiá»m Äá»nh giáº£ thuyáº¿t."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "python",
+                              "current_score":  45.0,
+                              "required_score":  70,
+                              "gap":  25.0,
+                              "priority":  "High",
+                              "learning_level":  "Intermediate",
+                              "recommendation":  "Functions, data structures, file handling and Pandas",
+                              "learning_step":  4,
+                              "recommendation_vi":  "Há»c hÃ m, cáº¥u trÃºc dá»¯ liá»u, xá»­ lÃ½ tá»p vÃ  Pandas."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "machine_learning",
+                              "current_score":  20.0,
+                              "required_score":  40,
+                              "gap":  20.0,
+                              "priority":  "Medium",
+                              "learning_level":  "Foundation",
+                              "recommendation":  "Machine Learning concepts and supervised vs unsupervised learning",
+                              "learning_step":  5,
+                              "recommendation_vi":  "Há»c khÃ¡i niá»m Machine Learning vÃ  phÃ¢n biá»t há»c cÃ³ giÃ¡m sÃ¡t vá»i khÃ´ng giÃ¡m sÃ¡t."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "problem_solving",
+                              "current_score":  55.0,
+                              "required_score":  70,
+                              "gap":  15.0,
+                              "priority":  "Medium",
+                              "learning_level":  "Intermediate",
+                              "recommendation":  "Root-cause analysis, debugging and solution comparison",
+                              "learning_step":  6,
+                              "recommendation_vi":  "Há»c phÃ¢n tÃ­ch nguyÃªn nhÃ¢n, debugging vÃ  so sÃ¡nh cÃ¡c giáº£i phÃ¡p."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "sql",
+                              "current_score":  70.0,
+                              "required_score":  80,
+                              "gap":  10.0,
+                              "priority":  "Low",
+                              "learning_level":  "Advanced",
+                              "recommendation":  "CTE, window functions, query optimization and advanced SQL",
+                              "learning_step":  7,
+                              "recommendation_vi":  "Há»c CTE, Window Functions vÃ  tá»i Æ°u hÃ³a truy váº¥n SQL."
+                          },
+                          {
+                              "student_id":  "DEMO-SKILL-001",
+                              "career_goal":  "Data Analyst",
+                              "skill":  "communication",
+                              "current_score":  60.0,
+                              "required_score":  65,
+                              "gap":  5.0,
+                              "priority":  "Low",
+                              "learning_level":  "Intermediate",
+                              "recommendation":  "Team communication, presentation and requirement clarification",
+                              "learning_step":  8,
+                              "recommendation_vi":  "RÃ¨n luyá»n giao tiáº¿p nhÃ³m, thuyáº¿t trÃ¬nh vÃ  lÃ m rÃµ yÃªu cáº§u."
+                          }
+                      ],
+    "decision":  {
+                     "student_id":  "DEMO-SKILL-001",
+                     "career_goal":  "Data Analyst",
+                     "decision_mode":  "Skill-only",
+                     "risk_status":  "Not Available",
+                     "cluster":  "Not Available",
+                     "skill_urgency":  "Urgent",
+                     "top_skill_gaps":  [
+                                            "power_bi",
+                                            "data_visualization",
+                                            "statistics"
+                                        ],
+                     "first_priority_skill":  "power_bi",
+                     "first_recommendation":  "Power BI interface, data import and basic charts"
+                 }
+}

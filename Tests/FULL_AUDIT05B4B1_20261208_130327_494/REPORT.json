@@ -1,0 +1,19 @@
+{
+  "stage": "FULL_AUDIT05B4B1",
+  "status": "PASS",
+  "checks": {
+    "Portal found": true,
+    "Catalog found": true,
+    "Portal guards captured": true,
+    "Backend registration captured": true,
+    "Source report created": true,
+    "SQLite unchanged": true
+  },
+  "portal_matches": 14,
+  "backend_matches": 11,
+  "backend_files": [
+    "06_Backend\\eaut_simple_router.py"
+  ],
+  "source_modified": false,
+  "database_written": false
+}

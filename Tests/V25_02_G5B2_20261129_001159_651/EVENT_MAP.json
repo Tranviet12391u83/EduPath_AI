@@ -1,0 +1,240 @@
+﻿[
+    {
+        "File":  "eaut_unified_assessment_v2350.js",
+        "TotalLines":  240,
+        "Matches":  9,
+        "Events":  [
+                       {
+                           "Line":  113,
+                           "Code":  "mmSelect.dispatchEvent("
+                       },
+                       {
+                           "Line":  136,
+                           "Code":  "wrapper.addEventListener(\"submit\", event =\u003e {"
+                       },
+                       {
+                           "Line":  141,
+                           "Code":  "event.preventDefault();"
+                       },
+                       {
+                           "Line":  142,
+                           "Code":  "event.stopImmediatePropagation();"
+                       },
+                       {
+                           "Line":  146,
+                           "Code":  "wrapper.addEventListener(\"click\", event =\u003e {"
+                       },
+                       {
+                           "Line":  158,
+                           "Code":  "event.preventDefault();"
+                       },
+                       {
+                           "Line":  159,
+                           "Code":  "event.stopImmediatePropagation();"
+                       },
+                       {
+                           "Line":  163,
+                           "Code":  "select.addEventListener(\"change\", () =\u003e {"
+                       },
+                       {
+                           "Line":  232,
+                           "Code":  "document.addEventListener("
+                       }
+                   ]
+    },
+    {
+        "File":  "eaut_multimajor_ui_v1.js",
+        "TotalLines":  376,
+        "Matches":  5,
+        "Events":  [
+                       {
+                           "Line":  22,
+                           "Code":  "const response = await fetch(API + path, {"
+                       },
+                       {
+                           "Line":  353,
+                           "Code":  "select.addEventListener(\u0027change\u0027, loadQuestions);"
+                       },
+                       {
+                           "Line":  354,
+                           "Code":  "analyzeButton.addEventListener(\u0027click\u0027, analyze);"
+                       },
+                       {
+                           "Line":  355,
+                           "Code":  "roadmapButton.addEventListener(\u0027click\u0027, roadmap);"
+                       },
+                       {
+                           "Line":  372,
+                           "Code":  "document.addEventListener(\u0027DOMContentLoaded\u0027, mount);"
+                       }
+                   ]
+    },
+    {
+        "File":  "eaut_it_form.js",
+        "TotalLines":  805,
+        "Matches":  8,
+        "Events":  [
+                       {
+                           "Line":  1,
+                           "Code":  "document.addEventListener(\"DOMContentLoaded\", async () =\u003e {"
+                       },
+                       {
+                           "Line":  73,
+                           "Code":  "const response = await fetch("
+                       },
+                       {
+                           "Line":  213,
+                           "Code":  "continueButton.addEventListener(\"click\", () =\u003e {"
+                       },
+                       {
+                           "Line":  235,
+                           "Code":  "majorSelect.addEventListener(\"change\", hideIT);"
+                       },
+                       {
+                           "Line":  513,
+                           "Code":  "checkbox.addEventListener(\"change\", () =\u003e {"
+                       },
+                       {
+                           "Line":  598,
+                           "Code":  "form.addEventListener(\"submit\", async event =\u003e {"
+                       },
+                       {
+                           "Line":  600,
+                           "Code":  "event.preventDefault();"
+                       },
+                       {
+                           "Line":  714,
+                           "Code":  "const response = await fetch("
+                       }
+                   ]
+    },
+    {
+        "File":  "eaut_form.js",
+        "TotalLines":  652,
+        "Matches":  9,
+        "Events":  [
+                       {
+                           "Line":  2,
+                           "Code":  "document.addEventListener(\"DOMContentLoaded\", async () =\u003e {"
+                       },
+                       {
+                           "Line":  33,
+                           "Code":  "const response = await fetch("
+                       },
+                       {
+                           "Line":  117,
+                           "Code":  "continueButton.addEventListener(\"click\", () =\u003e {"
+                       },
+                       {
+                           "Line":  130,
+                           "Code":  "majorSelect.addEventListener(\"change\", () =\u003e {"
+                       },
+                       {
+                           "Line":  451,
+                           "Code":  "progressCheckbox.addEventListener(\"change\", () =\u003e {"
+                       },
+                       {
+                           "Line":  545,
+                           "Code":  "form.addEventListener(\"submit\", async event =\u003e {"
+                       },
+                       {
+                           "Line":  546,
+                           "Code":  "event.preventDefault();"
+                       },
+                       {
+                           "Line":  578,
+                           "Code":  "\u0027button[type=\"submit\"]\u0027"
+                       },
+                       {
+                           "Line":  584,
+                           "Code":  "const response = await fetch("
+                       }
+                   ]
+    },
+    {
+        "File":  "eaut_roadmap_store.js",
+        "TotalLines":  184,
+        "Matches":  6,
+        "Events":  [
+                       {
+                           "Line":  9,
+                           "Code":  "const id = sessionStorage.getItem("
+                       },
+                       {
+                           "Line":  59,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  76,
+                           "Code":  "const raw = localStorage.getItem("
+                       },
+                       {
+                           "Line":  125,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  143,
+                           "Code":  "const raw = localStorage.getItem(storageKey(major));"
+                       },
+                       {
+                           "Line":  170,
+                           "Code":  "localStorage.removeItem(storageKey(major));"
+                       }
+                   ]
+    },
+    {
+        "File":  "eaut_multimajor_roadmap_bridge_v1.js",
+        "TotalLines":  296,
+        "Matches":  12,
+        "Events":  [
+                       {
+                           "Line":  12,
+                           "Code":  "const id = sessionStorage.getItem(SESSION);"
+                       },
+                       {
+                           "Line":  96,
+                           "Code":  "localStorage.getItem(k) || \"null\""
+                       },
+                       {
+                           "Line":  150,
+                           "Code":  "const previousCurrent = localStorage.getItem(currentKey);"
+                       },
+                       {
+                           "Line":  151,
+                           "Code":  "const previousArchive = localStorage.getItem(archiveKey);"
+                       },
+                       {
+                           "Line":  154,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  157,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  163,
+                           "Code":  "localStorage.removeItem(archiveKey);"
+                       },
+                       {
+                           "Line":  165,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  171,
+                           "Code":  "localStorage.removeItem(currentKey);"
+                       },
+                       {
+                           "Line":  173,
+                           "Code":  "localStorage.setItem("
+                       },
+                       {
+                           "Line":  188,
+                           "Code":  "window.dispatchEvent(new CustomEvent("
+                       },
+                       {
+                           "Line":  250,
+                           "Code":  "checkbox.addEventListener(\"change\", () =\u003e {"
+                       }
+                   ]
+    }
+]

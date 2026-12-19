@@ -1,0 +1,229 @@
+[
+  {
+    "path": "07_Frontend\\backups\\21E_1K_13A\\eaut_it_form.js",
+    "line": 701,
+    "references": [
+      "/eaut/it/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/it/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "line": 204,
+    "references": [
+      "/api/k14/data/students/me"
+    ],
+    "source": "'/api/k14/data/students/me'"
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "line": 225,
+    "references": [
+      "/api/k14/data/advisors/me/students"
+    ],
+    "source": "'/api/k14/data/advisors/me/students'"
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "line": 277,
+    "references": [
+      "/api/k14/auth/login"
+    ],
+    "source": "'/api/k14/auth/login',"
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "line": 294,
+    "references": [
+      "/api/k14/auth/me"
+    ],
+    "source": "'/api/k14/auth/me'"
+  },
+  {
+    "path": "07_Frontend\\eaut_k14_auth_ui.js",
+    "line": 352,
+    "references": [
+      "/api/k14/auth/logout"
+    ],
+    "source": "'/api/k14/auth/logout',"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_a45_student_tools.js",
+    "line": 6,
+    "references": [
+      "/api/simple/students/progress/status"
+    ],
+    "source": "const API = 'http://127.0.0.1:8000/api/simple/students/progress/status';"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_academic_dashboard_v2349.js",
+    "line": 6,
+    "references": [
+      "/eaut/cluster"
+    ],
+    "source": "const API = \"http://127.0.0.1:8000/eaut/cluster\";"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form.js",
+    "line": 585,
+    "references": [
+      "/eaut/thermal/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/thermal/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_overall_progress_20261102_010351.js",
+    "line": 175,
+    "references": [
+      "/eaut/thermal/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/thermal/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_vi_fix_20261101_165636.js",
+    "line": 175,
+    "references": [
+      "/eaut/thermal/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/thermal/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_form_before_week_progress_20261102_010140.js",
+    "line": 175,
+    "references": [
+      "/eaut/thermal/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/thermal/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_it_form.js",
+    "line": 716,
+    "references": [
+      "/eaut/it/roadmap"
+    ],
+    "source": "\"http://127.0.0.1:8000/eaut/it/roadmap\","
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_ml_integration_v2352.js",
+    "line": 451,
+    "references": [
+      "/eaut/cluster"
+    ],
+    "source": "? \"/eaut/cluster\""
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_multimajor_ui_v1.js",
+    "line": 6,
+    "references": [
+      "/api/eaut/multimajor"
+    ],
+    "source": "const API = '/api/eaut/multimajor';"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 79,
+    "references": [
+      "/api/eaut/programs"
+    ],
+    "source": "const response = await fetch('/api/eaut/programs', {"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 1060,
+    "references": [
+      "/api/simple/students/register"
+    ],
+    "source": "const data = await jsonPost('/api/simple/students/register', {"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 1258,
+    "references": [
+      "/api/simple/students/progress/status"
+    ],
+    "source": "'/api/simple/students/progress/status',"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 1549,
+    "references": [
+      "/api/simple/students/progress"
+    ],
+    "source": "const result = await jsonPost('/api/simple/students/progress', {"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 1648,
+    "references": [
+      "/api/simple/students/progress/stop"
+    ],
+    "source": "await jsonPost('/api/simple/students/progress/stop', {student_id: id, device_token: device});"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 2912,
+    "references": [
+      "/api/simple/advisors/students"
+    ],
+    "source": "const data = await request('/api/simple/advisors/students', {"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 3167,
+    "references": [
+      "/api/k14/auth/login"
+    ],
+    "source": "const login = await jsonPost('/api/k14/auth/login', {user_id: id, password: pass.value});"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 3176,
+    "references": [
+      "/api/k14/auth/logout"
+    ],
+    "source": "if (login.access_token) await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 3185,
+    "references": [
+      "/api/k14/auth/me"
+    ],
+    "source": "const me = await request('/api/k14/auth/me', {"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 3197,
+    "references": [
+      "/api/k14/auth/logout"
+    ],
+    "source": "await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "line": 3284,
+    "references": [
+      "/api/k14/auth/logout"
+    ],
+    "source": "try { await jsonPost('/api/k14/auth/logout', {}, token); }"
+  },
+  {
+    "path": "07_Frontend\\js\\eaut_unified_roadmap_api_v25.js",
+    "line": 5,
+    "references": [
+      "/api/eaut/v25/roadmap"
+    ],
+    "source": "const BASE = \"/api/eaut/v25/roadmap\";"
+  },
+  {
+    "path": "07_Frontend\\Tiếp tục dự án EduPath AI (1).html",
+    "line": 382,
+    "references": [
+      "/api/accounts/logout",
+      "/api/auth/account-picker",
+      "/api/auth/session-manifest-sync",
+      "/api/checkout-tax-types"
+    ],
+    "source": "</div><div id=\"DndLiveRegion-2\" role=\"status\" aria-live=\"assertive\" aria-atomic=\"true\" style=\"position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(100%); white-space: nowrap;\"></div><div hidden=\"\"></div></div></div></div></div></div"
+  }
+]

@@ -1,0 +1,223 @@
+{
+  "stage": "FULL_AUDIT04",
+  "status": "WARN",
+  "passed": 10,
+  "total": 10,
+  "script_references": 97,
+  "local_scripts": 97,
+  "missing_scripts": [],
+  "storage_keys": 3,
+  "custom_events": 12,
+  "api_references": 15,
+  "multi_writer_keys": [],
+  "unmatched_events": [
+    {
+      "event": "edupath:profile-updated",
+      "emitters": 0,
+      "listeners": 3
+    },
+    {
+      "event": "edupath:roadmap-updated",
+      "emitters": 0,
+      "listeners": 4
+    },
+    {
+      "event": "edupath:skill-analysis-invalidated",
+      "emitters": 1,
+      "listeners": 0
+    },
+    {
+      "event": "edupath:skill-analysis-updated",
+      "emitters": 1,
+      "listeners": 0
+    },
+    {
+      "event": "edupath:v25:progress-updated",
+      "emitters": 1,
+      "listeners": 0
+    }
+  ],
+  "duplicate_globals": {},
+  "duplicate_ids": {},
+  "duplicate_scripts": [],
+  "totals": {
+    "storage_read": 59,
+    "storage_write": 31,
+    "storage_remove": 15,
+    "event_listener": 317,
+    "event_dispatch": 11,
+    "custom_event": 8,
+    "fetch": 12,
+    "interval": 33,
+    "timeout": 36,
+    "observer": 43,
+    "global_module": 81
+  },
+  "group_summary": {
+    "HOME": {
+      "modules": 12,
+      "files": [
+        "js/eaut_dashboard_controller.js",
+        "js/eaut_dashboard_ui.js",
+        "js/eaut_progress_dashboard_v1.js",
+        "js/eaut_learning_analytics_v1.js",
+        "js/eaut_home_layout_v1.js",
+        "js/eaut_home_sticky_summary_v1.js",
+        "js/eaut_home_sticky_boundary_v1.js",
+        "js/eaut_learning_recommendations_v1.js",
+        "js/eaut_ai_dashboard_v2348.js",
+        "js/eaut_academic_dashboard_v2349.js",
+        "js/eaut_personalized_recommendations_v2353.js",
+        "js/eaut_roadmap_dashboard_v24.js"
+      ]
+    },
+    "PROFILE": {
+      "modules": 18,
+      "files": [
+        "js/eaut_student_profile.js",
+        "js/eaut_profile_ui.js",
+        "js/eaut_profile_update.js",
+        "js/eaut_profile_update_controller.js",
+        "js/eaut_profile_controller.js",
+        "js/eaut_academic_integration.js",
+        "js/eaut_academic_student_form.js",
+        "js/eaut_academic_v2_extension.js",
+        "js/eaut_academic_v2_storage.js",
+        "js/eaut_academic_v2_restore.js",
+        "js/eaut_profile_roles_1p2.js",
+        "js/eaut_profile_role_visibility_1p4b.js",
+        "js/eaut_profile_session_1p4f.js",
+        "js/eaut_student_profile_route_1p4k115.js",
+        "js/eaut_student_route_fix_1p4k13c2.js",
+        "js/eaut_a45_student_tools.js",
+        "js/eaut_academic_dashboard_v2349.js",
+        "js/eaut_advanced_academic_v2352.js"
+      ]
+    },
+    "AI": {
+      "modules": 7,
+      "files": [
+        "js/eaut_skill_overview_v1.js",
+        "js/eaut_skill_gap_v1.js",
+        "js/eaut_unified_assessment_v2350.js",
+        "js/eaut_skill_analytics_v2351.js",
+        "js/eaut_intelligent_analysis_v2352.js",
+        "js/eaut_auto_analysis_v2353.js",
+        "js/eaut_assessment_bridge_v25.js"
+      ]
+    },
+    "ROADMAP": {
+      "modules": 20,
+      "files": [
+        "js/eaut_roadmap_store.js",
+        "js/eaut_roadmap_timeline.js",
+        "js/eaut_roadmap_timeline_auto.js",
+        "js/eaut_roadmap_progress_sync.js",
+        "js/eaut_multimajor_roadmap_bridge_v1.js",
+        "js/eaut_mm_roadmap_autorestore_v1.js",
+        "js/eaut_roadmap_progress_sync_v21.js",
+        "js/eaut_legacy_roadmap_renderer_v1.js",
+        "js/eaut_legacy_roadmap_stats_v14.js",
+        "js/eaut_roadmap_dashboard_v24.js",
+        "js/eaut_roadmap_cleanup_v24.js",
+        "js/eaut_roadmap_workspace_v24.js",
+        "js/eaut_unified_roadmap_api_v25.js",
+        "js/eaut_roadmap_duration_ui_v25.js",
+        "js/eaut_roadmap_renderer_v25.js",
+        "js/eaut_roadmap_controller_v25.js",
+        "js/eaut_roadmap_page_v25.js",
+        "js/eaut_roadmap_store_v25.js",
+        "js/eaut_roadmap_tasks_v25.js",
+        "js/eaut_roadmap_restore_v25.js"
+      ]
+    },
+    "PROGRESS": {
+      "modules": 20,
+      "files": [
+        "js/eaut_progress.js",
+        "js/eaut_progress_summary.js",
+        "js/eaut_roadmap_progress_sync.js",
+        "js/eaut_progress_dashboard_v1.js",
+        "js/eaut_daily_tasks_v1.js",
+        "js/eaut_mm_progress_v1.js",
+        "js/eaut_progress_unified_v1.js",
+        "js/eaut_progress_multimajor_controller_v2.js",
+        "js/eaut_roadmap_progress_sync_v21.js",
+        "js/eaut_smart_tasks_v2353.js",
+        "js/eaut_task_filter_v24.js",
+        "js/eaut_progress_stable_v24.js",
+        "js/eaut_progress_contract_v25.js",
+        "js/eaut_progress_store_v25.js",
+        "js/eaut_task_completion_v25.js",
+        "js/eaut_progress_analytics_v25.js",
+        "js/eaut_progress_scope_guard_v25.js",
+        "js/eaut_progress_writer_v25.js",
+        "js/eaut_roadmap_tasks_v25.js",
+        "js/eaut_progress_tasks_v25.js"
+      ]
+    },
+    "ADVISOR": {
+      "modules": 0,
+      "files": []
+    },
+    "AUTH": {
+      "modules": 3,
+      "files": [
+        "js/eaut_account_ui_1p3e.js",
+        "js/eaut_simple_portal_v1.js",
+        "js/eaut_account_isolation_v25.js"
+      ]
+    },
+    "CATALOG": {
+      "modules": 6,
+      "files": [
+        "js/eaut_multimajor_ui_v1.js",
+        "js/eaut_multimajor_results_v1.js",
+        "js/eaut_multimajor_roadmap_bridge_v1.js",
+        "js/eaut_unified_major_selector_v2.js",
+        "js/eaut_progress_multimajor_controller_v2.js",
+        "js/eaut_major_identity_v24.js"
+      ]
+    },
+    "OTHER": {
+      "modules": 19,
+      "files": [
+        "js/eaut.js",
+        "js/eaut_form.js",
+        "js/eaut_it_form.js",
+        "js/eaut_theme.js",
+        "js/eaut_spa_navigation.js",
+        "js/eaut_ai_reveal_v1.js",
+        "js/eaut_about_v1.js",
+        "js/eaut_v2_csv_exporter.js",
+        "js/eaut_v2_csv_export_controller.js",
+        "js/eaut_v2_csv_export_ui.js",
+        "js/eaut_header_final_1p3h.js",
+        "js/eaut_a4_navigation.js",
+        "js/eaut_thermal_live_sync_v16.js",
+        "js/eaut_ml_integration_v2352.js",
+        "js/eaut_ai_sidebar_route_fix_v2352.js",
+        "js/eaut_ai_workspace_v2353.js",
+        "js/eaut_learning_timeline_v24.js",
+        "js/eaut_learning_details_v24.js",
+        "js/eaut_ai_workspace_alignment_v24.js"
+      ]
+    }
+  },
+  "checks": {
+    "HTML parsed": true,
+    "97 script references": true,
+    "No missing local scripts": true,
+    "Local script inventory": true,
+    "Storage scan completed": true,
+    "Event scan completed": true,
+    "API scan completed": true,
+    "Module scan completed": true,
+    "Source hashes unchanged": true,
+    "HTML unchanged": true
+  },
+  "sqlite_hash_unchanged": true,
+  "source_modified": false,
+  "runtime_verified": false,
+  "static_review_candidates": 5
+}

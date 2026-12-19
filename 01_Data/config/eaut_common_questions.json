@@ -1,0 +1,263 @@
+[
+  {
+    "id": "A1",
+    "group": "A",
+    "label": "Bạn đang học khóa đào tạo nào?",
+    "type": "text",
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A2",
+    "group": "A",
+    "label": "Bạn đang học năm thứ mấy?",
+    "type": "select",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Khác"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A3",
+    "group": "A",
+    "label": "Bạn đang ở học kỳ nào?",
+    "type": "select",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A4",
+    "group": "A",
+    "label": "Bạn theo phiên bản chương trình đào tạo nào?",
+    "type": "text",
+    "required": false,
+    "source": "curriculum"
+  },
+  {
+    "id": "B1",
+    "group": "B",
+    "label": "GPA tích lũy hệ 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B2",
+    "group": "B",
+    "label": "Điểm trung bình tích lũy hệ 10",
+    "type": "number",
+    "min": 0,
+    "max": 10,
+    "required": false,
+    "source": "EAUT"
+  },
+  {
+    "id": "B3",
+    "group": "B",
+    "label": "Tổng tín chỉ đã học",
+    "type": "integer",
+    "min": 0,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B4",
+    "group": "B",
+    "label": "Tổng tín chỉ tích lũy",
+    "type": "integer",
+    "min": 0,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B5",
+    "group": "B",
+    "label": "Tổng tín chỉ chương trình",
+    "type": "integer",
+    "min": 1,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B6",
+    "group": "B",
+    "label": "GPA học kỳ gần nhất hệ 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": false,
+    "source": "EAUT"
+  },
+  {
+    "id": "C1",
+    "group": "C",
+    "label": "Bạn có học phần chưa đạt không?",
+    "type": "select",
+    "options": [
+      "Không",
+      "Có",
+      "Chưa rõ"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "C2",
+    "group": "C",
+    "label": "Các học phần chưa đạt",
+    "type": "course_list",
+    "required": false,
+    "source": "EAUT",
+    "show_if": {
+      "question": "C1",
+      "equals": "C?"
+    }
+  },
+  {
+    "id": "C3",
+    "group": "C",
+    "label": "Các học phần muốn cải thiện điểm",
+    "type": "course_list",
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "C4",
+    "group": "C",
+    "label": "Bạn có thông báo cảnh báo học vụ chính thức không?",
+    "type": "select",
+    "options": [
+      "Không",
+      "Có",
+      "Chưa rõ"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "D1",
+    "group": "D",
+    "label": "Khả năng tiếp thu lý thuyết",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "D2",
+    "group": "D",
+    "label": "Khả năng giải bài tập và vận dụng kiến thức",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "D3",
+    "group": "D",
+    "label": "Khả năng tự học",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "E1",
+    "group": "E",
+    "label": "Mục tiêu học tập ưu tiên",
+    "type": "select",
+    "options": [
+      "Cải thiện GPA",
+      "Đúng tiến độ",
+      "Củng cố kiến thức",
+      "Phát triển kỹ năng",
+      "Chuẩn bị nghề nghiệp"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "E2",
+    "group": "E",
+    "label": "GPA mục tiêu hệ 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "E3",
+    "group": "E",
+    "label": "Thời hạn mong muốn",
+    "type": "select",
+    "options": [
+      "4 tuần",
+      "8 tuần",
+      "12 tuần",
+      "Một học kỳ"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "F1",
+    "group": "F",
+    "label": "Số giờ tự học mỗi tuần",
+    "type": "select",
+    "options": [
+      "Dưới 5 giờ",
+      "6-10 giờ",
+      "11-15 giờ",
+      "Trên 15 giờ"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "F2",
+    "group": "F",
+    "label": "Khó khăn lớn nhất khi học",
+    "type": "select",
+    "options": [
+      "Lý thuyết",
+      "Bài tập",
+      "Thực hành",
+      "Ngoại ngữ",
+      "Quản lý thời gian",
+      "Khác"
+    ],
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "F3",
+    "group": "F",
+    "label": "Phương pháp học yêu thích",
+    "type": "select",
+    "options": [
+      "Video",
+      "Đọc tài liệu",
+      "Bài tập",
+      "Thực hành",
+      "Kết hợp"
+    ],
+    "required": false,
+    "source": "student"
+  }
+]

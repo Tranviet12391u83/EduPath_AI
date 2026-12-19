@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "PHARMACY01",
+    "skill": "Hóa dược",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Hóa dược; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY02",
+    "skill": "Dược lý học",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Dược lý học; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY03",
+    "skill": "Dược liệu",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Dược liệu; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY04",
+    "skill": "Bào chế",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Bào chế; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY05",
+    "skill": "Kiểm nghiệm thuốc",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Kiểm nghiệm thuốc; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY06",
+    "skill": "Dược lâm sàng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Dược lâm sàng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY07",
+    "skill": "Quản lý dược",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Quản lý dược; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY08",
+    "skill": "Thông tin thuốc",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Thông tin thuốc; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "PHARMACY09",
+    "skill": "Đạo đức và an toàn nghề dược",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Đạo đức và an toàn nghề dược; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  }
+]

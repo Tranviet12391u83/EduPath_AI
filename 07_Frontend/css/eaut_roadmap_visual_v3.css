@@ -1,0 +1,160 @@
+/* EDUPATH ROADMAP VISUAL V3 */
+
+/* Roadmap layout */
+#itRoadmapResult {
+    padding: clamp(22px, 3vw, 38px) !important;
+}
+
+#itRoadmapResult #itResultTitle {
+    margin: 0 0 12px !important;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+}
+
+#itRoadmapResult #itResultSummary {
+    margin-bottom: 24px;
+    line-height: 1.7;
+}
+
+/* Dark mode */
+html[data-ep-theme="dark"] #itRoadmapResult {
+    background: #252b3b !important;
+    color: #e2e8f0 !important;
+    border-color: #414b63 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-overall-progress {
+    background: #202838 !important;
+    border: 1px solid #414b63 !important;
+    border-radius: 20px !important;
+    padding: 22px !important;
+    margin: 22px 0 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.eaut-week-card {
+    background: #293144 !important;
+    border: 1px solid #414b63 !important;
+    border-radius: 22px !important;
+    padding: 22px !important;
+    margin: 18px 0 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-week-progress {
+    background: #202838 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #414b63 !important;
+    border-radius: 15px !important;
+    padding: 14px 18px !important;
+    margin-bottom: 18px !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.eaut-activity {
+    background: #1e2533 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #3e465a !important;
+    border-radius: 17px !important;
+    padding: 20px !important;
+    margin: 14px 0 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.eaut-activity h4 {
+    color: #f1f5f9 !important;
+    margin-top: 0;
+    line-height: 1.4;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-progress-label {
+    background: #30384b !important;
+    color: #f1f5f9 !important;
+    border-color: #46516a !important;
+}
+
+/* Progress bars */
+#itRoadmapResult progress {
+    display: block;
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border: none;
+    border-radius: 999px;
+    appearance: none;
+    -webkit-appearance: none;
+    accent-color: #8b5cf6;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+progress::-webkit-progress-bar {
+    background: #414b63;
+    border-radius: 999px;
+}
+
+#itRoadmapResult
+progress::-webkit-progress-value {
+    background: linear-gradient(90deg,#8b5cf6,#38bdf8);
+    border-radius: 999px;
+}
+
+#itRoadmapResult
+progress::-moz-progress-bar {
+    background: linear-gradient(90deg,#8b5cf6,#38bdf8);
+    border-radius: 999px;
+}
+
+/* Light mode */
+html[data-ep-theme="light"] #itRoadmapResult
+.it-overall-progress,
+html[data-ep-theme="light"] #itRoadmapResult
+.it-week-progress {
+    background: #f5f7fc;
+    color: #253047;
+    border: 1px solid #dce3f0;
+    border-radius: 18px;
+    padding: 18px;
+}
+
+html[data-ep-theme="light"] #itRoadmapResult
+.eaut-week-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 22px;
+    padding: 22px;
+    margin: 18px 0;
+}
+
+html[data-ep-theme="light"] #itRoadmapResult
+.eaut-activity {
+    background: #f8faff;
+    border: 1px solid #e2e8f0;
+    border-radius: 17px;
+    padding: 20px;
+    margin: 14px 0;
+}
+
+html[data-ep-theme="light"] #itRoadmapResult
+progress::-webkit-progress-bar {
+    background: #dce3f0;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+    #itRoadmapResult {
+        padding: 18px !important;
+    }
+
+    #itRoadmapResult .eaut-week-card {
+        padding: 16px !important;
+    }
+
+    #itRoadmapResult .eaut-activity {
+        padding: 15px !important;
+    }
+}
+
+/* END EDUPATH ROADMAP VISUAL V3 */

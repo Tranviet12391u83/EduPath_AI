@@ -1,0 +1,12 @@
+{
+  "stage": "FULL_AUDIT05B4B2C1",
+  "status": "FAIL",
+  "checks": {
+    "Sandbox acceptance verified": true,
+    "SQLite sidecar preflight": true
+  },
+  "production_migration_applied": false,
+  "portal_modified": false,
+  "runtime_verified": false,
+  "backup": "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05B4B2C1_20261208_130854_759"
+}

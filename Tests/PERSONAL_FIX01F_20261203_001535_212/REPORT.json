@@ -1,0 +1,129 @@
+﻿{
+    "Checks":  [
+                   {
+                       "Check":  "Source exists: js\\eaut_roadmap_store_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 verified: js\\eaut_roadmap_store_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_roadmap_page_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 verified: js\\eaut_roadmap_page_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_roadmap_restore_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 verified: js\\eaut_roadmap_restore_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_roadmap_tasks_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 verified: js\\eaut_roadmap_tasks_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 verified: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch marker: js\\eaut_roadmap_store_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save event: js\\eaut_roadmap_store_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch marker: js\\eaut_roadmap_page_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save event: js\\eaut_roadmap_page_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch marker: js\\eaut_roadmap_restore_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save event: js\\eaut_roadmap_restore_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch marker: js\\eaut_roadmap_tasks_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save event: js\\eaut_roadmap_tasks_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Cache references 4/4",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original rollback backup exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Rollback file: js\\eaut_roadmap_store_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Rollback file: js\\eaut_roadmap_page_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Rollback file: js\\eaut_roadmap_restore_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Rollback file: js\\eaut_roadmap_tasks_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Rollback file: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Installation report exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Installation SQLite unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest created",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Checkpoint created",
+                       "Status":  "PASS"
+                   }
+               ],
+    "Total":  29,
+    "Passed":  29,
+    "UserRuntime":  "PASS 10/10",
+    "SQLiteAccessed":  false,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\PERSONAL_FIX01_STABLE_20261203_001535_212",
+    "SourceModified":  false,
+    "Status":  "PASS",
+    "Stage":  "PERSONAL_FIX01F",
+    "UserSynchronization":  "PASS 8/8"
+}

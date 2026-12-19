@@ -1,0 +1,89 @@
+EDUPATH AI - EAUT EDITION - INVENTORY
+Generated: 2026-10-23 16:55:47
+Root: D:\EduPath_AI
+
+=== PROJECT FOLDERS ===
+01_Data : True
+03_Machine_Learning : True
+04_Models : True
+06_Backend : True
+07_Frontend : True
+
+=== PROJECT FILES ===
+FOUND: 03_Machine_Learning\risk_inference.py
+SIZE: 2860
+SHA256: 535B585F40917A33052E28AD1C798D0E613F9ACA11B090968DEBCFCE35CE16FA
+
+FOUND: 04_Models\risk_input_contract.json
+SIZE: 1547
+SHA256: 3367C903A624D409FBCCB392641A755FC8D0D5BDA8C7039A74C3E0B368D4915F
+
+FOUND: 04_Models\risk_codebook.json
+SIZE: 37478
+SHA256: 21FFFCAD27E36F8E1C700F6101632A7A6A74A7ED070E048B3AB931D21B941F1B
+
+FOUND: 04_Models\risk_code_labels_vi.json
+SIZE: 2358
+SHA256: 0AD2F4A29DE93719AB58BE81F3388265DE521B814E7A03ABA44357F0A3BAD689
+
+FOUND: 06_Backend\academic_router.py
+SIZE: 1028
+SHA256: 5AEC3B81FF272F320D78DDBC6D4E7BC1F856119D24B8942D76007136A852A8D9
+
+FOUND: 07_Frontend\index.html
+SIZE: 5619
+SHA256: 64D83A50E76557A6B5A682B14C995324D7CD2DCEDC3429660693DD385C87F8EB
+
+FOUND: 07_Frontend\dashboard.html
+SIZE: 13760
+SHA256: 5AE6F9776C22CA0411D751BAA28F17B87182717222432E1D3CCB93DC3E35C958
+
+FOUND: 07_Frontend\risk.html
+SIZE: 3199
+SHA256: 93F773D81605AA1C763CB97A32F4798F594FBB40B5D1147B61435C83E0CB1BDF
+
+FOUND: 07_Frontend\js\risk_form.js
+SIZE: 6450
+SHA256: 9C906FCEC2A52BFD76D4097F5CCE8653E42D28A20DD202691A5C929F96E74341
+
+FOUND: 07_Frontend\js\risk_page.js
+SIZE: 3100
+SHA256: 085658467C9C886E944EDA82949FBCD5ADA3A217913741CCECFAAE06C297FD35
+
+FOUND: 07_Frontend\js\risk_labels_vi.js
+SIZE: 2463
+SHA256: 880BC78D53FE37DE023F1F8301ED2E03493CC6BA1281C14F84D28FF43F1D20AE
+
+MISSING: start_edupath.bat
+
+=== PYTHON FILE INVENTORY ===
+03_Machine_Learning\academic_service.py
+03_Machine_Learning\cluster_inference.py
+03_Machine_Learning\risk_inference.py
+06_Backend\academic_router.py
+06_Backend\main.py
+06_Backend\schemas.py
+06_Backend\__init__.py
+
+=== FRONTEND FILE INVENTORY ===
+07_Frontend\dashboard.html
+07_Frontend\home.html
+07_Frontend\index.html
+07_Frontend\risk.html
+07_Frontend\css\home.css
+07_Frontend\css\ios_navigation.css
+07_Frontend\css\ios_theme.css
+07_Frontend\css\risk.css
+07_Frontend\css\risk_form.css
+07_Frontend\css\style.css
+07_Frontend\js\academic.js
+07_Frontend\js\academic_cluster_chart.js
+07_Frontend\js\academic_cluster_explanation.js
+07_Frontend\js\academic_form.js
+07_Frontend\js\academic_risk_chart.js
+07_Frontend\js\academic_risk_explanation.js
+07_Frontend\js\app.js
+07_Frontend\js\risk_form.js
+07_Frontend\js\risk_labels_vi.js
+07_Frontend\js\risk_page.js
+07_Frontend\js\skill_explanation.js

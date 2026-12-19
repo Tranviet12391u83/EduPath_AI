@@ -1,0 +1,196 @@
+#epRoadmapDashboardV24 {
+    --rd-bg:#ffffff;
+    --rd-card:#f8fafc;
+    --rd-border:#e2e8f0;
+    --rd-text:#1e293b;
+    --rd-muted:#64748b;
+    --rd-accent:#7164dc;
+    --rd-track:#e2e8f0;
+    --rd-green:#16865b;
+    --rd-amber:#a66b13;
+    --rd-blue:#3574c5;
+
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    padding:24px;
+    margin:0 0 24px;
+    border:1px solid var(--rd-border);
+    border-radius:20px;
+    background:var(--rd-bg);
+    color:var(--rd-text);
+}
+
+html[data-ep-theme="dark"]
+#epRoadmapDashboardV24 {
+    --rd-bg:#202534;
+    --rd-card:#292f40;
+    --rd-border:#3b4356;
+    --rd-text:#edf0f7;
+    --rd-muted:#aab5c9;
+    --rd-accent:#b4a7ff;
+    --rd-track:#3b4356;
+    --rd-green:#65d6a7;
+    --rd-amber:#e5bc76;
+    --rd-blue:#8eb8ff;
+}
+
+#epRoadmapDashboardV24[hidden] {
+    display:none!important;
+}
+
+#epRoadmapDashboardV24 * {
+    box-sizing:border-box;
+}
+
+#epRoadmapDashboardV24 .rd-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin-bottom:22px;
+}
+
+#epRoadmapDashboardV24 .rd-eyebrow {
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    color:var(--rd-accent);
+}
+
+#epRoadmapDashboardV24 h2 {
+    color:var(--rd-text);
+    font-size:24px;
+    margin:8px 0;
+    line-height:1.4;
+}
+
+#epRoadmapDashboardV24 .rd-subtitle {
+    color:var(--rd-muted);
+    font-size:13px;
+}
+
+#epRoadmapDashboardV24 .rd-logo {
+    width:48px;
+    height:48px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    border-radius:14px;
+    color:var(--rd-accent);
+    background:rgba(130,115,230,.15);
+}
+
+#epRoadmapDashboardV24 .rd-metrics {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+}
+
+#epRoadmapDashboardV24 .rd-card {
+    background:var(--rd-card);
+    border:1px solid var(--rd-border);
+    border-radius:14px;
+    padding:16px;
+    min-width:0;
+}
+
+#epRoadmapDashboardV24 .rd-label {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:var(--rd-muted);
+    font-size:12px;
+    margin-bottom:12px;
+}
+
+#epRoadmapDashboardV24 .rd-value {
+    font-size:28px;
+    font-weight:750;
+    line-height:1.2;
+}
+
+#epRoadmapDashboardV24 .rd-progress {
+    display:flex;
+    align-items:center;
+    gap:24px;
+    margin-top:14px;
+}
+
+#epRoadmapDashboardV24 .rd-ring {
+    width:126px;
+    height:126px;
+    flex-shrink:0;
+}
+
+#epRoadmapDashboardV24 .rd-progress-body {
+    flex:1;
+    min-width:0;
+}
+
+#epRoadmapDashboardV24 .rd-title {
+    font-size:15px;
+    font-weight:700;
+    color:var(--rd-text);
+    margin-bottom:8px;
+}
+
+#epRoadmapDashboardV24 .rd-description {
+    color:var(--rd-muted);
+    font-size:13px;
+    line-height:1.65;
+}
+
+#epRoadmapDashboardV24 .rd-track {
+    height:7px;
+    border-radius:20px;
+    background:var(--rd-track);
+    overflow:hidden;
+    margin-top:14px;
+}
+
+#epRoadmapDashboardV24 .rd-fill {
+    height:100%;
+    border-radius:20px;
+    background:var(--rd-accent);
+    transition:width .3s ease;
+}
+
+#epRoadmapDashboardV24 .rd-next {
+    margin-top:14px;
+}
+
+#epRoadmapDashboardV24 .rd-task-meta {
+    font-size:11px;
+    color:var(--rd-accent);
+    font-weight:650;
+    margin:10px 0;
+}
+
+#epRoadmapDashboardV24 .rd-task-text {
+    font-size:14px;
+    line-height:1.65;
+    color:var(--rd-text);
+    overflow-wrap:anywhere;
+}
+
+@media(max-width:800px) {
+    #epRoadmapDashboardV24 {
+        padding:16px;
+    }
+
+    #epRoadmapDashboardV24 .rd-metrics {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:480px) {
+    #epRoadmapDashboardV24 .rd-progress {
+        flex-direction:column;
+        text-align:center;
+    }
+
+    #epRoadmapDashboardV24 h2 {
+        font-size:20px;
+    }
+}

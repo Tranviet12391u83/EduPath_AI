@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "T01",
+    "skill": "Nhiệt động lực học",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn các nguyên lý nhiệt động lực học và giải bài tập cơ bản"
+  },
+  {
+    "question_id": "T02",
+    "skill": "Truyền nhiệt",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn dẫn nhiệt, đối lưu, bức xạ và luyện bài tập"
+  },
+  {
+    "question_id": "T03",
+    "skill": "Cơ học chất lưu",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn áp suất, lưu lượng và tổn thất áp suất"
+  },
+  {
+    "question_id": "T04",
+    "skill": "Chu trình lạnh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Học cấu tạo và nguyên lý chu trình lạnh nén hơi"
+  },
+  {
+    "question_id": "T05",
+    "skill": "Điều hòa không khí",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Tìm hiểu hệ thống HVAC và phân tích sơ đồ nguyên lý"
+  },
+  {
+    "question_id": "T06",
+    "skill": "Thiết bị trao đổi nhiệt",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Tìm hiểu cấu tạo và ứng dụng thiết bị trao đổi nhiệt"
+  },
+  {
+    "question_id": "T07",
+    "skill": "Đọc bản vẽ kỹ thuật",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Luyện đọc sơ đồ nguyên lý hệ thống lạnh"
+  },
+  {
+    "question_id": "T08",
+    "skill": "Vận hành thiết bị lạnh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Học quy trình kiểm tra, vận hành và bảo trì thiết bị"
+  },
+  {
+    "question_id": "T09",
+    "skill": "An toàn kỹ thuật",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn an toàn điện và an toàn khi làm việc với môi chất lạnh"
+  }
+]

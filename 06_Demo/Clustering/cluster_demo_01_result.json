@@ -1,0 +1,9 @@
+﻿{
+    "risk_prediction":  null,
+    "student_cluster":  {
+                            "cluster_id":  1,
+                            "cluster_name":  "Regular Academic Progress",
+                            "support_level":  "Standard Support"
+                        },
+    "analysis_status":  "partial"
+}

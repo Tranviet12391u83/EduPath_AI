@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "AUTO01",
+    "skill": "Cấu tạo ô tô",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Cấu tạo ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO02",
+    "skill": "Động cơ ô tô",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Động cơ ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO03",
+    "skill": "Hệ thống truyền lực",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Hệ thống truyền lực; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO04",
+    "skill": "Điện và điện tử ô tô",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Điện và điện tử ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO05",
+    "skill": "Chẩn đoán kỹ thuật",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Chẩn đoán kỹ thuật; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO06",
+    "skill": "Bảo dưỡng ô tô",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Bảo dưỡng ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO07",
+    "skill": "Hệ thống điều khiển ô tô",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Hệ thống điều khiển ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO08",
+    "skill": "Công nghệ ô tô điện",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về Công nghệ ô tô điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  },
+  {
+    "question_id": "AUTO09",
+    "skill": "An toàn kỹ thuật",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "Rất cao",
+      "2": "Cao",
+      "3": "Trung bình",
+      "4": "Thấp",
+      "5": "Duy trì và nâng cao"
+    },
+    "suggested_activity": "Ôn tập kiến thức về An toàn kỹ thuật; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+  }
+]

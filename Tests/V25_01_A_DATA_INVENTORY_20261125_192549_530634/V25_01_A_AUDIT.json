@@ -1,0 +1,161 @@
+{
+  "Version": "25.01.A",
+  "Status": "PASS",
+  "CreatedAt": "2026-11-25T19:25:53.078635",
+  "Pass": 28,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 28,
+  "ProjectDirectories": 16,
+  "InventoryFiles": 633,
+  "FileTypes": {
+    ".md": 3,
+    ".json": 117,
+    ".txt": 48,
+    ".html": 76,
+    ".js": 263,
+    ".py": 72,
+    ".csv": 14,
+    ".xlsx": 37,
+    ".joblib": 3
+  },
+  "DirectoryCounts": {
+    "00_Project_Definition": 1,
+    "00_project-definition": 3,
+    "01_Data": 168,
+    "03_Machine_Learning": 9,
+    "03_Src": 9,
+    "04_Models": 10,
+    "06_Backend": 22,
+    "06_Demo": 6,
+    "07_Frontend": 155,
+    "07_Frontend_V1_Backup": 2,
+    "08_Deployment": 6,
+    "09_Documentation": 242
+  },
+  "ValidJSON": 117,
+  "InvalidJSON": 0,
+  "MajorCandidateFiles": 257,
+  "UniqueMajorValueCandidates": 4,
+  "SchemaFields": 334,
+  "ScanErrorsOrSkips": 0,
+  "OfficialMajorCountConfirmed": false,
+  "DataNormalizationApplied": false,
+  "SourceWriteOperations": 0,
+  "SQLiteMainFileUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_A_DATA_INVENTORY_20261125_192549_530634",
+  "Tests": [
+    {
+      "Test": "Project_Root",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Database_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Python_Environment",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Backup_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Marker",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Runtime_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Verified_Files",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Project_Directories_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "File_Inventory_Not_Empty",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Data_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Parse_Integrity",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Candidate_Files_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Field_Values_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Schema_Fields_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Read_Errors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Python_Source_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JavaScript_Source_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ML_Models_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Report_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Candidate_Report_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Provenance_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Schema_Report_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Report_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Main_File_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Marker_Preserved",
+      "Status": "PASS"
+    }
+  ]
+}

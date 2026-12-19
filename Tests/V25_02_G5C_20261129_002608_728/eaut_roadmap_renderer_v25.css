@@ -1,0 +1,116 @@
+#epRoadmapRendererV25 {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 14px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font: inherit;
+}
+
+html[data-ep-theme="dark"]
+#epRoadmapRendererV25 {
+    color: #e2e8f0;
+    background: #111827;
+    border-color: #334155;
+}
+
+html[data-ep-theme="light"]
+#epRoadmapRendererV25 {
+    color: #1e293b;
+    background: #ffffff;
+    border-color: #dbe3ed;
+}
+
+#epRoadmapRendererV25 .ep25-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(120px,1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+
+#epRoadmapRendererV25 .ep25-stat,
+#epRoadmapRendererV25 details,
+#epRoadmapRendererV25 .ep25-task,
+#epRoadmapRendererV25 .ep25-deferred {
+    padding: 14px;
+    border: 1px solid rgba(148,163,184,.25);
+    border-radius: 10px;
+    background: rgba(148,163,184,.05);
+}
+
+#epRoadmapRendererV25 .ep25-value {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+#epRoadmapRendererV25 details {
+    margin: 10px 0;
+}
+
+#epRoadmapRendererV25 summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#epRoadmapRendererV25 .ep25-task,
+#epRoadmapRendererV25 .ep25-deferred {
+    margin-top: 10px;
+}
+
+#epRoadmapRendererV25 .ep25-task-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#epRoadmapRendererV25 .ep25-meta,
+#epRoadmapRendererV25 .ep25-subtitle {
+    font-size: 13px;
+    opacity: .9;
+    margin: 5px 0;
+}
+
+#epRoadmapRendererV25 .ep25-notice {
+    padding: 10px;
+    border: 1px solid rgba(148,163,184,.35);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+#epRoadmapRendererV25 .ep25-track {
+    height: 7px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(148,163,184,.20);
+    margin: 6px 0 14px;
+}
+
+#epRoadmapRendererV25 .ep25-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: #3b82f6;
+}
+
+#epRoadmapRendererV25 button {
+    cursor: pointer;
+    padding: 8px 14px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+}
+
+@media (max-width: 600px) {
+
+    #epRoadmapRendererV25 {
+        padding: 12px;
+    }
+
+    #epRoadmapRendererV25 .ep25-grid {
+        grid-template-columns:
+            repeat(auto-fit,minmax(100px,1fr));
+    }
+}

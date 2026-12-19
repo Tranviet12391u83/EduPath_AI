@@ -1,0 +1,402 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "Engine": "LEGACY",
+    "ScoreIds": [
+      "IT01",
+      "IT02",
+      "IT03",
+      "IT04",
+      "IT05",
+      "IT06",
+      "IT07",
+      "IT08",
+      "IT09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 47,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "MECH01",
+      "MECH02",
+      "MECH03",
+      "MECH04",
+      "MECH05",
+      "MECH06",
+      "MECH07",
+      "MECH08",
+      "MECH09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "AUTO01",
+      "AUTO02",
+      "AUTO03",
+      "AUTO04",
+      "AUTO05",
+      "AUTO06",
+      "AUTO07",
+      "AUTO08",
+      "AUTO09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Engine": "LEGACY",
+    "ScoreIds": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 47,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "CONTROL01",
+      "CONTROL02",
+      "CONTROL03",
+      "CONTROL04",
+      "CONTROL05",
+      "CONTROL06",
+      "CONTROL07",
+      "CONTROL08",
+      "CONTROL09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "ELECTRIC01",
+      "ELECTRIC02",
+      "ELECTRIC03",
+      "ELECTRIC04",
+      "ELECTRIC05",
+      "ELECTRIC06",
+      "ELECTRIC07",
+      "ELECTRIC08",
+      "ELECTRIC09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "CIVIL01",
+      "CIVIL02",
+      "CIVIL03",
+      "CIVIL04",
+      "CIVIL05",
+      "CIVIL06",
+      "CIVIL07",
+      "CIVIL08",
+      "CIVIL09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "FOOD01",
+      "FOOD02",
+      "FOOD03",
+      "FOOD04",
+      "FOOD05",
+      "FOOD06",
+      "FOOD07",
+      "FOOD08",
+      "FOOD09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "FOOD_BUSINESS01",
+      "FOOD_BUSINESS02",
+      "FOOD_BUSINESS03",
+      "FOOD_BUSINESS04",
+      "FOOD_BUSINESS05",
+      "FOOD_BUSINESS06",
+      "FOOD_BUSINESS07",
+      "FOOD_BUSINESS08",
+      "FOOD_BUSINESS09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "FOOD_NUTRITION01",
+      "FOOD_NUTRITION02",
+      "FOOD_NUTRITION03",
+      "FOOD_NUTRITION04",
+      "FOOD_NUTRITION05",
+      "FOOD_NUTRITION06",
+      "FOOD_NUTRITION07",
+      "FOOD_NUTRITION08",
+      "FOOD_NUTRITION09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "BUSINESS01",
+      "BUSINESS02",
+      "BUSINESS03",
+      "BUSINESS04",
+      "BUSINESS05",
+      "BUSINESS06",
+      "BUSINESS07",
+      "BUSINESS08",
+      "BUSINESS09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "MARKETING01",
+      "MARKETING02",
+      "MARKETING03",
+      "MARKETING04",
+      "MARKETING05",
+      "MARKETING06",
+      "MARKETING07",
+      "MARKETING08",
+      "MARKETING09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "BANKING01",
+      "BANKING02",
+      "BANKING03",
+      "BANKING04",
+      "BANKING05",
+      "BANKING06",
+      "BANKING07",
+      "BANKING08",
+      "BANKING09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "ACCOUNTING01",
+      "ACCOUNTING02",
+      "ACCOUNTING03",
+      "ACCOUNTING04",
+      "ACCOUNTING05",
+      "ACCOUNTING06",
+      "ACCOUNTING07",
+      "ACCOUNTING08",
+      "ACCOUNTING09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "LAW01",
+      "LAW02",
+      "LAW03",
+      "LAW04",
+      "LAW05",
+      "LAW06",
+      "LAW07",
+      "LAW08",
+      "LAW09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "ENGLISH01",
+      "ENGLISH02",
+      "ENGLISH03",
+      "ENGLISH04",
+      "ENGLISH05",
+      "ENGLISH06",
+      "ENGLISH07",
+      "ENGLISH08",
+      "ENGLISH09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "HOTEL01",
+      "HOTEL02",
+      "HOTEL03",
+      "HOTEL04",
+      "HOTEL05",
+      "HOTEL06",
+      "HOTEL07",
+      "HOTEL08",
+      "HOTEL09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "TOURISM01",
+      "TOURISM02",
+      "TOURISM03",
+      "TOURISM04",
+      "TOURISM05",
+      "TOURISM06",
+      "TOURISM07",
+      "TOURISM08",
+      "TOURISM09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "PHARMACY01",
+      "PHARMACY02",
+      "PHARMACY03",
+      "PHARMACY04",
+      "PHARMACY05",
+      "PHARMACY06",
+      "PHARMACY07",
+      "PHARMACY08",
+      "PHARMACY09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Engine": "MULTI_MAJOR",
+    "ScoreIds": [
+      "NURSING01",
+      "NURSING02",
+      "NURSING03",
+      "NURSING04",
+      "NURSING05",
+      "NURSING06",
+      "NURSING07",
+      "NURSING08",
+      "NURSING09"
+    ],
+    "DurationHourCombinations": 15,
+    "Checks": 46,
+    "LegacyGoalValuesVerified": false,
+    "Status": "PASS"
+  }
+]

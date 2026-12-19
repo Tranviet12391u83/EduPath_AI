@@ -1,0 +1,700 @@
+[
+  {
+    "File": "01_Data/config/create_thermal_goal_mapping.py",
+    "References": [
+      {
+        "Line": 9,
+        "Text": "output = folder / \"eaut_thermal_goal_mapping.json\""
+      },
+      {
+        "Line": 25,
+        "Text": "career_mapping = {"
+      },
+      {
+        "Line": 35,
+        "Text": "goal_mapping = {"
+      },
+      {
+        "Line": 57,
+        "Text": "\"description\": \"Goal-to-skill mapping for roadmap priority\","
+      },
+      {
+        "Line": 58,
+        "Text": "\"T10\": career_mapping,"
+      },
+      {
+        "Line": 59,
+        "Text": "\"T11\": goal_mapping,"
+      },
+      {
+        "Line": 61,
+        "Text": "\"unmapped_goals\": {"
+      },
+      {
+        "Line": 100,
+        "Text": "print(\"PASS - T10 career mapping\")"
+      },
+      {
+        "Line": 101,
+        "Text": "print(\"PASS - T11 learning goal mapping\")"
+      },
+      {
+        "Line": 105,
+        "Text": "print(\"PASS - Unmapped English goal documented\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/it_plan_generator.py",
+    "References": [
+      {
+        "Line": 18,
+        "Text": "mapping = load_json(\"eaut_it_goal_mapping.json\")"
+      },
+      {
+        "Line": 88,
+        "Text": "career_ids = set(mapping[\"IT10\"][it10])"
+      },
+      {
+        "Line": 89,
+        "Text": "goal_ids = set(mapping[\"IT11\"][it11])"
+      },
+      {
+        "Line": 98,
+        "Text": "2 * (qid in career_ids)"
+      },
+      {
+        "Line": 99,
+        "Text": "+ 1 * (qid in goal_ids)"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_backend_regression.py",
+    "References": [
+      {
+        "Line": 22,
+        "Text": "(\"GET\", \"/careers\"),"
+      },
+      {
+        "Line": 63,
+        "Text": "# 4. Kiem tra careers"
+      },
+      {
+        "Line": 64,
+        "Text": "response = client.get(\"/careers\")"
+      },
+      {
+        "Line": 66,
+        "Text": "print(\"PASS - Careers endpoint\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_api.py",
+    "References": [
+      {
+        "Line": 106,
+        "Text": "{**payload, \"t10\": \"Invalid career\"},"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_generator_stability.py",
+    "References": [
+      {
+        "Line": 9,
+        "Text": "CAREERS = ["
+      },
+      {
+        "Line": 16,
+        "Text": "GOALS = ["
+      },
+      {
+        "Line": 76,
+        "Text": "def run_case(scores, career, goal, priority, hours, duration):"
+      },
+      {
+        "Line": 79,
+        "Text": "t10=career,"
+      },
+      {
+        "Line": 80,
+        "Text": "t11=goal,"
+      },
+      {
+        "Line": 122,
+        "Text": "career = rng.choice(CAREERS)"
+      },
+      {
+        "Line": 123,
+        "Text": "goal = rng.choice(GOALS)"
+      },
+      {
+        "Line": 130,
+        "Text": "career,"
+      },
+      {
+        "Line": 131,
+        "Text": "goal,"
+      },
+      {
+        "Line": 174,
+        "Text": "{**args, \"t10\": \"Invalid career\"},"
+      },
+      {
+        "Line": 175,
+        "Text": "{**args, \"t11\": \"Invalid goal\"},"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_goal_priority.py",
+    "References": [
+      {
+        "Line": 8,
+        "Text": "(folder / \"eaut_thermal_goal_mapping.json\")"
+      },
+      {
+        "Line": 54,
+        "Text": "career_ids = set(mapping[\"T10\"][t10])"
+      },
+      {
+        "Line": 55,
+        "Text": "goal_ids = set(mapping[\"T11\"][t11])"
+      },
+      {
+        "Line": 62,
+        "Text": "career_bonus = 2 if qid in career_ids else 0"
+      },
+      {
+        "Line": 63,
+        "Text": "goal_bonus = 1 if qid in goal_ids else 0"
+      },
+      {
+        "Line": 68,
+        "Text": "+ career_bonus"
+      },
+      {
+        "Line": 69,
+        "Text": "+ goal_bonus"
+      },
+      {
+        "Line": 77,
+        "Text": "\"career_bonus\": career_bonus,"
+      },
+      {
+        "Line": 78,
+        "Text": "\"goal_bonus\": goal_bonus,"
+      },
+      {
+        "Line": 119,
+        "Text": "print(\"PASS - HVAC career priority\")"
+      },
+      {
+        "Line": 130,
+        "Text": "print(\"PASS - Maintenance career priority\")"
+      },
+      {
+        "Line": 142,
+        "Text": "x[\"career_bonus\"] == 0"
+      },
+      {
+        "Line": 146,
+        "Text": "print(\"PASS - Undecided career scenario\")"
+      },
+      {
+        "Line": 180,
+        "Text": "\"Invalid career\","
+      },
+      {
+        "Line": 198,
+        "Text": "print(\"PASS - Goal priority ranking\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_integrated_generator.py",
+    "References": [
+      {
+        "Line": 13,
+        "Text": "mapping = load(\"eaut_thermal_goal_mapping.json\")"
+      },
+      {
+        "Line": 57,
+        "Text": "career = set(mapping[\"T10\"][t10])"
+      },
+      {
+        "Line": 58,
+        "Text": "goal = set(mapping[\"T11\"][t11])"
+      },
+      {
+        "Line": 68,
+        "Text": "2 * (qid in career)"
+      },
+      {
+        "Line": 69,
+        "Text": "+ 1 * (qid in goal)"
+      },
+      {
+        "Line": 254,
+        "Text": "print(\"PASS - Career and goal priorities applied\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_main_integration.py",
+    "References": [
+      {
+        "Line": 31,
+        "Text": "(\"GET\", \"/careers\"),"
+      },
+      {
+        "Line": 54,
+        "Text": "# Kiem tra API careers"
+      },
+      {
+        "Line": 55,
+        "Text": "response = client.get(\"/careers\")"
+      },
+      {
+        "Line": 62,
+        "Text": "print(\"PASS - Existing careers endpoint\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_plan_generator.py",
+    "References": [
+      {
+        "Line": 68,
+        "Text": "print(\"PASS - Career priorities preserved\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/thermal_plan_generator.before_assessment_20261101_225335.py",
+    "References": [
+      {
+        "Line": 19,
+        "Text": "mapping = load_json(\"eaut_thermal_goal_mapping.json\")"
+      },
+      {
+        "Line": 65,
+        "Text": "career_ids = set(mapping[\"T10\"][t10])"
+      },
+      {
+        "Line": 66,
+        "Text": "goal_ids = set(mapping[\"T11\"][t11])"
+      },
+      {
+        "Line": 75,
+        "Text": "2 * (qid in career_ids)"
+      },
+      {
+        "Line": 76,
+        "Text": "+ 1 * (qid in goal_ids)"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/thermal_plan_generator.py",
+    "References": [
+      {
+        "Line": 19,
+        "Text": "mapping = load_json(\"eaut_thermal_goal_mapping.json\")"
+      },
+      {
+        "Line": 71,
+        "Text": "career_ids = set(mapping[\"T10\"][t10])"
+      },
+      {
+        "Line": 72,
+        "Text": "goal_ids = set(mapping[\"T11\"][t11])"
+      },
+      {
+        "Line": 81,
+        "Text": "2 * (qid in career_ids)"
+      },
+      {
+        "Line": 82,
+        "Text": "+ 1 * (qid in goal_ids)"
+      }
+    ]
+  },
+  {
+    "File": "06_Backend/main.py",
+    "References": [
+      {
+        "Line": 45,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 111,
+        "Text": "@app.get(\"/careers\")"
+      },
+      {
+        "Line": 112,
+        "Text": "def careers():"
+      },
+      {
+        "Line": 116,
+        "Text": "for career in ("
+      },
+      {
+        "Line": 117,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 123,
+        "Text": "career,"
+      },
+      {
+        "Line": 127,
+        "Text": "career,"
+      },
+      {
+        "Line": 128,
+        "Text": "career"
+      },
+      {
+        "Line": 133,
+        "Text": "\"careers\":"
+      },
+      {
+        "Line": 151,
+        "Text": "career_goal="
+      },
+      {
+        "Line": 152,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 209,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 210,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 212,
+        "Text": "\"career_goal_vi\":"
+      },
+      {
+        "Line": 214,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 215,
+        "Text": "request.career_goal"
+      }
+    ]
+  },
+  {
+    "File": "06_Backend/main_backup_12E11D4F.py",
+    "References": [
+      {
+        "Line": 40,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 105,
+        "Text": "@app.get(\"/careers\")"
+      },
+      {
+        "Line": 106,
+        "Text": "def careers():"
+      },
+      {
+        "Line": 110,
+        "Text": "for career in ("
+      },
+      {
+        "Line": 111,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 117,
+        "Text": "career,"
+      },
+      {
+        "Line": 121,
+        "Text": "career,"
+      },
+      {
+        "Line": 122,
+        "Text": "career"
+      },
+      {
+        "Line": 127,
+        "Text": "\"careers\":"
+      },
+      {
+        "Line": 145,
+        "Text": "career_goal="
+      },
+      {
+        "Line": 146,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 203,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 204,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 206,
+        "Text": "\"career_goal_vi\":"
+      },
+      {
+        "Line": 208,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 209,
+        "Text": "request.career_goal"
+      }
+    ]
+  },
+  {
+    "File": "06_Backend/main_before_cors_8765_20261101_170050.py",
+    "References": [
+      {
+        "Line": 38,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 101,
+        "Text": "@app.get(\"/careers\")"
+      },
+      {
+        "Line": 102,
+        "Text": "def careers():"
+      },
+      {
+        "Line": 106,
+        "Text": "for career in ("
+      },
+      {
+        "Line": 107,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 113,
+        "Text": "career,"
+      },
+      {
+        "Line": 117,
+        "Text": "career,"
+      },
+      {
+        "Line": 118,
+        "Text": "career"
+      },
+      {
+        "Line": 123,
+        "Text": "\"careers\":"
+      },
+      {
+        "Line": 141,
+        "Text": "career_goal="
+      },
+      {
+        "Line": 142,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 199,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 200,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 202,
+        "Text": "\"career_goal_vi\":"
+      },
+      {
+        "Line": 204,
+        "Text": "request.career_goal,"
+      },
+      {
+        "Line": 205,
+        "Text": "request.career_goal"
+      }
+    ]
+  },
+  {
+    "File": "06_Backend/schemas.py",
+    "References": [
+      {
+        "Line": 16,
+        "Text": "career_goal: str"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/config.py",
+    "References": [
+      {
+        "Line": 2,
+        "Text": "CAREER_SKILL_REQUIREMENTS = {"
+      },
+      {
+        "Line": 113,
+        "Text": "\"Professional communication, reports and technical presentations\""
+      },
+      {
+        "Line": 122,
+        "Text": "\"Professional presentation, negotiation and stakeholder communication\""
+      }
+    ]
+  },
+  {
+    "File": "03_Src/decision.py",
+    "References": [
+      {
+        "Line": 41,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 95,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 96,
+        "Text": "career_goal,"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/localization.py",
+    "References": [
+      {
+        "Line": 6,
+        "Text": "\"career_goal\": \"Mục tiêu nghề nghiệp\","
+      },
+      {
+        "Line": 35,
+        "Text": "# Careers"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/pipeline.py",
+    "References": [
+      {
+        "Line": 3,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 25,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 31,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 33,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 39,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 41,
+        "Text": "CAREER_SKILL_REQUIREMENTS"
+      },
+      {
+        "Line": 54,
+        "Text": "career_goal,"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/recommendation.py",
+    "References": [
+      {
+        "Line": 65,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 66,
+        "Text": "row[\"career_goal\"],"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/skill_gap.py",
+    "References": [
+      {
+        "Line": 25,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 27,
+        "Text": "career_requirements"
+      },
+      {
+        "Line": 30,
+        "Text": "if career_goal not in career_requirements:"
+      },
+      {
+        "Line": 32,
+        "Text": "f\"Unsupported career: {career_goal}\""
+      },
+      {
+        "Line": 36,
+        "Text": "career_requirements["
+      },
+      {
+        "Line": 37,
+        "Text": "career_goal"
+      },
+      {
+        "Line": 76,
+        "Text": "\"career_goal\":"
+      },
+      {
+        "Line": 77,
+        "Text": "career_goal,"
+      }
+    ]
+  },
+  {
+    "File": "03_Src/validation.py",
+    "References": [
+      {
+        "Line": 4,
+        "Text": "career_goal,"
+      },
+      {
+        "Line": 6,
+        "Text": "career_requirements"
+      },
+      {
+        "Line": 19,
+        "Text": "if career_goal not in career_requirements:"
+      },
+      {
+        "Line": 21,
+        "Text": "f\"Unsupported career: {career_goal}\""
+      },
+      {
+        "Line": 33,
+        "Text": "career_requirements["
+      },
+      {
+        "Line": 34,
+        "Text": "career_goal"
+      }
+    ]
+  }
+]

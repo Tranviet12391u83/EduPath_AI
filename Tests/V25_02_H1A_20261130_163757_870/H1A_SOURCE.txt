@@ -1,0 +1,3751 @@
+﻿
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_store.js
+SHA256: 85D8DF3EAC084AD9CE5FAFD044EE62D2D94EFCFAA210FDAC5449CFBA685B9A79
+LINES: 184
+===========================================================================
+0001: /* EDUPATH ROADMAP STORE V1 */
+0002: (function () {
+0003:     "use strict";
+0004: 
+0005:     const PREFIX = "edupath_eaut_roadmap_v1:";
+0006:     const MAJORS = ["IT", "THERMAL"];
+0007:     // EDUPATH_ACCOUNT_SCOPE_1P3C
+0008:     function activeStudentId() {
+0009:         const id = sessionStorage.getItem(
+0010:             "edupath_active_student_v1"
+0011:         );
+0012:         return /^\d{8}$/.test(id || "") ? id : null;
+0013:     }
+0014: 
+0015:     function scopedKey(prefix, suffix) {
+0016:         const id = activeStudentId();
+0017:         return id ? prefix + "student:" + id + ":" + suffix : null;
+0018:     }
+0019: 
+0020:     function validMajor(major) {
+0021:         return MAJORS.includes(major);
+0022:     }
+0023: 
+0024:     function storageKey(major) {
+0025:         return scopedKey(PREFIX, major);
+0026:     }
+0027: 
+0028:     function validRecord(record, major) {
+0029:         return !!(
+0030:             record &&
+0031:             typeof record === "object" &&
+0032:             record.version === 1 &&
+0033:             record.major === major &&
+0034:             typeof record.planId === "string" &&
+0035:             record.planId.length > 0 &&
+0036:             record.roadmap &&
+0037:             typeof record.roadmap === "object" &&
+0038:             Array.isArray(record.roadmap.weeks) &&
+0039:             record.roadmap.weeks.length > 0 &&
+0040:             record.payload &&
+0041:             typeof record.payload === "object"
+0042:         );
+0043:     }
+0044: 
+0045:     // ROADMAP_HISTORY_V2
+0046:     const HISTORY_PREFIX = "edupath_eaut_roadmap_history_v2:";
+0047: 
+0048:     function historyKey(major, planId) {
+0049:         return scopedKey(HISTORY_PREFIX, major + ":" + planId);
+0050:     }
+0051: 
+0052:     function saveHistory(record) {
+0053:         if (!activeStudentId() || !record || !validMajor(record.major) ||
+0054:             !validRecord(record, record.major)) {
+0055:             return false;
+0056:         }
+0057: 
+0058:         try {
+0059:             localStorage.setItem(
+0060:                 historyKey(record.major, record.planId),
+0061:                 JSON.stringify(record)
+0062:             );
+0063:             return true;
+0064:         } catch (error) {
+0065:             console.warn("Roadmap history save failed:", error);
+0066:             return false;
+0067:         }
+0068:     }
+0069: 
+0070:     function loadHistory(major, planId) {
+0071:         if (!activeStudentId() || !validMajor(major) || !planId) {
+0072:             return null;
+0073:         }
+0074: 
+0075:         try {
+0076:             const raw = localStorage.getItem(
+0077:                 historyKey(major, planId)
+0078:             );
+0079: 
+0080:             if (!raw) return null;
+0081: 
+0082:             const record = JSON.parse(raw);
+0083: 
+0084:             return validRecord(record, major)
+0085:                 ? record
+0086:                 : null;
+0087:         } catch (error) {
+0088:             console.warn("Roadmap history load failed:", error);
+0089:             return null;
+0090:         }
+0091:     }
+0092:     function save(major, planId, payload, roadmap) {
+0093:         if (!activeStudentId() || !validMajor(major)) {
+0094:             return false;
+0095:         }
+0096: 
+0097:         const record = {
+0098:             version: 1,
+0099:             major: major,
+0100:             planId: planId,
+0101:             savedAt: new Date().toISOString(),
+0102:             payload: payload,
+0103:             roadmap: roadmap
+0104:         };
+0105: 
+0106:         if (!validRecord(record, major)) {
+0107:             return false;
+0108:         }
+0109: 
+0110:         try {
+0111:             const previous = load(major);
+0112:             
+0113:                         if (previous && previous.planId !== planId) {
+0114:                             if (!saveHistory(previous)) {
+0115:                                 console.warn("Previous roadmap history save failed");
+0116:                                 return false;
+0117:                             }
+0118:                         }
+0119:             
+0120:                         if (!saveHistory(record)) {
+0121:                             console.warn("Current roadmap history save failed");
+0122:                             return false;
+0123:                         }
+0124:             
+0125:                         localStorage.setItem(
+0126:                             storageKey(major),
+0127:                             JSON.stringify(record)
+0128:                         );
+0129:             return true;
+0130:         } catch (error) {
+0131:             console.warn("Roadmap save failed:", error);
+0132:             return false;
+0133:         }
+0134:     }
+0135: 
+0136:     function load(major) {
+0137:         if (!activeStudentId() || !validMajor(major)) {
+0138:             return null;
+0139:         }
+0140: 
+0141:         if (!activeStudentId()) return null;
+0142:         try {
+0143:             const raw = localStorage.getItem(storageKey(major));
+0144: 
+0145:             if (!raw) {
+0146:                 return null;
+0147:             }
+0148: 
+0149:             const record = JSON.parse(raw);
+0150: 
+0151:             return validRecord(record, major)
+0152:                 ? record
+0153:                 : null;
+0154:         } catch (error) {
+0155:             console.warn("Roadmap load failed:", error);
+0156:             return null;
+0157:         }
+0158:     }
+0159: 
+0160:     function hasSaved(major) {
+0161:         return load(major) !== null;
+0162:     }
+0163: 
+0164:     function remove(major) {
+0165:         if (!activeStudentId() || !validMajor(major)) {
+0166:             return false;
+0167:         }
+0168: 
+0169:         try {
+0170:             localStorage.removeItem(storageKey(major));
+0171:             return true;
+0172:         } catch (error) {
+0173:             console.warn("Roadmap remove failed:", error);
+0174:             return false;
+0175:         }
+0176:     }
+0177: 
+0178:     window.EduPathRoadmapStore = Object.freeze({
+0179:         save: save,
+0180:         load: load,
+0181:         hasSaved: hasSaved,
+0182:         remove: remove
+0183:     });
+0184: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_multimajor_roadmap_bridge_v1.js
+SHA256: 009D769AE793FB69F219717FEC2935CA2441FFDCC6DE8F6F09A7A1D7DF5D40C8
+LINES: 296
+===========================================================================
+0001: /* EDUPATH MULTIMAJOR ROADMAP BRIDGE V1 */
+0002: (function () {
+0003:   "use strict";
+0004: 
+0005:   if (window.EduPathMultiMajorRoadmapBridge) return;
+0006: 
+0007:   const PREFIX = "edupath_mm_roadmap_v1:";
+0008:   const HISTORY = "edupath_mm_roadmap_history_v1:";
+0009:   const SESSION = "edupath_active_student_v1";
+0010: 
+0011:   function student() {
+0012:     const id = sessionStorage.getItem(SESSION);
+0013:     return /^\d{8}$/.test(id || "") ? id : null;
+0014:   }
+0015: 
+0016:   function validMajor(major) {
+0017:     return /^[A-Z][A-Z_]*$/.test(major) &&
+0018:       major !== "IT" && major !== "THERMAL";
+0019:   }
+0020: 
+0021:   function key(major) {
+0022:     const id = student();
+0023:     return id && validMajor(major)
+0024:       ? PREFIX + "student:" + id + ":" + major
+0025:       : null;
+0026:   }
+0027: 
+0028:   function historyKey(major, planId) {
+0029:     const id = student();
+0030:     return id && validMajor(major)
+0031:       ? HISTORY + "student:" + id + ":" + major + ":" + planId
+0032:       : null;
+0033:   }
+0034: 
+0035:   function planId(major, answers, duration, roadmap) {
+0036:     const identity = JSON.stringify({
+0037:       major,
+0038:       answers,
+0039:       duration,
+0040:       weeks: roadmap.weeks.map(w => ({
+0041:         week: w.week,
+0042:         tasks: w.tasks.map(t => ({
+0043:           task_id: t.task_id,
+0044:           skill: t.skill,
+0045:           title: t.title,
+0046:           description: t.description
+0047:         }))
+0048:       }))
+0049:     });
+0050: 
+0051:     const bytes = new TextEncoder().encode(identity);
+0052:     let hash = 2166136261;
+0053: 
+0054:     for (const byte of bytes) {
+0055:       hash ^= byte;
+0056:       hash = Math.imul(hash, 16777619);
+0057:     }
+0058: 
+0059:     return "mm_" + major + "_" +
+0060:       (hash >>> 0).toString(16).padStart(8, "0");
+0061:   }
+0062: 
+0063:   function validRoadmap(major, duration, data) {
+0064:     if (!validMajor(major) ||
+0065:         ![4, 8, 12].includes(duration) ||
+0066:         data?.major_id !== major ||
+0067:         data?.duration_weeks !== duration ||
+0068:         !Array.isArray(data.weeks) ||
+0069:         data.weeks.length !== duration) {
+0070:       return false;
+0071:     }
+0072: 
+0073:     const ids = new Set();
+0074: 
+0075:     for (const week of data.weeks) {
+0076:       if (!Array.isArray(week.tasks) ||
+0077:           week.tasks.length !== 3) return false;
+0078: 
+0079:       for (const task of week.tasks) {
+0080:         if (typeof task.task_id !== "string" ||
+0081:             ids.has(task.task_id)) return false;
+0082: 
+0083:         ids.add(task.task_id);
+0084:       }
+0085:     }
+0086: 
+0087:     return ids.size === duration * 3;
+0088:   }
+0089: 
+0090:   function load(major) {
+0091:     const k = key(major);
+0092:     if (!k) return null;
+0093: 
+0094:     try {
+0095:       const record = JSON.parse(
+0096:         localStorage.getItem(k) || "null"
+0097:       );
+0098: 
+0099:       if (record?.version !== 1 ||
+0100:           record?.major !== major ||
+0101:           record?.studentId !== student() ||
+0102:           !record?.planId ||
+0103:           !validRoadmap(
+0104:             major,
+0105:             record.duration,
+0106:             record.roadmap
+0107:           )) return null;
+0108: 
+0109:       return record;
+0110:     } catch (error) {
+0111:       console.warn("[MM Bridge] Load failed:", error);
+0112:       return null;
+0113:     }
+0114:   }
+0115: 
+0116:   function capture(major, answers, duration, roadmap, host) {
+0117:     const id = student();
+0118:     if (!id) {
+0119:       throw new Error(
+0120:         "Can dang nhap tai khoan sinh vien de luu lo trinh."
+0121:       );
+0122:     }
+0123: 
+0124:     if (!validRoadmap(major, duration, roadmap)) {
+0125:       throw new Error("Invalid Multi-Major roadmap");
+0126:     }
+0127: 
+0128:     if (!window.EduPathProgress?.setCompleted) {
+0129:       throw new Error("Progress module unavailable");
+0130:     }
+0131: 
+0132:     const newPlanId = planId(
+0133:       major, answers, duration, roadmap
+0134:     );
+0135: 
+0136:     const record = {
+0137:       version: 1,
+0138:       studentId: id,
+0139:       major,
+0140:       planId: newPlanId,
+0141:       duration,
+0142:       answers: { ...answers },
+0143:       savedAt: new Date().toISOString(),
+0144:       roadmap
+0145:     };
+0146: 
+0147:     const currentKey = key(major);
+0148:     const archiveKey = historyKey(major, newPlanId);
+0149: 
+0150:     const previousCurrent = localStorage.getItem(currentKey);
+0151:     const previousArchive = localStorage.getItem(archiveKey);
+0152: 
+0153:     try {
+0154:       localStorage.setItem(
+0155:         archiveKey, JSON.stringify(record)
+0156:       );
+0157:       localStorage.setItem(
+0158:         currentKey, JSON.stringify(record)
+0159:       );
+0160:     } catch (error) {
+0161:       try {
+0162:         if (previousArchive === null) {
+0163:           localStorage.removeItem(archiveKey);
+0164:         } else {
+0165:           localStorage.setItem(
+0166:             archiveKey, previousArchive
+0167:           );
+0168:         }
+0169: 
+0170:         if (previousCurrent === null) {
+0171:           localStorage.removeItem(currentKey);
+0172:         } else {
+0173:           localStorage.setItem(
+0174:             currentKey, previousCurrent
+0175:           );
+0176:         }
+0177:       } catch (rollbackError) {
+0178:         console.error(
+0179:           "[MM Bridge] Storage rollback failed:",
+0180:           rollbackError
+0181:         );
+0182:       }
+0183: 
+0184:       throw error;
+0185:     }
+0186: 
+0187:     decorate(record, host);
+0188:     window.dispatchEvent(new CustomEvent(
+0189:       "edupath:mm-roadmap-saved",
+0190:       { detail: { major, planId: newPlanId } }
+0191:     ));
+0192: 
+0193:     return record;
+0194:   }
+0195: 
+0196:   function decorate(record, host) {
+0197:     if (!host) return false;
+0198: 
+0199:     host.querySelector("#epMMTaskTracker")?.remove();
+0200: 
+0201:     const progressApi = window.EduPathProgress;
+0202:     const section = document.createElement("section");
+0203:     section.id = "epMMTaskTracker";
+0204:     section.style.marginTop = "20px";
+0205: 
+0206:     const heading = document.createElement("h3");
+0207:     heading.textContent = "Theo dõi nhiệm vụ học tập";
+0208:     section.appendChild(heading);
+0209: 
+0210:     const summary = document.createElement("p");
+0211:     section.appendChild(summary);
+0212: 
+0213:     const tasks = record.roadmap.weeks.flatMap(
+0214:       week => week.tasks.map(task => ({
+0215:         ...task,
+0216:         week: week.week
+0217:       }))
+0218:     );
+0219: 
+0220:     function refresh() {
+0221:       const completed = tasks.filter(task =>
+0222:         progressApi.isCompleted(
+0223:           record.planId, task.task_id
+0224:         )
+0225:       ).length;
+0226: 
+0227:       summary.textContent =
+0228:         "Đã hoàn thành " + completed +
+0229:         "/" + tasks.length + " nhiệm vụ";
+0230:     }
+0231: 
+0232:     for (const task of tasks) {
+0233:       const label = document.createElement("label");
+0234:       label.style.display = "flex";
+0235:       label.style.gap = "10px";
+0236:       label.style.alignItems = "flex-start";
+0237:       label.style.margin = "10px 0";
+0238: 
+0239:       const checkbox = document.createElement("input");
+0240:       checkbox.type = "checkbox";
+0241:       checkbox.checked = progressApi.isCompleted(
+0242:         record.planId, task.task_id
+0243:       );
+0244: 
+0245:       const description = document.createElement("span");
+0246:       description.textContent =
+0247:         "Tuần " + task.week + " - " +
+0248:         (task.skill || task.title || task.task_id);
+0249: 
+0250:       checkbox.addEventListener("change", () => {
+0251:         const ok = progressApi.setCompleted(
+0252:           record.planId,
+0253:           task.task_id,
+0254:           checkbox.checked
+0255:         );
+0256: 
+0257:         if (!ok) {
+0258:           checkbox.checked = !checkbox.checked;
+0259:           console.warn("[MM Bridge] Progress save failed");
+0260:         }
+0261: 
+0262:         refresh();
+0263:       });
+0264: 
+0265:       label.append(checkbox, description);
+0266:       section.appendChild(label);
+0267:     }
+0268: 
+0269:     refresh();
+0270:     host.appendChild(section);
+0271:     return true;
+0272:   }
+0273: 
+0274:   function restore(major, host) {
+0275:     const record = load(major);
+0276:     if (!record) return false;
+0277: 
+0278:     const renderer = window.EduPathMultiMajorResultsV1;
+0279:     if (!renderer?.render) return false;
+0280: 
+0281:     if (!renderer.render(
+0282:       "roadmap", record.roadmap, host
+0283:     )) return false;
+0284: 
+0285:     return decorate(record, host);
+0286:   }
+0287: 
+0288:   window.EduPathMultiMajorRoadmapBridge =
+0289:     Object.freeze({
+0290:       version: "1.0.0",
+0291:       load,
+0292:       capture,
+0293:       restore,
+0294:       planId
+0295:     });
+0296: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_progress_stable_v24.js
+SHA256: E2EE69BBEC32366932827498E9C86DE0EF33A4AB59731BAC23CC19B74A5DE1A9
+LINES: 828
+===========================================================================
+0001: (() => {
+0002:     "use strict";
+0003: 
+0004:     const W = window;
+0005:     const D = document;
+0006: 
+0007:     const VERSION = "24.07.D.FIX8";
+0008:     const ID = "epProgressTasksV24";
+0009:     const ATTR = "data-ep-progress-stable";
+0010: 
+0011:     W.EduPathProgressTasksV24?.destroy?.();
+0012:     W.EduPathLegacyDashboardFixV24?.destroy?.();
+0013: 
+0014:     let panel = null;
+0015:     let contextKey = "";
+0016:     let running = false;
+0017:     let destroyed = false;
+0018:     let updates = 0;
+0019:     let errors = 0;
+0020:     let mounts = 0;
+0021: 
+0022:     const events = [];
+0023:     const expanded = new Set([1]);
+0024: 
+0025:     function el(tag, cls, text) {
+0026: 
+0027:         const node = D.createElement(tag);
+0028: 
+0029:         if (cls) node.className = cls;
+0030: 
+0031:         if (text !== undefined) {
+0032:             node.textContent = String(text);
+0033:         }
+0034: 
+0035:         return node;
+0036:     }
+0037: 
+0038:     function collect() {
+0039: 
+0040:         if (
+0041:             destroyed ||
+0042:             location.hash !== "#progress"
+0043:         ) return null;
+0044: 
+0045:         const S = W.EduPathUnifiedMajorSelectorV2;
+0046:         const C = W.EduPathProgressControllerV2;
+0047:         const E = W.EduPathProgress;
+0048: 
+0049:         if (!S || !C || !E) return null;
+0050: 
+0051:         const owner = S.studentId?.();
+0052: 
+0053:         if (!owner) return null;
+0054: 
+0055:         const selected = C.selected();
+0056: 
+0057:         // Only IT has completed runtime verification.
+0058:         if (
+0059:             selected?.type !== "LEGACY" ||
+0060:             selected.major !== "IT" ||
+0061:             !selected.planId
+0062:         ) return null;
+0063: 
+0064:         const record = C.legacyRecord(selected);
+0065: 
+0066:         const host = D.getElementById(
+0067:             "epUnifiedLegacyProgressV2"
+0068:         );
+0069: 
+0070:         if (
+0071:             record?.planId !== selected.planId ||
+0072:             host?.dataset.planId !== selected.planId ||
+0073:             host?.dataset.major !== selected.major ||
+0074:             !host.getClientRects().length
+0075:         ) return null;
+0076: 
+0077:         const weeks = record.roadmap?.weeks;
+0078: 
+0079:         if (!Array.isArray(weeks)) return null;
+0080: 
+0081:         const tasks = [];
+0082: 
+0083:         for (const week of weeks) {
+0084: 
+0085:             const number = Number(week.week);
+0086: 
+0087:             if (
+0088:                 !Number.isInteger(number) ||
+0089:                 number < 1 ||
+0090:                 !Array.isArray(week.activities)
+0091:             ) return null;
+0092: 
+0093:             week.activities.forEach((a,i) => {
+0094: 
+0095:                 tasks.push({
+0096:                     id:`W${number}_A${i+1}`,
+0097:                     week:number,
+0098:                     skill:a.skill_name || "",
+0099:                     title:a.activity || "",
+0100:                     objective:a.learning_objective || ""
+0101:                 });
+0102:             });
+0103:         }
+0104: 
+0105:         if (
+0106:             !tasks.length ||
+0107:             new Set(tasks.map(t=>t.id)).size !==
+0108:                 tasks.length ||
+0109:             tasks.some(t=>!t.title) ||
+0110:             Number(host.dataset.total) !== tasks.length
+0111:         ) return null;
+0112: 
+0113:         const progress = E.load(selected.planId);
+0114:         const controller = C.progressMap(selected.planId);
+0115: 
+0116:         if (!tasks.every(t =>
+0117:             (progress[t.id]===true) ===
+0118:             (controller[t.id]===true)
+0119:         )) return null;
+0120: 
+0121:         const key = JSON.stringify([
+0122:             owner,
+0123:             selected.major,
+0124:             selected.planId,
+0125:             tasks
+0126:         ]);
+0127: 
+0128:         return {
+0129:             owner,
+0130:             major:selected.major,
+0131:             planId:selected.planId,
+0132:             host,
+0133:             tasks,
+0134:             progress,
+0135:             key
+0136:         };
+0137:     }
+0138: 
+0139:     function setText(node,value) {
+0140: 
+0141:         if (
+0142:             node &&
+0143:             node.textContent !== String(value)
+0144:         ) {
+0145:             node.textContent = String(value);
+0146:         }
+0147:     }
+0148: 
+0149:     function hideLegacy(active) {
+0150: 
+0151:         const root = D.documentElement;
+0152: 
+0153:         if (active) {
+0154: 
+0155:             if (root.getAttribute(ATTR)!=="true") {
+0156:                 root.setAttribute(ATTR,"true");
+0157:             }
+0158: 
+0159:         } else if (root.hasAttribute(ATTR)) {
+0160: 
+0161:             root.removeAttribute(ATTR);
+0162:         }
+0163:     }
+0164: 
+0165:     function build(data) {
+0166: 
+0167:         const root = el("section");
+0168: 
+0169:         root.id = ID;
+0170:         root.dataset.major = data.major;
+0171:         root.dataset.planId = data.planId;
+0172: 
+0173:         root.append(
+0174:             el("h3","","Quản lý nhiệm vụ học tập"),
+0175:             el(
+0176:                 "p",
+0177:                 "pt-subtitle",
+0178:                 "Theo dõi và cập nhật tiến độ lộ trình cá nhân"
+0179:             )
+0180:         );
+0181: 
+0182:         const metrics = el("div","pt-metrics");
+0183: 
+0184:         for (const title of [
+0185:             "Hoàn thành",
+0186:             "Còn lại",
+0187:             "Tiến độ"
+0188:         ]) {
+0189: 
+0190:             const metric = el("div","pt-metric");
+0191: 
+0192:             metric.append(
+0193:                 el("span","",title),
+0194:                 el("strong","","0")
+0195:             );
+0196: 
+0197:             metrics.appendChild(metric);
+0198:         }
+0199: 
+0200:         root.appendChild(metrics);
+0201: 
+0202:         const weeks = [
+0203:             ...new Set(data.tasks.map(t=>t.week))
+0204:         ].sort((a,b)=>a-b);
+0205: 
+0206:         for (const week of weeks) {
+0207: 
+0208:             const details = el("details");
+0209: 
+0210:             details.dataset.week = String(week);
+0211:             details.open = expanded.has(week);
+0212: 
+0213:             details.addEventListener("toggle",()=>{
+0214: 
+0215:                 if (
+0216:                     !details.isConnected ||
+0217:                     !panel?.contains(details)
+0218:                 ) return;
+0219: 
+0220:                 if (details.open) expanded.add(week);
+0221:                 else expanded.delete(week);
+0222:             });
+0223: 
+0224:             const summary = el(
+0225:                 "summary","",`Tuần ${week}`
+0226:             );
+0227: 
+0228:             summary.appendChild(
+0229:                 el("span","pt-week-count","")
+0230:             );
+0231: 
+0232:             const track = el("div","pt-track");
+0233: 
+0234:             track.appendChild(
+0235:                 el("div","pt-fill")
+0236:             );
+0237: 
+0238:             details.append(summary,track);
+0239: 
+0240:             for (const task of data.tasks.filter(
+0241:                 t=>t.week===week
+0242:             )) {
+0243: 
+0244:                 const label = el("label","pt-task");
+0245:                 const input = el("input");
+0246: 
+0247:                 input.type = "checkbox";
+0248:                 input.dataset.pt24Id = task.id;
+0249: 
+0250:                 const content = el("div");
+0251: 
+0252:                 content.append(
+0253:                     el("div","pt-skill",task.skill),
+0254:                     el("div","pt-title",task.title)
+0255:                 );
+0256: 
+0257:                 if (task.objective) {
+0258: 
+0259:                     content.appendChild(
+0260:                         el(
+0261:                             "div",
+0262:                             "pt-objective",
+0263:                             task.objective
+0264:                         )
+0265:                     );
+0266:                 }
+0267: 
+0268:                 content.appendChild(
+0269:                     el("div","pt-status","")
+0270:                 );
+0271: 
+0272:                 label.append(input,content);
+0273:                 details.appendChild(label);
+0274:             }
+0275: 
+0276:             root.appendChild(details);
+0277:         }
+0278: 
+0279:         root.addEventListener("change",onChange);
+0280: 
+0281:         return root;
+0282:     }
+0283: 
+0284:     function update(data) {
+0285: 
+0286:         const total = data.tasks.length;
+0287: 
+0288:         const completed = data.tasks.filter(
+0289:             t=>data.progress[t.id]===true
+0290:         ).length;
+0291: 
+0292:         const metrics = panel.querySelectorAll(
+0293:             ".pt-metric strong"
+0294:         );
+0295: 
+0296:         setText(metrics[0],`${completed}/${total}`);
+0297:         setText(metrics[1],total-completed);
+0298: 
+0299:         setText(
+0300:             metrics[2],
+0301:             (completed/total*100).toFixed(1)+"%"
+0302:         );
+0303: 
+0304:         for (const input of panel.querySelectorAll(
+0305:             "input[data-pt24-id]"
+0306:         )) {
+0307: 
+0308:             const checked =
+0309:                 data.progress[input.dataset.pt24Id]===true;
+0310: 
+0311:             if (input.checked!==checked) {
+0312:                 input.checked = checked;
+0313:             }
+0314: 
+0315:             input.disabled = false;
+0316: 
+0317:             const label = input.closest(".pt-task");
+0318: 
+0319:             if (
+0320:                 label.dataset.completed!==String(checked)
+0321:             ) {
+0322:                 label.dataset.completed = String(checked);
+0323:             }
+0324: 
+0325:             setText(
+0326:                 label.querySelector(".pt-status"),
+0327:                 checked
+0328:                     ?"Đã hoàn thành"
+0329:                     :"Chưa hoàn thành"
+0330:             );
+0331:         }
+0332: 
+0333:         for (const details of panel.querySelectorAll(
+0334:             "details"
+0335:         )) {
+0336: 
+0337:             const inputs = [
+0338:                 ...details.querySelectorAll(
+0339:                     "input[data-pt24-id]"
+0340:                 )
+0341:             ];
+0342: 
+0343:             const done = inputs.filter(
+0344:                 n=>n.checked
+0345:             ).length;
+0346: 
+0347:             setText(
+0348:                 details.querySelector(".pt-week-count"),
+0349:                 `${done}/${inputs.length} hoàn thành`
+0350:             );
+0351: 
+0352:             const fill = details.querySelector(".pt-fill");
+0353: 
+0354:             const width =
+0355:                 `${inputs.length
+0356:                     ?done/inputs.length*100
+0357:                     :0}%`;
+0358: 
+0359:             if (fill.style.width!==width) {
+0360:                 fill.style.width = width;
+0361:             }
+0362:         }
+0363:     }
+0364: 
+0365:     function sync() {
+0366: 
+0367:         if (running || destroyed) return false;
+0368: 
+0369:         running = true;
+0370: 
+0371:         try {
+0372: 
+0373:             const data = collect();
+0374: 
+0375:             if (!data) {
+0376: 
+0377:                 panel?.remove();
+0378: 
+0379:                 hideLegacy(false);
+0380: 
+0381:                 const S = W.EduPathUnifiedMajorSelectorV2;
+0382:                 const selected = S?.selected?.();
+0383: 
+0384:                 // Discard cached DOM when the owner or
+0385:                 // selected plan is no longer verified.
+0386:                 if (
+0387:                     !S?.studentId?.() ||
+0388:                     !selected ||
+0389:                     selected.major!=="IT" ||
+0390:                     (
+0391:                         contextKey &&
+0392:                         !contextKey.startsWith(
+0393:                             JSON.stringify([
+0394:                                 S.studentId(),
+0395:                                 selected.major,
+0396:                                 selected.planId
+0397:                             ]).slice(0,-1)+","
+0398:                         )
+0399:                     )
+0400:                 ) {
+0401:                     panel = null;
+0402:                     contextKey = "";
+0403:                     expanded.clear();
+0404:                     expanded.add(1);
+0405:                 }
+0406: 
+0407:                 return false;
+0408:             }
+0409: 
+0410:             if (!panel || contextKey!==data.key) {
+0411: 
+0412:                 panel?.remove();
+0413: 
+0414:                 if (
+0415:                     contextKey &&
+0416:                     contextKey!==data.key
+0417:                 ) {
+0418:                     expanded.clear();
+0419:                     expanded.add(1);
+0420:                 }
+0421: 
+0422:                 contextKey = data.key;
+0423:                 panel = build(data);
+0424:             }
+0425: 
+0426:             if (
+0427:                 !panel.isConnected ||
+0428:                 panel.parentElement!==
+0429:                     data.host.parentElement ||
+0430:                 data.host.nextElementSibling!==panel
+0431:             ) {
+0432: 
+0433:                 data.host.insertAdjacentElement(
+0434:                     "afterend",panel
+0435:                 );
+0436: 
+0437:                 mounts++;
+0438:             }
+0439: 
+0440:             update(data);
+0441: 
+0442:             hideLegacy(true);
+0443: 
+0444:             return true;
+0445: 
+0446:         } catch(error) {
+0447: 
+0448:             errors++;
+0449: 
+0450:             panel?.remove();
+0451: 
+0452:             hideLegacy(false);
+0453: 
+0454:             console.error(
+0455:                 "[EduPath] Stable Progress failed",
+0456:                 error
+0457:             );
+0458: 
+0459:             return false;
+0460: 
+0461:         } finally {
+0462: 
+0463:             running = false;
+0464:         }
+0465:     }
+0466: 
+0467:     function onChange(event) {
+0468: 
+0469:         const input = event.target;
+0470: 
+0471:         if (!input?.matches?.(
+0472:             "input[data-pt24-id]"
+0473:         )) return;
+0474: 
+0475:         const data = collect();
+0476: 
+0477:         const E = W.EduPathProgress;
+0478:         const C = W.EduPathProgressControllerV2;
+0479: 
+0480:         const id = input.dataset.pt24Id;
+0481: 
+0482:         if (
+0483:             !event.isTrusted ||
+0484:             !data ||
+0485:             !panel?.contains(input) ||
+0486:             data.key!==contextKey ||
+0487:             !data.tasks.some(t=>t.id===id)
+0488:         ) {
+0489: 
+0490:             errors++;
+0491:             sync();
+0492: 
+0493:             return;
+0494:         }
+0495: 
+0496:         const requested = input.checked;
+0497: 
+0498:         if (
+0499:             E.setCompleted(
+0500:                 data.planId,id,requested
+0501:             )!==true ||
+0502:             E.isCompleted(
+0503:                 data.planId,id
+0504:             )!==requested
+0505:         ) {
+0506: 
+0507:             errors++;
+0508:             sync();
+0509: 
+0510:             console.error(
+0511:                 "FAIL - Progress save"
+0512:             );
+0513: 
+0514:             return;
+0515:         }
+0516: 
+0517:         updates++;
+0518: 
+0519:         C.apply();
+0520: 
+0521:         sync();
+0522: 
+0523:         console.log(
+0524:             "PASS - Stable progress saved",
+0525:             {activityId:id,completed:requested}
+0526:         );
+0527:     }
+0528: 
+0529:     function onProgress(event) {
+0530: 
+0531:         const data = collect();
+0532: 
+0533:         if (
+0534:             data &&
+0535:             event.detail?.planId===data.planId
+0536:         ) {
+0537: 
+0538:             events.push({
+0539:                 activityId:event.detail.activityId,
+0540:                 completed:event.detail.completed
+0541:             });
+0542: 
+0543:             if (events.length>100) events.shift();
+0544:         }
+0545: 
+0546:         queueMicrotask(sync);
+0547:     }
+0548: 
+0549:     W.addEventListener("hashchange",sync,true);
+0550:     W.addEventListener("pageshow",sync);
+0551: 
+0552:     W.addEventListener(
+0553:         "edupath:progress-updated",
+0554:         onProgress
+0555:     );
+0556: 
+0557:     const timer = setInterval(sync,400);
+0558: 
+0559:     W.EduPathProgressTasksV24 = {
+0560: 
+0561:         version:VERSION,
+0562:         preview:false,
+0563:         collect,
+0564:         sync,
+0565:         events,
+0566: 
+0567:         getStatus() {
+0568: 
+0569:             const data = collect();
+0570: 
+0571:             const legacy = D.getElementById(
+0572:                 "epProgressDashboard"
+0573:             );
+0574: 
+0575:             return {
+0576:                 version:VERSION,
+0577:                 preview:false,
+0578:                 mounted:!!panel?.isConnected,
+0579:                 major:data?.major || null,
+0580:                 planId:data?.planId || null,
+0581:                 ownerValid:!!data?.owner,
+0582:                 total:data?.tasks.length || 0,
+0583:                 completed:data
+0584:                     ?data.tasks.filter(
+0585:                         t=>data.progress[t.id]===true
+0586:                     ).length
+0587:                     :0,
+0588:                 renderedTasks:panel?.isConnected
+0589:                     ?panel.querySelectorAll(
+0590:                         "input[data-pt24-id]"
+0591:                     ).length
+0592:                     :0,
+0593:                 independentPanel:Boolean(
+0594:                     panel?.isConnected &&
+0595:                     data &&
+0596:                     panel.parentElement===
+0597:                         data.host.parentElement
+0598:                 ),
+0599:                 legacyHidden:!!legacy &&
+0600:                     getComputedStyle(legacy).display==="none",
+0601:                 mounts,
+0602:                 updates,
+0603:                 errors
+0604:             };
+0605:         },
+0606: 
+0607:         destroy() {
+0608: 
+0609:             destroyed = true;
+0610: 
+0611:             clearInterval(timer);
+0612: 
+0613:             W.removeEventListener(
+0614:                 "hashchange",sync,true
+0615:             );
+0616: 
+0617:             W.removeEventListener(
+0618:                 "pageshow",sync
+0619:             );
+0620: 
+0621:             W.removeEventListener(
+0622:                 "edupath:progress-updated",
+0623:                 onProgress
+0624:             );
+0625: 
+0626:             panel?.remove();
+0627: 
+0628:             hideLegacy(false);
+0629: 
+0630:             delete W.EduPathProgressTasksV24;
+0631:         }
+0632:     };
+0633: 
+0634:     sync();
+0635: 
+0636: })();
+0637: 
+0638: /* EP_PROGRESS_GUARD_BEGIN */
+0639: 
+0640: (() => {
+0641:     "use strict";
+0642: 
+0643:     const W = window;
+0644:     const D = document;
+0645: 
+0646:     const VERSION = "24.07.E.FIX4";
+0647:     const ATTR = "data-ep-progress-guard-v24";
+0648: 
+0649:     W.EduPathProgressGuardV24?.destroy?.();
+0650: 
+0651:     let active = false;
+0652:     let checks = 0;
+0653:     let destroyed = false;
+0654:     let context = null;
+0655: 
+0656:     function sync() {
+0657: 
+0658:         if (destroyed) return false;
+0659: 
+0660:         checks++;
+0661: 
+0662:         const P = W.EduPathProgressTasksV24;
+0663:         const C = W.EduPathProgressControllerV2;
+0664:         const S = W.EduPathUnifiedMajorSelectorV2;
+0665: 
+0666:         const owner = S?.studentId?.();
+0667:         const selected = C?.selected?.();
+0668: 
+0669:         const host = D.getElementById(
+0670:             "epUnifiedLegacyProgressV2"
+0671:         );
+0672: 
+0673:         const panel = D.getElementById(
+0674:             "epProgressTasksV24"
+0675:         );
+0676: 
+0677:         const validSelection = Boolean(
+0678:             location.hash === "#progress" &&
+0679:             P?.version === "24.07.D.FIX8" &&
+0680:             P.preview === false &&
+0681:             owner &&
+0682:             selected?.type === "LEGACY" &&
+0683:             selected.major === "IT" &&
+0684:             selected.planId
+0685:         );
+0686: 
+0687:         if (
+0688:             !validSelection ||
+0689:             (
+0690:                 context &&
+0691:                 (
+0692:                     context.owner !== owner ||
+0693:                     context.planId !== selected.planId ||
+0694:                     context.major !== selected.major
+0695:                 )
+0696:             )
+0697:         ) {
+0698:             context = null;
+0699:         }
+0700: 
+0701:         if (validSelection && !context) {
+0702: 
+0703:             const data = P.collect?.();
+0704: 
+0705:             if (
+0706:                 data &&
+0707:                 data.owner === owner &&
+0708:                 data.major === selected.major &&
+0709:                 data.planId === selected.planId &&
+0710:                 P.getStatus().independentPanel
+0711:             ) {
+0712: 
+0713:                 context = {
+0714:                     owner,
+0715:                     major:data.major,
+0716:                     planId:data.planId,
+0717:                     panel
+0718:                 };
+0719:             }
+0720:         }
+0721: 
+0722:         active = Boolean(
+0723:             validSelection &&
+0724:             context &&
+0725:             context.owner === owner &&
+0726:             context.planId === selected.planId &&
+0727:             context.panel === panel &&
+0728:             host?.dataset.major === context.major &&
+0729:             host?.dataset.planId === context.planId &&
+0730:             panel?.dataset.major === context.major &&
+0731:             panel?.dataset.planId === context.planId &&
+0732:             panel.parentElement === host.parentElement &&
+0733:             host.getClientRects().length &&
+0734:             panel.getClientRects().length
+0735:         );
+0736: 
+0737:         const root = D.documentElement;
+0738: 
+0739:         if (active) {
+0740: 
+0741:             if (root.getAttribute(ATTR)!=="true") {
+0742:                 root.setAttribute(ATTR,"true");
+0743:             }
+0744: 
+0745:         } else {
+0746: 
+0747:             root.removeAttribute(ATTR);
+0748: 
+0749:             if (!panel || context?.panel !== panel) {
+0750:                 context = null;
+0751:             }
+0752:         }
+0753: 
+0754:         return active;
+0755:     }
+0756: 
+0757:     const timer = setInterval(sync,100);
+0758: 
+0759:     W.addEventListener("hashchange",sync,true);
+0760:     W.addEventListener("pageshow",sync);
+0761: 
+0762:     W.addEventListener(
+0763:         "edupath:progress-updated",
+0764:         sync
+0765:     );
+0766: 
+0767:     W.EduPathProgressGuardV24 = {
+0768: 
+0769:         version:VERSION,
+0770:         preview:false,
+0771:         sync,
+0772: 
+0773:         getStatus() {
+0774: 
+0775:             const legacy = D.getElementById(
+0776:                 "epProgressDashboard"
+0777:             );
+0778: 
+0779:             const P = W.EduPathProgressTasksV24;
+0780:             const S = W.EduPathUnifiedMajorSelectorV2;
+0781: 
+0782:             return {
+0783:                 version:VERSION,
+0784:                 preview:false,
+0785:                 active,
+0786:                 ownerValid:Boolean(
+0787:                     context &&
+0788:                     S?.studentId?.()===context.owner
+0789:                 ),
+0790:                 legacyHidden:!!legacy &&
+0791:                     getComputedStyle(legacy).display==="none",
+0792:                 legacyHeight:
+0793:                     legacy?.getBoundingClientRect().height,
+0794:                 completed:P?.getStatus?.()?.completed,
+0795:                 checks
+0796:             };
+0797:         },
+0798: 
+0799:         destroy() {
+0800: 
+0801:             destroyed = true;
+0802: 
+0803:             clearInterval(timer);
+0804: 
+0805:             W.removeEventListener(
+0806:                 "hashchange",sync,true
+0807:             );
+0808: 
+0809:             W.removeEventListener("pageshow",sync);
+0810: 
+0811:             W.removeEventListener(
+0812:                 "edupath:progress-updated",
+0813:                 sync
+0814:             );
+0815: 
+0816:             D.documentElement.removeAttribute(ATTR);
+0817: 
+0818:             context = null;
+0819: 
+0820:             delete W.EduPathProgressGuardV24;
+0821:         }
+0822:     };
+0823: 
+0824:     sync();
+0825: 
+0826: })();
+0827: 
+0828: /* EP_PROGRESS_GUARD_END */
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_workspace_v24.js
+SHA256: CBBC4F0E769E7FFD8AEB20D4D75CB0CFB71963746E428FB7609B432E830517B5
+LINES: 979
+===========================================================================
+0001: (() => {
+0002:     "use strict";
+0003: 
+0004:     const W = window;
+0005:     const D = document;
+0006: 
+0007:     for (const name of [
+0008:         "EduPathRoadmapAlignmentV24",
+0009:         "EduPathRoadmapColorV24",
+0010:         "EduPathRoadmapWorkspaceV24",
+0011:         "EduPathPriorityTasksV24"
+0012:     ]) {
+0013:         W[name]?.destroy?.();
+0014:     }
+0015: 
+0016:     const active = () =>
+0017:         /^#\/?roadmap(?:[/?]|$)/i.test(location.hash);
+0018: 
+0019:     const $ = id => D.getElementById(id);
+0020: 
+0021:     const visible = node => {
+0022:         if (!node?.isConnected || node.hidden) return false;
+0023:         const r = node.getBoundingClientRect();
+0024:         return r.width > 0 && r.height > 0 &&
+0025:             getComputedStyle(node).visibility === "visible";
+0026:     };
+0027: 
+0028:     const escapeHTML = value => String(value ?? "")
+0029:         .replace(/[&<>"']/g,c => ({
+0030:             "&":"&amp;",
+0031:             "<":"&lt;",
+0032:             ">":"&gt;",
+0033:             '"':"&quot;",
+0034:             "'":"&#39;"
+0035:         })[c]);
+0036: 
+0037:     const panel = D.createElement("section");
+0038:     panel.id = "epPriorityTasksV24";
+0039:     panel.hidden = true;
+0040: 
+0041:     const sidebar = D.createElement("aside");
+0042:     sidebar.id = "epRoadmapWorkspaceV24";
+0043:     sidebar.hidden = true;
+0044: 
+0045:     const icons = {
+0046:         dashboard:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+0047:         priority:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/>',
+0048:         filter:'<path d="M4 6h16M7 12h10M10 18h4"/>',
+0049:         timeline:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15h2M14 15h2"/>',
+0050:         progress:'<path d="M4 20V12M10 20V8M16 20V4M22 20H2"/>'
+0051:     };
+0052: 
+0053:     const svg = name => `
+0054:         <svg viewBox="0 0 24 24" fill="none"
+0055:              stroke="currentColor" stroke-width="1.7"
+0056:              stroke-linecap="round"
+0057:              stroke-linejoin="round">
+0058:             ${icons[name]}
+0059:         </svg>`;
+0060: 
+0061:     const items = [
+0062:         {
+0063:             key:"dashboard",
+0064:             label:"Tổng quan lộ trình",
+0065:             target:() => $("epRoadmapDashboardV24")
+0066:         },
+0067:         {
+0068:             key:"priority",
+0069:             label:"Nhiệm vụ ưu tiên",
+0070:             target:() => panel
+0071:         },
+0072:         {
+0073:             key:"filter",
+0074:             label:"Bộ lọc nhiệm vụ",
+0075:             target:() => $("epTaskFilterV24")
+0076:         },
+0077:         {
+0078:             key:"timeline",
+0079:             label:"Lộ trình theo tuần",
+0080:             target:() => D.querySelector(
+0081:                 "#epLegacyRoadmapRendererV1 .tl-navigation"
+0082:             )
+0083:         },
+0084:         {
+0085:             key:"progress",
+0086:             label:"Tiến độ học tập"
+0087:         }
+0088:     ];
+0089: 
+0090:     const navButton = item => `
+0091:         <button type="button" data-rw-key="${item.key}">
+0092:             ${svg(item.key)}
+0093:             <span>${item.label}</span>
+0094:         </button>`;
+0095: 
+0096:     sidebar.innerHTML = `
+0097:         <div class="rw-title">Roadmap Workspace</div>
+0098:         <div class="rw-subtitle">Quản lý lộ trình học tập</div>
+0099: 
+0100:         <div class="rw-group">TỔNG QUAN</div>
+0101:         ${navButton(items[0])}
+0102: 
+0103:         <div class="rw-group">KẾ HOẠCH HỌC TẬP</div>
+0104:         ${items.slice(1,4).map(navButton).join("")}
+0105: 
+0106:         <div class="rw-group">THEO DÕI</div>
+0107:         ${navButton(items[4])}
+0108: 
+0109:         <div class="rw-footer">
+0110:             Chuyên ngành chính
+0111:             <strong id="epRWMajor">--</strong>
+0112:             <span id="epRWStats">--</span>
+0113:         </div>`;
+0114: 
+0115:     const palettes = {
+0116:         dark:{
+0117:             surface:"#202534",
+0118:             inner:"#292f40",
+0119:             control:"#292f40",
+0120:             border:"#3b4356",
+0121:             text:"#edf0f7",
+0122:             muted:"#aab5c9",
+0123:             accent:"#b4a7ff"
+0124:         },
+0125:         light:{
+0126:             surface:"#ffffff",
+0127:             inner:"#f8fafc",
+0128:             control:"#f1f5f9",
+0129:             border:"#e2e8f0",
+0130:             text:"#1e293b",
+0131:             muted:"#64748b",
+0132:             accent:"#7164dc"
+0133:         }
+0134:     };
+0135: 
+0136:     let signature = "";
+0137:     let result = null;
+0138:     let renderCount = 0;
+0139:     let activeKey = "dashboard";
+0140:     let lockUntil = 0;
+0141:     let frame = 0;
+0142:     let timer = null;
+0143:     let running = false;
+0144: 
+0145:     const originals = new Map();
+0146: 
+0147:     function paint(node,properties) {
+0148:         if (!node) return;
+0149: 
+0150:         if (!originals.has(node)) {
+0151:             originals.set(node,new Map());
+0152:         }
+0153: 
+0154:         const saved = originals.get(node);
+0155: 
+0156:         for (const [key,value] of Object.entries(properties)) {
+0157:             if (!saved.has(key)) {
+0158:                 saved.set(key,{
+0159:                     value:node.style.getPropertyValue(key),
+0160:                     priority:node.style.getPropertyPriority(key)
+0161:                 });
+0162:             }
+0163: 
+0164:             node.style.setProperty(key,value,"important");
+0165:         }
+0166:     }
+0167: 
+0168:     function paintAll(selector,properties) {
+0169:         D.querySelectorAll(selector).forEach(
+0170:             node => paint(node,properties)
+0171:         );
+0172:     }
+0173: 
+0174:     function restorePaint() {
+0175:         for (const [node,properties] of originals) {
+0176:             for (const [key,saved] of properties) {
+0177:                 if (saved.value) {
+0178:                     node.style.setProperty(
+0179:                         key,saved.value,saved.priority
+0180:                     );
+0181:                 } else {
+0182:                     node.style.removeProperty(key);
+0183:                 }
+0184:             }
+0185:         }
+0186: 
+0187:         originals.clear();
+0188:     }
+0189: 
+0190:     function collect() {
+0191:         const filter = W.EduPathTaskFilterV24;
+0192: 
+0193:         if (
+0194:             filter?.version !== "24.04.C2" ||
+0195:             filter.preview !== false
+0196:         ) return null;
+0197: 
+0198:         const data = filter.collect();
+0199: 
+0200:         if (!data) return null;
+0201: 
+0202:         const record =
+0203:             W.EduPathRoadmapStore?.load?.(data.major);
+0204: 
+0205:         if (
+0206:             !record ||
+0207:             record.major !== data.major ||
+0208:             record.planId !== data.planId ||
+0209:             !Array.isArray(record.roadmap?.weeks)
+0210:         ) return null;
+0211: 
+0212:         const selected = new Map(
+0213:             (record.roadmap.selected_skills || [])
+0214:                 .map(s => [s.skill_id,s])
+0215:         );
+0216: 
+0217:         const tasks = [];
+0218: 
+0219:         for (const task of data.tasks) {
+0220:             const match = task.id.match(/^W(\d+)_A(\d+)$/);
+0221: 
+0222:             if (!match) return null;
+0223: 
+0224:             const week = record.roadmap.weeks.find(
+0225:                 w => Number(w.week) === task.week
+0226:             );
+0227: 
+0228:             const source =
+0229:                 week?.activities?.[Number(match[2])-1];
+0230: 
+0231:             if (!source || source.skill_id !== task.skillId) {
+0232:                 return null;
+0233:             }
+0234: 
+0235:             const skill = selected.get(task.skillId);
+0236: 
+0237:             const rawRating =
+0238:                 source.self_rating ?? skill?.self_rating;
+0239: 
+0240:             const rating =
+0241:                 Number.isInteger(rawRating) &&
+0242:                 rawRating >= 1 && rawRating <= 5
+0243:                     ? rawRating : null;
+0244: 
+0245:             const rawPriority =
+0246:                 source.priority_score ?? skill?.priority_score;
+0247: 
+0248:             tasks.push({
+0249:                 ...task,
+0250:                 completed:task.input.checked,
+0251:                 rating,
+0252:                 priority:Number.isFinite(rawPriority)
+0253:                     ? rawPriority:null,
+0254:                 hours:Number.isFinite(source.hours)
+0255:                     ? source.hours:null,
+0256:                 description:source.learning_activity ||
+0257:                     source.activity,
+0258:                 level:rating === null ? 4 :
+0259:                     rating <= 2 ? 1 :
+0260:                     rating === 3 ? 2 : 3
+0261:             });
+0262:         }
+0263: 
+0264:         const pending = tasks.filter(t => !t.completed);
+0265: 
+0266:         const ranked = [...pending].sort((a,b) =>
+0267:             a.week-b.week ||
+0268:             a.level-b.level ||
+0269:             (b.priority ?? -Infinity) -
+0270:                 (a.priority ?? -Infinity) ||
+0271:             (a.rating ?? 6)-(b.rating ?? 6) ||
+0272:             a.id.localeCompare(
+0273:                 b.id,undefined,{numeric:true}
+0274:             )
+0275:         );
+0276: 
+0277:         return {
+0278:             major:data.major,
+0279:             planId:data.planId,
+0280:             total:tasks.length,
+0281:             completed:tasks.length-pending.length,
+0282:             remaining:pending.length,
+0283:             weakSkills:new Set(
+0284:                 pending.filter(t => t.level === 1)
+0285:                     .map(t => t.skillId)
+0286:             ).size,
+0287:             recommended:ranked.slice(0,3),
+0288:             weeks:data.weeks.length
+0289:         };
+0290:     }
+0291: 
+0292:     function renderPriority(data) {
+0293:         const filter = $("epTaskFilterV24");
+0294: 
+0295:         if (!filter || !data) return false;
+0296: 
+0297:         if (panel.nextElementSibling !== filter) {
+0298:             filter.before(panel);
+0299:         }
+0300: 
+0301:         panel.hidden = false;
+0302: 
+0303:         const view = {
+0304:             major:data.major,
+0305:             planId:data.planId,
+0306:             total:data.total,
+0307:             completed:data.completed,
+0308:             remaining:data.remaining,
+0309:             weakSkills:data.weakSkills,
+0310:             recommended:data.recommended.map(t => ({
+0311:                 id:t.id,
+0312:                 week:t.week,
+0313:                 skillId:t.skillId,
+0314:                 skill:t.skill,
+0315:                 rating:t.rating,
+0316:                 priority:t.priority,
+0317:                 hours:t.hours,
+0318:                 description:t.description,
+0319:                 level:t.level
+0320:             }))
+0321:         };
+0322: 
+0323:         result = view;
+0324: 
+0325:         const next = JSON.stringify(view);
+0326: 
+0327:         if (signature === next) return true;
+0328: 
+0329:         signature = next;
+0330: 
+0331:         const levels = {
+0332:             1:"Ưu tiên cao",
+0333:             2:"Ưu tiên vừa",
+0334:             3:"Thông thường",
+0335:             4:"Chưa đủ dữ liệu"
+0336:         };
+0337: 
+0338:         panel.innerHTML = `
+0339:             <div class="pt-header">
+0340:                 <div class="pt-icon">${svg("priority")}</div>
+0341:                 <div>
+0342:                     <h3>Nhiệm vụ học tập ưu tiên</h3>
+0343:                     <p>Đề xuất theo năng lực và tiến độ cá nhân</p>
+0344:                 </div>
+0345:             </div>
+0346: 
+0347:             <div class="pt-metrics">
+0348:                 <div class="pt-metric">
+0349:                     <strong>${view.recommended.length}</strong>
+0350:                     <p>Đề xuất ưu tiên</p>
+0351:                 </div>
+0352:                 <div class="pt-metric">
+0353:                     <strong>${view.weakSkills}</strong>
+0354:                     <p>Kỹ năng cần củng cố</p>
+0355:                 </div>
+0356:                 <div class="pt-metric">
+0357:                     <strong>${view.remaining}</strong>
+0358:                     <p>Nhiệm vụ còn lại</p>
+0359:                 </div>
+0360:             </div>
+0361: 
+0362:             <div class="pt-list">
+0363:                 ${view.recommended.length
+0364:                     ? view.recommended.map((t,i) => `
+0365:                     <article class="pt-task">
+0366:                         <div class="pt-task-head">
+0367:                             <span class="pt-rank">
+0368:                                 ${String(i+1).padStart(2,"0")}
+0369:                             </span>
+0370:                             <span class="pt-level ${t.level === 1 ? "pt-high":""}">
+0371:                                 ${levels[t.level]}
+0372:                             </span>
+0373:                         </div>
+0374: 
+0375:                         <div class="pt-meta">Tuần ${t.week}</div>
+0376: 
+0377:                         <h4>${escapeHTML(t.skill)}</h4>
+0378: 
+0379:                         <p>${escapeHTML(t.description)}</p>
+0380: 
+0381:                         <div class="pt-meta">
+0382:                             Thời lượng: ${t.hours ?? "Chưa xác định"}${t.hours !== null ? " giờ":""}
+0383:                             <br>
+0384:                             Năng lực: ${t.rating !== null ? t.rating+"/5":"Chưa đánh giá"}
+0385:                         </div>
+0386: 
+0387:                         <button type="button"
+0388:                             data-task-id="${escapeHTML(t.id)}">
+0389:                             Xem nhiệm vụ →
+0390:                         </button>
+0391:                     </article>`).join("")
+0392:                     : `<div class="pt-empty">
+0393:                         Không còn nhiệm vụ chưa hoàn thành.
+0394:                        </div>`
+0395:                 }
+0396:             </div>
+0397: 
+0398:             <div class="pt-note">
+0399:                 Xếp hạng dựa trên tuần học, năng lực tự đánh giá
+0400:                 và điểm ưu tiên trong lộ trình đã lưu.
+0401:             </div>`;
+0402: 
+0403:         renderCount++;
+0404: 
+0405:         return true;
+0406:     }
+0407: 
+0408:     function navigateTask(id) {
+0409:         if (!active()) return false;
+0410: 
+0411:         const filter = W.EduPathTaskFilterV24;
+0412:         const task = collect()?.recommended.find(t => t.id === id);
+0413: 
+0414:         if (!task || !filter.reset()) return false;
+0415: 
+0416:         const week = $("epTFWeek");
+0417:         const skill = $("epTFSkill");
+0418:         const status = $("epTFStatus");
+0419: 
+0420:         if (!week || !skill || !status) return false;
+0421: 
+0422:         week.value = String(task.week);
+0423:         skill.value = task.skillId;
+0424:         status.value = "todo";
+0425: 
+0426:         if (!filter.apply()) return false;
+0427: 
+0428:         const target = filter.collect()?.tasks.find(
+0429:             t => t.id === id
+0430:         );
+0431: 
+0432:         if (
+0433:             !target ||
+0434:             !filter.getStatus().ids.includes(id)
+0435:         ) return false;
+0436: 
+0437:         target.weekNode.open = true;
+0438: 
+0439:         target.node.scrollIntoView({
+0440:             behavior:"smooth",
+0441:             block:"center"
+0442:         });
+0443: 
+0444:         return true;
+0445:     }
+0446: 
+0447:     function headerBottom() {
+0448:         const headers = [...D.querySelectorAll("header")]
+0449:             .filter(node => {
+0450:                 const r = node.getBoundingClientRect();
+0451:                 const p = getComputedStyle(node).position;
+0452: 
+0453:                 return r.height > 0 && r.top <= 30 &&
+0454:                     ["fixed","sticky"].includes(p);
+0455:             });
+0456: 
+0457:         return Math.max(
+0458:             110,
+0459:             ...headers.map(n => n.getBoundingClientRect().bottom)
+0460:         );
+0461:     }
+0462: 
+0463:     function setActive(key) {
+0464:         activeKey = key;
+0465: 
+0466:         sidebar.querySelectorAll("[data-rw-key]")
+0467:             .forEach(node => {
+0468:                 const selected = node.dataset.rwKey === key;
+0469: 
+0470:                 node.dataset.active = String(selected);
+0471: 
+0472:                 if (selected) {
+0473:                     node.setAttribute("aria-current","location");
+0474:                 } else {
+0475:                     node.removeAttribute("aria-current");
+0476:                 }
+0477:             });
+0478:     }
+0479: 
+0480:     function navigate(key) {
+0481:         if (!active()) return false;
+0482: 
+0483:         if (key === "progress") {
+0484:             location.hash = "#progress";
+0485:             return true;
+0486:         }
+0487: 
+0488:         const target = items.find(i => i.key === key)
+0489:             ?.target?.();
+0490: 
+0491:         if (!visible(target)) return false;
+0492: 
+0493:         lockUntil = performance.now()+1200;
+0494: 
+0495:         setActive(key);
+0496: 
+0497:         paint(target,{
+0498:             "scroll-margin-top":`${headerBottom()+20}px`
+0499:         });
+0500: 
+0501:         target.scrollIntoView({
+0502:             behavior:"smooth",
+0503:             block:"start"
+0504:         });
+0505: 
+0506:         return true;
+0507:     }
+0508: 
+0509:     function syncSidebar(data,host) {
+0510:         const dashboard = $("epRoadmapDashboardV24");
+0511:         const rect = host.getBoundingClientRect();
+0512: 
+0513:         const available = rect.left-36;
+0514:         const compact = available < 210 ||
+0515:             W.innerWidth < 1050;
+0516: 
+0517:         sidebar.dataset.compact = String(compact);
+0518: 
+0519:         if (compact) {
+0520:             if (sidebar.nextElementSibling !== dashboard) {
+0521:                 dashboard.before(sidebar);
+0522:             }
+0523:         } else {
+0524:             if (sidebar.parentElement !== D.body) {
+0525:                 D.body.appendChild(sidebar);
+0526:             }
+0527: 
+0528:             const width = Math.min(270,available);
+0529: 
+0530:             const top = Math.max(
+0531:                 headerBottom()+20,
+0532:                 rect.top
+0533:             );
+0534: 
+0535:             sidebar.style.width = `${width}px`;
+0536: 
+0537:             sidebar.style.left =
+0538:                 `${Math.max(12,rect.left-width-20)}px`;
+0539: 
+0540:             sidebar.style.top = `${top}px`;
+0541: 
+0542:             sidebar.style.maxHeight =
+0543:                 `${Math.max(100,W.innerHeight-top-20)}px`;
+0544:         }
+0545: 
+0546:         sidebar.hidden = false;
+0547: 
+0548:         const names = {
+0549:             IT:"Công nghệ thông tin",
+0550:             THERMAL:"Kỹ thuật nhiệt"
+0551:         };
+0552: 
+0553:         const identity = $("epMajorIdentityV24")
+0554:             ?.textContent?.trim()
+0555:             .replace(/^Chuyên ngành chính\s*:?\s*/i,"");
+0556: 
+0557:         const major = names[data.major] ||
+0558:             identity || data.major;
+0559: 
+0560:         const stats =
+0561:             `${data.weeks} tuần · ${data.total} nhiệm vụ`;
+0562: 
+0563:         const majorNode = $("epRWMajor");
+0564:         const statsNode = $("epRWStats");
+0565: 
+0566:         if (majorNode.textContent !== major) {
+0567:             majorNode.textContent = major;
+0568:         }
+0569: 
+0570:         if (statsNode.textContent !== stats) {
+0571:             statsNode.textContent = stats;
+0572:         }
+0573: 
+0574:         if (performance.now() >= lockUntil) {
+0575:             let current = "dashboard";
+0576: 
+0577:             for (const item of items.slice(0,4)) {
+0578:                 const target = item.target();
+0579: 
+0580:                 if (
+0581:                     visible(target) &&
+0582:                     target.getBoundingClientRect().top
+0583:                         <= headerBottom()+100
+0584:                 ) {
+0585:                     current = item.key;
+0586:                 }
+0587:             }
+0588: 
+0589:             setActive(current);
+0590:         }
+0591:     }
+0592: 
+0593:     function syncColors() {
+0594:         const theme =
+0595:             D.documentElement.getAttribute("data-ep-theme")
+0596:                 === "dark" ? "dark":"light";
+0597: 
+0598:         const p = palettes[theme];
+0599: 
+0600:         paintAll(`
+0601:             #epPriorityTasksV24,
+0602:             #epTaskFilterV24,
+0603:             #epLegacyRoadmapRendererV1 .tl-navigation,
+0604:             #epRoadmapDashboardV24,
+0605:             #epRoadmapWorkspaceV24
+0606:         `,{
+0607:             "background-color":p.surface,
+0608:             "background-image":"none",
+0609:             "border-color":p.border,
+0610:             "color":p.text,
+0611:             "box-shadow":"none"
+0612:         });
+0613: 
+0614:         paintAll(`
+0615:             #epPriorityTasksV24 :is(
+0616:                 .pt-header,.pt-metrics,.pt-list,
+0617:                 .pt-meta,.pt-task-head,.pt-note
+0618:             ),
+0619:             #epTaskFilterV24 :is(
+0620:                 .tf-header,.tf-grid,.tf-footer
+0621:             )
+0622:         `,{
+0623:             "background-color":"transparent",
+0624:             "background-image":"none",
+0625:             "box-shadow":"none"
+0626:         });
+0627: 
+0628:         paintAll(`
+0629:             #epPriorityTasksV24 :is(
+0630:                 .pt-task,.pt-metric,.pt-icon
+0631:             ),
+0632:             #epTaskFilterV24 .tf-icon,
+0633:             #epRoadmapWorkspaceV24 .rw-footer
+0634:         `,{
+0635:             "background-color":p.inner,
+0636:             "background-image":"none",
+0637:             "border-color":p.border
+0638:         });
+0639: 
+0640:         paintAll(`
+0641:             #epPriorityTasksV24 :is(h2,h3,h4),
+0642:             #epTaskFilterV24 :is(h2,h3,h4),
+0643:             #epLegacyRoadmapRendererV1
+0644:                 .tl-navigation :is(h2,h3,h4)
+0645:         `,{
+0646:             "color":p.text,
+0647:             "background-color":"transparent"
+0648:         });
+0649: 
+0650:         paintAll(`
+0651:             #epPriorityTasksV24 :is(p,.pt-meta,.pt-note),
+0652:             #epTaskFilterV24 :is(p,label,#epTFCount),
+0653:             #epLegacyRoadmapRendererV1 .tl-navigation p
+0654:         `,{
+0655:             "color":p.muted,
+0656:             "background-color":"transparent"
+0657:         });
+0658: 
+0659:         paintAll(`
+0660:             #epTaskFilterV24 input,
+0661:             #epTaskFilterV24 select
+0662:         `,{
+0663:             "background-color":p.control,
+0664:             "color":p.text,
+0665:             "border-color":p.border,
+0666:             "box-shadow":"none"
+0667:         });
+0668: 
+0669:         paintAll(`
+0670:             #epPriorityTasksV24 button,
+0671:             #epTaskFilterV24 button
+0672:         `,{
+0673:             "background-color":p.control,
+0674:             "background-image":"none",
+0675:             "color":p.accent,
+0676:             "border-color":p.border,
+0677:             "box-shadow":"none"
+0678:         });
+0679: 
+0680:         for (const node of originals.keys()) {
+0681:             if (!node.isConnected) originals.delete(node);
+0682:         }
+0683:     }
+0684: 
+0685:     function sync() {
+0686:         if (running) return false;
+0687: 
+0688:         running = true;
+0689: 
+0690:         try {
+0691:             if (!active()) {
+0692:                 panel.hidden = true;
+0693:                 sidebar.hidden = true;
+0694:                 restorePaint();
+0695:                 return false;
+0696:             }
+0697: 
+0698:             const host = $("majorSelect")?.closest(".eaut-card");
+0699: 
+0700:             const dashboard = $("epRoadmapDashboardV24");
+0701:             const filter = $("epTaskFilterV24");
+0702: 
+0703:             const data = collect();
+0704: 
+0705:             if (
+0706:                 !host ||
+0707:                 !dashboard?.getClientRects().length ||
+0708:                 !filter ||
+0709:                 filter.hidden ||
+0710:                 !data
+0711:             ) {
+0712:                 panel.hidden = true;
+0713:                 sidebar.hidden = true;
+0714:                 restorePaint();
+0715:                 result = null;
+0716:                 return false;
+0717:             }
+0718: 
+0719:             renderPriority(data);
+0720:             syncSidebar(data,host);
+0721:             syncColors();
+0722: 
+0723:             return true;
+0724: 
+0725:         } finally {
+0726:             running = false;
+0727:         }
+0728:     }
+0729: 
+0730:     function schedule() {
+0731:         clearTimeout(timer);
+0732:         timer = setTimeout(sync,100);
+0733:     }
+0734: 
+0735:     function scheduleFrame() {
+0736:         if (frame) return;
+0737: 
+0738:         frame = requestAnimationFrame(() => {
+0739:             frame = 0;
+0740: 
+0741:             if (!active() || sidebar.hidden) return;
+0742: 
+0743:             const host = $("majorSelect")?.closest(".eaut-card");
+0744:             const data = result;
+0745: 
+0746:             if (host && data) {
+0747:                 syncSidebar({
+0748:                     major:data.major,
+0749:                     total:data.total,
+0750:                     weeks:W.EduPathLearningTimelineV24
+0751:                         ?.collect?.()?.weeks?.length ?? 0
+0752:                 },host);
+0753:             }
+0754:         });
+0755:     }
+0756: 
+0757:     panel.addEventListener("click",event => {
+0758:         const button = event.target.closest("[data-task-id]");
+0759: 
+0760:         if (button) navigateTask(button.dataset.taskId);
+0761:     });
+0762: 
+0763:     sidebar.addEventListener("click",event => {
+0764:         const button = event.target.closest("[data-rw-key]");
+0765: 
+0766:         if (button) navigate(button.dataset.rwKey);
+0767:     });
+0768: 
+0769:     const themeObserver = new MutationObserver(schedule);
+0770: 
+0771:     themeObserver.observe(D.documentElement,{
+0772:         attributes:true,
+0773:         attributeFilter:["data-ep-theme"]
+0774:     });
+0775: 
+0776:     const domObserver = new MutationObserver(records => {
+0777:         if (records.some(r =>
+0778:             !panel.contains(r.target) &&
+0779:             !sidebar.contains(r.target)
+0780:         )) schedule();
+0781:     });
+0782: 
+0783:     domObserver.observe(D.documentElement,{
+0784:         childList:true,
+0785:         subtree:true
+0786:     });
+0787: 
+0788:     W.addEventListener("scroll",scheduleFrame,{
+0789:         passive:true,
+0790:         capture:true
+0791:     });
+0792: 
+0793:     W.addEventListener("resize",schedule);
+0794:     W.addEventListener("hashchange",schedule);
+0795:     W.addEventListener("pageshow",schedule);
+0796: 
+0797:     D.addEventListener("edupath:progress-updated",schedule);
+0798:     D.addEventListener("edupath:mm-roadmap-saved",schedule);
+0799: 
+0800:     const watcher = setInterval(sync,1200);
+0801: 
+0802:     W.EduPathPriorityTasksV24 = {
+0803:         version:"24.05.C2",
+0804:         preview:false,
+0805:         collect,
+0806:         render:sync,
+0807:         navigate:navigateTask,
+0808: 
+0809:         getStatus() {
+0810:             return {
+0811:                 ...result,
+0812:                 visible:visible(panel),
+0813:                 renderCount
+0814:             };
+0815:         }
+0816:     };
+0817: 
+0818:     W.EduPathRoadmapWorkspaceV24 = {
+0819:         version:"24.05.C2",
+0820:         preview:false,
+0821:         navigate,
+0822:         sync,
+0823: 
+0824:         getStatus() {
+0825:             const host = $("majorSelect")?.closest(".eaut-card");
+0826: 
+0827:             const s = sidebar.getBoundingClientRect();
+0828:             const h = host?.getBoundingClientRect();
+0829: 
+0830:             const compact = sidebar.dataset.compact === "true";
+0831: 
+0832:             const ready = visible(sidebar) && visible(host);
+0833: 
+0834:             return {
+0835:                 version:this.version,
+0836:                 visible:visible(sidebar),
+0837:                 active:activeKey,
+0838:                 compact,
+0839:                 items:items.map(i => i.key),
+0840:                 unique:D.querySelectorAll(
+0841:                     "#epRoadmapWorkspaceV24"
+0842:                 ).length === 1,
+0843:                 alignment:ready && !compact
+0844:                     ? Math.abs(
+0845:                         s.top-Math.max(
+0846:                             headerBottom()+20,h.top
+0847:                         )
+0848:                     ):null,
+0849:                 noOverlap:ready && !compact
+0850:                     ? s.right <= h.left:null
+0851:             };
+0852:         },
+0853: 
+0854:         destroy() {
+0855:             clearInterval(watcher);
+0856:             clearTimeout(timer);
+0857:             cancelAnimationFrame(frame);
+0858: 
+0859:             themeObserver.disconnect();
+0860:             domObserver.disconnect();
+0861: 
+0862:             W.removeEventListener("scroll",scheduleFrame,true);
+0863:             W.removeEventListener("resize",schedule);
+0864:             W.removeEventListener("hashchange",schedule);
+0865:             W.removeEventListener("pageshow",schedule);
+0866: 
+0867:             D.removeEventListener("edupath:progress-updated",schedule);
+0868:             D.removeEventListener("edupath:mm-roadmap-saved",schedule);
+0869: 
+0870:             restorePaint();
+0871: 
+0872:             panel.remove();
+0873:             sidebar.remove();
+0874: 
+0875:             delete W.EduPathPriorityTasksV24;
+0876:             delete W.EduPathRoadmapWorkspaceV24;
+0877:         }
+0878:     };
+0879: 
+0880:     schedule();
+0881: 
+0882:     console.log("EduPath Roadmap Workspace V24.05.C2 loaded");
+0883: })();
+0884: 
+0885: /* EP_ROADMAP_COMPACT_BEGIN */
+0886: 
+0887: (() => {
+0888:     "use strict";
+0889: 
+0890:     const W = window;
+0891:     const D = document;
+0892: 
+0893:     W.EduPathRoadmapCompactV24?.destroy?.();
+0894: 
+0895:     function sync() {
+0896:         const sidebar = D.getElementById(
+0897:             "epRoadmapWorkspaceV24"
+0898:         );
+0899: 
+0900:         if (!sidebar) return;
+0901: 
+0902:         const footer = sidebar.querySelector(".rw-footer");
+0903: 
+0904:         const group = [...sidebar.querySelectorAll(".rw-group")]
+0905:             .find(n =>
+0906:                 n.textContent.trim().toUpperCase() === "THEO DÕI"
+0907:             );
+0908: 
+0909:         if (!footer || !group || group.contains(footer)) {
+0910:             return;
+0911:         }
+0912: 
+0913:         group.classList.add("ep24-hide-progress-group");
+0914:     }
+0915: 
+0916:     const observer = new MutationObserver(sync);
+0917: 
+0918:     observer.observe(D.documentElement,{
+0919:         childList:true,
+0920:         subtree:true
+0921:     });
+0922: 
+0923:     W.addEventListener("hashchange",sync);
+0924:     W.addEventListener("pageshow",sync);
+0925: 
+0926:     sync();
+0927: 
+0928:     W.EduPathRoadmapCompactV24 = {
+0929:         version:"24.07.UI.FIX6",
+0930:         preview:false,
+0931:         sync,
+0932: 
+0933:         getStatus() {
+0934:             const sidebar = D.getElementById(
+0935:                 "epRoadmapWorkspaceV24"
+0936:             );
+0937: 
+0938:             const footer = sidebar?.querySelector(".rw-footer");
+0939: 
+0940:             return {
+0941:                 version:this.version,
+0942:                 preview:false,
+0943: 
+0944:                 visibleFunctions:
+0945:                     [...(sidebar?.querySelectorAll(
+0946:                         "button[data-rw-key]"
+0947:                     ) || [])].filter(n =>
+0948:                         n.getClientRects().length > 0
+0949:                     ).length,
+0950: 
+0951:                 footerPreserved:!!footer,
+0952:                 major:footer?.querySelector(
+0953:                     "#epRWMajor"
+0954:                 )?.textContent,
+0955: 
+0956:                 stats:footer?.querySelector(
+0957:                     "#epRWStats"
+0958:                 )?.textContent
+0959:             };
+0960:         },
+0961: 
+0962:         destroy() {
+0963:             observer.disconnect();
+0964: 
+0965:             W.removeEventListener("hashchange",sync);
+0966:             W.removeEventListener("pageshow",sync);
+0967: 
+0968:             D.querySelectorAll(".ep24-hide-progress-group")
+0969:                 .forEach(n =>
+0970:                     n.classList.remove("ep24-hide-progress-group")
+0971:                 );
+0972: 
+0973:             delete W.EduPathRoadmapCompactV24;
+0974:         }
+0975:     };
+0976: 
+0977: })();
+0978: 
+0979: /* EP_ROADMAP_COMPACT_END */
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_controller_v25.js
+SHA256: 80F651EDA3C971798640DAE494CF0593CACCBA5324EBD73DD71A52DF66679674
+LINES: 438
+===========================================================================
+0001: 
+0002: (() => {
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.D3";
+0006: 
+0007:     const ID = "epRoadmapControllerStatusV25";
+0008: 
+0009:     const LEGACY = new Set(["IT", "THERMAL"]);
+0010: 
+0011:     window.EduPathRoadmapControllerPreviewV25?.destroy?.();
+0012:     window.EduPathRoadmapControllerV25?.destroy?.();
+0013: 
+0014:     let destroyed = false;
+0015:     let binding = null;
+0016:     let busy = false;
+0017:     let revision = 0;
+0018:     let lastResult = null;
+0019:     let scheduled = false;
+0020: 
+0021:     const stats = {
+0022:         Requests: 0,
+0023:         ValidationCalls: 0,
+0024:         GenerateCalls: 0,
+0025:         RenderCalls: 0,
+0026:         DuplicateBlocked: 0,
+0027:         ProfileBlocked: 0,
+0028:         StaleBlocked: 0,
+0029:         Errors: 0
+0030:     };
+0031: 
+0032:     const routeOK = () =>
+0033:         ["#analysis", "#ai"].includes(location.hash);
+0034: 
+0035:     const profileMajor = () =>
+0036:         window.EduPathStudentProfile?.load?.()?.major;
+0037: 
+0038:     const session = () =>
+0039:         sessionStorage.getItem("edupath_active_student_v1");
+0040: 
+0041:     const renderer = () =>
+0042:         window.EduPathRoadmapRendererV25;
+0043: 
+0044:     function message(text, state = "idle") {
+0045:         if (!binding || destroyed) return;
+0046: 
+0047:         const node = binding.status;
+0048: 
+0049:         if (node.textContent !== text)
+0050:             node.textContent = text;
+0051: 
+0052:         if (node.dataset.state !== state)
+0053:             node.dataset.state = state;
+0054:     }
+0055: 
+0056:     function invalidate() {
+0057:         revision++;
+0058:         lastResult = null;
+0059:         renderer()?.unmount();
+0060: 
+0061:         message(
+0062:             "Hãy hoàn thành đánh giá và tạo lộ trình."
+0063:         );
+0064:     }
+0065: 
+0066:     function errorText(error) {
+0067:         const text = String(error?.message || error);
+0068: 
+0069:         if (/score|question/i.test(text))
+0070:             return "Vui lòng hoàn thành đủ 9 câu hỏi đánh giá.";
+0071: 
+0072:         if (/goal/i.test(text))
+0073:             return "Vui lòng chọn đầy đủ mục tiêu học tập.";
+0074: 
+0075:         if (/hour|duration|time/i.test(text))
+0076:             return "Vui lòng kiểm tra thời lượng học tập.";
+0077: 
+0078:         return "Không thể tạo lộ trình. Hãy kiểm tra dữ liệu và kết nối.";
+0079:     }
+0080: 
+0081:     async function generate() {
+0082:         if (destroyed || !binding || !routeOK())
+0083:             return false;
+0084: 
+0085:         if (busy) {
+0086:             stats.DuplicateBlocked++;
+0087:             return false;
+0088:         }
+0089: 
+0090:         const current = binding;
+0091:         const major = current.select.value;
+0092:         const owner = session();
+0093: 
+0094:         if (!owner || profileMajor() !== major) {
+0095:             stats.ProfileBlocked++;
+0096: 
+0097:             message(
+0098:                 "Chỉ được tạo lộ trình cho ngành trong hồ sơ sinh viên.",
+0099:                 "error"
+0100:             );
+0101: 
+0102:             return false;
+0103:         }
+0104: 
+0105:         const api = window.EduPathUnifiedRoadmapAPIV25;
+0106:         const duration = window.EduPathRoadmapDurationV25;
+0107:         const view = renderer();
+0108: 
+0109:         if (!api || !duration || !view) {
+0110:             stats.Errors++;
+0111:             message("Module tạo lộ trình chưa sẵn sàng.", "error");
+0112:             return false;
+0113:         }
+0114: 
+0115:         const token = revision;
+0116: 
+0117:         function isCurrent() {
+0118:             return !destroyed &&
+0119:                 binding === current &&
+0120:                 current.root.isConnected &&
+0121:                 revision === token &&
+0122:                 current.select.value === major &&
+0123:                 profileMajor() === major &&
+0124:                 session() === owner &&
+0125:                 routeOK();
+0126:         }
+0127: 
+0128:         function guard() {
+0129:             if (!isCurrent()) {
+0130:                 stats.StaleBlocked++;
+0131:                 return false;
+0132:             }
+0133:             return true;
+0134:         }
+0135: 
+0136:         busy = true;
+0137:         stats.Requests++;
+0138:         lastResult = null;
+0139: 
+0140:         current.root.setAttribute("aria-busy", "true");
+0141: 
+0142:         view.unmount();
+0143: 
+0144:         message("Đang kiểm tra dữ liệu đánh giá...", "busy");
+0145: 
+0146:         try {
+0147:             const payload = await duration.collectCurrent();
+0148: 
+0149:             if (!guard()) return false;
+0150: 
+0151:             if (payload.major_id !== major)
+0152:                 throw new Error("Major mismatch");
+0153: 
+0154:             stats.ValidationCalls++;
+0155: 
+0156:             const validation = await api.validate(payload);
+0157: 
+0158:             if (!guard()) return false;
+0159: 
+0160:             if (validation.status !== "valid")
+0161:                 throw new Error("Validation failed");
+0162: 
+0163:             message(
+0164:                 "Đang tạo lộ trình học tập cá nhân hóa...",
+0165:                 "busy"
+0166:             );
+0167: 
+0168:             stats.GenerateCalls++;
+0169: 
+0170:             const result = await api.generate(payload);
+0171: 
+0172:             if (!guard()) return false;
+0173: 
+0174:             if (
+0175:                 result.status !== "success" ||
+0176:                 result.student_data_saved !== false
+0177:             ) throw new Error("Invalid API result");
+0178: 
+0179:             const plan = result.roadmap;
+0180: 
+0181:             if (
+0182:                 plan.major_id !== major ||
+0183:                 plan.duration_weeks !== payload.duration_weeks ||
+0184:                 plan.weekly_hours !== payload.weekly_hours
+0185:             ) throw new Error("Roadmap mismatch");
+0186: 
+0187:             view.render(plan, {
+0188:                 anchor: current.root,
+0189:                 majorName:
+0190:                     current.select.selectedOptions[0]
+0191:                         ?.textContent || major,
+0192:                 synthetic: false
+0193:             });
+0194: 
+0195:             stats.RenderCalls++;
+0196: 
+0197:             lastResult = {
+0198:                 Major: plan.major_id,
+0199:                 Weeks: plan.duration_weeks,
+0200:                 WeeklyHours: plan.weekly_hours,
+0201:                 TotalHours: plan.total_hours,
+0202:                 Tasks: plan.total_tasks,
+0203:                 StudentDataSaved: false
+0204:             };
+0205: 
+0206:             // EP_ROADMAP_PAGE_EVENT_V25_BEGIN
+0207:             window.dispatchEvent(new CustomEvent(
+0208:                 "edupath:v25:roadmap-generated",
+0209:                 {
+0210:                     detail: {
+0211:                         fingerprint: plan.roadmap_fingerprint
+0212:                     }
+0213:                 }
+0214:             ));
+0215:             // EP_ROADMAP_PAGE_EVENT_V25_END
+0216: 
+0217: 
+0218:             message(
+0219:                 "Đã tạo lộ trình thành công. Lộ trình xem trước, chưa lưu.",
+0220:                 "success"
+0221:             );
+0222: 
+0223:             document.getElementById(
+0224:                 "epRoadmapRendererV25"
+0225:             )?.scrollIntoView({
+0226:                 behavior: "smooth",
+0227:                 block: "start"
+0228:             });
+0229: 
+0230:             return true;
+0231: 
+0232:         } catch (error) {
+0233:             stats.Errors++;
+0234: 
+0235:             if (isCurrent())
+0236:                 message(errorText(error), "error");
+0237: 
+0238:             console.error("[EP25 Controller]", error);
+0239: 
+0240:             return false;
+0241: 
+0242:         } finally {
+0243:             busy = false;
+0244:             current.root.removeAttribute("aria-busy");
+0245:         }
+0246:     }
+0247: 
+0248:     function onSubmit(event) {
+0249:         if (!binding || !routeOK()) return;
+0250: 
+0251:         const {itForm, thermalForm, select} = binding;
+0252: 
+0253:         if (
+0254:             event.target !== itForm &&
+0255:             event.target !== thermalForm
+0256:         ) return;
+0257: 
+0258:         event.preventDefault();
+0259:         event.stopImmediatePropagation();
+0260: 
+0261:         const expected =
+0262:             event.target === itForm ? "IT" : "THERMAL";
+0263: 
+0264:         if (select.value !== expected) return;
+0265: 
+0266:         void generate();
+0267:     }
+0268: 
+0269:     function onClick(event) {
+0270:         if (!binding || !routeOK()) return;
+0271: 
+0272:         const button = event.target?.closest?.("button");
+0273: 
+0274:         if (button !== binding.mmButton) return;
+0275: 
+0276:         event.preventDefault();
+0277:         event.stopImmediatePropagation();
+0278: 
+0279:         if (LEGACY.has(binding.select.value)) return;
+0280: 
+0281:         void generate();
+0282:     }
+0283: 
+0284:     function onInput(event) {
+0285:         if (event.target.matches?.("input,select,textarea"))
+0286:             invalidate();
+0287:     }
+0288: 
+0289:     function detach() {
+0290:         if (!binding) return;
+0291: 
+0292:         const root = binding.root;
+0293: 
+0294:         root.removeEventListener("submit", onSubmit, true);
+0295:         root.removeEventListener("click", onClick, true);
+0296:         root.removeEventListener("input", onInput, true);
+0297:         root.removeEventListener("change", onInput, true);
+0298: 
+0299:         root.removeAttribute("aria-busy");
+0300: 
+0301:         binding.status.remove();
+0302: 
+0303:         binding = null;
+0304: 
+0305:         revision++;
+0306:         lastResult = null;
+0307: 
+0308:         renderer()?.unmount();
+0309:     }
+0310: 
+0311:     function sync() {
+0312:         if (destroyed) return false;
+0313: 
+0314:         const root = document.getElementById(
+0315:             "epUnifiedAssessmentV2350"
+0316:         );
+0317: 
+0318:         const select = root?.querySelector("#ep2350MajorSelect");
+0319:         const itForm = root?.querySelector("#itForm");
+0320:         const thermalForm = root?.querySelector("#thermalForm");
+0321:         const panel = root?.querySelector("#epMultiMajorPanel");
+0322: 
+0323:         const buttons = Array.from(
+0324:             panel?.querySelectorAll("button") || []
+0325:         ).filter(button =>
+0326:             button.textContent.trim() === "Tạo lộ trình"
+0327:         );
+0328: 
+0329:         if (
+0330:             !root || !select ||
+0331:             !itForm || !thermalForm ||
+0332:             buttons.length !== 1
+0333:         ) {
+0334:             if (binding) detach();
+0335:             return false;
+0336:         }
+0337: 
+0338:         if (
+0339:             binding?.root === root &&
+0340:             binding.select === select &&
+0341:             binding.itForm === itForm &&
+0342:             binding.thermalForm === thermalForm &&
+0343:             binding.mmButton === buttons[0] &&
+0344:             binding.status.isConnected
+0345:         ) return true;
+0346: 
+0347:         detach();
+0348: 
+0349:         const status = document.createElement("p");
+0350: 
+0351:         status.id = ID;
+0352:         status.setAttribute("role", "status");
+0353:         status.setAttribute("aria-live", "polite");
+0354: 
+0355:         root.appendChild(status);
+0356: 
+0357:         binding = {
+0358:             root,
+0359:             select,
+0360:             itForm,
+0361:             thermalForm,
+0362:             mmButton: buttons[0],
+0363:             status
+0364:         };
+0365: 
+0366:         root.addEventListener("submit", onSubmit, true);
+0367:         root.addEventListener("click", onClick, true);
+0368:         root.addEventListener("input", onInput, true);
+0369:         root.addEventListener("change", onInput, true);
+0370: 
+0371:         message("Roadmap Controller V25 đã sẵn sàng.");
+0372: 
+0373:         return true;
+0374:     }
+0375: 
+0376:     function schedule() {
+0377:         if (scheduled || destroyed) return;
+0378: 
+0379:         scheduled = true;
+0380: 
+0381:         requestAnimationFrame(() => {
+0382:             scheduled = false;
+0383:             sync();
+0384:         });
+0385:     }
+0386: 
+0387:     function onRoute() {
+0388:         invalidate();
+0389:         schedule();
+0390:     }
+0391: 
+0392:     const observer = new MutationObserver(schedule);
+0393: 
+0394:     observer.observe(document.documentElement, {
+0395:         childList: true,
+0396:         subtree: true
+0397:     });
+0398: 
+0399:     window.addEventListener("hashchange", onRoute);
+0400: 
+0401:     window.EduPathRoadmapControllerV25 = Object.freeze({
+0402:         version: VERSION,
+0403: 
+0404:         sync,
+0405: 
+0406:         getStatus() {
+0407:             return {
+0408:                 Version: VERSION,
+0409:                 Ready: !!binding && !destroyed,
+0410:                 Busy: busy,
+0411:                 Major: binding?.select.value || null,
+0412:                 ProfileMajor: profileMajor(),
+0413:                 ...stats,
+0414:                 LastResult: structuredClone(lastResult),
+0415:                 AutoSave: false,
+0416:                 AutoGenerate: false,
+0417:                 ProgressConnected: false
+0418:             };
+0419:         },
+0420: 
+0421:         destroy() {
+0422:             destroyed = true;
+0423: 
+0424:             observer.disconnect();
+0425: 
+0426:             window.removeEventListener("hashchange", onRoute);
+0427: 
+0428:             detach();
+0429: 
+0430:             delete window.EduPathRoadmapControllerV25;
+0431:         }
+0432:     });
+0433: 
+0434:     sync();
+0435: 
+0436:     console.log("[EP25] Roadmap Controller READY", VERSION);
+0437: 
+0438: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_page_v25.js
+SHA256: 4589B78978091773739A479CF400A18C22E7AABB159552D4DE0E41E7B42624B1
+LINES: 377
+===========================================================================
+0001: 
+0002: (() => {
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.E4";
+0006: 
+0007:     const EVENT = "edupath:v25:roadmap-generated";
+0008: 
+0009:     const ANCHOR_ID = "epRoadmapPageAnchorV25";
+0010: 
+0011:     const PANEL_ID = "epRoadmapRendererV25";
+0012: 
+0013:     window.EduPathRoadmapPagePreviewV25?.destroy?.();
+0014: 
+0015:     window.EduPathRoadmapPreviewStateV25?.destroy?.();
+0016: 
+0017:     window.EduPathRoadmapPageV25?.destroy?.();
+0018: 
+0019:     let record = null;
+0020:     let marker = null;
+0021:     let destroyed = false;
+0022:     let scheduled = false;
+0023:     let mountedFingerprint = null;
+0024:     let dismissed = false;
+0025:     let lastRoute = location.hash;
+0026: 
+0027:     const stats = {
+0028:         Captured: 0,
+0029:         Rendered: 0,
+0030:         Rejected: 0,
+0031:         OwnershipCleared: 0,
+0032:         Errors: 0
+0033:     };
+0034: 
+0035:     const renderer = () =>
+0036:         window.EduPathRoadmapRendererV25;
+0037: 
+0038:     const controller = () =>
+0039:         window.EduPathRoadmapControllerV25;
+0040: 
+0041:     const owner = () =>
+0042:         sessionStorage.getItem(
+0043:             "edupath_active_student_v1"
+0044:         );
+0045: 
+0046:     const profileMajor = () =>
+0047:         window.EduPathStudentProfile?.load?.()?.major;
+0048: 
+0049:     function visible(node) {
+0050:         if (!node?.isConnected) return false;
+0051: 
+0052:         if (!node.getClientRects().length)
+0053:             return false;
+0054: 
+0055:         for (let p = node; p; p = p.parentElement) {
+0056:             const style = getComputedStyle(p);
+0057: 
+0058:             if (
+0059:                 p.hidden ||
+0060:                 style.display === "none" ||
+0061:                 style.visibility === "hidden"
+0062:             ) return false;
+0063:         }
+0064: 
+0065:         return true;
+0066:     }
+0067: 
+0068:     function valid() {
+0069:         return !!record &&
+0070:             !!owner() &&
+0071:             record.owner === owner() &&
+0072:             record.major === profileMajor();
+0073:     }
+0074: 
+0075:     function getPlan() {
+0076:         return valid()
+0077:             ? structuredClone(record.plan)
+0078:             : null;
+0079:     }
+0080: 
+0081:     function findAnchor() {
+0082:         return [
+0083:             document.getElementById(
+0084:                 "epRoadmapDashboardV24"
+0085:             ),
+0086: 
+0087:             document.getElementById(
+0088:                 "epLegacyRoadmapRendererV1"
+0089:             )
+0090:         ].find(visible) || null;
+0091:     }
+0092: 
+0093:     function unmount() {
+0094:         if (!marker) return;
+0095: 
+0096:         const panel = document.getElementById(PANEL_ID);
+0097: 
+0098:         if (
+0099:             panel &&
+0100:             panel.previousElementSibling === marker
+0101:         ) {
+0102:             renderer()?.unmount();
+0103:         }
+0104: 
+0105:         marker.remove();
+0106: 
+0107:         marker = null;
+0108:         mountedFingerprint = null;
+0109:     }
+0110: 
+0111:     function clear() {
+0112:         record = null;
+0113:         dismissed = false;
+0114:         unmount();
+0115:     }
+0116: 
+0117:     function capture(event) {
+0118:         if (destroyed) return;
+0119: 
+0120:         if (
+0121:             !["#analysis", "#ai"].includes(location.hash)
+0122:         ) return;
+0123: 
+0124:         try {
+0125:             const R = renderer();
+0126:             const C = controller();
+0127: 
+0128:             const plan = R?.getPlan();
+0129:             const status = C?.getStatus();
+0130: 
+0131:             const student = owner();
+0132:             const major = profileMajor();
+0133: 
+0134:             if (
+0135:                 !R ||
+0136:                 !C ||
+0137:                 !plan ||
+0138:                 !student ||
+0139:                 !major ||
+0140:                 plan.major_id !== major ||
+0141:                 status?.Major !== major ||
+0142:                 status?.LastResult?.Major !== major ||
+0143:                 status?.LastResult?.StudentDataSaved !== false ||
+0144:                 plan.roadmap_fingerprint !==
+0145:                     event.detail?.fingerprint
+0146:             ) {
+0147:                 stats.Rejected++;
+0148:                 return;
+0149:             }
+0150: 
+0151:             R.validatePlan(plan);
+0152: 
+0153:             const select = document.getElementById(
+0154:                 "ep2350MajorSelect"
+0155:             );
+0156: 
+0157:             record = {
+0158:                 owner: student,
+0159:                 major,
+0160:                 majorName:
+0161:                     select?.selectedOptions[0]?.textContent
+0162:                     || major,
+0163:                 fingerprint: plan.roadmap_fingerprint,
+0164:                 plan: structuredClone(plan)
+0165:             };
+0166: 
+0167:             dismissed = false;
+0168: 
+0169:             stats.Captured++;
+0170: 
+0171:         } catch (error) {
+0172:             stats.Errors++;
+0173: 
+0174:             console.error(
+0175:                 "[EP25 Preview Capture]",
+0176:                 error
+0177:             );
+0178:         }
+0179:     }
+0180: 
+0181:     function sync() {
+0182:         if (destroyed) return false;
+0183: 
+0184:         if (record && !valid()) {
+0185:             stats.OwnershipCleared++;
+0186:             clear();
+0187:         }
+0188: 
+0189:         if (location.hash !== "#roadmap") {
+0190:             unmount();
+0191:             return false;
+0192:         }
+0193: 
+0194:         if (!valid() || dismissed) {
+0195:             unmount();
+0196:             return false;
+0197:         }
+0198: 
+0199:         const R = renderer();
+0200: 
+0201:         const anchor = findAnchor();
+0202: 
+0203:         if (!R || !anchor) {
+0204:             unmount();
+0205:             return false;
+0206:         }
+0207: 
+0208:         const existing =
+0209:             document.getElementById(PANEL_ID);
+0210: 
+0211:         if (
+0212:             marker?.isConnected &&
+0213:             mountedFingerprint === record.fingerprint
+0214:         ) {
+0215:             if (
+0216:                 existing &&
+0217:                 existing.previousElementSibling === marker &&
+0218:                 visible(existing)
+0219:             ) return true;
+0220: 
+0221:             // Renderer was closed by the user.
+0222:             if (!existing) {
+0223:                 dismissed = true;
+0224:                 unmount();
+0225:                 return false;
+0226:             }
+0227:         }
+0228: 
+0229:         unmount();
+0230: 
+0231:         marker = document.createElement("div");
+0232: 
+0233:         marker.id = ANCHOR_ID;
+0234: 
+0235:         marker.className = "ep25-roadmap-page-anchor";
+0236: 
+0237:         anchor.before(marker);
+0238: 
+0239:         try {
+0240:             R.render(
+0241:                 structuredClone(record.plan),
+0242:                 {
+0243:                     anchor: marker,
+0244:                     majorName: record.majorName,
+0245:                     synthetic: false
+0246:                 }
+0247:             );
+0248: 
+0249:             mountedFingerprint = record.fingerprint;
+0250: 
+0251:             stats.Rendered++;
+0252: 
+0253:             return true;
+0254: 
+0255:         } catch (error) {
+0256:             stats.Errors++;
+0257: 
+0258:             R.unmount();
+0259: 
+0260:             unmount();
+0261: 
+0262:             console.error(
+0263:                 "[EP25 Roadmap Page]",
+0264:                 error
+0265:             );
+0266: 
+0267:             return false;
+0268:         }
+0269:     }
+0270: 
+0271:     function schedule() {
+0272:         if (destroyed || scheduled) return;
+0273: 
+0274:         scheduled = true;
+0275: 
+0276:         requestAnimationFrame(() => {
+0277:             scheduled = false;
+0278:             sync();
+0279:         });
+0280:     }
+0281: 
+0282:     function onRoute() {
+0283:         const next = location.hash;
+0284: 
+0285:         if (next !== lastRoute) {
+0286:             dismissed = false;
+0287:             lastRoute = next;
+0288: 
+0289:             unmount();
+0290:         }
+0291: 
+0292:         schedule();
+0293:     }
+0294: 
+0295:     const observer = new MutationObserver(schedule);
+0296: 
+0297:     observer.observe(document.documentElement, {
+0298:         childList: true,
+0299:         subtree: true,
+0300:         attributes: true,
+0301:         attributeFilter: ["hidden", "style", "class"]
+0302:     });
+0303: 
+0304:     window.addEventListener(EVENT, capture);
+0305: 
+0306:     window.addEventListener("hashchange", onRoute);
+0307: 
+0308:     window.addEventListener("storage", schedule);
+0309: 
+0310:     const timer = setInterval(schedule, 500);
+0311: 
+0312:     window.EduPathRoadmapPageV25 = Object.freeze({
+0313:         version: VERSION,
+0314: 
+0315:         sync,
+0316: 
+0317:         getPlan,
+0318: 
+0319:         clear,
+0320: 
+0321:         getStatus() {
+0322:             const plan = getPlan();
+0323: 
+0324:             const panel = document.getElementById(PANEL_ID);
+0325: 
+0326:             return {
+0327:                 Version: VERSION,
+0328:                 Ready: !destroyed,
+0329:                 Route: location.hash,
+0330:                 HasPreview: !!plan,
+0331:                 Mounted:
+0332:                     location.hash === "#roadmap" &&
+0333:                     !!marker &&
+0334:                     panel?.previousElementSibling === marker &&
+0335:                     visible(panel),
+0336:                 Major: plan?.major_id || null,
+0337:                 Weeks: plan?.duration_weeks ?? null,
+0338:                 WeeklyHours: plan?.weekly_hours ?? null,
+0339:                 TotalHours: plan?.total_hours ?? null,
+0340:                 Tasks: plan?.total_tasks ?? null,
+0341:                 ...stats,
+0342:                 MemoryOnly: true,
+0343:                 AutoSave: false,
+0344:                 ProgressConnected: false
+0345:             };
+0346:         },
+0347: 
+0348:         destroy() {
+0349:             destroyed = true;
+0350: 
+0351:             observer.disconnect();
+0352: 
+0353:             clearInterval(timer);
+0354: 
+0355:             window.removeEventListener(EVENT, capture);
+0356: 
+0357:             window.removeEventListener(
+0358:                 "hashchange", onRoute
+0359:             );
+0360: 
+0361:             window.removeEventListener(
+0362:                 "storage", schedule
+0363:             );
+0364: 
+0365:             clear();
+0366: 
+0367:             delete window.EduPathRoadmapPageV25;
+0368:         }
+0369:     });
+0370: 
+0371:     schedule();
+0372: 
+0373:     console.log(
+0374:         "[EP25] Roadmap Page READY",
+0375:         VERSION
+0376:     );
+0377: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_renderer_v25.js
+SHA256: 9687CF4FCDCAA8E3924D3E1889DD34288C1E1555F872FBFE6E342709E13872B1
+LINES: 607
+===========================================================================
+0001: (function () {
+0002: 
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.C";
+0006:     const ID = "epRoadmapRendererV25";
+0007: 
+0008:     window.EduPathRoadmapRendererV25?.destroy();
+0009: 
+0010:     let panel = null;
+0011:     let currentPlan = null;
+0012: 
+0013:     function require(ok, message) {
+0014: 
+0015:         if (!ok) throw new Error(message);
+0016:     }
+0017: 
+0018:     function el(tag, text, className) {
+0019: 
+0020:         const node = document.createElement(tag);
+0021: 
+0022:         if (text !== undefined) {
+0023: 
+0024:             node.textContent = String(text);
+0025:         }
+0026: 
+0027:         if (className) {
+0028: 
+0029:             node.className = className;
+0030:         }
+0031: 
+0032:         return node;
+0033:     }
+0034: 
+0035:     function appendText(parent, label, value) {
+0036: 
+0037:         if (
+0038:             value === null ||
+0039:             value === undefined ||
+0040:             value === ""
+0041:         ) return;
+0042: 
+0043:         const row = el(
+0044:             "p", undefined, "ep25-meta"
+0045:         );
+0046: 
+0047:         row.appendChild(
+0048:             el("strong", label + ": ")
+0049:         );
+0050: 
+0051:         row.appendChild(
+0052:             document.createTextNode(
+0053:                 Array.isArray(value)
+0054:                     ? value.join("; ")
+0055:                     : String(value)
+0056:             )
+0057:         );
+0058: 
+0059:         parent.appendChild(row);
+0060:     }
+0061: 
+0062:     function validatePlan(plan) {
+0063: 
+0064:         require(
+0065:             plan && typeof plan === "object",
+0066:             "Invalid roadmap"
+0067:         );
+0068: 
+0069:         require(
+0070:             typeof plan.major_id === "string" &&
+0071:             plan.major_id.length > 0,
+0072:             "Invalid major"
+0073:         );
+0074: 
+0075:         require(
+0076:             [4, 8, 12].includes(
+0077:                 plan.duration_weeks
+0078:             ),
+0079:             "Invalid duration"
+0080:         );
+0081: 
+0082:         require(
+0083:             Number.isFinite(plan.weekly_hours) &&
+0084:             plan.weekly_hours >= 1 &&
+0085:             plan.weekly_hours <= 40,
+0086:             "Invalid weekly hours"
+0087:         );
+0088: 
+0089:         require(
+0090:             Array.isArray(plan.weeks) &&
+0091:             plan.weeks.length === plan.duration_weeks,
+0092:             "Invalid week count"
+0093:         );
+0094: 
+0095:         require(
+0096:             Number.isFinite(plan.total_hours) &&
+0097:             plan.total_hours >= 0,
+0098:             "Invalid total hours"
+0099:         );
+0100: 
+0101:         const ids = new Set();
+0102: 
+0103:         let total = 0;
+0104:         let count = 0;
+0105:         let deferred = 0;
+0106: 
+0107:         for (
+0108:             const [index, week] of
+0109:             plan.weeks.entries()
+0110:         ) {
+0111: 
+0112:             require(
+0113:                 week.week === index + 1,
+0114:                 "Invalid week sequence"
+0115:             );
+0116: 
+0117:             require(
+0118:                 Array.isArray(week.tasks),
+0119:                 "Invalid task list"
+0120:             );
+0121: 
+0122:             require(
+0123:                 Number.isFinite(week.total_hours) &&
+0124:                 week.total_hours >= 0 &&
+0125:                 week.total_hours <= plan.weekly_hours,
+0126:                 "Invalid weekly capacity"
+0127:             );
+0128: 
+0129:             let weekHours = 0;
+0130: 
+0131:             for (const task of week.tasks) {
+0132: 
+0133:                 require(
+0134:                     typeof task.task_uid === "string" &&
+0135:                     task.task_uid &&
+0136:                     !ids.has(task.task_uid),
+0137:                     "Duplicate or missing task UID"
+0138:                 );
+0139: 
+0140:                 require(
+0141:                     Number.isFinite(task.hours) &&
+0142:                     task.hours > 0,
+0143:                     "Invalid task hours"
+0144:                 );
+0145: 
+0146:                 ids.add(task.task_uid);
+0147: 
+0148:                 weekHours += task.hours;
+0149:                 count++;
+0150:             }
+0151: 
+0152:             require(
+0153:                 Math.abs(
+0154:                     weekHours - week.total_hours
+0155:                 ) < 0.000001,
+0156:                 "Weekly hour mismatch"
+0157:             );
+0158: 
+0159:             const pending = week.deferred_tasks ?? [];
+0160: 
+0161:             require(
+0162:                 Array.isArray(pending),
+0163:                 "Invalid deferred tasks"
+0164:             );
+0165: 
+0166:             deferred += pending.length;
+0167:             total += week.total_hours;
+0168:         }
+0169: 
+0170:         require(
+0171:             Math.abs(total - plan.total_hours)
+0172:                 < 0.000001,
+0173:             "Total hour mismatch"
+0174:         );
+0175: 
+0176:         require(
+0177:             count === plan.total_tasks,
+0178:             "Task count mismatch"
+0179:         );
+0180: 
+0181:         require(
+0182:             deferred ===
+0183:                 (plan.deferred_task_count ?? 0),
+0184:             "Deferred task count mismatch"
+0185:         );
+0186: 
+0187:         require(
+0188:             Array.isArray(
+0189:                 plan.skill_allocation_summary
+0190:             ),
+0191:             "Skill allocation missing"
+0192:         );
+0193: 
+0194:         let skillHours = 0;
+0195: 
+0196:         for (
+0197:             const skill of
+0198:             plan.skill_allocation_summary
+0199:         ) {
+0200: 
+0201:             require(
+0202:                 Number.isFinite(
+0203:                     skill.allocated_hours
+0204:                 ) &&
+0205:                 skill.allocated_hours >= 0,
+0206:                 "Invalid skill allocation"
+0207:             );
+0208: 
+0209:             skillHours += skill.allocated_hours;
+0210:         }
+0211: 
+0212:         require(
+0213:             Math.abs(
+0214:                 skillHours - plan.total_hours
+0215:             ) < 0.000001,
+0216:             "Skill allocation mismatch"
+0217:         );
+0218: 
+0219:         return {
+0220: 
+0221:             weeks: plan.weeks.length,
+0222: 
+0223:             tasks: count,
+0224: 
+0225:             deferred,
+0226: 
+0227:             hours: total
+0228:         };
+0229:     }
+0230: 
+0231:     function unmount() {
+0232: 
+0233:         panel?.remove();
+0234: 
+0235:         panel = null;
+0236:         currentPlan = null;
+0237:     }
+0238: 
+0239:     function render(plan, options = {}) {
+0240: 
+0241:         const metrics = validatePlan(plan);
+0242: 
+0243:         const anchor = options.anchor ||
+0244:             document.getElementById(
+0245:                 "epUnifiedAssessmentV2350"
+0246:             );
+0247: 
+0248:         require(
+0249:             anchor instanceof HTMLElement &&
+0250:             anchor.isConnected,
+0251:             "Renderer anchor missing"
+0252:         );
+0253: 
+0254:         const next = el("section");
+0255: 
+0256:         next.id = ID;
+0257: 
+0258:         next.dataset.major = plan.major_id;
+0259: 
+0260:         next.dataset.fingerprint =
+0261:             plan.roadmap_fingerprint || "";
+0262: 
+0263:         next.appendChild(
+0264:             el(
+0265:                 "h2",
+0266:                 "Lộ trình học tập cá nhân hóa"
+0267:             )
+0268:         );
+0269: 
+0270:         next.appendChild(
+0271:             el(
+0272:                 "p",
+0273:                 options.majorName || plan.major_id,
+0274:                 "ep25-subtitle"
+0275:             )
+0276:         );
+0277: 
+0278:         next.appendChild(
+0279:             el(
+0280:                 "p",
+0281:                 options.synthetic === true
+0282:                     ? "Dữ liệu kiểm thử - Chưa lưu"
+0283:                     : "Lộ trình xem trước - Chưa lưu",
+0284:                 "ep25-notice"
+0285:             )
+0286:         );
+0287: 
+0288:         const grid = el(
+0289:             "div", undefined, "ep25-grid"
+0290:         );
+0291: 
+0292:         const stats = [
+0293: 
+0294:             [
+0295:                 "Thời lượng",
+0296:                 metrics.weeks + " tuần"
+0297:             ],
+0298: 
+0299:             [
+0300:                 "Tổng giờ học",
+0301:                 metrics.hours + " giờ"
+0302:             ],
+0303: 
+0304:             [
+0305:                 "Nhiệm vụ học tập",
+0306:                 metrics.tasks
+0307:             ],
+0308: 
+0309:             [
+0310:                 "Giờ mỗi tuần",
+0311:                 plan.weekly_hours + " giờ"
+0312:             ],
+0313: 
+0314:             [
+0315:                 "Nhiệm vụ chờ phân bổ",
+0316:                 metrics.deferred
+0317:             ]
+0318:         ];
+0319: 
+0320:         for (const [label, value] of stats) {
+0321: 
+0322:             const card = el(
+0323:                 "div", undefined, "ep25-stat"
+0324:             );
+0325: 
+0326:             card.appendChild(
+0327:                 el("small", label)
+0328:             );
+0329: 
+0330:             card.appendChild(
+0331:                 el(
+0332:                     "div",
+0333:                     value,
+0334:                     "ep25-value"
+0335:                 )
+0336:             );
+0337: 
+0338:             grid.appendChild(card);
+0339:         }
+0340: 
+0341:         next.appendChild(grid);
+0342: 
+0343:         next.appendChild(
+0344:             el(
+0345:                 "h3",
+0346:                 "Phân bổ thời gian theo kỹ năng"
+0347:             )
+0348:         );
+0349: 
+0350:         for (
+0351:             const skill of
+0352:             plan.skill_allocation_summary
+0353:         ) {
+0354: 
+0355:             const hours =
+0356:                 skill.allocated_hours;
+0357: 
+0358:             next.appendChild(
+0359:                 el(
+0360:                     "div",
+0361:                     (skill.skill_name ||
+0362:                      skill.skill_id) +
+0363:                     " - " + hours + " giờ"
+0364:                 )
+0365:             );
+0366: 
+0367:             const track = el(
+0368:                 "div", undefined, "ep25-track"
+0369:             );
+0370: 
+0371:             const fill = el(
+0372:                 "div", undefined, "ep25-fill"
+0373:             );
+0374: 
+0375:             fill.style.width = Math.min(
+0376:                 100,
+0377:                 metrics.hours
+0378:                     ? hours / metrics.hours * 100
+0379:                     : 0
+0380:             ) + "%";
+0381: 
+0382:             track.appendChild(fill);
+0383:             next.appendChild(track);
+0384:         }
+0385: 
+0386:         next.appendChild(
+0387:             el(
+0388:                 "h3",
+0389:                 "Kế hoạch học tập theo tuần"
+0390:             )
+0391:         );
+0392: 
+0393:         for (const week of plan.weeks) {
+0394: 
+0395:             const details = el("details");
+0396: 
+0397:             details.dataset.week =
+0398:                 String(week.week);
+0399: 
+0400:             details.open = week.week === 1;
+0401: 
+0402:             details.appendChild(
+0403:                 el(
+0404:                     "summary",
+0405:                     "Tuần " + week.week +
+0406:                     " - " + week.tasks.length +
+0407:                     " nhiệm vụ - " +
+0408:                     week.total_hours + " giờ"
+0409:                 )
+0410:             );
+0411: 
+0412:             for (const task of week.tasks) {
+0413: 
+0414:                 const card = el(
+0415:                     "article",
+0416:                     undefined,
+0417:                     "ep25-task"
+0418:                 );
+0419: 
+0420:                 card.dataset.taskUid =
+0421:                     task.task_uid;
+0422: 
+0423:                 card.appendChild(
+0424:                     el(
+0425:                         "div",
+0426:                         task.title || "Nhiệm vụ học tập",
+0427:                         "ep25-task-title"
+0428:                     )
+0429:                 );
+0430: 
+0431:                 appendText(
+0432:                     card,
+0433:                     "Kỹ năng",
+0434:                     task.skill_name
+0435:                 );
+0436: 
+0437:                 appendText(
+0438:                     card,
+0439:                     "Thời lượng",
+0440:                     task.hours + " giờ"
+0441:                 );
+0442: 
+0443:                 appendText(
+0444:                     card,
+0445:                     "Chủ đề",
+0446:                     task.topic
+0447:                 );
+0448: 
+0449:                 appendText(
+0450:                     card,
+0451:                     "Mục tiêu học tập",
+0452:                     task.learning_objective
+0453:                 );
+0454: 
+0455:                 appendText(
+0456:                     card,
+0457:                     "Hoạt động học tập",
+0458:                     task.description
+0459:                 );
+0460: 
+0461:                 appendText(
+0462:                     card,
+0463:                     "Sản phẩm cần hoàn thành",
+0464:                     task.assessment_deliverable ||
+0465:                     task.deliverable
+0466:                 );
+0467: 
+0468:                 appendText(
+0469:                     card,
+0470:                     "Tiêu chí đánh giá",
+0471:                     task.assessment_criteria
+0472:                 );
+0473: 
+0474:                 details.appendChild(card);
+0475:             }
+0476: 
+0477:             for (
+0478:                 const task of
+0479:                 week.deferred_tasks || []
+0480:             ) {
+0481: 
+0482:                 const pending = el(
+0483:                     "article",
+0484:                     undefined,
+0485:                     "ep25-deferred"
+0486:                 );
+0487: 
+0488:                 pending.appendChild(
+0489:                     el(
+0490:                         "strong",
+0491:                         task.title ||
+0492:                         "Nhiệm vụ chờ phân bổ"
+0493:                     )
+0494:                 );
+0495: 
+0496:                 appendText(
+0497:                     pending,
+0498:                     "Trạng thái",
+0499:                     "Chưa được phân bổ thời gian"
+0500:                 );
+0501: 
+0502:                 details.appendChild(pending);
+0503:             }
+0504: 
+0505:             next.appendChild(details);
+0506:         }
+0507: 
+0508:         const close = el(
+0509:             "button",
+0510:             "Đóng lộ trình xem trước"
+0511:         );
+0512: 
+0513:         close.type = "button";
+0514: 
+0515:         close.addEventListener(
+0516:             "click", unmount
+0517:         );
+0518: 
+0519:         next.appendChild(close);
+0520: 
+0521:         const cloned = structuredClone(plan);
+0522: 
+0523:         unmount();
+0524: 
+0525:         anchor.insertAdjacentElement(
+0526:             "afterend", next
+0527:         );
+0528: 
+0529:         panel = next;
+0530:         currentPlan = cloned;
+0531: 
+0532:         return metrics;
+0533:     }
+0534: 
+0535:     function onRouteChange() {
+0536: 
+0537:         unmount();
+0538:     }
+0539: 
+0540:     window.addEventListener(
+0541:         "hashchange", onRouteChange
+0542:     );
+0543: 
+0544:     window.EduPathRoadmapRendererV25 =
+0545:         Object.freeze({
+0546: 
+0547:             version: VERSION,
+0548: 
+0549:             render,
+0550: 
+0551:             validatePlan,
+0552: 
+0553:             unmount,
+0554: 
+0555:             getPlan() {
+0556: 
+0557:                 return currentPlan
+0558:                     ? structuredClone(currentPlan)
+0559:                     : null;
+0560:             },
+0561: 
+0562:             getStatus() {
+0563: 
+0564:                 return {
+0565: 
+0566:                     Version: VERSION,
+0567: 
+0568:                     Mounted: !!panel?.isConnected,
+0569: 
+0570:                     Major:
+0571:                         currentPlan?.major_id || null,
+0572: 
+0573:                     Weeks:
+0574:                         currentPlan?.duration_weeks || 0,
+0575: 
+0576:                     Tasks:
+0577:                         currentPlan?.total_tasks || 0,
+0578: 
+0579:                     TotalHours:
+0580:                         currentPlan?.total_hours || 0,
+0581: 
+0582:                     Deferred:
+0583:                         currentPlan?.deferred_task_count || 0,
+0584: 
+0585:                     AutoSave: false,
+0586: 
+0587:                     AutoGenerate: false,
+0588: 
+0589:                     ProgressConnected: false,
+0590: 
+0591:                     LegacyHandlersReplaced: false
+0592:                 };
+0593:             },
+0594: 
+0595:             destroy() {
+0596: 
+0597:                 window.removeEventListener(
+0598:                     "hashchange", onRouteChange
+0599:                 );
+0600: 
+0601:                 unmount();
+0602: 
+0603:                 delete window.EduPathRoadmapRendererV25;
+0604:             }
+0605:         });
+0606: 
+0607: })();

@@ -1,0 +1,13 @@
+{
+  "ExpectedPaths": 38,
+  "LivePaths": 38,
+  "RawChangedPaths": 2,
+  "SemanticChangedPaths": 0,
+  "GlobalMetadataEqual": true,
+  "SecuritySchemesEqual": true,
+  "RawDifferences": [
+    "/api/eaut/v25/roadmap/generate",
+    "/api/eaut/v25/roadmap/validate"
+  ],
+  "SemanticDifferences": []
+}

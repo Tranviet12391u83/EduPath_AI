@@ -1,0 +1,58 @@
+﻿
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Backups
+99_Backups/
+Backups/
+
+# Logs
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Local files
+/07_Frontend/Ti*p*t*c*d*EduPath*AI*.html
+/07_Frontend/Ti*p*t*c*d*EduPath*AI*_files/
+/09_Documentation/B*ng*d*p*n*kh*o*s*t*edupath.docx
+/01_Data/config/edupath.gitignore
+/01_Data/config/gitinore
+
+# Sensitive files
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Database
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.db
+
+# Backup files
+*.bak

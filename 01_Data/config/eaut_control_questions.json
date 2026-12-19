@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CONTROL01",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Lý thuyết điều khiển ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL02",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Cảm biến công nghiệp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL03",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực PLC ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL04",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hệ thống SCADA ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL05",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điều khiển tự động ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL06",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vi điều khiển ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL07",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Mạng truyền thông công nghiệp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL08",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Robot công nghiệp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CONTROL09",
+    "group": "CONTROL_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn tự động hóa ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

@@ -1,0 +1,96 @@
+===== EAUT DATASET SCHEMA AUDIT =====
+
+===== edupath_pilot_processed.csv =====
+ROWS: 6
+DELIMITER: ,
+COLUMNS: 42
+COLUMN: student_id | MISSING: 0
+COLUMN: major | MISSING: 0
+COLUMN: year_of_study | MISSING: 0
+COLUMN: age_group | MISSING: 0
+COLUMN: gpa | MISSING: 1
+COLUMN: programming_grade | MISSING: 0
+COLUMN: database_grade | MISSING: 0
+COLUMN: statistics_grade | MISSING: 0
+COLUMN: network_grade | MISSING: 0
+COLUMN: english_grade | MISSING: 0
+COLUMN: study_hours_per_week | MISSING: 0
+COLUMN: attendance_rate | MISSING: 0
+COLUMN: project_experience | MISSING: 0
+COLUMN: self_learning_frequency | MISSING: 0
+COLUMN: career_goal | MISSING: 0
+COLUMN: python_self_level | MISSING: 0
+COLUMN: sql_self_level | MISSING: 0
+COLUMN: statistics_self_level | MISSING: 0
+COLUMN: data_visualization_self_level | MISSING: 0
+COLUMN: power_bi_self_level | MISSING: 0
+COLUMN: machine_learning_self_level | MISSING: 0
+COLUMN: english_self_level | MISSING: 0
+COLUMN: communication_self_level | MISSING: 0
+COLUMN: problem_solving_self_level | MISSING: 0
+COLUMN: python_test_score | MISSING: 0
+COLUMN: sql_test_score | MISSING: 0
+COLUMN: statistics_test_score | MISSING: 0
+COLUMN: data_visualization_test_score | MISSING: 0
+COLUMN: power_bi_test_score | MISSING: 0
+COLUMN: machine_learning_test_score | MISSING: 0
+COLUMN: english_test_score | MISSING: 0
+COLUMN: communication_test_score | MISSING: 0
+COLUMN: problem_solving_test_score | MISSING: 0
+COLUMN: python_skill | MISSING: 0
+COLUMN: sql_skill | MISSING: 0
+COLUMN: statistics_skill | MISSING: 0
+COLUMN: data_visualization_skill | MISSING: 0
+COLUMN: power_bi_skill | MISSING: 0
+COLUMN: machine_learning_skill | MISSING: 0
+COLUMN: english_skill | MISSING: 0
+COLUMN: communication_skill | MISSING: 0
+COLUMN: problem_solving_skill | MISSING: 0
+
+===== real_student_decisions.csv =====
+ROWS: 6
+DELIMITER: ,
+COLUMNS: 14
+COLUMN: student_id | MISSING: 0
+COLUMN: career_goal | MISSING: 0
+COLUMN: decision_mode | MISSING: 0
+COLUMN: risk_status | MISSING: 0
+COLUMN: cluster | MISSING: 0
+COLUMN: skill_urgency | MISSING: 0
+COLUMN: top_skill_gaps | MISSING: 0
+COLUMN: skills_with_gap | MISSING: 0
+COLUMN: critical_gaps | MISSING: 0
+COLUMN: high_gaps | MISSING: 0
+COLUMN: medium_gaps | MISSING: 0
+COLUMN: first_priority_skill | MISSING: 0
+COLUMN: first_recommendation | MISSING: 0
+COLUMN: decision_message | MISSING: 0
+
+===== real_student_recommendations.csv =====
+ROWS: 54
+DELIMITER: ,
+COLUMNS: 10
+COLUMN: student_id | MISSING: 0
+COLUMN: career_goal | MISSING: 0
+COLUMN: learning_rank | MISSING: 0
+COLUMN: skill | MISSING: 0
+COLUMN: current_score | MISSING: 0
+COLUMN: required_score | MISSING: 0
+COLUMN: gap | MISSING: 0
+COLUMN: priority | MISSING: 0
+COLUMN: learning_level | MISSING: 0
+COLUMN: recommendation | MISSING: 0
+
+===== real_student_skill_gaps.csv =====
+ROWS: 54
+DELIMITER: ,
+COLUMNS: 9
+COLUMN: student_id | MISSING: 0
+COLUMN: career_goal | MISSING: 0
+COLUMN: skill | MISSING: 0
+COLUMN: current_score | MISSING: 0
+COLUMN: required_score | MISSING: 0
+COLUMN: gap | MISSING: 0
+COLUMN: priority | MISSING: 0
+COLUMN: priority_weight | MISSING: 0
+COLUMN: learning_rank | MISSING: 0

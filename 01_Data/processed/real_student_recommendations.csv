@@ -1,0 +1,55 @@
+﻿student_id,career_goal,learning_rank,skill,current_score,required_score,gap,priority,learning_level,recommendation
+STU_001,Data Analyst,1,data_visualization,22.86,75,52.14,Critical,Foundation,Basic chart selection and visualization principles
+STU_001,Data Analyst,2,communication,22.86,65,42.14,Critical,Foundation,Basic communication and clear idea expression
+STU_001,Data Analyst,3,sql,46.66,80,33.34,Critical,Intermediate,"JOIN, GROUP BY, subqueries and aggregate functions"
+STU_001,Data Analyst,4,power_bi,46.66,75,28.34,High,Intermediate,"Data modeling, DAX measures and interactive dashboards"
+STU_001,Data Analyst,5,statistics,46.66,70,23.34,High,Intermediate,"Probability distributions, correlation and hypothesis testing"
+STU_001,Data Analyst,6,python,70.48,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_001,Data Analyst,7,machine_learning,70.48,40,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_001,Data Analyst,8,english,70.48,60,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_001,Data Analyst,9,problem_solving,70.48,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_002,Data Analyst,1,python,5.71,70,64.29,Critical,Foundation,"Python syntax, variables, data types, conditions and loops"
+STU_002,Data Analyst,2,data_visualization,29.52,75,45.48,Critical,Foundation,Basic chart selection and visualization principles
+STU_002,Data Analyst,3,statistics,29.52,70,40.48,Critical,Foundation,"Mean, median, variance and basic probability"
+STU_002,Data Analyst,4,sql,53.34,80,26.66,High,Intermediate,"JOIN, GROUP BY, subqueries and aggregate functions"
+STU_002,Data Analyst,5,communication,53.34,65,11.66,Medium,Intermediate,"Team communication, presentation and requirement clarification"
+STU_002,Data Analyst,6,machine_learning,29.52,40,10.48,Medium,Foundation,Machine Learning concepts and supervised vs unsupervised learning
+STU_002,Data Analyst,7,power_bi,77.14,75,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_002,Data Analyst,8,english,77.14,60,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_002,Data Analyst,9,problem_solving,77.14,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_003,Data Analyst,1,statistics,5.71,70,64.29,Critical,Foundation,"Mean, median, variance and basic probability"
+STU_003,Data Analyst,2,sql,29.52,80,50.48,Critical,Foundation,"SELECT, WHERE, ORDER BY and basic SQL"
+STU_003,Data Analyst,3,data_visualization,29.52,75,45.48,Critical,Foundation,Basic chart selection and visualization principles
+STU_003,Data Analyst,4,python,29.52,70,40.48,Critical,Foundation,"Python syntax, variables, data types, conditions and loops"
+STU_003,Data Analyst,5,power_bi,53.34,75,21.66,High,Intermediate,"Data modeling, DAX measures and interactive dashboards"
+STU_003,Data Analyst,6,machine_learning,29.52,40,10.48,Medium,Foundation,Machine Learning concepts and supervised vs unsupervised learning
+STU_003,Data Analyst,7,english,77.14,60,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_003,Data Analyst,8,communication,77.14,65,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_003,Data Analyst,9,problem_solving,77.14,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_004,Business Analyst,1,communication,22.86,85,62.14,Critical,Foundation,Basic communication and clear idea expression
+STU_004,Business Analyst,2,english,22.86,70,47.14,Critical,Foundation,"Basic vocabulary, grammar and reading comprehension"
+STU_004,Business Analyst,3,problem_solving,46.66,80,33.34,Critical,Intermediate,"Root-cause analysis, debugging and solution comparison"
+STU_004,Business Analyst,4,statistics,22.86,55,32.14,Critical,Foundation,"Mean, median, variance and basic probability"
+STU_004,Business Analyst,5,power_bi,46.66,75,28.34,High,Intermediate,"Data modeling, DAX measures and interactive dashboards"
+STU_004,Business Analyst,6,sql,46.66,65,18.34,Medium,Intermediate,"JOIN, GROUP BY, subqueries and aggregate functions"
+STU_004,Business Analyst,7,python,22.86,40,17.14,Medium,Foundation,"Python syntax, variables, data types, conditions and loops"
+STU_004,Business Analyst,8,data_visualization,70.48,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_004,Business Analyst,9,machine_learning,46.66,25,0.0,No Gap,Intermediate,Maintain current competency and continue advanced practice
+STU_005,Data Analyst,1,data_visualization,35.24,75,39.76,Critical,Foundation,Basic chart selection and visualization principles
+STU_005,Data Analyst,2,sql,46.66,80,33.34,Critical,Intermediate,"JOIN, GROUP BY, subqueries and aggregate functions"
+STU_005,Data Analyst,3,english,40.95,60,19.05,Medium,Intermediate,"Technical English, email writing and presentation vocabulary"
+STU_005,Data Analyst,4,power_bi,59.05,75,15.95,Medium,Intermediate,"Data modeling, DAX measures and interactive dashboards"
+STU_005,Data Analyst,5,python,64.76,70,5.24,Low,Intermediate,"Functions, data structures, file handling and Pandas"
+STU_005,Data Analyst,6,problem_solving,64.76,70,5.24,Low,Intermediate,"Root-cause analysis, debugging and solution comparison"
+STU_005,Data Analyst,7,statistics,88.57,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_005,Data Analyst,8,machine_learning,46.66,40,0.0,No Gap,Intermediate,Maintain current competency and continue advanced practice
+STU_005,Data Analyst,9,communication,94.29,65,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_006,Data Analyst,1,data_visualization,40.95,75,34.05,Critical,Intermediate,"Matplotlib, dashboard design and visual storytelling"
+STU_006,Data Analyst,2,power_bi,53.34,75,21.66,High,Intermediate,"Data modeling, DAX measures and interactive dashboards"
+STU_006,Data Analyst,3,sql,64.76,80,15.24,Medium,Intermediate,"JOIN, GROUP BY, subqueries and aggregate functions"
+STU_006,Data Analyst,4,python,59.05,70,10.95,Medium,Intermediate,"Functions, data structures, file handling and Pandas"
+STU_006,Data Analyst,5,statistics,64.76,70,5.24,Low,Intermediate,"Probability distributions, correlation and hypothesis testing"
+STU_006,Data Analyst,6,machine_learning,53.34,40,0.0,No Gap,Intermediate,Maintain current competency and continue advanced practice
+STU_006,Data Analyst,7,english,64.76,60,0.0,No Gap,Intermediate,Maintain current competency and continue advanced practice
+STU_006,Data Analyst,8,communication,82.86,65,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice
+STU_006,Data Analyst,9,problem_solving,94.29,70,0.0,No Gap,Advanced,Maintain current competency and continue advanced practice

@@ -1,0 +1,172 @@
+{
+  "major_id": "THERMAL",
+  "version": "1.0",
+  "status": "draft",
+  "skills": {
+    "T01": {
+      "skill_name": "Nhiệt động lực học",
+      "topics": [
+        {
+          "topic": "Các đại lượng và trạng thái nhiệt động",
+          "learning_objective": "Nhận biết và sử dụng đúng các đại lượng trạng thái nhiệt động cơ bản.",
+          "learning_activity": "Ôn tập lý thuyết, lập bảng đơn vị đo và giải 5 bài tập cơ bản.",
+          "deliverable": "Bảng tổng hợp công thức và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập."
+        },
+        {
+          "topic": "Định luật nhiệt động lực học",
+          "learning_objective": "Giải thích được định luật I và định luật II nhiệt động lực học ở mức cơ bản.",
+          "learning_activity": "Ôn tập hai định luật, phân tích 2 ví dụ và giải 5 bài tập về cân bằng năng lượng.",
+          "deliverable": "Sơ đồ tổng hợp hai định luật và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và giải thích được các bước tính."
+        },
+        {
+          "topic": "Quá trình và chu trình nhiệt",
+          "learning_objective": "Phân biệt được các quá trình nhiệt cơ bản và mô tả được một chu trình nhiệt đơn giản.",
+          "learning_activity": "So sánh các quá trình nhiệt, vẽ sơ đồ và giải 4 bài tập phân tích chu trình.",
+          "deliverable": "Bảng so sánh các quá trình, sơ đồ chu trình và 4 bài tập.",
+          "assessment_criteria": "Giải đúng ít nhất 3/4 bài tập và mô tả đúng trình tự chu trình."
+        },
+        {
+          "topic": "Giải bài tập tổng hợp",
+          "learning_objective": "Vận dụng kiến thức nhiệt động lực học để giải bài toán tổng hợp.",
+          "learning_activity": "Giải 5 bài tập tổng hợp từ cơ bản đến vận dụng và tự phân tích lỗi sai.",
+          "deliverable": "Bộ 5 bài tập có lời giải và bảng tự đánh giá kết quả.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và xác định được lỗi cần cải thiện."
+        }
+      ]
+    },
+    "T02": {
+      "skill_name": "Truyền nhiệt",
+      "topics": [
+        {
+          "topic": "Dẫn nhiệt",
+          "learning_objective": "Giải thích cơ chế dẫn nhiệt và vận dụng định luật Fourier trong bài toán cơ bản.",
+          "learning_activity": "Ôn tập định luật Fourier, vẽ sơ đồ truyền nhiệt qua vách phẳng và giải 5 bài tập.",
+          "deliverable": "Sơ đồ dẫn nhiệt và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và ghi đúng đơn vị."
+        },
+        {
+          "topic": "Đối lưu nhiệt",
+          "learning_objective": "Phân biệt đối lưu tự nhiên và cưỡng bức; sử dụng hệ số trao đổi nhiệt trong bài toán cơ bản.",
+          "learning_activity": "So sánh hai hình thức đối lưu, phân tích 2 ví dụ và giải 4 bài tập.",
+          "deliverable": "Bảng so sánh đối lưu và 4 bài tập có lời giải.",
+          "assessment_criteria": "Phân loại đúng 2 hình thức đối lưu và giải đúng ít nhất 3/4 bài tập."
+        },
+        {
+          "topic": "Bức xạ nhiệt",
+          "learning_objective": "Giải thích cơ chế bức xạ nhiệt và vận dụng định luật Stefan-Boltzmann.",
+          "learning_activity": "Tìm hiểu hệ số phát xạ, phân tích 2 tình huống và giải 4 bài tập bức xạ.",
+          "deliverable": "Bảng tổng hợp công thức và 4 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 3/4 bài tập và sử dụng đúng đơn vị nhiệt độ."
+        },
+        {
+          "topic": "Bài toán truyền nhiệt tổng hợp",
+          "learning_objective": "Phân tích và giải bài toán kết hợp dẫn nhiệt, đối lưu và bức xạ.",
+          "learning_activity": "Phân tích sơ đồ truyền nhiệt và giải 5 bài tập tổng hợp.",
+          "deliverable": "Bộ 5 bài tập có lời giải và bảng tự đánh giá.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và xác định đúng các cơ chế truyền nhiệt."
+        }
+      ]
+    },
+    "T03": {
+      "skill_name": "Cơ học chất lưu",
+      "topics": [
+        {
+          "topic": "Áp suất và tính chất chất lưu",
+          "learning_objective": "Phân biệt áp suất tuyệt đối và áp suất dư; sử dụng đúng các đại lượng cơ bản của chất lưu.",
+          "learning_activity": "Ôn tập áp suất, khối lượng riêng, trọng lượng riêng và giải 5 bài tập chuyển đổi, tính toán.",
+          "deliverable": "Bảng tổng hợp đại lượng, đơn vị và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và ghi đúng đơn vị."
+        },
+        {
+          "topic": "Phương trình liên tục",
+          "learning_objective": "Giải thích nguyên lý bảo toàn khối lượng và vận dụng phương trình liên tục cho dòng chảy ổn định.",
+          "learning_activity": "Phân tích 2 ví dụ về lưu lượng, vẽ sơ đồ ống thay đổi tiết diện và giải 5 bài tập.",
+          "deliverable": "Sơ đồ dòng chảy và 5 bài tập tính lưu lượng, vận tốc.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và xác định đúng điều kiện áp dụng."
+        },
+        {
+          "topic": "Phương trình năng lượng dòng chảy",
+          "learning_objective": "Vận dụng phương trình Bernoulli trong bài toán dòng chảy cơ bản và nêu được các giả thiết.",
+          "learning_activity": "Phân tích các thành phần năng lượng, vẽ sơ đồ và giải 4 bài tập Bernoulli.",
+          "deliverable": "Bảng tổng hợp các thành phần năng lượng và 4 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 3/4 bài tập và nêu đúng giả thiết sử dụng."
+        },
+        {
+          "topic": "Tổn thất áp suất trong đường ống",
+          "learning_objective": "Nhận diện tổn thất dọc đường và tổn thất cục bộ; tính được tổn thất áp suất trong đường ống đơn giản.",
+          "learning_activity": "Phân loại các nguồn tổn thất, phân tích sơ đồ đường ống và giải 5 bài tập.",
+          "deliverable": "Sơ đồ đường ống, bảng phân loại tổn thất và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và phân biệt đúng hai nhóm tổn thất."
+        }
+      ]
+    },
+    "T04": {
+      "skill_name": "Chu trình lạnh",
+      "topics": [
+        {
+          "topic": "Các bộ phận của hệ thống lạnh",
+          "learning_objective": "Nhận diện các bộ phận chính của hệ thống lạnh nén hơi và giải thích chức năng từng bộ phận.",
+          "learning_activity": "Quan sát sơ đồ hệ thống lạnh, xác định máy nén, dàn ngưng, van tiết lưu, dàn bay hơi và làm 5 câu hỏi.",
+          "deliverable": "Sơ đồ có chú thích 4 bộ phận và bảng mô tả chức năng.",
+          "assessment_criteria": "Xác định đúng 4/4 bộ phận và trả lời đúng ít nhất 4/5 câu hỏi."
+        },
+        {
+          "topic": "Nguyên lý chu trình lạnh nén hơi",
+          "learning_objective": "Mô tả đúng trình tự các quá trình trong chu trình lạnh nén hơi cơ bản.",
+          "learning_activity": "Vẽ sơ đồ chu trình, xác định chiều chuyển động môi chất và phân tích 4 giai đoạn.",
+          "deliverable": "Sơ đồ chu trình lạnh có mũi tên và bảng giải thích 4 giai đoạn.",
+          "assessment_criteria": "Sắp xếp đúng 4/4 giai đoạn và giải thích đúng chức năng của từng giai đoạn."
+        },
+        {
+          "topic": "Phân tích thông số vận hành",
+          "learning_objective": "Đọc và phân tích các thông số vận hành cơ bản của hệ thống lạnh.",
+          "learning_activity": "Phân tích 2 bộ dữ liệu giả lập về áp suất, nhiệt độ và công suất; giải 4 câu hỏi.",
+          "deliverable": "Bảng thông số vận hành, nhận xét 2 tình huống và 4 câu trả lời.",
+          "assessment_criteria": "Giải đúng ít nhất 3/4 câu hỏi và sử dụng đúng đơn vị."
+        },
+        {
+          "topic": "Bài tập phân tích chu trình lạnh",
+          "learning_objective": "Vận dụng kiến thức chu trình lạnh để phân tích bài toán vận hành cơ bản.",
+          "learning_activity": "Giải 5 bài tập tổng hợp về chu trình lạnh, công nén và hệ số hiệu quả làm lạnh COP.",
+          "deliverable": "Bộ 5 bài tập có lời giải và bảng tự đánh giá.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và giải thích được ý nghĩa COP."
+        }
+      ]
+    },
+    "T05": {
+      "skill_name": "Điều hòa không khí",
+      "topics": [
+        {
+          "topic": "Nguyên lý điều hòa không khí",
+          "learning_objective": "Giải thích nguyên lý điều hòa không khí và phân biệt quá trình làm lạnh, gia nhiệt và khử ẩm.",
+          "learning_activity": "Ôn tập các thông số không khí ẩm, phân tích 3 tình huống xử lý không khí và trả lời 5 câu hỏi.",
+          "deliverable": "Bảng so sánh các quá trình xử lý không khí và 5 câu trả lời.",
+          "assessment_criteria": "Trả lời đúng ít nhất 4/5 câu hỏi và phân biệt đúng 3 quá trình."
+        },
+        {
+          "topic": "Các thành phần hệ thống HVAC",
+          "learning_objective": "Nhận diện các thành phần cơ bản của hệ thống HVAC và giải thích chức năng từng thành phần.",
+          "learning_activity": "Quan sát sơ đồ HVAC, nhận diện AHU, FCU, quạt, bộ lọc và đường ống gió; hoàn thành 5 câu hỏi.",
+          "deliverable": "Sơ đồ HVAC có chú thích và bảng mô tả chức năng thiết bị.",
+          "assessment_criteria": "Nhận diện đúng ít nhất 4/5 thành phần và mô tả đúng chức năng."
+        },
+        {
+          "topic": "Phân tích sơ đồ hệ thống",
+          "learning_objective": "Đọc được sơ đồ HVAC cơ bản và giải thích hướng chuyển động của không khí.",
+          "learning_activity": "Phân tích 2 sơ đồ HVAC, xác định gió tươi, gió cấp, gió hồi và gió thải.",
+          "deliverable": "Hai sơ đồ được chú thích và bảng giải thích luồng không khí.",
+          "assessment_criteria": "Xác định đúng các luồng không khí trong cả 2 sơ đồ."
+        },
+        {
+          "topic": "Bài tập ứng dụng HVAC",
+          "learning_objective": "Vận dụng kiến thức HVAC để phân tích tình huống thiết kế và vận hành cơ bản.",
+          "learning_activity": "Giải 5 bài tập tình huống về lưu lượng gió, nhiệt độ, độ ẩm và lựa chọn phương án HVAC.",
+          "deliverable": "Bộ 5 bài tập có lời giải và bảng tự đánh giá.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và giải thích được phương án lựa chọn."
+        }
+      ]
+    }
+  }
+}

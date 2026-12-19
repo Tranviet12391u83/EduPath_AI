@@ -1,0 +1,83 @@
+[
+  {
+    "id": "HOTEL01",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiệp vụ lễ tân ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL02",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiệp vụ buồng phòng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL03",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị nhà hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL04",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị khách sạn ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL05",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Chăm sóc khách hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL06",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị nhân sự ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL07",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị doanh thu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL08",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Marketing khách sạn ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "HOTEL09",
+    "group": "HOTEL_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn và chất lượng dịch vụ ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

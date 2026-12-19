@@ -1,0 +1,90 @@
+/* ===== EDUPATH_LEARNING_ANALYTICS_1I4B_CSS =====
+   Home dashboard only. Inherits the established Home polish design tokens.
+   Never changes the theme controller, global background, navbar or Hero.
+*/
+#personalDashboardSection #epLearningAnalytics {
+    --la-text: var(--eh-text, #202747);
+    --la-muted: var(--eh-muted, #5b6580);
+    --la-card: var(--eh-card, #f8faff);
+    --la-border: var(--eh-border, #dce3f4);
+    --la-accent: #765bd5;
+    --la-accent-soft: rgba(118,91,213,.12);
+    --la-remaining: #dce2f1;
+    --la-grid: #e5e9f4;
+    margin-top: 26px;
+    padding-top: 26px;
+    border-top: 1px solid var(--la-border);
+    min-width: 0;
+    color: var(--la-text);
+}
+html[data-ep-theme="dark"] #personalDashboardSection #epLearningAnalytics {
+    --la-accent: #bda8ff;
+    --la-accent-soft: rgba(189,168,255,.15);
+    --la-remaining: #535d76;
+    --la-grid: #47516a;
+}
+#epLearningAnalytics *, #epLearningAnalytics *::before, #epLearningAnalytics *::after { box-sizing: border-box; }
+#epLearningAnalytics .ep-la-heading { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+#epLearningAnalytics .ep-la-title { color: var(--la-text); font-weight: 760; letter-spacing: -.025em; font-size: clamp(19px,2.1vw,22px); line-height: 1.35; margin: 0 0 5px; }
+#epLearningAnalytics .ep-la-subtitle { margin: 0; color: var(--la-muted); font-size: 13px; line-height: 1.65; }
+#epLearningAnalytics .ep-la-major-badge { color: var(--la-accent); background: var(--la-accent-soft); border: 1px solid var(--la-border); padding: 7px 12px; border-radius: 999px; font-size: 12px; font-weight: 750; white-space: nowrap; }
+#epLearningAnalytics .ep-la-empty { border: 1px dashed var(--la-border); background: var(--la-card); color: var(--la-muted); padding: 18px; border-radius: 16px; margin: 0; line-height: 1.65; }
+#epLearningAnalytics .ep-la-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-bottom: 16px; }
+#epLearningAnalytics .ep-la-metric { border: 1px solid var(--la-border); background: var(--la-card); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+#epLearningAnalytics .ep-la-metric:nth-child(1) { border-top: 3px solid #8b78df; }
+#epLearningAnalytics .ep-la-metric:nth-child(2) { border-top: 3px solid #35ab9a; }
+#epLearningAnalytics .ep-la-metric:nth-child(3) { border-top: 3px solid #778ce8; }
+#epLearningAnalytics .ep-la-metric-label { color: var(--la-muted); font-size: 12px; font-weight: 650; line-height: 1.5; }
+#epLearningAnalytics .ep-la-metric-number { color: var(--la-text); font-size: clamp(21px,2.6vw,29px); line-height: 1.25; letter-spacing: -.02em; overflow-wrap: anywhere; }
+#epLearningAnalytics .ep-la-metric-detail { color: var(--la-muted); line-height: 1.5; font-size: 11px; }
+#epLearningAnalytics .ep-la-charts { display: grid; grid-template-columns: 1fr; gap: 14px; }
+#epLearningAnalytics .ep-la-chart-panel { background: var(--la-card); border: 1px solid var(--la-border); border-radius: 18px; padding: clamp(16px,2.5vw,22px); min-width: 0; }
+#epLearningAnalytics .ep-la-chart-head h4 { margin: 0 0 6px; color: var(--la-text); font-size: 15px; font-weight: 750; }
+#epLearningAnalytics .ep-la-chart-head p { margin: 0; color: var(--la-muted); font-size: 12px; line-height: 1.55; }
+#epLearningAnalytics .ep-la-legend { display: flex; flex-wrap: wrap; gap: 16px; margin: 18px 0 8px; }
+#epLearningAnalytics .ep-la-legend-item { display: inline-flex; align-items: center; gap: 7px; color: var(--la-muted); font-size: 11px; }
+#epLearningAnalytics .ep-la-swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+#epLearningAnalytics .ep-la-swatch-completed { background: var(--la-accent); }
+#epLearningAnalytics .ep-la-swatch-remaining { background: var(--la-remaining); }
+#epLearningAnalytics .ep-la-bars-scroll { width: 100%; overflow-x: auto; overscroll-behavior-x: contain; padding: 4px 0 8px; }
+#epLearningAnalytics .ep-la-bars-scroll:focus-visible { outline: 2px solid var(--la-accent); outline-offset: 2px; border-radius: 8px; }
+#epLearningAnalytics .ep-la-bars { display: grid; grid-template-columns: repeat(var(--ep-week-count,8), minmax(48px,1fr)); gap: 12px; min-width: max(100%, var(--ep-bars-min, 520px)); padding: 0 8px; }
+#epLearningAnalytics .ep-la-bar-column { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+#epLearningAnalytics .ep-la-bar-count { font-variant-numeric: tabular-nums; color: var(--la-text); font-weight: 750; font-size: 12px; }
+#epLearningAnalytics .ep-la-bar-track { width: min(100%,44px); height: 138px; display: flex; align-items: flex-end; justify-content: center; }
+#epLearningAnalytics .ep-la-bar-stack { width: 100%; display: flex; flex-direction: column; overflow: hidden; border-radius: 9px 9px 4px 4px; background: var(--la-remaining); min-height: 0; }
+#epLearningAnalytics .ep-la-bar-remaining { background: var(--la-remaining); min-height: 0; }
+#epLearningAnalytics .ep-la-bar-completed { background: linear-gradient(180deg,#9581f3,var(--la-accent)); min-height: 0; }
+#epLearningAnalytics .ep-la-week-label { color: var(--la-muted); font-weight: 650; font-size: 12px; }
+#epLearningAnalytics .ep-la-line-wrap { width: 100%; margin-top: 12px; }
+#epLearningAnalytics .ep-la-line-wrap svg { width: 100%; height: auto; overflow: visible; display: block; }
+#epLearningAnalytics .ep-la-gridline { stroke: var(--la-grid); stroke-width: 1; stroke-dasharray: 3 5; }
+#epLearningAnalytics .ep-la-axis-label { fill: var(--la-muted); font-size: 11px; font-weight: 600; }
+#epLearningAnalytics .ep-la-area { fill: var(--la-accent-soft); stroke: none; }
+#epLearningAnalytics .ep-la-line { fill: none; stroke: var(--la-accent); stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+#epLearningAnalytics .ep-la-dot { fill: var(--la-accent); stroke: var(--la-card); stroke-width: 2.2; }
+#epLearningAnalytics .ep-la-footnote { margin: 4px 0 0; font-size: 11px; line-height: 1.6; color: var(--la-muted); }
+#epLearningAnalytics .ep-la-details { margin-top: 14px; border: 1px solid var(--la-border); border-radius: 14px; background: var(--la-card); }
+#epLearningAnalytics .ep-la-details summary { padding: 12px 15px; color: var(--la-text); font-size: 13px; font-weight: 700; cursor: pointer; }
+#epLearningAnalytics .ep-la-details summary:focus-visible { outline: 2px solid var(--la-accent); outline-offset: 2px; }
+#epLearningAnalytics .ep-la-table-scroll { overflow-x: auto; }
+#epLearningAnalytics .ep-la-table { width: 100%; border-collapse: collapse; font-size: 12px; color: var(--la-text); min-width: 460px; }
+#epLearningAnalytics .ep-la-table :is(th,td) { padding: 11px 13px; text-align: left; border-top: 1px solid var(--la-border); }
+#epLearningAnalytics .ep-la-table th { color: var(--la-muted); font-weight: 750; }
+#epLearningAnalytics .ep-la-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 16px; }
+#epLearningAnalytics .ep-la-footer p { margin: 0; color: var(--la-muted); font-size: 11px; line-height: 1.6; }
+#epLearningAnalytics .ep-la-link { display: inline-flex; border: 1px solid var(--la-border); background: var(--la-accent-soft); color: var(--la-accent); text-decoration: none; border-radius: 999px; padding: 8px 13px; font-size: 12px; font-weight: 750; white-space: nowrap; }
+#epLearningAnalytics .ep-la-link:hover { filter: brightness(.96); }
+#epLearningAnalytics .ep-la-link:focus-visible { outline: 2px solid var(--la-accent); outline-offset: 2px; }
+@media (max-width: 700px) { #epLearningAnalytics .ep-la-metrics { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { #epLearningAnalytics .ep-la-chart-panel { padding: 14px; } #epLearningAnalytics .ep-la-bars { gap: 9px; } #epLearningAnalytics .ep-la-metric { padding: 14px; } }
+@media (prefers-reduced-motion: reduce) { #epLearningAnalytics * { animation: none !important; transition: none !important; } }
+/* ===== END EDUPATH_LEARNING_ANALYTICS_1I4B_CSS ===== */
+
+/* 1I4 FINAL: plan vs actual, isolated to analytics widget. */
+#epLearningAnalytics .ep-la-line-legend { margin-top: 14px; margin-bottom: 4px; }
+#epLearningAnalytics .ep-la-line-swatch { display: inline-block; width: 22px; height: 0; border-top: 3px solid var(--la-accent); }
+#epLearningAnalytics .ep-la-line-swatch-target { border-top: 2px dashed var(--la-muted); }
+#epLearningAnalytics .ep-la-target-line { fill: none; stroke: var(--la-muted); stroke-width: 2.2; stroke-dasharray: 7 6; stroke-linejoin: round; opacity: .85; }
+#epLearningAnalytics .ep-la-target-dot { fill: var(--la-card); stroke: var(--la-muted); stroke-width: 1.8; }
+#epLearningAnalytics .ep-la-dot, #epLearningAnalytics .ep-la-target-dot { cursor: help; }

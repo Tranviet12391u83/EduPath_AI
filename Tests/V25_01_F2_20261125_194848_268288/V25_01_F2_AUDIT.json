@@ -1,0 +1,105 @@
+{
+  "Version": "25.01.F.2",
+  "Status": "PASS",
+  "Pass": 21,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 21,
+  "PendingMajorsInspected": 18,
+  "ValidQuestionSources": 18,
+  "MajorsWithNonRatingQuestions": 0,
+  "NonRatingQuestions": 0,
+  "VerifiedLegacyCareerMajors": 2,
+  "CareerSkillMappingComplete": false,
+  "ProductionInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_F2_20261125_194848_268288",
+  "Tests": [
+    {
+      "Test": "edupath_k14.sqlite3_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_STABLE.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_MAJOR_REGISTRY_V25.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_multimajor_engine.py_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_01_F1_AUDIT.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_CAREER_REGISTRY_V25.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "GLOBAL_CAREER_REQUIREMENTS.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_F1_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Pending_18_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_18_Majors_Accounted_For",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_18_Question_Structures_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Question_Profiles_Exported",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Question_Sources_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "edupath_k14.sqlite3_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_STABLE.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_MAJOR_REGISTRY_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_multimajor_engine.py_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_01_F1_AUDIT.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_CAREER_REGISTRY_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "GLOBAL_CAREER_REQUIREMENTS.json_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

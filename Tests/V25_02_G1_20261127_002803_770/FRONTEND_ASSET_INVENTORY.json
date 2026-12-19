@@ -1,0 +1,1003 @@
+[
+  {
+    "Type": "JS",
+    "Order": 0,
+    "Reference": "js/eaut_student_profile.js",
+    "Path": "07_Frontend/js/eaut_student_profile.js",
+    "SHA256": "c24b634d5a9625ca62e0df315052babc74c9bf85bc764824bd5e65aa5313f776"
+  },
+  {
+    "Type": "JS",
+    "Order": 1,
+    "Reference": "js/eaut_profile_ui.js",
+    "Path": "07_Frontend/js/eaut_profile_ui.js",
+    "SHA256": "e68f4f4f6b5ac526b9b91a2be48ba90aada8440147045c5fba544953c4da994d"
+  },
+  {
+    "Type": "JS",
+    "Order": 2,
+    "Reference": "js/eaut_profile_update.js",
+    "Path": "07_Frontend/js/eaut_profile_update.js",
+    "SHA256": "a44b20b9813b3c08b3ac758ac96436416eff4f5bc59f2191d19fd1d772056a61"
+  },
+  {
+    "Type": "JS",
+    "Order": 3,
+    "Reference": "js/eaut_profile_update_controller.js",
+    "Path": "07_Frontend/js/eaut_profile_update_controller.js",
+    "SHA256": "75542aa4118814a0c1a837852125a1831b7b449bfbb7d6e90d537daf6fdb5461"
+  },
+  {
+    "Type": "JS",
+    "Order": 4,
+    "Reference": "js/eaut_profile_controller.js",
+    "Path": "07_Frontend/js/eaut_profile_controller.js",
+    "SHA256": "e744900900b8c6aa882d3ff7cd3f479456f16219eb8f8d10c73d0c6b5ee9c17a"
+  },
+  {
+    "Type": "JS",
+    "Order": 5,
+    "Reference": "js/eaut.js",
+    "Path": "07_Frontend/js/eaut.js",
+    "SHA256": "ec567070ea4e659b3d760a01c26069de94a4711891d436ef1629055b6a94ba1c"
+  },
+  {
+    "Type": "JS",
+    "Order": 6,
+    "Reference": "js/eaut_progress.js",
+    "Path": "07_Frontend/js/eaut_progress.js",
+    "SHA256": "74d13e95030c166e1ff3d9787cca3b9297ce006925ae1406e66d3d8b336f0d73"
+  },
+  {
+    "Type": "JS",
+    "Order": 7,
+    "Reference": "js/eaut_progress_summary.js",
+    "Path": "07_Frontend/js/eaut_progress_summary.js",
+    "SHA256": "9a278175d7e1268adad22a2d760c77032ec79a0059f5f55976d0ac0e9a58cd42"
+  },
+  {
+    "Type": "JS",
+    "Order": 8,
+    "Reference": "js/eaut_roadmap_store.js",
+    "Path": "07_Frontend/js/eaut_roadmap_store.js",
+    "SHA256": "85d8df3eac084ad9ce5fafd044ee62d2d94efcfaa210fdac5449cfba685b9a79"
+  },
+  {
+    "Type": "JS",
+    "Order": 9,
+    "Reference": "js/eaut_form.js",
+    "Path": "07_Frontend/js/eaut_form.js",
+    "SHA256": "724828d7c4c7ddaa7f56edb851ff51fee756ef709e2f3cda58661f838d7a77ce"
+  },
+  {
+    "Type": "JS",
+    "Order": 10,
+    "Reference": "js/eaut_it_form.js",
+    "Path": "07_Frontend/js/eaut_it_form.js",
+    "SHA256": "b09b66ad18ef3978a5310b210b3a88c2efba8f09aa44aec9689bc06fc2997e1c"
+  },
+  {
+    "Type": "JS",
+    "Order": 11,
+    "Reference": "js/eaut_dashboard_controller.js",
+    "Path": "07_Frontend/js/eaut_dashboard_controller.js",
+    "SHA256": "b6b82211595858889b1ea14143bd7c109b2daddd6e135c7ae2cd1ab6454419e9"
+  },
+  {
+    "Type": "JS",
+    "Order": 12,
+    "Reference": "js/eaut_dashboard_ui.js",
+    "Path": "07_Frontend/js/eaut_dashboard_ui.js",
+    "SHA256": "3caddf3ac2f2d93bf5e37409c54939ea0248b3e0258ffc1b5465757d9bd21c1b"
+  },
+  {
+    "Type": "JS",
+    "Order": 13,
+    "Reference": "js/eaut_theme.js",
+    "Path": "07_Frontend/js/eaut_theme.js",
+    "SHA256": "f45e0160f5d8c72ef17aa7b7ba6701aeb1334dc8b37352dd76e5414a89c0a1d9"
+  },
+  {
+    "Type": "JS",
+    "Order": 14,
+    "Reference": "js/eaut_roadmap_timeline.js",
+    "Path": "07_Frontend/js/eaut_roadmap_timeline.js",
+    "SHA256": "e347271d3761ea1a87b9b5211f1c3efd72320396afcb781fa1302c7447ee630a"
+  },
+  {
+    "Type": "JS",
+    "Order": 15,
+    "Reference": "js/eaut_roadmap_timeline_auto.js",
+    "Path": "07_Frontend/js/eaut_roadmap_timeline_auto.js",
+    "SHA256": "e53cac5362fa1d9affea163b10c75688bfc05740d27e85fbf180077ded408a9a"
+  },
+  {
+    "Type": "JS",
+    "Order": 16,
+    "Reference": "js/eaut_roadmap_progress_sync.js",
+    "Path": "07_Frontend/js/eaut_roadmap_progress_sync.js",
+    "SHA256": "9967773aa5a3921fa7165e9e161e93279f30f27dd838d785f3e426b002f1d54e"
+  },
+  {
+    "Type": "JS",
+    "Order": 17,
+    "Reference": "js/eaut_spa_navigation.js",
+    "Path": "07_Frontend/js/eaut_spa_navigation.js",
+    "SHA256": "348418caaccb42b8cf925e614c258358f26e0e841574126767dd41df3b43b46d"
+  },
+  {
+    "Type": "JS",
+    "Order": 18,
+    "Reference": "js/eaut_academic_integration.js",
+    "Path": "07_Frontend/js/eaut_academic_integration.js",
+    "SHA256": "3d3e35883ce894490878a82b7682e96f00baaa707643941eedd0ec9a2533de37"
+  },
+  {
+    "Type": "JS",
+    "Order": 19,
+    "Reference": "js/eaut_academic_student_form.js",
+    "Path": "07_Frontend/js/eaut_academic_student_form.js",
+    "SHA256": "51b9ec6965817b21226f97bfe6a98bd93c106d5b913f002eb8e4cdff576d8415"
+  },
+  {
+    "Type": "JS",
+    "Order": 20,
+    "Reference": "js/eaut_academic_v2_extension.js",
+    "Path": "07_Frontend/js/eaut_academic_v2_extension.js",
+    "SHA256": "9f313ebc4760bbd69853d6714c3b914649558750db6a2effd8f5ecf9d2c536aa"
+  },
+  {
+    "Type": "JS",
+    "Order": 21,
+    "Reference": "js/eaut_academic_v2_storage.js",
+    "Path": "07_Frontend/js/eaut_academic_v2_storage.js",
+    "SHA256": "40ccde4ded8b276dec1567ea227c77491887d7910141be756f75c22037f4c4f8"
+  },
+  {
+    "Type": "JS",
+    "Order": 22,
+    "Reference": "js/eaut_academic_v2_restore.js",
+    "Path": "07_Frontend/js/eaut_academic_v2_restore.js",
+    "SHA256": "462f860b769c7d7def13943fe52e507cc9296690bfca177506515d309a1ddb59"
+  },
+  {
+    "Type": "JS",
+    "Order": 23,
+    "Reference": "js/eaut_ai_reveal_v1.js",
+    "Path": "07_Frontend/js/eaut_ai_reveal_v1.js",
+    "SHA256": "8da547eaa9431ef7f48245a202310e68cb3827aa286d8a361702a2909c5fa0c5"
+  },
+  {
+    "Type": "JS",
+    "Order": 24,
+    "Reference": "js/eaut_progress_dashboard_v1.js",
+    "Path": "07_Frontend/js/eaut_progress_dashboard_v1.js",
+    "SHA256": "c0a68660d7e45396223ece8abe93e70163166ac5c213c4eb9c5757c297154fb6"
+  },
+  {
+    "Type": "JS",
+    "Order": 25,
+    "Reference": "js/eaut_about_v1.js",
+    "Path": "07_Frontend/js/eaut_about_v1.js",
+    "SHA256": "23fb777a3d31e86a638e06d97642e9b857b71953904f1a03376eb19a93590a8e"
+  },
+  {
+    "Type": "JS",
+    "Order": 26,
+    "Reference": "js/eaut_v2_csv_exporter.js",
+    "Path": "07_Frontend/js/eaut_v2_csv_exporter.js",
+    "SHA256": "159507ead99c4e8eed0cd36d4760d60e66f50b6f8dc50c7cd83ec1f0ded6572c"
+  },
+  {
+    "Type": "JS",
+    "Order": 27,
+    "Reference": "js/eaut_v2_csv_export_controller.js",
+    "Path": "07_Frontend/js/eaut_v2_csv_export_controller.js",
+    "SHA256": "075e7b6b58e72213aed56242cf1e1c686e050f3f1c008ea5c05565ae501d1ba1"
+  },
+  {
+    "Type": "JS",
+    "Order": 28,
+    "Reference": "js/eaut_v2_csv_export_ui.js",
+    "Path": "07_Frontend/js/eaut_v2_csv_export_ui.js",
+    "SHA256": "a3cdd49cbb8237f9d13354d842a6612c147754076921871d71d3c94e11871257"
+  },
+  {
+    "Type": "JS",
+    "Order": 29,
+    "Reference": "js/eaut_daily_tasks_v1.js",
+    "Path": "07_Frontend/js/eaut_daily_tasks_v1.js",
+    "SHA256": "0e639a82ae950edd2edf0ee7cef0607039007bd3d113b4f6a6079b6cd60e8ef1"
+  },
+  {
+    "Type": "JS",
+    "Order": 30,
+    "Reference": "js/eaut_learning_analytics_v1.js",
+    "Path": "07_Frontend/js/eaut_learning_analytics_v1.js",
+    "SHA256": "872b1ead6bc16b0087e6faea45d30f2bdb890fd565083ff73704cc03497d3c5e"
+  },
+  {
+    "Type": "JS",
+    "Order": 31,
+    "Reference": "js/eaut_home_layout_v1.js",
+    "Path": "07_Frontend/js/eaut_home_layout_v1.js",
+    "SHA256": "39d3152d43f5ecf5e093c1cd5d2c36b5621ec8825aaf541f8c96d88c483eebe2"
+  },
+  {
+    "Type": "JS",
+    "Order": 32,
+    "Reference": "js/eaut_home_sticky_summary_v1.js",
+    "Path": "07_Frontend/js/eaut_home_sticky_summary_v1.js",
+    "SHA256": "8ddbef0811fb9ebdc84eec6da91258b90e8dd650f211942c989248130ec81935"
+  },
+  {
+    "Type": "JS",
+    "Order": 33,
+    "Reference": "js/eaut_home_sticky_boundary_v1.js",
+    "Path": "07_Frontend/js/eaut_home_sticky_boundary_v1.js",
+    "SHA256": "d50895ebbf20df398e8801edba869cdc104cb993d8423a841168e2de45c9b803"
+  },
+  {
+    "Type": "JS",
+    "Order": 34,
+    "Reference": "js/eaut_skill_overview_v1.js",
+    "Path": "07_Frontend/js/eaut_skill_overview_v1.js",
+    "SHA256": "d1d58c065dfc07aa8eb51b2d62436f4e0ab7f8095909cc2ebf660b40ca3b07a2"
+  },
+  {
+    "Type": "JS",
+    "Order": 35,
+    "Reference": "js/eaut_skill_gap_v1.js",
+    "Path": "07_Frontend/js/eaut_skill_gap_v1.js",
+    "SHA256": "65bddb8bed0776531d0a2313c5a380fa5997d559b17c4502e251e3ddbf526d91"
+  },
+  {
+    "Type": "JS",
+    "Order": 36,
+    "Reference": "js/eaut_learning_recommendations_v1.js",
+    "Path": "07_Frontend/js/eaut_learning_recommendations_v1.js",
+    "SHA256": "ad72ebfc5383d7e1412d0854f34cb46c4ccd5340a377bd394543fdeb2fdfc167"
+  },
+  {
+    "Type": "JS",
+    "Order": 37,
+    "Reference": "js/eaut_profile_roles_1p2.js",
+    "Path": "07_Frontend/js/eaut_profile_roles_1p2.js",
+    "SHA256": "e22530f78c32faef3723a2767b20e50fb96cae57bd039b810fbee0d27ba949e4"
+  },
+  {
+    "Type": "JS",
+    "Order": 38,
+    "Reference": "js/eaut_account_ui_1p3e.js",
+    "Path": "07_Frontend/js/eaut_account_ui_1p3e.js",
+    "SHA256": "1e4824892bb19efe02ec32b1e2dff3281324f44c7f937d8296e1d0643762c74e"
+  },
+  {
+    "Type": "JS",
+    "Order": 39,
+    "Reference": "js/eaut_simple_portal_v1.js",
+    "Path": "07_Frontend/js/eaut_simple_portal_v1.js",
+    "SHA256": "efe549ea23d0452dc3bda4364c24ac42d4ff0ca255f32db70a3369e4528e037d"
+  },
+  {
+    "Type": "JS",
+    "Order": 40,
+    "Reference": "js/eaut_header_final_1p3h.js",
+    "Path": "07_Frontend/js/eaut_header_final_1p3h.js",
+    "SHA256": "191eee8cc3e1b00bc24f734f0ba5bb48b97c48bcf0a7b19e87e430d5879afd1a"
+  },
+  {
+    "Type": "JS",
+    "Order": 41,
+    "Reference": "js/eaut_profile_role_visibility_1p4b.js",
+    "Path": "07_Frontend/js/eaut_profile_role_visibility_1p4b.js",
+    "SHA256": "38799750669d26a2a65bd2e9969a4d524cbc5a53842aaff798309c23ef6657af"
+  },
+  {
+    "Type": "JS",
+    "Order": 42,
+    "Reference": "js/eaut_profile_session_1p4f.js",
+    "Path": "07_Frontend/js/eaut_profile_session_1p4f.js",
+    "SHA256": "54c35937470d462ea1ecc243cdc8fba582a73a04e1a3812d3c32e4ba90cf0007"
+  },
+  {
+    "Type": "JS",
+    "Order": 43,
+    "Reference": "js/eaut_student_profile_route_1p4k115.js",
+    "Path": "07_Frontend/js/eaut_student_profile_route_1p4k115.js",
+    "SHA256": "a94c402dd17f1ff11e39735d0ecce9af33fc7d2d26bb1b8ba455f09548c13a53"
+  },
+  {
+    "Type": "JS",
+    "Order": 44,
+    "Reference": "js/eaut_student_route_fix_1p4k13c2.js",
+    "Path": "07_Frontend/js/eaut_student_route_fix_1p4k13c2.js",
+    "SHA256": "0d0a0564c9690d33a2aa5033f2755c251d37a53ee390e7f793ddb2ee84d661b9"
+  },
+  {
+    "Type": "JS",
+    "Order": 45,
+    "Reference": "js/eaut_a4_navigation.js",
+    "Path": "07_Frontend/js/eaut_a4_navigation.js",
+    "SHA256": "f26dcb3330211c58c4ff6d5512ed08e7bc5581b2102f719677f0079182f6a15c"
+  },
+  {
+    "Type": "JS",
+    "Order": 46,
+    "Reference": "js/eaut_a45_student_tools.js",
+    "Path": "07_Frontend/js/eaut_a45_student_tools.js",
+    "SHA256": "5cee4bcc6c4f59daded572d30993ae17a270eba6d62af0a8feaf9219812489c6"
+  },
+  {
+    "Type": "JS",
+    "Order": 47,
+    "Reference": "js/eaut_multimajor_ui_v1.js",
+    "Path": "07_Frontend/js/eaut_multimajor_ui_v1.js",
+    "SHA256": "62284b5857072ff8aa3629440a8574fcecbdd1de9558486ea9ff8d7483b4574c"
+  },
+  {
+    "Type": "JS",
+    "Order": 48,
+    "Reference": "js/eaut_multimajor_results_v1.js",
+    "Path": "07_Frontend/js/eaut_multimajor_results_v1.js",
+    "SHA256": "a5b79fa1ddd46cf5fe068168ea7ac5a5c439440d17d9f489f663d12749b2afa3"
+  },
+  {
+    "Type": "JS",
+    "Order": 49,
+    "Reference": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "Path": "07_Frontend/js/eaut_multimajor_roadmap_bridge_v1.js",
+    "SHA256": "009d769ae793fb69f219717fec2935ca2441ffdcc6de8f6f09a7a1d7df5d40c8"
+  },
+  {
+    "Type": "JS",
+    "Order": 50,
+    "Reference": "js/eaut_mm_roadmap_autorestore_v1.js?v=2.2.20261121_225819_090",
+    "Path": "07_Frontend/js/eaut_mm_roadmap_autorestore_v1.js",
+    "SHA256": "9e9bb92b5134ae3ca5196fbf80a39ca2e7d5f56c730dbeb8c1b506eed749e07b"
+  },
+  {
+    "Type": "JS",
+    "Order": 51,
+    "Reference": "js/eaut_mm_progress_v1.js",
+    "Path": "07_Frontend/js/eaut_mm_progress_v1.js",
+    "SHA256": "42be921e2e02c0bf283a27e32ad5ed1522c4151938fe0cc4c16729d1b6cb676a"
+  },
+  {
+    "Type": "JS",
+    "Order": 52,
+    "Reference": "js/eaut_progress_unified_v1.js?v=1.2.0",
+    "Path": "07_Frontend/js/eaut_progress_unified_v1.js",
+    "SHA256": "4b51ab665e8a8fc2a454becedc1a5a4215a10f495d732c2c023e80012d3dc382"
+  },
+  {
+    "Type": "JS",
+    "Order": 53,
+    "Reference": "js/eaut_unified_major_selector_v2.js?v=2.0.0",
+    "Path": "07_Frontend/js/eaut_unified_major_selector_v2.js",
+    "SHA256": "bd33db66e2a39df705e79c57f13b78aa3edad27aede42dcfafd8fd5de7f89cd5"
+  },
+  {
+    "Type": "JS",
+    "Order": 54,
+    "Reference": "js/eaut_progress_multimajor_controller_v2.js?v=2.0.0",
+    "Path": "07_Frontend/js/eaut_progress_multimajor_controller_v2.js",
+    "SHA256": "b95b63e5410a822a2f8ad0382747a8cd4b719869eba96230b132b619d3fa6ab1"
+  },
+  {
+    "Type": "JS",
+    "Order": 55,
+    "Reference": "js/eaut_roadmap_progress_sync_v21.js?v=2.1.2.20261121_235040_917",
+    "Path": "07_Frontend/js/eaut_roadmap_progress_sync_v21.js",
+    "SHA256": "eab4b38b803ea77dea0420b0f50ec56fa985ef87132dc92df7bdba2f94613bb2"
+  },
+  {
+    "Type": "JS",
+    "Order": 56,
+    "Reference": "js/eaut_legacy_roadmap_renderer_v1.js?v=1.3.1.20261121_233652_222",
+    "Path": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+    "SHA256": "ead769c2829bf494ee9383b68f7803233bfc13ab0594113ffa27cacd5018e3c1"
+  },
+  {
+    "Type": "JS",
+    "Order": 57,
+    "Reference": "js/eaut_legacy_roadmap_stats_v14.js?v=1.4.0.20261121_234041_311",
+    "Path": "07_Frontend/js/eaut_legacy_roadmap_stats_v14.js",
+    "SHA256": "20316d3b5536e26a46ac916b6e25c4d2b2e420079d4a44f07ae6c728858446a4"
+  },
+  {
+    "Type": "JS",
+    "Order": 58,
+    "Reference": "js/eaut_thermal_live_sync_v16.js?v=1.6.0.20261121_234310_395",
+    "Path": "07_Frontend/js/eaut_thermal_live_sync_v16.js",
+    "SHA256": "74938162dcc5a812a4d1a0eb8d55d368b6bff592e3cbd5fd28d783d23e4fe4f0"
+  },
+  {
+    "Type": "JS",
+    "Order": 59,
+    "Reference": "js/eaut_ai_dashboard_v2348.js?v=2348fix2",
+    "Path": "07_Frontend/js/eaut_ai_dashboard_v2348.js",
+    "SHA256": "3b274f10849164e5684be2fa6287d684b54c27bf5782af461d5d02aa4c7ac889"
+  },
+  {
+    "Type": "JS",
+    "Order": 60,
+    "Reference": "js/eaut_academic_dashboard_v2349.js?v=2349b2",
+    "Path": "07_Frontend/js/eaut_academic_dashboard_v2349.js",
+    "SHA256": "50c175cd1e920aa9c0700997c7cd3752349333d00ce5c96d7c02715db57b1b4b"
+  },
+  {
+    "Type": "JS",
+    "Order": 61,
+    "Reference": "js/eaut_unified_assessment_v2350.js?v=2350D",
+    "Path": "07_Frontend/js/eaut_unified_assessment_v2350.js",
+    "SHA256": "c966b766c67924728d5bab8242dab14f61257bc34ccf9804e80d278ce02af0e9"
+  },
+  {
+    "Type": "JS",
+    "Order": 62,
+    "Reference": "js/eaut_skill_analytics_v2351.js?v=2351B",
+    "Path": "07_Frontend/js/eaut_skill_analytics_v2351.js",
+    "SHA256": "fe91621c26d18693df49bfd20a3f3d02940b5646a916371f1c739ca02774b25c"
+  },
+  {
+    "Type": "JS",
+    "Order": 63,
+    "Reference": "js/eaut_intelligent_analysis_v2352.js?v=2352A",
+    "Path": "07_Frontend/js/eaut_intelligent_analysis_v2352.js",
+    "SHA256": "acbb8d12e5eda2bb2180c2a093d6b332cd5bd4cde09d3643ab6f96a75735702d"
+  },
+  {
+    "Type": "JS",
+    "Order": 64,
+    "Reference": "js/eaut_ml_integration_v2352.js?v=2352B",
+    "Path": "07_Frontend/js/eaut_ml_integration_v2352.js",
+    "SHA256": "aec069c9fcc8a63f0e6edef932fffe597e8d408a531c02c02757ee24e14ce165"
+  },
+  {
+    "Type": "JS",
+    "Order": 65,
+    "Reference": "js/eaut_advanced_academic_v2352.js?v=2352C",
+    "Path": "07_Frontend/js/eaut_advanced_academic_v2352.js",
+    "SHA256": "476981d91ebd2fa55bf4696785f893e8da9977da7b15de8a4454908261b36f9b"
+  },
+  {
+    "Type": "JS",
+    "Order": 66,
+    "Reference": "js/eaut_ai_sidebar_route_fix_v2352.js?v=2352FIX2",
+    "Path": "07_Frontend/js/eaut_ai_sidebar_route_fix_v2352.js",
+    "SHA256": "39a344fe2fddfa3af05bdf048d4da522fdcd82c0bdb401e7e57df8e1b13f4909"
+  },
+  {
+    "Type": "JS",
+    "Order": 67,
+    "Reference": "js/eaut_personalized_recommendations_v2353.js?v=2353A",
+    "Path": "07_Frontend/js/eaut_personalized_recommendations_v2353.js",
+    "SHA256": "3f4ca9a38acfb85790d2f74fd3d122622f0de9222645d9f6c873beed879d7f70"
+  },
+  {
+    "Type": "JS",
+    "Order": 68,
+    "Reference": "js/eaut_auto_analysis_v2353.js?v=2353FIX2",
+    "Path": "07_Frontend/js/eaut_auto_analysis_v2353.js",
+    "SHA256": "213c9aaa028bc61da947483849fe819549f8d0e34f9bc218ea7bb0fe374f62df"
+  },
+  {
+    "Type": "JS",
+    "Order": 69,
+    "Reference": "js/eaut_smart_tasks_v2353.js?v=2353B2",
+    "Path": "07_Frontend/js/eaut_smart_tasks_v2353.js",
+    "SHA256": "8a215dd6219239e5fec392f76e3844d1107498b1b36cd3ec3ad5b6a18fc6a28f"
+  },
+  {
+    "Type": "JS",
+    "Order": 70,
+    "Reference": "js/eaut_ai_workspace_v2353.js?v=2353C3",
+    "Path": "07_Frontend/js/eaut_ai_workspace_v2353.js",
+    "SHA256": "334e0c2e822059b3154ad534750cd4b09706fe1a07c4ac417cfeab1649bce474"
+  },
+  {
+    "Type": "JS",
+    "Order": 71,
+    "Reference": "js/eaut_roadmap_dashboard_v24.js?v=2402B_FIX2",
+    "Path": "07_Frontend/js/eaut_roadmap_dashboard_v24.js",
+    "SHA256": "882c25cb0db58d3e4712fd7d84877dc7aa799d3723bc249ae6832a3c701e498a"
+  },
+  {
+    "Type": "JS",
+    "Order": 72,
+    "Reference": "js/eaut_learning_timeline_v24.js?v=2403C",
+    "Path": "07_Frontend/js/eaut_learning_timeline_v24.js",
+    "SHA256": "ddfd68cdc67bc108ef628e658b6f73abbc728f351c1a2a2c3fe5a90f2b74414a"
+  },
+  {
+    "Type": "JS",
+    "Order": 73,
+    "Reference": "js/eaut_roadmap_cleanup_v24.js?v=2403D2",
+    "Path": "07_Frontend/js/eaut_roadmap_cleanup_v24.js",
+    "SHA256": "819f503741643eead8793b83b38dbc51ea5b6c9d2fe1382441c864c85cd4176e"
+  },
+  {
+    "Type": "JS",
+    "Order": 74,
+    "Reference": "js/eaut_major_identity_v24.js?v=2403E2",
+    "Path": "07_Frontend/js/eaut_major_identity_v24.js",
+    "SHA256": "dcbfa7c221e570993d9113b9eb554efac266473f4f697056cdbfc8bee000031a"
+  },
+  {
+    "Type": "JS",
+    "Order": 75,
+    "Reference": "js/eaut_task_filter_v24.js?v=2404C2",
+    "Path": "07_Frontend/js/eaut_task_filter_v24.js",
+    "SHA256": "67361afd8b15d52ee4d9a1bc828668d2fd46921990c6c19a425b103fa5340a0d"
+  },
+  {
+    "Type": "JS",
+    "Order": 76,
+    "Reference": "js/eaut_roadmap_workspace_v24.js?v=2407UIFIX6",
+    "Path": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+    "SHA256": "cbbc4f0e769e7ffd8aeb20d4d75cb0cfb71963746e428fb7609b432e830517b5"
+  },
+  {
+    "Type": "JS",
+    "Order": 77,
+    "Reference": "js/eaut_learning_details_v24.js?v=2406D2",
+    "Path": "07_Frontend/js/eaut_learning_details_v24.js",
+    "SHA256": "f86c8a5623e3d0081ada4b331b058e155fcd55c99095d1260ee054e0f5146fb2"
+  },
+  {
+    "Type": "JS",
+    "Order": 78,
+    "Reference": "js/eaut_ai_workspace_alignment_v24.js?v=2407FIX3",
+    "Path": "07_Frontend/js/eaut_ai_workspace_alignment_v24.js",
+    "SHA256": "e6dca2b6073f824cebffacd1258abb30422550655f73e255b57a10e1cd7b3f1e"
+  },
+  {
+    "Type": "JS",
+    "Order": 79,
+    "Reference": "js/eaut_progress_stable_v24.js?v=2407EFIX4",
+    "Path": "07_Frontend/js/eaut_progress_stable_v24.js",
+    "SHA256": "e2ee69bbec32366932827498e9c86de0ef33a4ab59731bac23cc19b74a5de1a9"
+  },
+  {
+    "Type": "CSS",
+    "Order": 0,
+    "Reference": "css/eaut.css",
+    "Path": "07_Frontend/css/eaut.css",
+    "SHA256": "8a8b8afc4feab6e14193504397c1b691902f923228d4a2bf2f68c8c5f435f18e"
+  },
+  {
+    "Type": "CSS",
+    "Order": 1,
+    "Reference": "css/eaut_personal_dashboard.css",
+    "Path": "07_Frontend/css/eaut_personal_dashboard.css",
+    "SHA256": "fa26c1c21768ae5225994664ef660534424b03f36ade5b28f8ccfb3048fbddb6"
+  },
+  {
+    "Type": "CSS",
+    "Order": 2,
+    "Reference": "css/eaut_minimal_purple.css",
+    "Path": "07_Frontend/css/eaut_minimal_purple.css",
+    "SHA256": "9e4f5f09ee4894b05f097314aafa8fa1d24ebc62386f0eeafbaafe83d8e8020f"
+  },
+  {
+    "Type": "CSS",
+    "Order": 3,
+    "Reference": "css/eaut_roadmap_timeline.css",
+    "Path": "07_Frontend/css/eaut_roadmap_timeline.css",
+    "SHA256": "9e88a85c021709959e111a73b3947fa631ce321ca45b8832213753ba0187144d"
+  },
+  {
+    "Type": "CSS",
+    "Order": 4,
+    "Reference": "css/eaut_dark_mode_fix.css",
+    "Path": "07_Frontend/css/eaut_dark_mode_fix.css",
+    "SHA256": "b518b16af2ad427c76717fe4417dcd0f742034eb85181c4ca3ca9d110ae4c469"
+  },
+  {
+    "Type": "CSS",
+    "Order": 5,
+    "Reference": "css/eaut_ui_unified_v2.css",
+    "Path": "07_Frontend/css/eaut_ui_unified_v2.css",
+    "SHA256": "18bd405691cf64691ae9a010fc1cea055212758c94f2c98493a1bf5843ada5db"
+  },
+  {
+    "Type": "CSS",
+    "Order": 6,
+    "Reference": "css/eaut_roadmap_visual_v3.css",
+    "Path": "07_Frontend/css/eaut_roadmap_visual_v3.css",
+    "SHA256": "c81363b97e298d3e58f83a558ed92aef36a632903194ef451c2eb85e5ce7738a"
+  },
+  {
+    "Type": "CSS",
+    "Order": 7,
+    "Reference": "css/eaut_dark_refinement_v31.css",
+    "Path": "07_Frontend/css/eaut_dark_refinement_v31.css",
+    "SHA256": "420ca14a2dbec1f7441756d95f99e8cfe946966295dbce3e0065a217418be67c"
+  },
+  {
+    "Type": "CSS",
+    "Order": 8,
+    "Reference": "css/eaut_buttons_v32.css",
+    "Path": "07_Frontend/css/eaut_buttons_v32.css",
+    "SHA256": "ee9b4801c2605b4c41de1ec6782f171835bc5481fc52744f93253e3ba0e83c0f"
+  },
+  {
+    "Type": "CSS",
+    "Order": 9,
+    "Reference": "css/eaut_page_transitions_v1.css",
+    "Path": "07_Frontend/css/eaut_page_transitions_v1.css",
+    "SHA256": "e3509e9f055cf57184aaf2aabb839e3fc25104d3b175ca5095662105a17b32c2"
+  },
+  {
+    "Type": "CSS",
+    "Order": 10,
+    "Reference": "css/eaut_ai_reveal_v1.css",
+    "Path": "07_Frontend/css/eaut_ai_reveal_v1.css",
+    "SHA256": "4246af95311c715e51213311e3e7ac686274254793095b0b191dd3ecc6a10505"
+  },
+  {
+    "Type": "CSS",
+    "Order": 11,
+    "Reference": "css/eaut_progress_dashboard_v1.css",
+    "Path": "07_Frontend/css/eaut_progress_dashboard_v1.css",
+    "SHA256": "b4e09ba8545cb3222a1c7a277e4305f99c8e23549895db3e48381b509a0f3137"
+  },
+  {
+    "Type": "CSS",
+    "Order": 12,
+    "Reference": "css/eaut_about_v1.css",
+    "Path": "07_Frontend/css/eaut_about_v1.css",
+    "SHA256": "09f8a96d9287e6025dc02e4702f670ab21634b3ce715526717bfbcdaf00ea09d"
+  },
+  {
+    "Type": "CSS",
+    "Order": 13,
+    "Reference": "css/eaut_home_background_v1.css",
+    "Path": "07_Frontend/css/eaut_home_background_v1.css",
+    "SHA256": "6aa63130fd0f4c5b9ac43a4750b83848af46f3caed2c1ed858b66197a820f41b"
+  },
+  {
+    "Type": "CSS",
+    "Order": 14,
+    "Reference": "css/eaut_theme_background_v1.css",
+    "Path": "07_Frontend/css/eaut_theme_background_v1.css",
+    "SHA256": "1de6662d8474e60cd266a443e0367c18e47384186662a145f9f238b2373f5c3d"
+  },
+  {
+    "Type": "CSS",
+    "Order": 15,
+    "Reference": "css/eaut_home_polish_v1.css",
+    "Path": "07_Frontend/css/eaut_home_polish_v1.css",
+    "SHA256": "1b689b0828e9e8ba8ae71b0e64ca57499a731ea18ed81811da14586b44c9f5aa"
+  },
+  {
+    "Type": "CSS",
+    "Order": 16,
+    "Reference": "css/eaut_daily_tasks_v1.css",
+    "Path": "07_Frontend/css/eaut_daily_tasks_v1.css",
+    "SHA256": "c6adcd1a843d0d30c78066f8f16ede459214227873b6e19c39a118e2869fd5e4"
+  },
+  {
+    "Type": "CSS",
+    "Order": 17,
+    "Reference": "css/eaut_home_hero_dark_v1b.css",
+    "Path": "07_Frontend/css/eaut_home_hero_dark_v1b.css",
+    "SHA256": "3619e768bda5dbf967aa88c74553f7cef15647a1aac1ee02dea38204d1a09bdc"
+  },
+  {
+    "Type": "CSS",
+    "Order": 18,
+    "Reference": "css/eaut_learning_analytics_v1.css",
+    "Path": "07_Frontend/css/eaut_learning_analytics_v1.css",
+    "SHA256": "2412856f1a39f2c0f6365c6c53cff9c97dcc217381c7aece7a83dffa312a528a"
+  },
+  {
+    "Type": "CSS",
+    "Order": 19,
+    "Reference": "css/eaut_home_layout_v1.css",
+    "Path": "07_Frontend/css/eaut_home_layout_v1.css",
+    "SHA256": "d904a3dfcd63a4a5800d79fd883627502b547cd4b3eba904b121096997540b9b"
+  },
+  {
+    "Type": "CSS",
+    "Order": 20,
+    "Reference": "css/eaut_home_sticky_summary_v1.css",
+    "Path": "07_Frontend/css/eaut_home_sticky_summary_v1.css",
+    "SHA256": "879cdc3306ee0dd41dbd05a1ca83c845e1740cdfdc283b0938a289b0208fdb47"
+  },
+  {
+    "Type": "CSS",
+    "Order": 21,
+    "Reference": "css/eaut_home_sticky_boundary_v1.css",
+    "Path": "07_Frontend/css/eaut_home_sticky_boundary_v1.css",
+    "SHA256": "42ccf7ca2ee1f12462711d71e690312908f950bb67de78a5096b7e6f286c7b7f"
+  },
+  {
+    "Type": "CSS",
+    "Order": 22,
+    "Reference": "css/eaut_skill_overview_v1.css",
+    "Path": "07_Frontend/css/eaut_skill_overview_v1.css",
+    "SHA256": "e8d5862242a863b93ff1a5f09471ce2925d28664109cfa2add588d4247aab063"
+  },
+  {
+    "Type": "CSS",
+    "Order": 23,
+    "Reference": "css/eaut_skill_gap_v1.css",
+    "Path": "07_Frontend/css/eaut_skill_gap_v1.css",
+    "SHA256": "69e6d4d1829566196af9095d920f54e4876d6422804658027ac023fabde32dfc"
+  },
+  {
+    "Type": "CSS",
+    "Order": 24,
+    "Reference": "css/eaut_learning_recommendations_v1.css",
+    "Path": "07_Frontend/css/eaut_learning_recommendations_v1.css",
+    "SHA256": "9fe360bd05d2064feab2f14cd3e6372d13b9e576040d9f7f48c3631b5338dbe5"
+  },
+  {
+    "Type": "CSS",
+    "Order": 25,
+    "Reference": "css/eaut_profile_roles_1p2.css",
+    "Path": "07_Frontend/css/eaut_profile_roles_1p2.css",
+    "SHA256": "5adc160ec24e12dbd3cfe5eeba533a464886929025427d048fc53fe3929599e4"
+  },
+  {
+    "Type": "CSS",
+    "Order": 26,
+    "Reference": "css/eaut_profile_cleanup_1p2_a2.css",
+    "Path": "07_Frontend/css/eaut_profile_cleanup_1p2_a2.css",
+    "SHA256": "ee9c722a97ec33f752a18c3d348401ce7e0d65b56094a8caaee7b8cebee441fb"
+  },
+  {
+    "Type": "CSS",
+    "Order": 27,
+    "Reference": "css/eaut_profile_isolation_1p2_a4.css",
+    "Path": "07_Frontend/css/eaut_profile_isolation_1p2_a4.css",
+    "SHA256": "bfe741663983fa6c1816636ee95eef1f60bce2e4983f75338e7b7fef203ab664"
+  },
+  {
+    "Type": "CSS",
+    "Order": 28,
+    "Reference": "css/eaut_profile_cards_1p2_a5.css",
+    "Path": "07_Frontend/css/eaut_profile_cards_1p2_a5.css",
+    "SHA256": "224c63e5da573f285b731af9c6eb0539afde75ef469ac2b7ff6fcdf0e7a40a12"
+  },
+  {
+    "Type": "CSS",
+    "Order": 29,
+    "Reference": "css/eaut_profile_theme_1p2_a6.css",
+    "Path": "07_Frontend/css/eaut_profile_theme_1p2_a6.css",
+    "SHA256": "d8b21d9f7cd459b9634091264134057408c1fe4ca3586fe071ebf971060ee978"
+  },
+  {
+    "Type": "CSS",
+    "Order": 30,
+    "Reference": "css/eaut_profile_role_visibility_1p4b.css",
+    "Path": "07_Frontend/css/eaut_profile_role_visibility_1p4b.css",
+    "SHA256": "83a23132f15f84e8e403721b1eef23df9dac297deb72dc8ea8764515c1c0a108"
+  },
+  {
+    "Type": "CSS",
+    "Order": 31,
+    "Reference": "css/eaut_header_center_1p4e.css",
+    "Path": "07_Frontend/css/eaut_header_center_1p4e.css",
+    "SHA256": "eea052093bd5fcb56803bb3e9950416a72c0400e524d8b174bf06a4691093a01"
+  },
+  {
+    "Type": "CSS",
+    "Order": 32,
+    "Reference": "css/eaut_profile_page_fix_1p4i2.css",
+    "Path": "07_Frontend/css/eaut_profile_page_fix_1p4i2.css",
+    "SHA256": "209a72a28d5d1de11f6c3f16b9d7a91d77468616cdc06f7670e43b9d25bbd924"
+  },
+  {
+    "Type": "CSS",
+    "Order": 33,
+    "Reference": "css/eaut_advisor_dashboard_fix_1p4k107.css",
+    "Path": "07_Frontend/css/eaut_advisor_dashboard_fix_1p4k107.css",
+    "SHA256": "52bd355b29a0c3bcb9396cd902d0d543849ba60444924bf44811dc3420afdcca"
+  },
+  {
+    "Type": "CSS",
+    "Order": 34,
+    "Reference": "css/eaut_student_profile_route_1p4k115.css",
+    "Path": "07_Frontend/css/eaut_student_profile_route_1p4k115.css",
+    "SHA256": "feda65ad8adc7954d9fc1714b0a5c3be53177ca4a39a726b366f4ea92989da40"
+  },
+  {
+    "Type": "CSS",
+    "Order": 35,
+    "Reference": "css/eaut_simple_portal_v1.css",
+    "Path": "07_Frontend/css/eaut_simple_portal_v1.css",
+    "SHA256": "d7b60a1ea7df261b33e0da80eec9c066bebf3e93ff79f3cbc90cb031875d295d"
+  },
+  {
+    "Type": "CSS",
+    "Order": 36,
+    "Reference": "css/eaut_multimajor_ui_v1.css",
+    "Path": "07_Frontend/css/eaut_multimajor_ui_v1.css",
+    "SHA256": "3c6b369d2565fef48fde8d09c44b8e3d9ffa4e7073bb2ce8fc087571899517a7"
+  },
+  {
+    "Type": "CSS",
+    "Order": 37,
+    "Reference": "css/eaut_multimajor_results_v1.css",
+    "Path": "07_Frontend/css/eaut_multimajor_results_v1.css",
+    "SHA256": "cf723d5f1b57f33db57a37ebe4230e109b88453c00c4e601e162e3c27c6108d8"
+  },
+  {
+    "Type": "CSS",
+    "Order": 38,
+    "Reference": "css/eaut_dashboard_theme_v233.css",
+    "Path": "07_Frontend/css/eaut_dashboard_theme_v233.css",
+    "SHA256": "fce8b4d32d19bbec3c2e515e174e526832541564fcd40579e463d0b61255cd0f"
+  },
+  {
+    "Type": "CSS",
+    "Order": 39,
+    "Reference": "css/eaut_thermal_theme_v237.css",
+    "Path": "07_Frontend/css/eaut_thermal_theme_v237.css",
+    "SHA256": "d1dada1a2a15614f50fc13ab63ba62f2d9243177659d959f6f52a0d6e6d6150c"
+  },
+  {
+    "Type": "CSS",
+    "Order": 40,
+    "Reference": "css/eaut_ai_dashboard_v2348.css?v=2348fix2",
+    "Path": "07_Frontend/css/eaut_ai_dashboard_v2348.css",
+    "SHA256": "53d438098c9a2cf154668622ba4972ded77967af857e4a5a286f984265e78f49"
+  },
+  {
+    "Type": "CSS",
+    "Order": 41,
+    "Reference": "css/eaut_academic_dashboard_v2349.css?v=2349b2",
+    "Path": "07_Frontend/css/eaut_academic_dashboard_v2349.css",
+    "SHA256": "eb2020ebd58430a03898a0886f1227975f5616f5f17bd6d5bdd587726f5fd9c8"
+  },
+  {
+    "Type": "CSS",
+    "Order": 42,
+    "Reference": "css/eaut_unified_assessment_v2350.css?v=2350D",
+    "Path": "07_Frontend/css/eaut_unified_assessment_v2350.css",
+    "SHA256": "66a5a048aa7438ef402bc62cfb64db27ebb508b575f22ac44c0c2870d68d24e7"
+  },
+  {
+    "Type": "CSS",
+    "Order": 43,
+    "Reference": "css/eaut_skill_analytics_v2351.css?v=2351B",
+    "Path": "07_Frontend/css/eaut_skill_analytics_v2351.css",
+    "SHA256": "a333ab7574d9075d106124aeaa1011df51d13e03b7bba8e0385473abd972c88e"
+  },
+  {
+    "Type": "CSS",
+    "Order": 44,
+    "Reference": "css/eaut_intelligent_analysis_v2352.css?v=2352A",
+    "Path": "07_Frontend/css/eaut_intelligent_analysis_v2352.css",
+    "SHA256": "17ff1fa91d415c6d299e03a64eec26c7836e69d24c98d8597cc224c0fb200cde"
+  },
+  {
+    "Type": "CSS",
+    "Order": 45,
+    "Reference": "css/eaut_ml_integration_v2352.css?v=2352B",
+    "Path": "07_Frontend/css/eaut_ml_integration_v2352.css",
+    "SHA256": "0e99f079e6f0ada5dbf49999615259554f5c5d762bf2e9b705efb4669e9b036b"
+  },
+  {
+    "Type": "CSS",
+    "Order": 46,
+    "Reference": "css/eaut_advanced_academic_v2352.css?v=2352C",
+    "Path": "07_Frontend/css/eaut_advanced_academic_v2352.css",
+    "SHA256": "8b7bf28db6d00d8dc04f202746ceda8c9807d202ea4f07a523fa663d1138c5bb"
+  },
+  {
+    "Type": "CSS",
+    "Order": 47,
+    "Reference": "css/eaut_ai_sidebar_route_fix_v2352.css?v=2352FIX2",
+    "Path": "07_Frontend/css/eaut_ai_sidebar_route_fix_v2352.css",
+    "SHA256": "05f4efa0c47948e75ad4b0d706f8c0d6820d8aeaf506379a26d18d5eab87fcb1"
+  },
+  {
+    "Type": "CSS",
+    "Order": 48,
+    "Reference": "css/eaut_personalized_recommendations_v2353.css?v=2353A",
+    "Path": "07_Frontend/css/eaut_personalized_recommendations_v2353.css",
+    "SHA256": "8d8320e91f6d2bab8ac14496d7d2dd5ee0b3d55b81ac5a7105aa832f7f2e1be1"
+  },
+  {
+    "Type": "CSS",
+    "Order": 49,
+    "Reference": "css/eaut_auto_analysis_v2353.css?v=2353FIX2",
+    "Path": "07_Frontend/css/eaut_auto_analysis_v2353.css",
+    "SHA256": "cb83740b3a829806a1f08437ce328e7f82d21b27f9caa6d188c26603c41e81d3"
+  },
+  {
+    "Type": "CSS",
+    "Order": 50,
+    "Reference": "css/eaut_smart_tasks_v2353.css?v=2353B2",
+    "Path": "07_Frontend/css/eaut_smart_tasks_v2353.css",
+    "SHA256": "fec30e02f542c2ae4265a8525525360bd62744b0621a603712ff7176d3b77141"
+  },
+  {
+    "Type": "CSS",
+    "Order": 51,
+    "Reference": "css/eaut_ai_workspace_v2353.css?v=2353C3",
+    "Path": "07_Frontend/css/eaut_ai_workspace_v2353.css",
+    "SHA256": "44c69292aae42b9e2e764a8abfd9263c8c9ad6430c5452b69f14df144880bb3b"
+  },
+  {
+    "Type": "CSS",
+    "Order": 52,
+    "Reference": "css/eaut_roadmap_dashboard_v24.css?v=2402B_FIX2",
+    "Path": "07_Frontend/css/eaut_roadmap_dashboard_v24.css",
+    "SHA256": "4ba4a224144ba36dd8f0f456061f36bb8a2bfb016e4fb9d80f7c520c34495ac4"
+  },
+  {
+    "Type": "CSS",
+    "Order": 53,
+    "Reference": "css/eaut_learning_timeline_v24.css?v=2403C",
+    "Path": "07_Frontend/css/eaut_learning_timeline_v24.css",
+    "SHA256": "f24e283050f4de7833a7198e39f58d0e63f6dfd96e616db380b78b47d894ef5a"
+  },
+  {
+    "Type": "CSS",
+    "Order": 54,
+    "Reference": "css/eaut_roadmap_cleanup_v24.css?v=2403D2",
+    "Path": "07_Frontend/css/eaut_roadmap_cleanup_v24.css",
+    "SHA256": "0ae1529481969b12b1428e03e6d26b0a273ac613372f63aa01f1e68e2ef96e5d"
+  },
+  {
+    "Type": "CSS",
+    "Order": 55,
+    "Reference": "css/eaut_major_identity_v24.css?v=2403E2",
+    "Path": "07_Frontend/css/eaut_major_identity_v24.css",
+    "SHA256": "265f8c991357afec029a3ca8a2e9ce2f72a7bcf96e8fc4226a8e1eb7d09d106e"
+  },
+  {
+    "Type": "CSS",
+    "Order": 56,
+    "Reference": "css/eaut_task_filter_v24.css?v=2404C2",
+    "Path": "07_Frontend/css/eaut_task_filter_v24.css",
+    "SHA256": "b0147d63e26b5b29d8869c02553e41ef444f39a83d00c2a2fdec6c940da33ff3"
+  },
+  {
+    "Type": "CSS",
+    "Order": 57,
+    "Reference": "css/eaut_roadmap_workspace_v24.css?v=2409E",
+    "Path": "07_Frontend/css/eaut_roadmap_workspace_v24.css",
+    "SHA256": "4a2499e97fc152665514a58043951943c66dd79e78275df43c7204f737532bf4"
+  },
+  {
+    "Type": "CSS",
+    "Order": 58,
+    "Reference": "css/eaut_learning_details_v24.css?v=2406D2FIX3",
+    "Path": "07_Frontend/css/eaut_learning_details_v24.css",
+    "SHA256": "0628ab397a76e8e7ac939e7d0daac828f84ca00ac27dc1cd22cc6eccb41f8bc7"
+  },
+  {
+    "Type": "CSS",
+    "Order": 59,
+    "Reference": "css/eaut_ai_workspace_alignment_v24.css?v=2406UID",
+    "Path": "07_Frontend/css/eaut_ai_workspace_alignment_v24.css",
+    "SHA256": "ac7c8cd9554848eb7fe1f81a5f66f9e1a12ccff51d75d9f348db71e8db355cc6"
+  },
+  {
+    "Type": "CSS",
+    "Order": 60,
+    "Reference": "css/eaut_progress_stable_v24.css?v=2408D",
+    "Path": "07_Frontend/css/eaut_progress_stable_v24.css",
+    "SHA256": "80cb2ce15a2afb13a7e0dca7ed9154def903562230004a8526d730a5e4d342ba"
+  },
+  {
+    "Type": "CSS",
+    "Order": 61,
+    "Reference": "css/eaut_a4_navigation.css",
+    "Path": "07_Frontend/css/eaut_a4_navigation.css",
+    "SHA256": "e18877cff02997c126ed05f2b3f94aee57a161b2c1f93df5851c015cd26392ab"
+  },
+  {
+    "Type": "CSS",
+    "Order": 62,
+    "Reference": "css/eaut_a45_student_tools.css",
+    "Path": "07_Frontend/css/eaut_a45_student_tools.css",
+    "SHA256": "529f671ca8f1a4ae9981f4e131fef3480c0cdbb31474692738a650345170b83b"
+  }
+]

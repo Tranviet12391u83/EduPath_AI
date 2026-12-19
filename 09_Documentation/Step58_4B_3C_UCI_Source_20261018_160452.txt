@@ -1,0 +1,11 @@
+EDUPATH AI - UCI SOURCE INSPECTION
+Date: 10/18/2026 16:04:52
+
+01_Data\processed\student_clustered.csv | 1075696 bytes
+01_Data\raw\data.csv | 533230 bytes
+01_Data\raw\predict+students+dropout+and+academic+success\data.csv | 533230 bytes
+04_Models\cluster_input_mapping.json | 491 bytes
+04_Models\ml_feature_schema.json | 1769 bytes
+04_Models\risk_input_contract.json | 1547 bytes
+04_Models\risk_test_input.json | 988 bytes
+06_Demo\Risk\risk_demo_01.json | 988 bytes

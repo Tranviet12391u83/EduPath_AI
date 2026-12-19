@@ -1,0 +1,152 @@
+===== EDUPATH CHART AUDIT =====
+Root: D:\EduPath_AI\07_Frontend
+Mode: READ ONLY
+
+===== FILE: eaut.html =====
+
+===== FILE: dashboard.html =====
+
+MATCH: chart-card
+LINE: 337
+334:                 class="dashboard-grid"
+335:             >
+336: 
+337:                 <article class="chart-card">
+338: 
+339:                     <div class="card-heading">
+340:                         <div>
+341:                             <span>SKILL PROFILE</span>
+
+MATCH: chart-container
+LINE: 346
+343:                         </div>
+344:                     </div>
+345: 
+346:                     <div class="chart-container">
+347:                         <canvas id="radarChart"></canvas>
+348:                     </div>
+349: 
+350:                 </article>
+
+MATCH: <canvas
+LINE: 347
+344:                     </div>
+345: 
+346:                     <div class="chart-container">
+347:                         <canvas id="radarChart"></canvas>
+348:                     </div>
+349: 
+350:                 </article>
+351: 
+
+MATCH: chart-card
+LINE: 353
+350:                 </article>
+351: 
+352: 
+353:                 <article class="chart-card">
+354: 
+355:                     <div class="card-heading">
+356:                         <div>
+357:                             <span>GAP ANALYSIS</span>
+
+MATCH: chart-container
+LINE: 362
+359:                         </div>
+360:                     </div>
+361: 
+362:                     <div class="chart-container">
+363:                         <canvas id="gapChart"></canvas>
+364:                     </div>
+365: 
+366:                 </article>
+
+MATCH: <canvas
+LINE: 363
+360:                     </div>
+361: 
+362:                     <div class="chart-container">
+363:                         <canvas id="gapChart"></canvas>
+364:                     </div>
+365: 
+366:                 </article>
+367: 
+
+===== FILE: risk.html =====
+
+===== FILE: js\academic_risk_chart.js =====
+
+MATCH: display:
+LINE: 156
+153: 
+154:             const header = document.createElement("div");
+155:             header.style.cssText =
+156:                 "display:flex;justify-content:space-between;" +
+157:                 "gap:12px;margin-bottom:8px;font-weight:600;";
+158: 
+159:             const label = document.createElement("span");
+160:             label.textContent = labels[key];
+
+===== FILE: js\academic_cluster_chart.js =====
+
+MATCH: display:
+LINE: 150
+147:         const header = element(
+148:             "div",
+149:             undefined,
+150:             "display:flex;justify-content:space-between;" +
+151:             "align-items:center;gap:12px;flex-wrap:wrap;"
+152:         );
+153: 
+154:         const title = element(
+
+===== FILE: js\eaut_dashboard_ui.js =====
+
+===== FILE: js\eaut_academic_integration.js =====
+
+MATCH: display:
+LINE: 79
+76:             background: rgba(130,140,170,.05);
+77:         }
+78:         .ep-academic-module label {
+79:             display: block;
+80:             margin: 14px 0 7px;
+81:             font-weight: 600;
+82:         }
+83:         .ep-academic-module textarea {
+
+===== FILE: js\eaut_spa_navigation.js =====
+
+MATCH: display:
+LINE: 111
+108:     aiStyle.id = "epAIAnalysisStyle";
+109:     aiStyle.textContent = `
+110:         .ep-ai-feature-grid {
+111:             display: grid;
+112:             grid-template-columns:
+113:                 repeat(2, minmax(0, 1fr));
+114:             gap: 16px;
+115:         }
+
+MATCH: epActivePage
+LINE: 196
+193:     let epTransitionTimer = null;
+194: 
+195:     function epSwitchPage(page) {
+196:         const current = main.dataset.epActivePage;
+197: 
+198:         if (epTransitionTimer !== null) {
+199:             clearTimeout(epTransitionTimer);
+200:             epTransitionTimer = null;
+
+MATCH: epActivePage
+LINE: 261
+258: 
+259:     window.EduPathSPA = {
+260:         navigate,
+261:         getCurrentPage: () => main.dataset.epActivePage,
+262:         pages: [...pages]
+263:     };
+264: 
+265:     navigate(location.hash.slice(1), false);
+

@@ -1,0 +1,635 @@
+{
+  "paths": {
+    "/eaut/it/roadmap": {
+      "post": {
+        "tags": [
+          "EAUT IT"
+        ],
+        "summary": "Create It Roadmap",
+        "operationId": "create_it_roadmap_eaut_it_roadmap_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ITRoadmapRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/eaut/thermal/roadmap": {
+      "post": {
+        "tags": [
+          "EAUT - Thermal Roadmap"
+        ],
+        "summary": "Create Thermal Roadmap",
+        "operationId": "create_thermal_roadmap_eaut_thermal_roadmap_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ThermalRoadmapRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/eaut/multimajor/{major_id}/roadmap": {
+      "post": {
+        "tags": [
+          "EAUT Multi-Major"
+        ],
+        "summary": "Major Roadmap",
+        "operationId": "major_roadmap_api_eaut_multimajor__major_id__roadmap_post",
+        "parameters": [
+          {
+            "name": "major_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Major Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoadmapRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/eaut/v25/status": {
+      "get": {
+        "tags": [
+          "EduPath V25 Unified Data"
+        ],
+        "summary": "Get Status",
+        "operationId": "get_status_api_eaut_v25_status_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/eaut/v25/majors": {
+      "get": {
+        "tags": [
+          "EduPath V25 Unified Data"
+        ],
+        "summary": "Get Majors",
+        "operationId": "get_majors_api_eaut_v25_majors_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AcademicRequest": {
+        "properties": {
+          "risk_data": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "string"
+                    }
+                  ]
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Risk Data"
+          },
+          "cluster_data": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "string"
+                    }
+                  ]
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cluster Data"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "AcademicRequest"
+      },
+      "AssessmentRequest": {
+        "properties": {
+          "answers": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Answers"
+          }
+        },
+        "type": "object",
+        "required": [
+          "answers"
+        ],
+        "title": "AssessmentRequest"
+      },
+      "EAUTClusterRequest": {
+        "properties": {
+          "gpa_4": {
+            "type": "number",
+            "maximum": 4.0,
+            "minimum": 0.0,
+            "title": "Gpa 4"
+          },
+          "credits_earned": {
+            "type": "integer",
+            "maximum": 300.0,
+            "minimum": 0.0,
+            "title": "Credits Earned"
+          },
+          "credits_expected": {
+            "type": "integer",
+            "maximum": 300.0,
+            "minimum": 1.0,
+            "title": "Credits Expected"
+          },
+          "failed_courses": {
+            "type": "integer",
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "title": "Failed Courses"
+          },
+          "study_hours_per_week": {
+            "type": "number",
+            "maximum": 168.0,
+            "minimum": 0.0,
+            "title": "Study Hours Per Week"
+          },
+          "attendance_rate": {
+            "type": "number",
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "title": "Attendance Rate"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gpa_4",
+          "credits_earned",
+          "credits_expected",
+          "failed_courses",
+          "study_hours_per_week",
+          "attendance_rate"
+        ],
+        "title": "EAUTClusterRequest"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "ITRoadmapRequest": {
+        "properties": {
+          "scores": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Scores"
+          },
+          "it10": {
+            "type": "string",
+            "title": "It10"
+          },
+          "it11": {
+            "type": "string",
+            "title": "It11"
+          },
+          "it12": {
+            "type": "string",
+            "title": "It12"
+          },
+          "weekly_hours": {
+            "type": "number",
+            "maximum": 40.0,
+            "minimum": 1.0,
+            "title": "Weekly Hours"
+          },
+          "duration": {
+            "type": "integer",
+            "enum": [
+              4,
+              8,
+              12
+            ],
+            "title": "Duration"
+          }
+        },
+        "type": "object",
+        "required": [
+          "scores",
+          "it10",
+          "it11",
+          "it12",
+          "weekly_hours",
+          "duration"
+        ],
+        "title": "ITRoadmapRequest"
+      },
+      "LoginRequest": {
+        "properties": {
+          "user_id": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "User Id"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 256,
+            "minLength": 1,
+            "title": "Password"
+          }
+        },
+        "type": "object",
+        "required": [
+          "user_id",
+          "password"
+        ],
+        "title": "LoginRequest"
+      },
+      "ProgressStop": {
+        "properties": {
+          "student_id": {
+            "type": "string",
+            "pattern": "^\\d{8}$",
+            "title": "Student Id"
+          },
+          "device_token": {
+            "type": "string",
+            "maxLength": 256,
+            "minLength": 32,
+            "title": "Device Token"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student_id",
+          "device_token"
+        ],
+        "title": "ProgressStop"
+      },
+      "ProgressUpdate": {
+        "properties": {
+          "student_id": {
+            "type": "string",
+            "pattern": "^\\d{8}$",
+            "title": "Student Id"
+          },
+          "device_token": {
+            "type": "string",
+            "maxLength": 256,
+            "minLength": 32,
+            "title": "Device Token"
+          },
+          "plan_id": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "title": "Plan Id"
+          },
+          "total_tasks": {
+            "type": "integer",
+            "maximum": 10000.0,
+            "minimum": 1.0,
+            "title": "Total Tasks"
+          },
+          "completed_tasks": {
+            "type": "integer",
+            "maximum": 10000.0,
+            "minimum": 0.0,
+            "title": "Completed Tasks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student_id",
+          "device_token",
+          "plan_id",
+          "total_tasks",
+          "completed_tasks"
+        ],
+        "title": "ProgressUpdate"
+      },
+      "Registration": {
+        "properties": {
+          "student_id": {
+            "type": "string",
+            "pattern": "^\\d{8}$",
+            "title": "Student Id"
+          },
+          "full_name": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 2,
+            "title": "Full Name"
+          },
+          "major": {
+            "type": "string",
+            "enum": [
+              "IT",
+              "THERMAL"
+            ],
+            "title": "Major"
+          },
+          "cohort": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 13.0,
+            "title": "Cohort"
+          },
+          "device_token": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 256,
+                "minLength": 32
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Device Token"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student_id",
+          "full_name",
+          "major",
+          "cohort"
+        ],
+        "title": "Registration"
+      },
+      "RoadmapRequest": {
+        "properties": {
+          "answers": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Answers"
+          },
+          "duration_weeks": {
+            "type": "integer",
+            "title": "Duration Weeks",
+            "default": 8
+          }
+        },
+        "type": "object",
+        "required": [
+          "answers"
+        ],
+        "title": "RoadmapRequest"
+      },
+      "StudentAnalysisRequest": {
+        "properties": {
+          "student_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Student Id"
+          },
+          "career_goal": {
+            "type": "string",
+            "title": "Career Goal"
+          },
+          "current_skills": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Current Skills"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student_id",
+          "career_goal",
+          "current_skills"
+        ],
+        "title": "StudentAnalysisRequest"
+      },
+      "ThermalRoadmapRequest": {
+        "properties": {
+          "scores": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Scores"
+          },
+          "t10": {
+            "type": "string",
+            "title": "T10"
+          },
+          "t11": {
+            "type": "string",
+            "title": "T11"
+          },
+          "t12": {
+            "type": "string",
+            "title": "T12"
+          },
+          "weekly_hours": {
+            "type": "number",
+            "maximum": 40.0,
+            "minimum": 1.0,
+            "title": "Weekly Hours",
+            "description": "Weekly self-study hours"
+          },
+          "duration": {
+            "type": "integer",
+            "enum": [
+              4,
+              8,
+              12
+            ],
+            "title": "Duration"
+          }
+        },
+        "type": "object",
+        "required": [
+          "scores",
+          "t10",
+          "t11",
+          "t12",
+          "weekly_hours",
+          "duration"
+        ],
+        "title": "ThermalRoadmapRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

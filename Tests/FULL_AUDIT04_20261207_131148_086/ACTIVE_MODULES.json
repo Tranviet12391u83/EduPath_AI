@@ -1,0 +1,2241 @@
+[
+  {
+    "order": 1,
+    "file": "js/eaut_student_profile.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 128,
+    "sha256": "c24b634d5a9625ca62e0df315052babc74c9bf85bc764824bd5e65aa5313f776",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 2,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 2,
+    "file": "js/eaut_profile_ui.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 133,
+    "sha256": "e68f4f4f6b5ac526b9b91a2be48ba90aada8440147045c5fba544953c4da994d",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 3,
+    "file": "js/eaut_profile_update.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 148,
+    "sha256": "a44b20b9813b3c08b3ac758ac96436416eff4f5bc59f2191d19fd1d772056a61",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 4,
+    "file": "js/eaut_profile_update_controller.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 149,
+    "sha256": "75542aa4118814a0c1a837852125a1831b7b449bfbb7d6e90d537daf6fdb5461",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 5,
+    "file": "js/eaut_profile_controller.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 60,
+    "sha256": "e744900900b8c6aa882d3ff7cd3f479456f16219eb8f8d10c73d0c6b5ee9c17a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 1,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 6,
+    "file": "js/eaut.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 145,
+    "sha256": "ec567070ea4e659b3d760a01c26069de94a4711891d436ef1629055b6a94ba1c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 7,
+    "file": "js/eaut_progress.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 156,
+    "sha256": "74d13e95030c166e1ff3d9787cca3b9297ce006925ae1406e66d3d8b336f0d73",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 1,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 8,
+    "file": "js/eaut_progress_summary.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 91,
+    "sha256": "9a278175d7e1268adad22a2d760c77032ec79a0059f5f55976d0ac0e9a58cd42",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 9,
+    "file": "js/eaut_roadmap_store.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 184,
+    "sha256": "85d8df3eac084ad9ce5fafd044ee62d2d94efcfaa210fdac5449cfba685b9a79",
+    "counts": {
+      "storage_read": 3,
+      "storage_write": 2,
+      "storage_remove": 1,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 10,
+    "file": "js/eaut_form.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 652,
+    "sha256": "724828d7c4c7ddaa7f56edb851ff51fee756ef709e2f3cda58661f838d7a77ce",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 2,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 11,
+    "file": "js/eaut_it_form.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 805,
+    "sha256": "b09b66ad18ef3978a5310b210b3a88c2efba8f09aa44aec9689bc06fc2997e1c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 2,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 12,
+    "file": "js/eaut_dashboard_controller.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 94,
+    "sha256": "b6b82211595858889b1ea14143bd7c109b2daddd6e135c7ae2cd1ab6454419e9",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 13,
+    "file": "js/eaut_dashboard_ui.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 224,
+    "sha256": "3caddf3ac2f2d93bf5e37409c54939ea0248b3e0258ffc1b5465757d9bd21c1b",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 14,
+    "file": "js/eaut_theme.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 109,
+    "sha256": "f45e0160f5d8c72ef17aa7b7ba6701aeb1334dc8b37352dd76e5414a89c0a1d9",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 1,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 15,
+    "file": "js/eaut_roadmap_timeline.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 220,
+    "sha256": "e347271d3761ea1a87b9b5211f1c3efd72320396afcb781fa1302c7447ee630a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 16,
+    "file": "js/eaut_roadmap_timeline_auto.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 92,
+    "sha256": "e53cac5362fa1d9affea163b10c75688bfc05740d27e85fbf180077ded408a9a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 17,
+    "file": "js/eaut_roadmap_progress_sync.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "ROADMAP",
+      "PROGRESS"
+    ],
+    "lines": 136,
+    "sha256": "9967773aa5a3921fa7165e9e161e93279f30f27dd838d785f3e426b002f1d54e",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 18,
+    "file": "js/eaut_spa_navigation.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 269,
+    "sha256": "348418caaccb42b8cf925e614c258358f26e0e841574126767dd41df3b43b46d",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 19,
+    "file": "js/eaut_academic_integration.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 146,
+    "sha256": "3d3e35883ce894490878a82b7682e96f00baaa707643941eedd0ec9a2533de37",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 20,
+    "file": "js/eaut_academic_student_form.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 339,
+    "sha256": "51b9ec6965817b21226f97bfe6a98bd93c106d5b913f002eb8e4cdff576d8415",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 1,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 21,
+    "file": "js/eaut_academic_v2_extension.js",
+    "version": "2",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 105,
+    "sha256": "9f313ebc4760bbd69853d6714c3b914649558750db6a2effd8f5ecf9d2c536aa",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 22,
+    "file": "js/eaut_academic_v2_storage.js",
+    "version": "2",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 217,
+    "sha256": "40ccde4ded8b276dec1567ea227c77491887d7910141be756f75c22037f4c4f8",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 1,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 23,
+    "file": "js/eaut_academic_v2_restore.js",
+    "version": "2",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 170,
+    "sha256": "462f860b769c7d7def13943fe52e507cc9296690bfca177506515d309a1ddb59",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 24,
+    "file": "js/eaut_ai_reveal_v1.js",
+    "version": "1",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 72,
+    "sha256": "8da547eaa9431ef7f48245a202310e68cb3827aa286d8a361702a2909c5fa0c5",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 25,
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME",
+      "PROGRESS"
+    ],
+    "lines": 218,
+    "sha256": "c0a68660d7e45396223ece8abe93e70163166ac5c213c4eb9c5757c297154fb6",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 26,
+    "file": "js/eaut_about_v1.js",
+    "version": "1",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 140,
+    "sha256": "23fb777a3d31e86a638e06d97642e9b857b71953904f1a03376eb19a93590a8e",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 27,
+    "file": "js/eaut_v2_csv_exporter.js",
+    "version": "2",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 91,
+    "sha256": "159507ead99c4e8eed0cd36d4760d60e66f50b6f8dc50c7cd83ec1f0ded6572c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 28,
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "version": "2",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 115,
+    "sha256": "075e7b6b58e72213aed56242cf1e1c686e050f3f1c008ea5c05565ae501d1ba1",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 29,
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "version": "2",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 73,
+    "sha256": "a3cdd49cbb8237f9d13354d842a6612c147754076921871d71d3c94e11871257",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 30,
+    "file": "js/eaut_daily_tasks_v1.js",
+    "version": "1",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 186,
+    "sha256": "0e639a82ae950edd2edf0ee7cef0607039007bd3d113b4f6a6079b6cd60e8ef1",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 7,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 31,
+    "file": "js/eaut_learning_analytics_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 332,
+    "sha256": "872b1ead6bc16b0087e6faea45d30f2bdb890fd565083ff73704cc03497d3c5e",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 32,
+    "file": "js/eaut_home_layout_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 172,
+    "sha256": "39d3152d43f5ecf5e093c1cd5d2c36b5621ec8825aaf541f8c96d88c483eebe2",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 7,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 33,
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 163,
+    "sha256": "8ddbef0811fb9ebdc84eec6da91258b90e8dd650f211942c989248130ec81935",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 7,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 34,
+    "file": "js/eaut_home_sticky_boundary_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 52,
+    "sha256": "d50895ebbf20df398e8801edba869cdc104cb993d8423a841168e2de45c9b803",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 35,
+    "file": "js/eaut_skill_overview_v1.js",
+    "version": "1",
+    "groups": [
+      "AI"
+    ],
+    "lines": 84,
+    "sha256": "d1d58c065dfc07aa8eb51b2d62436f4e0ab7f8095909cc2ebf660b40ca3b07a2",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 36,
+    "file": "js/eaut_skill_gap_v1.js",
+    "version": "1",
+    "groups": [
+      "AI"
+    ],
+    "lines": 55,
+    "sha256": "65bddb8bed0776531d0a2313c5a380fa5997d559b17c4502e251e3ddbf526d91",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 37,
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "version": "1",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 61,
+    "sha256": "ad72ebfc5383d7e1412d0854f34cb46c4ccd5340a377bd394543fdeb2fdfc167",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 38,
+    "file": "js/eaut_profile_roles_1p2.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 11,
+    "sha256": "e22530f78c32faef3723a2767b20e50fb96cae57bd039b810fbee0d27ba949e4",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 39,
+    "file": "js/eaut_account_ui_1p3e.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "AUTH"
+    ],
+    "lines": 277,
+    "sha256": "1e4824892bb19efe02ec32b1e2dff3281324f44c7f937d8296e1d0643762c74e",
+    "counts": {
+      "storage_read": 3,
+      "storage_write": 4,
+      "storage_remove": 3,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 40,
+    "file": "js/eaut_simple_portal_v1.js",
+    "version": "1",
+    "groups": [
+      "AUTH"
+    ],
+    "lines": 3667,
+    "sha256": "efe549ea23d0452dc3bda4364c24ac42d4ff0ca255f32db70a3369e4528e037d",
+    "counts": {
+      "storage_read": 14,
+      "storage_write": 11,
+      "storage_remove": 7,
+      "event_listener": 24,
+      "event_dispatch": 1,
+      "custom_event": 0,
+      "fetch": 2,
+      "interval": 1,
+      "timeout": 4,
+      "observer": 1,
+      "global_module": 2
+    }
+  },
+  {
+    "order": 41,
+    "file": "js/eaut_header_final_1p3h.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 48,
+    "sha256": "191eee8cc3e1b00bc24f734f0ba5bb48b97c48bcf0a7b19e87e430d5879afd1a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 42,
+    "file": "js/eaut_profile_role_visibility_1p4b.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 32,
+    "sha256": "38799750669d26a2a65bd2e9969a4d524cbc5a53842aaff798309c23ef6657af",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 43,
+    "file": "js/eaut_profile_session_1p4f.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 297,
+    "sha256": "54c35937470d462ea1ecc243cdc8fba582a73a04e1a3812d3c32e4ba90cf0007",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 2,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 44,
+    "file": "js/eaut_student_profile_route_1p4k115.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 87,
+    "sha256": "a94c402dd17f1ff11e39735d0ecce9af33fc7d2d26bb1b8ba455f09548c13a53",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 45,
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 80,
+    "sha256": "0d0a0564c9690d33a2aa5033f2755c251d37a53ee390e7f793ddb2ee84d661b9",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 2,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 46,
+    "file": "js/eaut_a4_navigation.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 118,
+    "sha256": "f26dcb3330211c58c4ff6d5512ed08e7bc5581b2102f719677f0079182f6a15c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 47,
+    "file": "js/eaut_a45_student_tools.js",
+    "version": "UNVERSIONED",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 257,
+    "sha256": "5cee4bcc6c4f59daded572d30993ae17a270eba6d62af0a8feaf9219812489c6",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 48,
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "version": "1",
+    "groups": [
+      "CATALOG"
+    ],
+    "lines": 376,
+    "sha256": "62284b5857072ff8aa3629440a8574fcecbdd1de9558486ea9ff8d7483b4574c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 49,
+    "file": "js/eaut_multimajor_results_v1.js",
+    "version": "1",
+    "groups": [
+      "CATALOG"
+    ],
+    "lines": 136,
+    "sha256": "a5b79fa1ddd46cf5fe068168ea7ac5a5c439440d17d9f489f663d12749b2afa3",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 50,
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "version": "1",
+    "groups": [
+      "ROADMAP",
+      "CATALOG"
+    ],
+    "lines": 296,
+    "sha256": "009d769ae793fb69f219717fec2935ca2441ffdcc6de8f6f09a7a1d7df5d40c8",
+    "counts": {
+      "storage_read": 4,
+      "storage_write": 4,
+      "storage_remove": 2,
+      "event_listener": 1,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 51,
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "version": "1",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 214,
+    "sha256": "9e9bb92b5134ae3ca5196fbf80a39ca2e7d5f56c730dbeb8c1b506eed749e07b",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 2,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 52,
+    "file": "js/eaut_mm_progress_v1.js",
+    "version": "1",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 250,
+    "sha256": "42be921e2e02c0bf283a27e32ad5ed1522c4151938fe0cc4c16729d1b6cb676a",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 3,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 53,
+    "file": "js/eaut_progress_unified_v1.js",
+    "version": "1",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 147,
+    "sha256": "4b51ab665e8a8fc2a454becedc1a5a4215a10f495d732c2c023e80012d3dc382",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 54,
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "version": "2",
+    "groups": [
+      "CATALOG"
+    ],
+    "lines": 214,
+    "sha256": "bd33db66e2a39df705e79c57f13b78aa3edad27aede42dcfafd8fd5de7f89cd5",
+    "counts": {
+      "storage_read": 3,
+      "storage_write": 1,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 4,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 55,
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "version": "2",
+    "groups": [
+      "PROGRESS",
+      "CATALOG"
+    ],
+    "lines": 307,
+    "sha256": "b95b63e5410a822a2f8ad0382747a8cd4b719869eba96230b132b619d3fa6ab1",
+    "counts": {
+      "storage_read": 2,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 6,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 56,
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "version": "21",
+    "groups": [
+      "ROADMAP",
+      "PROGRESS"
+    ],
+    "lines": 226,
+    "sha256": "eab4b38b803ea77dea0420b0f50ec56fa985ef87132dc92df7bdba2f94613bb2",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 57,
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "version": "1",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 418,
+    "sha256": "ead769c2829bf494ee9383b68f7803233bfc13ab0594113ffa27cacd5018e3c1",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 10,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 58,
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "version": "14",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 301,
+    "sha256": "20316d3b5536e26a46ac916b6e25c4d2b2e420079d4a44f07ae6c728858446a4",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 8,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 59,
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "version": "16",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 194,
+    "sha256": "74938162dcc5a812a4d1a0eb8d55d368b6bff592e3cbd5fd28d783d23e4fe4f0",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 60,
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "version": "2348",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 305,
+    "sha256": "3b274f10849164e5684be2fa6287d684b54c27bf5782af461d5d02aa4c7ac889",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 61,
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "version": "2349",
+    "groups": [
+      "HOME",
+      "PROFILE"
+    ],
+    "lines": 382,
+    "sha256": "50c175cd1e920aa9c0700997c7cd3752349333d00ce5c96d7c02715db57b1b4b",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 62,
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "version": "2350",
+    "groups": [
+      "AI"
+    ],
+    "lines": 240,
+    "sha256": "c966b766c67924728d5bab8242dab14f61257bc34ccf9804e80d278ce02af0e9",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 1,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 63,
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "version": "2351",
+    "groups": [
+      "AI"
+    ],
+    "lines": 498,
+    "sha256": "fe91621c26d18693df49bfd20a3f3d02940b5646a916371f1c739ca02774b25c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 2,
+      "custom_event": 2,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 64,
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "version": "2352",
+    "groups": [
+      "AI"
+    ],
+    "lines": 588,
+    "sha256": "acbb8d12e5eda2bb2180c2a093d6b332cd5bd4cde09d3643ab6f96a75735702d",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 65,
+    "file": "js/eaut_ml_integration_v2352.js",
+    "version": "2352",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 646,
+    "sha256": "aec069c9fcc8a63f0e6edef932fffe597e8d408a531c02c02757ee24e14ce165",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 6,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 66,
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "version": "2352",
+    "groups": [
+      "PROFILE"
+    ],
+    "lines": 294,
+    "sha256": "476981d91ebd2fa55bf4696785f893e8da9977da7b15de8a4454908261b36f9b",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 67,
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "version": "2352",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 63,
+    "sha256": "39a344fe2fddfa3af05bdf048d4da522fdcd82c0bdb401e7e57df8e1b13f4909",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 68,
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "version": "2353",
+    "groups": [
+      "HOME"
+    ],
+    "lines": 516,
+    "sha256": "3f4ca9a38acfb85790d2f74fd3d122622f0de9222645d9f6c873beed879d7f70",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 7,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 69,
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "version": "2353",
+    "groups": [
+      "AI"
+    ],
+    "lines": 527,
+    "sha256": "213c9aaa028bc61da947483849fe819549f8d0e34f9bc218ea7bb0fe374f62df",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 6,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 70,
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "version": "2353",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 570,
+    "sha256": "8a215dd6219239e5fec392f76e3844d1107498b1b36cd3ec3ad5b6a18fc6a28f",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 3,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 71,
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "version": "2353",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 533,
+    "sha256": "334e0c2e822059b3154ad534750cd4b09706fe1a07c4ac417cfeab1649bce474",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 72,
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "version": "24",
+    "groups": [
+      "HOME",
+      "ROADMAP"
+    ],
+    "lines": 378,
+    "sha256": "882c25cb0db58d3e4712fd7d84877dc7aa799d3723bc249ae6832a3c701e498a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 73,
+    "file": "js/eaut_learning_timeline_v24.js",
+    "version": "24",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 443,
+    "sha256": "ddfd68cdc67bc108ef628e658b6f73abbc728f351c1a2a2c3fe5a90f2b74414a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 6,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 74,
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "version": "24",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 273,
+    "sha256": "819f503741643eead8793b83b38dbc51ea5b6c9d2fe1382441c864c85cd4176e",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 75,
+    "file": "js/eaut_major_identity_v24.js",
+    "version": "24",
+    "groups": [
+      "CATALOG"
+    ],
+    "lines": 209,
+    "sha256": "dcbfa7c221e570993d9113b9eb554efac266473f4f697056cdbfc8bee000031a",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 76,
+    "file": "js/eaut_task_filter_v24.js",
+    "version": "24",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 495,
+    "sha256": "67361afd8b15d52ee4d9a1bc828668d2fd46921990c6c19a425b103fa5340a0d",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 7,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 1,
+      "observer": 1,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 77,
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "version": "24",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 979,
+    "sha256": "cbbc4f0e769e7ffd8aeb20d4d75cb0cfb71963746e428fb7609b432e830517b5",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 10,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 1,
+      "observer": 3,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 78,
+    "file": "js/eaut_learning_details_v24.js",
+    "version": "24",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 760,
+    "sha256": "f86c8a5623e3d0081ada4b331b058e155fcd55c99095d1260ee054e0f5146fb2",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 1,
+      "observer": 2,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 79,
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "version": "24",
+    "groups": [
+      "OTHER"
+    ],
+    "lines": 572,
+    "sha256": "e6dca2b6073f824cebffacd1258abb30422550655f73e255b57a10e1cd7b3f1e",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 8,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 1,
+      "observer": 2,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 80,
+    "file": "js/eaut_progress_stable_v24.js",
+    "version": "24",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 828,
+    "sha256": "e2ee69bbec32366932827498e9c86de0ef33a4ab59731bac23cc19b74a5de1a9",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 8,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 0
+    }
+  },
+  {
+    "order": 81,
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 209,
+    "sha256": "8ec7399b10e0fa0c051a3e896129dfeaeeb3850000462a4ce114fd51d980a7a7",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 1,
+      "interval": 0,
+      "timeout": 1,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 82,
+    "file": "js/eaut_assessment_bridge_v25.js",
+    "version": "25",
+    "groups": [
+      "AI"
+    ],
+    "lines": 297,
+    "sha256": "5f1a9885479dabb8e79b6acd4aafe7730d3a587b488ae25a71f10a495227b67f",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 83,
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 414,
+    "sha256": "5a98c7852bd95e90884e3b1ae4a0c83eefb5a7467ca180bd34f11eb005f2afb4",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 84,
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 607,
+    "sha256": "9687cf4fcdcaa8e3924d3e1889dd34288c1e1555f872fbfe6e342709e13872b1",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 2,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 85,
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 438,
+    "sha256": "80f651eda3c971798640dae494cf0593caccba5324ebd73dd71a52df66679674",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 86,
+    "file": "js/eaut_roadmap_page_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 386,
+    "sha256": "904b2b0ce9c94c68bb6a9594099f5bc669ce2f231652c0e8ef1e0b5ce2133585",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 4,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 87,
+    "file": "js/eaut_account_isolation_v25.js",
+    "version": "25",
+    "groups": [
+      "AUTH"
+    ],
+    "lines": 158,
+    "sha256": "5e67b36ffa69bc28d3ecd01887f5d0f2fa9f24e888435a0198aa5b32ea3fb806",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 88,
+    "file": "js/eaut_roadmap_store_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 1326,
+    "sha256": "6b1037435e2e71cfb57978254e431ed03d7618223c444df4190a88504d35e760",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 1,
+      "storage_remove": 1,
+      "event_listener": 11,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 2,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 89,
+    "file": "js/eaut_progress_contract_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 228,
+    "sha256": "aa57c1083e70fa8337d890aec98940e3e758432bf27d56481a06ca5f8726264c",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 90,
+    "file": "js/eaut_progress_store_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 398,
+    "sha256": "23598f2147a9802631f4be27c068f22b6e61160200455c6decd59e5b75344b31",
+    "counts": {
+      "storage_read": 1,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 91,
+    "file": "js/eaut_task_completion_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 346,
+    "sha256": "d4dddc38480fd02c0dfdb8f00a307848242f20dd59208cfd46d6544c96a79755",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 92,
+    "file": "js/eaut_progress_analytics_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 256,
+    "sha256": "4aa57429a5e29cc63d348c13e0f33043ac17ef2c5c9301882e18f75f153ac3bb",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 0,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 93,
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 326,
+    "sha256": "a9d16a2ffb95c9b5509997113a66ceb83e4ff630ffcd2ee6ae8f6e23253fdfb7",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 5,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 94,
+    "file": "js/eaut_progress_writer_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 566,
+    "sha256": "7d758962912ab81f646d6c5ade00397ae32f938de771f012f8f96a25e510f046",
+    "counts": {
+      "storage_read": 5,
+      "storage_write": 2,
+      "storage_remove": 1,
+      "event_listener": 1,
+      "event_dispatch": 1,
+      "custom_event": 1,
+      "fetch": 0,
+      "interval": 0,
+      "timeout": 0,
+      "observer": 0,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 95,
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP",
+      "PROGRESS"
+    ],
+    "lines": 588,
+    "sha256": "aa711021883e8e729fd7fd6b13bccf941b04c697da955643e0fae3f389172ad3",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 96,
+    "file": "js/eaut_progress_tasks_v25.js",
+    "version": "25",
+    "groups": [
+      "PROGRESS"
+    ],
+    "lines": 669,
+    "sha256": "89d6ea8a93a59af705f33d4adafa5e550569c2e6a502d8580043365e977ec9bc",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 1,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  },
+  {
+    "order": 97,
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "version": "25",
+    "groups": [
+      "ROADMAP"
+    ],
+    "lines": 512,
+    "sha256": "bd41dc247bb3d1c5e7aa13ffb8ce24de93aac53591da5efe1cc456b4685f13c3",
+    "counts": {
+      "storage_read": 0,
+      "storage_write": 0,
+      "storage_remove": 0,
+      "event_listener": 6,
+      "event_dispatch": 0,
+      "custom_event": 0,
+      "fetch": 0,
+      "interval": 1,
+      "timeout": 0,
+      "observer": 1,
+      "global_module": 1
+    }
+  }
+]

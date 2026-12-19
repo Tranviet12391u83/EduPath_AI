@@ -1,0 +1,422 @@
+[
+  {
+    "Major": "IT",
+    "Engine": "LEGACY",
+    "ExpectedPolicy": "LEGACY_ENGINE_VALIDATION_REQUIRED",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 3,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MECH",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "AUTO",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "THERMAL",
+    "Engine": "LEGACY",
+    "ExpectedPolicy": "LEGACY_ENGINE_VALIDATION_REQUIRED",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 3,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CONTROL",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ELECTRIC",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CIVIL",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BUSINESS",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MARKETING",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BANKING",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "LAW",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ENGLISH",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "HOTEL",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "TOURISM",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "PHARMACY",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "NURSING",
+    "Engine": "MULTI_MAJOR",
+    "ExpectedPolicy": "NO_VERIFIED_GOAL_SOURCE",
+    "Schema": {
+      "Identities": [],
+      "Policies": [],
+      "Collections": [
+        {
+          "Path": "$.goal_options",
+          "Count": 0,
+          "Type": "dict"
+        }
+      ],
+      "Flags": []
+    },
+    "Stable": true,
+    "Pass": 6,
+    "Total": 8,
+    "Status": "FAIL"
+  }
+]

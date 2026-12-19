@@ -1,0 +1,263 @@
+[
+  {
+    "id": "A1",
+    "group": "A",
+    "label": "B?n ?ang h?c kh?a ??o t?o n?o?",
+    "type": "text",
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A2",
+    "group": "A",
+    "label": "B?n ?ang h?c n?m th? m?y?",
+    "type": "select",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Kh?c"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A3",
+    "group": "A",
+    "label": "B?n ?ang ? h?c k? n?o?",
+    "type": "select",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "A4",
+    "group": "A",
+    "label": "B?n theo phi?n b?n ch??ng tr?nh ??o t?o n?o?",
+    "type": "text",
+    "required": false,
+    "source": "curriculum"
+  },
+  {
+    "id": "B1",
+    "group": "B",
+    "label": "GPA t?ch l?y h? 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B2",
+    "group": "B",
+    "label": "?i?m trung b?nh t?ch l?y h? 10",
+    "type": "number",
+    "min": 0,
+    "max": 10,
+    "required": false,
+    "source": "EAUT"
+  },
+  {
+    "id": "B3",
+    "group": "B",
+    "label": "T?ng t?n ch? ?? h?c",
+    "type": "integer",
+    "min": 0,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B4",
+    "group": "B",
+    "label": "T?ng t?n ch? t?ch l?y",
+    "type": "integer",
+    "min": 0,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B5",
+    "group": "B",
+    "label": "T?ng t?n ch? ch??ng tr?nh",
+    "type": "integer",
+    "min": 1,
+    "required": true,
+    "source": "EAUT"
+  },
+  {
+    "id": "B6",
+    "group": "B",
+    "label": "GPA h?c k? g?n nh?t h? 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": false,
+    "source": "EAUT"
+  },
+  {
+    "id": "C1",
+    "group": "C",
+    "label": "B?n c? h?c ph?n ch?a ??t kh?ng?",
+    "type": "select",
+    "options": [
+      "Kh?ng",
+      "C?",
+      "Ch?a r?"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "C2",
+    "group": "C",
+    "label": "C?c h?c ph?n ch?a ??t",
+    "type": "course_list",
+    "required": false,
+    "source": "EAUT",
+    "show_if": {
+      "question": "C1",
+      "equals": "C?"
+    }
+  },
+  {
+    "id": "C3",
+    "group": "C",
+    "label": "C?c h?c ph?n mu?n c?i thi?n ?i?m",
+    "type": "course_list",
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "C4",
+    "group": "C",
+    "label": "B?n c? th?ng b?o c?nh b?o h?c v? ch?nh th?c kh?ng?",
+    "type": "select",
+    "options": [
+      "Kh?ng",
+      "C?",
+      "Ch?a r?"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "D1",
+    "group": "D",
+    "label": "Kh? n?ng ti?p thu l? thuy?t",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "D2",
+    "group": "D",
+    "label": "Kh? n?ng gi?i b?i t?p v? v?n d?ng ki?n th?c",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "D3",
+    "group": "D",
+    "label": "Kh? n?ng t? h?c",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": false,
+    "source": "self_assessment"
+  },
+  {
+    "id": "E1",
+    "group": "E",
+    "label": "M?c ti?u h?c t?p ?u ti?n",
+    "type": "select",
+    "options": [
+      "C?i thi?n GPA",
+      "??ng ti?n ??",
+      "C?ng c? ki?n th?c",
+      "Ph?t tri?n k? n?ng",
+      "Chu?n b? ngh? nghi?p"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "E2",
+    "group": "E",
+    "label": "GPA m?c ti?u h? 4",
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "E3",
+    "group": "E",
+    "label": "Th?i h?n mong mu?n",
+    "type": "select",
+    "options": [
+      "4 tu?n",
+      "8 tu?n",
+      "12 tu?n",
+      "M?t h?c k?"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "F1",
+    "group": "F",
+    "label": "S? gi? t? h?c m?i tu?n",
+    "type": "select",
+    "options": [
+      "D??i 5 gi?",
+      "6-10 gi?",
+      "11-15 gi?",
+      "Tr?n 15 gi?"
+    ],
+    "required": true,
+    "source": "student"
+  },
+  {
+    "id": "F2",
+    "group": "F",
+    "label": "Kh? kh?n l?n nh?t khi h?c",
+    "type": "select",
+    "options": [
+      "L? thuy?t",
+      "B?i t?p",
+      "Th?c h?nh",
+      "Ngo?i ng?",
+      "Qu?n l? th?i gian",
+      "Kh?c"
+    ],
+    "required": false,
+    "source": "student"
+  },
+  {
+    "id": "F3",
+    "group": "F",
+    "label": "Ph??ng ph?p h?c y?u th?ch",
+    "type": "select",
+    "options": [
+      "Video",
+      "??c t?i li?u",
+      "B?i t?p",
+      "Th?c h?nh",
+      "K?t h?p"
+    ],
+    "required": false,
+    "source": "student"
+  }
+]

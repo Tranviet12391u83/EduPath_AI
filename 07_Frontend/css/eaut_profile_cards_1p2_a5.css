@@ -1,0 +1,81 @@
+/* 1P2.A5 — Match the established Home card language; visuals only. */
+#epRoleChooser1P2 {
+  background: #ffffff !important;
+  color: #202a4d !important;
+  border: 1px solid #dce3f5 !important;
+  border-top: 3px solid #8770ef !important;
+  border-radius: 26px !important;
+  box-shadow: 0 12px 36px rgba(36,49,96,.09) !important;
+  padding: clamp(20px,3vw,36px) !important;
+}
+#epRoleChooser1P2 h2,#epRoleChooser1P2 h3,#epRoleChooser1P2 strong {color:#202a4d !important;}
+#epRoleChooser1P2 > p {color:#66718f !important;}
+#epRoleChooser1P2 .ep-role-card {
+  background: #f7f8ff !important;
+  color: #273257 !important;
+  border: 1px solid #dce3f8 !important;
+  border-top: 3px solid #8873ed !important;
+  border-radius: 20px !important;
+  box-shadow: 0 5px 16px rgba(43,56,104,.055) !important;
+  transition: transform .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+#epRoleChooser1P2 .ep-role-card:nth-child(2) {border-top-color:#27b6a5 !important;}
+#epRoleChooser1P2 .ep-role-card:hover,
+#epRoleChooser1P2 .ep-role-card:focus-visible {
+  transform:translateY(-2px);
+  box-shadow:0 12px 24px rgba(43,56,104,.13) !important;
+  outline:2px solid #7662e5;
+  outline-offset:2px;
+}
+#epRoleChooser1P2 .ep-role-card strong {font-size:1.13rem;}
+#epRoleChooser1P2 .ep-role-card span:not(.ep-role-icon){color:#66718f !important;}
+#epRoleChooser1P2 input,#epRoleChooser1P2 select{
+  background:#f7f8ff !important;color:#202a4d !important;border-color:#cdd7ef !important;
+}
+#epRoleChooser1P2 .ep-role-note {color:#65708c !important;}
+/* Dark theme: use opaque dark surfaces to avoid the background image bleeding through. */
+html[data-theme="dark"] #epRoleChooser1P2,
+body.dark-mode #epRoleChooser1P2,
+body.dark #epRoleChooser1P2,
+[data-theme="dark"] #epRoleChooser1P2 {
+  background:#242a3b !important;color:#f2f4ff !important;border-color:#454c68 !important;
+  border-top-color:#9581ff !important;
+}
+html[data-theme="dark"] #epRoleChooser1P2 h2,
+html[data-theme="dark"] #epRoleChooser1P2 h3,
+body.dark-mode #epRoleChooser1P2 h2,
+body.dark-mode #epRoleChooser1P2 h3,
+body.dark #epRoleChooser1P2 h2,
+body.dark #epRoleChooser1P2 h3,
+[data-theme="dark"] #epRoleChooser1P2 h2,
+[data-theme="dark"] #epRoleChooser1P2 h3 {color:#f2f4ff !important;}
+html[data-theme="dark"] #epRoleChooser1P2 .ep-role-card,
+body.dark-mode #epRoleChooser1P2 .ep-role-card,
+body.dark #epRoleChooser1P2 .ep-role-card,
+[data-theme="dark"] #epRoleChooser1P2 .ep-role-card{
+ background:#303850 !important;color:#f2f4ff !important;border-color:#525d80 !important;
+}
+html[data-theme="dark"] #epRoleChooser1P2 strong,
+body.dark-mode #epRoleChooser1P2 strong,
+body.dark #epRoleChooser1P2 strong,
+[data-theme="dark"] #epRoleChooser1P2 strong {color:#f2f4ff !important;}
+html[data-theme="dark"] #epRoleChooser1P2 input,
+html[data-theme="dark"] #epRoleChooser1P2 select,
+body.dark-mode #epRoleChooser1P2 input,
+body.dark-mode #epRoleChooser1P2 select,
+body.dark #epRoleChooser1P2 input,
+body.dark #epRoleChooser1P2 select,
+[data-theme="dark"] #epRoleChooser1P2 input,
+[data-theme="dark"] #epRoleChooser1P2 select{
+ background:#303850 !important;color:#f2f4ff !important;border-color:#586381 !important;
+}
+html[data-theme="dark"] #epRoleChooser1P2 > p,
+html[data-theme="dark"] #epRoleChooser1P2 .ep-role-card span:not(.ep-role-icon),
+body.dark-mode #epRoleChooser1P2 > p,
+body.dark-mode #epRoleChooser1P2 .ep-role-card span:not(.ep-role-icon),
+body.dark #epRoleChooser1P2 > p,
+body.dark #epRoleChooser1P2 .ep-role-card span:not(.ep-role-icon),
+[data-theme="dark"] #epRoleChooser1P2 > p,
+[data-theme="dark"] #epRoleChooser1P2 .ep-role-card span:not(.ep-role-icon){color:#c4cbe1 !important;}
+@media(max-width:650px){#epRoleChooser1P2 .ep-role-grid{grid-template-columns:1fr !important;}}
+@media(prefers-reduced-motion:reduce){#epRoleChooser1P2 .ep-role-card{transition:none;}}

@@ -1,0 +1,85 @@
+
+document.addEventListener("DOMContentLoaded", async () => {
+    const select = document.getElementById("majorSelect");
+    const button = document.getElementById("continueButton");
+    const status = document.getElementById("statusMessage");
+
+    if (!select || !button || !status) {
+        console.error("EAUT interface elements missing.");
+        return;
+    }
+
+    button.disabled = true;
+    status.textContent = "Dang tai danh sach nganh hoc...";
+
+    let majors = [];
+
+    try {
+        const response = await fetch(
+            "data/eaut_majors.json",
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("HTTP " + response.status);
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+            throw new Error("Invalid majors data");
+        }
+
+        majors = data.filter(
+            item => item.active === true
+        );
+
+        select.innerHTML = "";
+
+        const placeholder = document.createElement("option");
+        placeholder.value = "";
+        placeholder.textContent = "-- Chon nganh hoc --";
+        select.appendChild(placeholder);
+
+        for (const major of majors) {
+            const option = document.createElement("option");
+            option.value = major.id;
+            option.textContent = major.name;
+            select.appendChild(option);
+        }
+
+        button.disabled = false;
+        status.textContent =
+            "Da tai " + majors.length + " nganh dang hoat dong.";
+
+    } catch (error) {
+        status.textContent =
+            "Khong the tai danh sach nganh: " + error.message;
+        console.error(error);
+        return;
+    }
+
+    button.addEventListener("click", () => {
+        const major = majors.find(
+            item => item.id === select.value
+        );
+
+        if (!major) {
+            status.textContent =
+                "Vui long chon nganh hoc.";
+            return;
+        }
+
+        if (major.id === "THERMAL") {
+            status.textContent =
+                "Da chon " + major.name +
+                ". Bieu mau danh gia T01-T12 se duoc " +
+                "tich hop o buoc tiep theo.";
+        } else {
+            status.textContent =
+                "Da chon " + major.name +
+                ". Chuc nang danh gia chuyen nganh " +
+                "dang duoc phat trien.";
+        }
+    });
+});

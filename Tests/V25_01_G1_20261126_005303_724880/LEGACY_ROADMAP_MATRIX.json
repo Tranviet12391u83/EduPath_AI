@@ -1,0 +1,18 @@
+[
+  {
+    "MajorId": "IT",
+    "RoadmapsGenerated": 60,
+    "ActivitiesGenerated": 1344,
+    "Pass": 725,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "RoadmapsGenerated": 60,
+    "ActivitiesGenerated": 1344,
+    "Pass": 725,
+    "Fail": 0,
+    "Status": "PASS"
+  }
+]

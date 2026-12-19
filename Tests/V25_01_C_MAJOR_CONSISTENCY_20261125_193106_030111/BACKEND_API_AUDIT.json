@@ -1,0 +1,171 @@
+{
+  "URL": "http://127.0.0.1:8000/api/eaut/programs",
+  "Status": "MATCHED",
+  "Error": null,
+  "Response": {
+    "status": "success",
+    "total": 20,
+    "programs": [
+      {
+        "code": "EAUT001",
+        "name_vi": "Công nghệ thông tin",
+        "program_type": "major",
+        "ai_module": "IT",
+        "ai_supported": 1,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT002",
+        "name_vi": "Công nghệ Chế tạo máy",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT003",
+        "name_vi": "Công nghệ Kỹ thuật Ô tô",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT004",
+        "name_vi": "Công nghệ Kỹ thuật Nhiệt",
+        "program_type": "major",
+        "ai_module": "THERMAL",
+        "ai_supported": 1,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT005",
+        "name_vi": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT006",
+        "name_vi": "Công nghệ Kỹ thuật Điện - Điện tử",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT007",
+        "name_vi": "Kỹ thuật Xây dựng",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT008",
+        "name_vi": "Công nghệ Thực phẩm",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT009",
+        "name_vi": "Công nghệ và Kinh doanh Thực phẩm",
+        "program_type": "specialization",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT010",
+        "name_vi": "Khoa học Thực phẩm và Dinh dưỡng",
+        "program_type": "specialization",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT011",
+        "name_vi": "Quản trị Kinh doanh",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT012",
+        "name_vi": "Marketing",
+        "program_type": "specialization",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT013",
+        "name_vi": "Tài chính Ngân hàng",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT014",
+        "name_vi": "Kế toán",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT015",
+        "name_vi": "Luật",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT016",
+        "name_vi": "Ngôn ngữ Anh",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT017",
+        "name_vi": "Quản trị Khách sạn",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT018",
+        "name_vi": "Quản trị Dịch vụ Du lịch và Lữ hành",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT019",
+        "name_vi": "Dược học",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      },
+      {
+        "code": "EAUT020",
+        "name_vi": "Điều dưỡng",
+        "program_type": "major",
+        "ai_module": null,
+        "ai_supported": 0,
+        "source_year": "2024-2025"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+﻿[
+    {
+        "File":  "eaut_profile_catalog_v25.js",
+        "Lines":  1469,
+        "SHA256":  "40D9F9932F6252CFD339C5F6D34F08BF8DC410A284075FD26867D191C951598B"
+    },
+    {
+        "File":  "eaut_student_profile.js",
+        "Lines":  138,
+        "SHA256":  "90218B031986611EE9D59FF44D6D28DA8AC20E5207A97A456A71EF5502C32092"
+    },
+    {
+        "File":  "eaut_academic_student_form.js",
+        "Lines":  339,
+        "SHA256":  "51B9EC6965817B21226F97BFE6A98BD93C106D5B913F002EB8E4CDFF576D8415"
+    },
+    {
+        "File":  "eaut_academic_v2_extension.js",
+        "Lines":  105,
+        "SHA256":  "9F313EBC4760BBD69853D6714C3B914649558750DB6A2EFFD8F5ECF9D2C536AA"
+    },
+    {
+        "File":  "eaut_academic_v2_storage.js",
+        "Lines":  217,
+        "SHA256":  "40CCDE4DED8B276DEC1567EA227C77491887D7910141BE756F75C22037F4C4F8"
+    },
+    {
+        "File":  "eaut_academic_v2_restore.js",
+        "Lines":  170,
+        "SHA256":  "462F860B769C7D7DEF13943FE52E507CC9296690BFCA177506515D309A1DDB59"
+    },
+    {
+        "File":  "eaut_academic_integration.js",
+        "Lines":  146,
+        "SHA256":  "3D3E35883CE894490878A82B7682E96F00BAAA707643941EEDD0EC9A2533DE37"
+    },
+    {
+        "File":  "eaut_academic_dashboard_v2349.js",
+        "Lines":  382,
+        "SHA256":  "50C175CD1E920AA9C0700997C7CD3752349333D00CE5C96D7C02715DB57B1B4B"
+    },
+    {
+        "File":  "eaut_advanced_academic_v2352.js",
+        "Lines":  294,
+        "SHA256":  "476981D91EBD2FA55BF4696785F893E8DA9977DA7B15DE8A4454908261B36F9B"
+    },
+    {
+        "File":  "eaut_assessment_bridge_v25.js",
+        "Lines":  297,
+        "SHA256":  "5F1A9885479DABB8E79B6ACD4AAFE7730D3A587B488AE25A71F10A495227B67F"
+    },
+    {
+        "File":  "eaut_profile_update_controller.js",
+        "Lines":  149,
+        "SHA256":  "75542AA4118814A0C1A837852125A1831B7B449BFBB7D6E90D537DAF6FDB5461"
+    },
+    {
+        "File":  "eaut_v2_csv_exporter.js",
+        "Lines":  91,
+        "SHA256":  "159507EAD99C4E8EED0CD36D4760D60E66F50B6F8DC50C7CD83EC1F0DED6572C"
+    }
+]

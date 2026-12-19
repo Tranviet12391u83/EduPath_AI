@@ -1,0 +1,4692 @@
+[
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 8,
+    "source": "const id = sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 5,
+        "source": "    const KEY = \"edupath_eaut_student_profile_v2:\";"
+      },
+      {
+        "line": 6,
+        "source": "    // EDUPATH_ACCOUNT_SCOPE_1P3C"
+      },
+      {
+        "line": 7,
+        "source": "    function activeStudentId() {"
+      },
+      {
+        "line": 8,
+        "source": "        const id = sessionStorage.getItem("
+      },
+      {
+        "line": 9,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 10,
+        "source": "        );"
+      },
+      {
+        "line": 11,
+        "source": "        return /^\\d{8}$/.test(id || \"\") ? id : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 43,
+    "source": "const raw = localStorage.getItem(scopedKey(KEY, \"profile\"));",
+    "context": [
+      {
+        "line": 40,
+        "source": ""
+      },
+      {
+        "line": 41,
+        "source": "    function load() {"
+      },
+      {
+        "line": 42,
+        "source": "        try {"
+      },
+      {
+        "line": 43,
+        "source": "            const raw = localStorage.getItem(scopedKey(KEY, \"profile\"));"
+      },
+      {
+        "line": 44,
+        "source": ""
+      },
+      {
+        "line": 45,
+        "source": "            if (!raw) return null;"
+      },
+      {
+        "line": 46,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 80,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 77,
+        "source": "        };"
+      },
+      {
+        "line": 78,
+        "source": ""
+      },
+      {
+        "line": 79,
+        "source": "        try {"
+      },
+      {
+        "line": 80,
+        "source": "            localStorage.setItem("
+      },
+      {
+        "line": 81,
+        "source": "                scopedKey(KEY, \"profile\"),"
+      },
+      {
+        "line": 82,
+        "source": "                JSON.stringify(profile)"
+      },
+      {
+        "line": 83,
+        "source": "            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 105,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 102,
+        "source": "        };"
+      },
+      {
+        "line": 103,
+        "source": ""
+      },
+      {
+        "line": 104,
+        "source": "        try {"
+      },
+      {
+        "line": 105,
+        "source": "            localStorage.setItem("
+      },
+      {
+        "line": 106,
+        "source": "                scopedKey(KEY, \"profile\"),"
+      },
+      {
+        "line": 107,
+        "source": "                JSON.stringify(updated)"
+      },
+      {
+        "line": 108,
+        "source": "            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 7,
+    "source": "const id = sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 4,
+        "source": "    const PREFIX = \"edupath_eaut_progress_v2:\";"
+      },
+      {
+        "line": 5,
+        "source": "    // EDUPATH_ACCOUNT_SCOPE_1P3C"
+      },
+      {
+        "line": 6,
+        "source": "    function activeStudentId() {"
+      },
+      {
+        "line": 7,
+        "source": "        const id = sessionStorage.getItem("
+      },
+      {
+        "line": 8,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 9,
+        "source": "        );"
+      },
+      {
+        "line": 10,
+        "source": "        return /^\\d{8}$/.test(id || \"\") ? id : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 55,
+    "source": "const raw = localStorage.getItem(storageKey(planId));",
+    "context": [
+      {
+        "line": 52,
+        "source": "    function load(planId) {"
+      },
+      {
+        "line": 53,
+        "source": "        if (!activeStudentId()) return {};"
+      },
+      {
+        "line": 54,
+        "source": "        try {"
+      },
+      {
+        "line": 55,
+        "source": "            const raw = localStorage.getItem(storageKey(planId));"
+      },
+      {
+        "line": 56,
+        "source": ""
+      },
+      {
+        "line": 57,
+        "source": "            if (!raw) {"
+      },
+      {
+        "line": 58,
+        "source": "                return {};"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 86,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 83,
+        "source": "    function save(planId, progress) {"
+      },
+      {
+        "line": 84,
+        "source": "        if (!activeStudentId()) return false;"
+      },
+      {
+        "line": 85,
+        "source": "        try {"
+      },
+      {
+        "line": 86,
+        "source": "            localStorage.setItem("
+      },
+      {
+        "line": 87,
+        "source": "                storageKey(planId),"
+      },
+      {
+        "line": 88,
+        "source": "                JSON.stringify(progress)"
+      },
+      {
+        "line": 89,
+        "source": "            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 9,
+    "source": "const id = sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 6,
+        "source": "    const MAJORS = [\"IT\", \"THERMAL\"];"
+      },
+      {
+        "line": 7,
+        "source": "    // EDUPATH_ACCOUNT_SCOPE_1P3C"
+      },
+      {
+        "line": 8,
+        "source": "    function activeStudentId() {"
+      },
+      {
+        "line": 9,
+        "source": "        const id = sessionStorage.getItem("
+      },
+      {
+        "line": 10,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 11,
+        "source": "        );"
+      },
+      {
+        "line": 12,
+        "source": "        return /^\\d{8}$/.test(id || \"\") ? id : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 59,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 56,
+        "source": "        }"
+      },
+      {
+        "line": 57,
+        "source": ""
+      },
+      {
+        "line": 58,
+        "source": "        try {"
+      },
+      {
+        "line": 59,
+        "source": "            localStorage.setItem("
+      },
+      {
+        "line": 60,
+        "source": "                historyKey(record.major, record.planId),"
+      },
+      {
+        "line": 61,
+        "source": "                JSON.stringify(record)"
+      },
+      {
+        "line": 62,
+        "source": "            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 76,
+    "source": "const raw = localStorage.getItem(",
+    "context": [
+      {
+        "line": 73,
+        "source": "        }"
+      },
+      {
+        "line": 74,
+        "source": ""
+      },
+      {
+        "line": 75,
+        "source": "        try {"
+      },
+      {
+        "line": 76,
+        "source": "            const raw = localStorage.getItem("
+      },
+      {
+        "line": 77,
+        "source": "                historyKey(major, planId)"
+      },
+      {
+        "line": 78,
+        "source": "            );"
+      },
+      {
+        "line": 79,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 125,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 122,
+        "source": "                            return false;"
+      },
+      {
+        "line": 123,
+        "source": "                        }"
+      },
+      {
+        "line": 124,
+        "source": "            "
+      },
+      {
+        "line": 125,
+        "source": "                        localStorage.setItem("
+      },
+      {
+        "line": 126,
+        "source": "                            storageKey(major),"
+      },
+      {
+        "line": 127,
+        "source": "                            JSON.stringify(record)"
+      },
+      {
+        "line": 128,
+        "source": "                        );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 143,
+    "source": "const raw = localStorage.getItem(storageKey(major));",
+    "context": [
+      {
+        "line": 140,
+        "source": ""
+      },
+      {
+        "line": 141,
+        "source": "        if (!activeStudentId()) return null;"
+      },
+      {
+        "line": 142,
+        "source": "        try {"
+      },
+      {
+        "line": 143,
+        "source": "            const raw = localStorage.getItem(storageKey(major));"
+      },
+      {
+        "line": 144,
+        "source": ""
+      },
+      {
+        "line": 145,
+        "source": "            if (!raw) {"
+      },
+      {
+        "line": 146,
+        "source": "                return null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 170,
+    "source": "localStorage.removeItem(storageKey(major));",
+    "context": [
+      {
+        "line": 167,
+        "source": "        }"
+      },
+      {
+        "line": 168,
+        "source": ""
+      },
+      {
+        "line": 169,
+        "source": "        try {"
+      },
+      {
+        "line": 170,
+        "source": "            localStorage.removeItem(storageKey(major));"
+      },
+      {
+        "line": 171,
+        "source": "            return true;"
+      },
+      {
+        "line": 172,
+        "source": "        } catch (error) {"
+      },
+      {
+        "line": 173,
+        "source": "            console.warn(\"Roadmap remove failed:\", error);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 11,
+    "source": "return localStorage.getItem(STORAGE_KEY) === \"dark\"",
+    "context": [
+      {
+        "line": 8,
+        "source": ""
+      },
+      {
+        "line": 9,
+        "source": "    function readTheme() {"
+      },
+      {
+        "line": 10,
+        "source": "        try {"
+      },
+      {
+        "line": 11,
+        "source": "            return localStorage.getItem(STORAGE_KEY) === \"dark\""
+      },
+      {
+        "line": 12,
+        "source": "                ? \"dark\""
+      },
+      {
+        "line": 13,
+        "source": "                : \"light\";"
+      },
+      {
+        "line": 14,
+        "source": "        } catch (error) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 21,
+    "source": "localStorage.setItem(STORAGE_KEY, theme);",
+    "context": [
+      {
+        "line": 18,
+        "source": ""
+      },
+      {
+        "line": 19,
+        "source": "    function saveTheme(theme) {"
+      },
+      {
+        "line": 20,
+        "source": "        try {"
+      },
+      {
+        "line": 21,
+        "source": "            localStorage.setItem(STORAGE_KEY, theme);"
+      },
+      {
+        "line": 22,
+        "source": "        } catch (error) {"
+      },
+      {
+        "line": 23,
+        "source": "            console.warn(\"[EduPath Theme] Storage unavailable\");"
+      },
+      {
+        "line": 24,
+        "source": "        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 160,
+    "source": "const raw = localStorage.getItem(key);",
+    "context": [
+      {
+        "line": 157,
+        "source": "    });"
+      },
+      {
+        "line": 158,
+        "source": ""
+      },
+      {
+        "line": 159,
+        "source": "    try {"
+      },
+      {
+        "line": 160,
+        "source": "        const raw = localStorage.getItem(key);"
+      },
+      {
+        "line": 161,
+        "source": ""
+      },
+      {
+        "line": 162,
+        "source": "        if (raw) {"
+      },
+      {
+        "line": 163,
+        "source": "            const saved = JSON.parse(raw);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 265,
+    "source": "localStorage.setItem(key, JSON.stringify(data));",
+    "context": [
+      {
+        "line": 262,
+        "source": "        };"
+      },
+      {
+        "line": 263,
+        "source": ""
+      },
+      {
+        "line": 264,
+        "source": "        try {"
+      },
+      {
+        "line": 265,
+        "source": "            localStorage.setItem(key, JSON.stringify(data));"
+      },
+      {
+        "line": 266,
+        "source": "            status.textContent = \"Đã lưu thông tin học tập.\";"
+      },
+      {
+        "line": 267,
+        "source": "        } catch (error) {"
+      },
+      {
+        "line": 268,
+        "source": "            status.textContent ="
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 172,
+    "source": "localStorage.setItem(key, JSON.stringify(data));",
+    "context": [
+      {
+        "line": 169,
+        "source": "            \"_\" + profile.major;"
+      },
+      {
+        "line": 170,
+        "source": ""
+      },
+      {
+        "line": 171,
+        "source": "        try {"
+      },
+      {
+        "line": 172,
+        "source": "            localStorage.setItem(key, JSON.stringify(data));"
+      },
+      {
+        "line": 173,
+        "source": "            status.textContent ="
+      },
+      {
+        "line": 174,
+        "source": "                \"Đã lưu dữ liệu EAUT v2 trên trình duyệt.\";"
+      },
+      {
+        "line": 175,
+        "source": "            console.log(\"[EAUT V2] Saved locally\");"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 81,
+    "source": "const raw = localStorage.getItem(key);",
+    "context": [
+      {
+        "line": 78,
+        "source": "    let data;"
+      },
+      {
+        "line": 79,
+        "source": ""
+      },
+      {
+        "line": 80,
+        "source": "    try {"
+      },
+      {
+        "line": 81,
+        "source": "        const raw = localStorage.getItem(key);"
+      },
+      {
+        "line": 82,
+        "source": ""
+      },
+      {
+        "line": 83,
+        "source": "        if (!raw) {"
+      },
+      {
+        "line": 84,
+        "source": "            console.log(\"[EAUT V2] No saved record to restore\");"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 10,
+    "source": "return JSON.parse(localStorage.getItem(key) || \"null\");",
+    "context": [
+      {
+        "line": 7,
+        "source": ""
+      },
+      {
+        "line": 8,
+        "source": "    function readJSON(key) {"
+      },
+      {
+        "line": 9,
+        "source": "        try {"
+      },
+      {
+        "line": 10,
+        "source": "            return JSON.parse(localStorage.getItem(key) || \"null\");"
+      },
+      {
+        "line": 11,
+        "source": "        } catch (error) {"
+      },
+      {
+        "line": 12,
+        "source": "            console.warn(\"[Progress] Invalid data:\", key, error);"
+      },
+      {
+        "line": 13,
+        "source": "            return null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "line": 24,
+    "source": "const raw = localStorage.getItem(key);",
+    "context": [
+      {
+        "line": 21,
+        "source": "    function getCurrentRecord() {"
+      },
+      {
+        "line": 22,
+        "source": "        const profile = getActiveProfile();"
+      },
+      {
+        "line": 23,
+        "source": "        const key = getStorageKey(profile);"
+      },
+      {
+        "line": 24,
+        "source": "        const raw = localStorage.getItem(key);"
+      },
+      {
+        "line": 25,
+        "source": ""
+      },
+      {
+        "line": 26,
+        "source": "        if (!raw) {"
+      },
+      {
+        "line": 27,
+        "source": "            throw new Error(\"No V2 academic record found\");"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 4,
+    "source": "* No localStorage writes, model calls or fabricated statistics.",
+    "context": [
+      {
+        "line": 1,
+        "source": "/* ===== EDUPATH_HOME_LAYOUT_V1 ====="
+      },
+      {
+        "line": 2,
+        "source": " * Additive six-zone HOME layout. Preserves #home and #personalDashboardSection,"
+      },
+      {
+        "line": 3,
+        "source": " * SPA navigation, all existing dashboard/task/analytics elements and theme logic."
+      },
+      {
+        "line": 4,
+        "source": " * No localStorage writes, model calls or fabricated statistics."
+      },
+      {
+        "line": 5,
+        "source": " */"
+      },
+      {
+        "line": 6,
+        "source": "(() => {"
+      },
+      {
+        "line": 7,
+        "source": "  'use strict';"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 4,
+    "source": "* Reads existing APIs only; no localStorage writes or model requests.",
+    "context": [
+      {
+        "line": 1,
+        "source": "/* ===== EDUPATH_HOME_STICKY_SUMMARY_V1 ====="
+      },
+      {
+        "line": 2,
+        "source": " * Additive HOME-only enhancement for six-zone layout."
+      },
+      {
+        "line": 3,
+        "source": " * Updates previously added bottom area with real Roadmap summary."
+      },
+      {
+        "line": 4,
+        "source": " * Reads existing APIs only; no localStorage writes or model requests."
+      },
+      {
+        "line": 5,
+        "source": " */"
+      },
+      {
+        "line": 6,
+        "source": "(() => {"
+      },
+      {
+        "line": 7,
+        "source": "  'use strict';"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 77,
+    "source": "const id = sessionStorage.getItem(SESSION);",
+    "context": [
+      {
+        "line": 74,
+        "source": "    document.head.appendChild(style);"
+      },
+      {
+        "line": 75,
+        "source": ""
+      },
+      {
+        "line": 76,
+        "source": "    function currentStudent() {"
+      },
+      {
+        "line": 77,
+        "source": "        const id = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 78,
+        "source": "        return /^\\d{8}$/.test(id || \"\") ? id : null;"
+      },
+      {
+        "line": 79,
+        "source": "    }"
+      },
+      {
+        "line": 80,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 84,
+    "source": "localStorage.getItem(NAME_PREFIX + id)",
+    "context": [
+      {
+        "line": 81,
+        "source": "    function readIdentity(id) {"
+      },
+      {
+        "line": 82,
+        "source": "        try {"
+      },
+      {
+        "line": 83,
+        "source": "            return JSON.parse("
+      },
+      {
+        "line": 84,
+        "source": "                localStorage.getItem(NAME_PREFIX + id)"
+      },
+      {
+        "line": 85,
+        "source": "            );"
+      },
+      {
+        "line": 86,
+        "source": "        } catch {"
+      },
+      {
+        "line": 87,
+        "source": "            return null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 117,
+    "source": "sessionStorage.removeItem(SESSION);",
+    "context": [
+      {
+        "line": 114,
+        "source": "        logout.textContent = \"Thoát hồ sơ\";"
+      },
+      {
+        "line": 115,
+        "source": ""
+      },
+      {
+        "line": 116,
+        "source": "        logout.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 117,
+        "source": "            sessionStorage.removeItem(SESSION);"
+      },
+      {
+        "line": 118,
+        "source": "            location.reload();"
+      },
+      {
+        "line": 119,
+        "source": "        });"
+      },
+      {
+        "line": 120,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 155,
+    "source": "const previousSession = sessionStorage.getItem(SESSION);",
+    "context": [
+      {
+        "line": 152,
+        "source": "            return;"
+      },
+      {
+        "line": 153,
+        "source": "        }"
+      },
+      {
+        "line": 154,
+        "source": ""
+      },
+      {
+        "line": 155,
+        "source": "        const previousSession = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 156,
+        "source": "        sessionStorage.setItem(SESSION, id);"
+      },
+      {
+        "line": 157,
+        "source": ""
+      },
+      {
+        "line": 158,
+        "source": "        const existing = window.EduPathStudentProfile?.load();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 156,
+    "source": "sessionStorage.setItem(SESSION, id);",
+    "context": [
+      {
+        "line": 153,
+        "source": "        }"
+      },
+      {
+        "line": 154,
+        "source": ""
+      },
+      {
+        "line": 155,
+        "source": "        const previousSession = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 156,
+        "source": "        sessionStorage.setItem(SESSION, id);"
+      },
+      {
+        "line": 157,
+        "source": ""
+      },
+      {
+        "line": 158,
+        "source": "        const existing = window.EduPathStudentProfile?.load();"
+      },
+      {
+        "line": 159,
+        "source": "        const existingIdentity = readIdentity(id);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 166,
+    "source": "sessionStorage.removeItem(SESSION);",
+    "context": [
+      {
+        "line": 163,
+        "source": "             (existingIdentity &&"
+      },
+      {
+        "line": 164,
+        "source": "              existingIdentity.name !== name))) {"
+      },
+      {
+        "line": 165,
+        "source": "            if (previousSession === null) {"
+      },
+      {
+        "line": 166,
+        "source": "                sessionStorage.removeItem(SESSION);"
+      },
+      {
+        "line": 167,
+        "source": "            } else {"
+      },
+      {
+        "line": 168,
+        "source": "                sessionStorage.setItem(SESSION, previousSession);"
+      },
+      {
+        "line": 169,
+        "source": "            }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 168,
+    "source": "sessionStorage.setItem(SESSION, previousSession);",
+    "context": [
+      {
+        "line": 165,
+        "source": "            if (previousSession === null) {"
+      },
+      {
+        "line": 166,
+        "source": "                sessionStorage.removeItem(SESSION);"
+      },
+      {
+        "line": 167,
+        "source": "            } else {"
+      },
+      {
+        "line": 168,
+        "source": "                sessionStorage.setItem(SESSION, previousSession);"
+      },
+      {
+        "line": 169,
+        "source": "            }"
+      },
+      {
+        "line": 170,
+        "source": ""
+      },
+      {
+        "line": 171,
+        "source": "            status.textContent ="
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 184,
+    "source": "sessionStorage.removeItem(SESSION);",
+    "context": [
+      {
+        "line": 181,
+        "source": ""
+      },
+      {
+        "line": 182,
+        "source": "            if (!created) {"
+      },
+      {
+        "line": 183,
+        "source": "                if (previousSession === null) {"
+      },
+      {
+        "line": 184,
+        "source": "                    sessionStorage.removeItem(SESSION);"
+      },
+      {
+        "line": 185,
+        "source": "                } else {"
+      },
+      {
+        "line": 186,
+        "source": "                    sessionStorage.setItem(SESSION, previousSession);"
+      },
+      {
+        "line": 187,
+        "source": "                }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 186,
+    "source": "sessionStorage.setItem(SESSION, previousSession);",
+    "context": [
+      {
+        "line": 183,
+        "source": "                if (previousSession === null) {"
+      },
+      {
+        "line": 184,
+        "source": "                    sessionStorage.removeItem(SESSION);"
+      },
+      {
+        "line": 185,
+        "source": "                } else {"
+      },
+      {
+        "line": 186,
+        "source": "                    sessionStorage.setItem(SESSION, previousSession);"
+      },
+      {
+        "line": 187,
+        "source": "                }"
+      },
+      {
+        "line": 188,
+        "source": ""
+      },
+      {
+        "line": 189,
+        "source": "                status.textContent ="
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 197,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 194,
+        "source": ""
+      },
+      {
+        "line": 195,
+        "source": "        try {"
+      },
+      {
+        "line": 196,
+        "source": "            if (!existingIdentity) {"
+      },
+      {
+        "line": 197,
+        "source": "                localStorage.setItem("
+      },
+      {
+        "line": 198,
+        "source": "                    NAME_PREFIX + id,"
+      },
+      {
+        "line": 199,
+        "source": "                    JSON.stringify({ name })"
+      },
+      {
+        "line": 200,
+        "source": "                );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 367,
+    "source": "const id = sessionStorage.getItem(STUDENT);",
+    "context": [
+      {
+        "line": 364,
+        "source": "  function currentStudent() {"
+      },
+      {
+        "line": 365,
+        "source": ""
+      },
+      {
+        "line": 366,
+        "source": ""
+      },
+      {
+        "line": 367,
+        "source": "    const id = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 368,
+        "source": ""
+      },
+      {
+        "line": 369,
+        "source": ""
+      },
+      {
+        "line": 370,
+        "source": "    return /^\\d{8}$/.test(id || '') ? id : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 379,
+    "source": "const value = localStorage.getItem(COHORT + id) || '';",
+    "context": [
+      {
+        "line": 376,
+        "source": "  function cohortValue(id) {"
+      },
+      {
+        "line": 377,
+        "source": ""
+      },
+      {
+        "line": 378,
+        "source": ""
+      },
+      {
+        "line": 379,
+        "source": "    const value = localStorage.getItem(COHORT + id) || '';"
+      },
+      {
+        "line": 380,
+        "source": ""
+      },
+      {
+        "line": 381,
+        "source": ""
+      },
+      {
+        "line": 382,
+        "source": "    return /^K(?:1[3-9]|[2-4]\\d|50)$/.test(value) ? value : '';"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 391,
+    "source": "try { return JSON.parse(localStorage.getItem(NAME + id) || '{}').name || 'Sinh viên'; }",
+    "context": [
+      {
+        "line": 388,
+        "source": "  function storedName(id) {"
+      },
+      {
+        "line": 389,
+        "source": ""
+      },
+      {
+        "line": 390,
+        "source": ""
+      },
+      {
+        "line": 391,
+        "source": "    try { return JSON.parse(localStorage.getItem(NAME + id) || '{}').name || 'Sinh viên'; }"
+      },
+      {
+        "line": 392,
+        "source": ""
+      },
+      {
+        "line": 393,
+        "source": ""
+      },
+      {
+        "line": 394,
+        "source": "    catch { return 'Sinh viên'; }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 922,
+    "source": "sessionStorage.removeItem(STUDENT);",
+    "context": [
+      {
+        "line": 919,
+        "source": "    logout.addEventListener('click', () => {"
+      },
+      {
+        "line": 920,
+        "source": ""
+      },
+      {
+        "line": 921,
+        "source": ""
+      },
+      {
+        "line": 922,
+        "source": "      sessionStorage.removeItem(STUDENT);"
+      },
+      {
+        "line": 923,
+        "source": ""
+      },
+      {
+        "line": 924,
+        "source": ""
+      },
+      {
+        "line": 925,
+        "source": "      location.hash = '#profile';"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 946,
+    "source": "const previous = sessionStorage.getItem(STUDENT);",
+    "context": [
+      {
+        "line": 943,
+        "source": "  function checkLocalProfile(id, major, name) {"
+      },
+      {
+        "line": 944,
+        "source": ""
+      },
+      {
+        "line": 945,
+        "source": ""
+      },
+      {
+        "line": 946,
+        "source": "    const previous = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 947,
+        "source": ""
+      },
+      {
+        "line": 948,
+        "source": ""
+      },
+      {
+        "line": 949,
+        "source": "    sessionStorage.setItem(STUDENT, id);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 949,
+    "source": "sessionStorage.setItem(STUDENT, id);",
+    "context": [
+      {
+        "line": 946,
+        "source": "    const previous = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 947,
+        "source": ""
+      },
+      {
+        "line": 948,
+        "source": ""
+      },
+      {
+        "line": 949,
+        "source": "    sessionStorage.setItem(STUDENT, id);"
+      },
+      {
+        "line": 950,
+        "source": ""
+      },
+      {
+        "line": 951,
+        "source": ""
+      },
+      {
+        "line": 952,
+        "source": "    const existing = window.EduPathStudentProfile?.load();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 955,
+    "source": "if (previous === null) sessionStorage.removeItem(STUDENT);",
+    "context": [
+      {
+        "line": 952,
+        "source": "    const existing = window.EduPathStudentProfile?.load();"
+      },
+      {
+        "line": 953,
+        "source": ""
+      },
+      {
+        "line": 954,
+        "source": ""
+      },
+      {
+        "line": 955,
+        "source": "    if (previous === null) sessionStorage.removeItem(STUDENT);"
+      },
+      {
+        "line": 956,
+        "source": ""
+      },
+      {
+        "line": 957,
+        "source": ""
+      },
+      {
+        "line": 958,
+        "source": "    else sessionStorage.setItem(STUDENT, previous);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 958,
+    "source": "else sessionStorage.setItem(STUDENT, previous);",
+    "context": [
+      {
+        "line": 955,
+        "source": "    if (previous === null) sessionStorage.removeItem(STUDENT);"
+      },
+      {
+        "line": 956,
+        "source": ""
+      },
+      {
+        "line": 957,
+        "source": ""
+      },
+      {
+        "line": 958,
+        "source": "    else sessionStorage.setItem(STUDENT, previous);"
+      },
+      {
+        "line": 959,
+        "source": ""
+      },
+      {
+        "line": 960,
+        "source": ""
+      },
+      {
+        "line": 961,
+        "source": "    const saved = localStorage.getItem(NAME + id);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 961,
+    "source": "const saved = localStorage.getItem(NAME + id);",
+    "context": [
+      {
+        "line": 958,
+        "source": "    else sessionStorage.setItem(STUDENT, previous);"
+      },
+      {
+        "line": 959,
+        "source": ""
+      },
+      {
+        "line": 960,
+        "source": ""
+      },
+      {
+        "line": 961,
+        "source": "    const saved = localStorage.getItem(NAME + id);"
+      },
+      {
+        "line": 962,
+        "source": ""
+      },
+      {
+        "line": 963,
+        "source": ""
+      },
+      {
+        "line": 964,
+        "source": "    let oldName = null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 973,
+    "source": "if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';",
+    "context": [
+      {
+        "line": 970,
+        "source": "    if (existing && existing.major !== major) return 'Ngành học không khớp hồ sơ đã lưu trên trình duyệt.';"
+      },
+      {
+        "line": 971,
+        "source": ""
+      },
+      {
+        "line": 972,
+        "source": ""
+      },
+      {
+        "line": 973,
+        "source": "    if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';"
+      },
+      {
+        "line": 974,
+        "source": ""
+      },
+      {
+        "line": 975,
+        "source": ""
+      },
+      {
+        "line": 976,
+        "source": "    return null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1039,
+    "source": "try { localStorage.setItem(probe, 'ok'); localStorage.removeItem(probe); }",
+    "context": [
+      {
+        "line": 1036,
+        "source": "    const probe = '__ep_simple_probe__';"
+      },
+      {
+        "line": 1037,
+        "source": ""
+      },
+      {
+        "line": 1038,
+        "source": ""
+      },
+      {
+        "line": 1039,
+        "source": "    try { localStorage.setItem(probe, 'ok'); localStorage.removeItem(probe); }"
+      },
+      {
+        "line": 1040,
+        "source": ""
+      },
+      {
+        "line": 1041,
+        "source": ""
+      },
+      {
+        "line": 1042,
+        "source": "    catch { showMessage('Trình duyệt đang chặn lưu hồ sơ cục bộ.'); return; }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1057,
+    "source": "const device = localStorage.getItem(DEVICE + id);",
+    "context": [
+      {
+        "line": 1054,
+        "source": "    try {"
+      },
+      {
+        "line": 1055,
+        "source": ""
+      },
+      {
+        "line": 1056,
+        "source": ""
+      },
+      {
+        "line": 1057,
+        "source": "      const device = localStorage.getItem(DEVICE + id);"
+      },
+      {
+        "line": 1058,
+        "source": ""
+      },
+      {
+        "line": 1059,
+        "source": ""
+      },
+      {
+        "line": 1060,
+        "source": "      const data = await jsonPost('/api/simple/students/register', {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1078,
+    "source": "localStorage.setItem(DEVICE + id, token);",
+    "context": [
+      {
+        "line": 1075,
+        "source": "      if (!token) throw new Error('Không có mã thiết bị để hoàn tất đăng ký.');"
+      },
+      {
+        "line": 1076,
+        "source": ""
+      },
+      {
+        "line": 1077,
+        "source": ""
+      },
+      {
+        "line": 1078,
+        "source": "      localStorage.setItem(DEVICE + id, token);"
+      },
+      {
+        "line": 1079,
+        "source": ""
+      },
+      {
+        "line": 1080,
+        "source": ""
+      },
+      {
+        "line": 1081,
+        "source": "      const previous = sessionStorage.getItem(STUDENT);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1081,
+    "source": "const previous = sessionStorage.getItem(STUDENT);",
+    "context": [
+      {
+        "line": 1078,
+        "source": "      localStorage.setItem(DEVICE + id, token);"
+      },
+      {
+        "line": 1079,
+        "source": ""
+      },
+      {
+        "line": 1080,
+        "source": ""
+      },
+      {
+        "line": 1081,
+        "source": "      const previous = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 1082,
+        "source": ""
+      },
+      {
+        "line": 1083,
+        "source": ""
+      },
+      {
+        "line": 1084,
+        "source": "      sessionStorage.setItem(STUDENT, id);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1084,
+    "source": "sessionStorage.setItem(STUDENT, id);",
+    "context": [
+      {
+        "line": 1081,
+        "source": "      const previous = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 1082,
+        "source": ""
+      },
+      {
+        "line": 1083,
+        "source": ""
+      },
+      {
+        "line": 1084,
+        "source": "      sessionStorage.setItem(STUDENT, id);"
+      },
+      {
+        "line": 1085,
+        "source": ""
+      },
+      {
+        "line": 1086,
+        "source": ""
+      },
+      {
+        "line": 1087,
+        "source": "      const existing = window.EduPathStudentProfile?.load();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1093,
+    "source": "if (previous === null) sessionStorage.removeItem(STUDENT);",
+    "context": [
+      {
+        "line": 1090,
+        "source": "      if (!existing && !window.EduPathStudentProfile?.create(id, major)) {"
+      },
+      {
+        "line": 1091,
+        "source": ""
+      },
+      {
+        "line": 1092,
+        "source": ""
+      },
+      {
+        "line": 1093,
+        "source": "        if (previous === null) sessionStorage.removeItem(STUDENT);"
+      },
+      {
+        "line": 1094,
+        "source": ""
+      },
+      {
+        "line": 1095,
+        "source": ""
+      },
+      {
+        "line": 1096,
+        "source": "        else sessionStorage.setItem(STUDENT, previous);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1096,
+    "source": "else sessionStorage.setItem(STUDENT, previous);",
+    "context": [
+      {
+        "line": 1093,
+        "source": "        if (previous === null) sessionStorage.removeItem(STUDENT);"
+      },
+      {
+        "line": 1094,
+        "source": ""
+      },
+      {
+        "line": 1095,
+        "source": ""
+      },
+      {
+        "line": 1096,
+        "source": "        else sessionStorage.setItem(STUDENT, previous);"
+      },
+      {
+        "line": 1097,
+        "source": ""
+      },
+      {
+        "line": 1098,
+        "source": ""
+      },
+      {
+        "line": 1099,
+        "source": "        throw new Error('Không thể tạo hồ sơ K13 cục bộ.');"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1105,
+    "source": "localStorage.setItem(NAME + id, JSON.stringify({name}));",
+    "context": [
+      {
+        "line": 1102,
+        "source": "      }"
+      },
+      {
+        "line": 1103,
+        "source": ""
+      },
+      {
+        "line": 1104,
+        "source": ""
+      },
+      {
+        "line": 1105,
+        "source": "      localStorage.setItem(NAME + id, JSON.stringify({name}));"
+      },
+      {
+        "line": 1106,
+        "source": ""
+      },
+      {
+        "line": 1107,
+        "source": ""
+      },
+      {
+        "line": 1108,
+        "source": "      localStorage.setItem(COHORT + id, 'K' + year);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1108,
+    "source": "localStorage.setItem(COHORT + id, 'K' + year);",
+    "context": [
+      {
+        "line": 1105,
+        "source": "      localStorage.setItem(NAME + id, JSON.stringify({name}));"
+      },
+      {
+        "line": 1106,
+        "source": ""
+      },
+      {
+        "line": 1107,
+        "source": ""
+      },
+      {
+        "line": 1108,
+        "source": "      localStorage.setItem(COHORT + id, 'K' + year);"
+      },
+      {
+        "line": 1109,
+        "source": ""
+      },
+      {
+        "line": 1110,
+        "source": ""
+      },
+      {
+        "line": 1111,
+        "source": "      showMessage('Đăng ký thành công. Đang mở Dashboard K13...');"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1183,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 1180,
+        "source": "    try {"
+      },
+      {
+        "line": 1181,
+        "source": ""
+      },
+      {
+        "line": 1182,
+        "source": ""
+      },
+      {
+        "line": 1183,
+        "source": "      localStorage.setItem("
+      },
+      {
+        "line": 1184,
+        "source": ""
+      },
+      {
+        "line": 1185,
+        "source": ""
+      },
+      {
+        "line": 1186,
+        "source": "        SHARE_CHANGE,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1216,
+    "source": "const device = id && localStorage.getItem(DEVICE + id);",
+    "context": [
+      {
+        "line": 1213,
+        "source": "    const id = currentStudent();"
+      },
+      {
+        "line": 1214,
+        "source": ""
+      },
+      {
+        "line": 1215,
+        "source": ""
+      },
+      {
+        "line": 1216,
+        "source": "    const device = id && localStorage.getItem(DEVICE + id);"
+      },
+      {
+        "line": 1217,
+        "source": ""
+      },
+      {
+        "line": 1218,
+        "source": ""
+      },
+      {
+        "line": 1219,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1327,
+    "source": "localStorage.setItem(SHARE + id, '1');",
+    "context": [
+      {
+        "line": 1324,
+        "source": "        if (shareServerState) {"
+      },
+      {
+        "line": 1325,
+        "source": ""
+      },
+      {
+        "line": 1326,
+        "source": ""
+      },
+      {
+        "line": 1327,
+        "source": "          localStorage.setItem(SHARE + id, '1');"
+      },
+      {
+        "line": 1328,
+        "source": ""
+      },
+      {
+        "line": 1329,
+        "source": ""
+      },
+      {
+        "line": 1330,
+        "source": "        } else {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1333,
+    "source": "localStorage.removeItem(SHARE + id);",
+    "context": [
+      {
+        "line": 1330,
+        "source": "        } else {"
+      },
+      {
+        "line": 1331,
+        "source": ""
+      },
+      {
+        "line": 1332,
+        "source": ""
+      },
+      {
+        "line": 1333,
+        "source": "          localStorage.removeItem(SHARE + id);"
+      },
+      {
+        "line": 1334,
+        "source": ""
+      },
+      {
+        "line": 1335,
+        "source": ""
+      },
+      {
+        "line": 1336,
+        "source": "        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1507,
+    "source": "const device = localStorage.getItem(DEVICE + id);",
+    "context": [
+      {
+        "line": 1504,
+        "source": "    if (shareTask) return shareTask;"
+      },
+      {
+        "line": 1505,
+        "source": ""
+      },
+      {
+        "line": 1506,
+        "source": ""
+      },
+      {
+        "line": 1507,
+        "source": "    const device = localStorage.getItem(DEVICE + id);"
+      },
+      {
+        "line": 1508,
+        "source": ""
+      },
+      {
+        "line": 1509,
+        "source": ""
+      },
+      {
+        "line": 1510,
+        "source": "    const summary = currentSummary();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1564,
+    "source": "localStorage.setItem(SHARE + id, '1');",
+    "context": [
+      {
+        "line": 1561,
+        "source": "        pendingProgressChange = false;"
+      },
+      {
+        "line": 1562,
+        "source": ""
+      },
+      {
+        "line": 1563,
+        "source": ""
+      },
+      {
+        "line": 1564,
+        "source": "        localStorage.setItem(SHARE + id, '1');"
+      },
+      {
+        "line": 1565,
+        "source": ""
+      },
+      {
+        "line": 1566,
+        "source": ""
+      },
+      {
+        "line": 1567,
+        "source": "        announceShareChange();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1627,
+    "source": "const device = localStorage.getItem(DEVICE + id);",
+    "context": [
+      {
+        "line": 1624,
+        "source": "    if (syncTimer) { clearTimeout(syncTimer); syncTimer = null; }"
+      },
+      {
+        "line": 1625,
+        "source": ""
+      },
+      {
+        "line": 1626,
+        "source": ""
+      },
+      {
+        "line": 1627,
+        "source": "    const device = localStorage.getItem(DEVICE + id);"
+      },
+      {
+        "line": 1628,
+        "source": ""
+      },
+      {
+        "line": 1629,
+        "source": ""
+      },
+      {
+        "line": 1630,
+        "source": "    const output = $('epSimpleShareStatus');"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1657,
+    "source": "localStorage.removeItem(SHARE + id);",
+    "context": [
+      {
+        "line": 1654,
+        "source": "      pendingProgressChange = false;"
+      },
+      {
+        "line": 1655,
+        "source": ""
+      },
+      {
+        "line": 1656,
+        "source": ""
+      },
+      {
+        "line": 1657,
+        "source": "      localStorage.removeItem(SHARE + id);"
+      },
+      {
+        "line": 1658,
+        "source": ""
+      },
+      {
+        "line": 1659,
+        "source": ""
+      },
+      {
+        "line": 1660,
+        "source": "      announceShareChange();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2000,
+    "source": "message.textContent = !localStorage.getItem(DEVICE + id)",
+    "context": [
+      {
+        "line": 1997,
+        "source": "    if (message && !message.textContent) {"
+      },
+      {
+        "line": 1998,
+        "source": ""
+      },
+      {
+        "line": 1999,
+        "source": ""
+      },
+      {
+        "line": 2000,
+        "source": "      message.textContent = !localStorage.getItem(DEVICE + id)"
+      },
+      {
+        "line": 2001,
+        "source": ""
+      },
+      {
+        "line": 2002,
+        "source": ""
+      },
+      {
+        "line": 2003,
+        "source": "        ? 'Hồ sơ K13 cũ: hãy thoát và đăng ký lại để cố vấn có thể theo dõi.'"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2006,
+    "source": ": localStorage.getItem(SHARE + id) === '1'",
+    "context": [
+      {
+        "line": 2003,
+        "source": "        ? 'Hồ sơ K13 cũ: hãy thoát và đăng ký lại để cố vấn có thể theo dõi.'"
+      },
+      {
+        "line": 2004,
+        "source": ""
+      },
+      {
+        "line": 2005,
+        "source": ""
+      },
+      {
+        "line": 2006,
+        "source": "        : localStorage.getItem(SHARE + id) === '1'"
+      },
+      {
+        "line": 2007,
+        "source": ""
+      },
+      {
+        "line": 2008,
+        "source": ""
+      },
+      {
+        "line": 2009,
+        "source": "          ? 'Đang bật chia sẻ tiến độ. Có thể dừng bất cứ lúc nào.'"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3404,
+    "source": "if (id && localStorage.getItem(DEVICE + id)) {",
+    "context": [
+      {
+        "line": 3401,
+        "source": "    const id = currentStudent();"
+      },
+      {
+        "line": 3402,
+        "source": ""
+      },
+      {
+        "line": 3403,
+        "source": ""
+      },
+      {
+        "line": 3404,
+        "source": "    if (id && localStorage.getItem(DEVICE + id)) {"
+      },
+      {
+        "line": 3405,
+        "source": "      if (shareServerStudentId !== id || shareServerState === null) {"
+      },
+      {
+        "line": 3406,
+        "source": "        const shareNotice = $('epSimpleShareStatus');"
+      },
+      {
+        "line": 3407,
+        "source": "        if (shareNotice) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3430,
+    "source": "sessionStorage.removeItem('edupath_advisor_demo_v1');",
+    "context": [
+      {
+        "line": 3427,
+        "source": "    // Legacy advisor mode was a demo with no server authentication. Retire its session."
+      },
+      {
+        "line": 3428,
+        "source": ""
+      },
+      {
+        "line": 3429,
+        "source": ""
+      },
+      {
+        "line": 3430,
+        "source": "    sessionStorage.removeItem('edupath_advisor_demo_v1');"
+      },
+      {
+        "line": 3431,
+        "source": ""
+      },
+      {
+        "line": 3432,
+        "source": ""
+      },
+      {
+        "line": 3433,
+        "source": "    afterRender();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_profile_role_visibility_1p4b.js",
+    "line": 6,
+    "source": "const id = sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 3,
+        "source": "    \"use strict\";"
+      },
+      {
+        "line": 4,
+        "source": ""
+      },
+      {
+        "line": 5,
+        "source": "    function update() {"
+      },
+      {
+        "line": 6,
+        "source": "        const id = sessionStorage.getItem("
+      },
+      {
+        "line": 7,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 8,
+        "source": "        );"
+      },
+      {
+        "line": 9,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 16,
+    "source": "const id = sessionStorage.getItem(SESSION);",
+    "context": [
+      {
+        "line": 13,
+        "source": "  };"
+      },
+      {
+        "line": 14,
+        "source": ""
+      },
+      {
+        "line": 15,
+        "source": "  function student() {"
+      },
+      {
+        "line": 16,
+        "source": "    const id = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 17,
+        "source": "    if (!/^\\d{8}$/.test(id || \"\")) return null;"
+      },
+      {
+        "line": 18,
+        "source": ""
+      },
+      {
+        "line": 19,
+        "source": "    const profile = window.EduPathStudentProfile?.load();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 45,
+    "source": "localStorage.getItem(",
+    "context": [
+      {
+        "line": 42,
+        "source": "  function getName(id) {"
+      },
+      {
+        "line": 43,
+        "source": "    try {"
+      },
+      {
+        "line": 44,
+        "source": "      const saved = JSON.parse("
+      },
+      {
+        "line": 45,
+        "source": "        localStorage.getItem("
+      },
+      {
+        "line": 46,
+        "source": "          \"edupath_student_identity_v1:\" + id"
+      },
+      {
+        "line": 47,
+        "source": "        ) || \"{}\""
+      },
+      {
+        "line": 48,
+        "source": "      );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 16,
+    "source": "const id = sessionStorage.getItem(STUDENT);",
+    "context": [
+      {
+        "line": 13,
+        "source": "  const ROUTE_CLASS = \"ep-k13c2-profile-route\";"
+      },
+      {
+        "line": 14,
+        "source": ""
+      },
+      {
+        "line": 15,
+        "source": "  function validStudent() {"
+      },
+      {
+        "line": 16,
+        "source": "    const id = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 17,
+        "source": ""
+      },
+      {
+        "line": 18,
+        "source": "    return /^\\d{8}$/.test(id || \"\") &&"
+      },
+      {
+        "line": 19,
+        "source": "      !sessionStorage.getItem(ADVISOR);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 19,
+    "source": "!sessionStorage.getItem(ADVISOR);",
+    "context": [
+      {
+        "line": 16,
+        "source": "    const id = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 17,
+        "source": ""
+      },
+      {
+        "line": 18,
+        "source": "    return /^\\d{8}$/.test(id || \"\") &&"
+      },
+      {
+        "line": 19,
+        "source": "      !sessionStorage.getItem(ADVISOR);"
+      },
+      {
+        "line": 20,
+        "source": "  }"
+      },
+      {
+        "line": 21,
+        "source": ""
+      },
+      {
+        "line": 22,
+        "source": "  function sync() {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 21,
+    "source": "id = sessionStorage.getItem(STUDENT);",
+    "context": [
+      {
+        "line": 18,
+        "source": "    let id, token;"
+      },
+      {
+        "line": 19,
+        "source": ""
+      },
+      {
+        "line": 20,
+        "source": "    try {"
+      },
+      {
+        "line": 21,
+        "source": "      id = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 22,
+        "source": "      token = /^\\d{8}$/.test(id || '')"
+      },
+      {
+        "line": 23,
+        "source": "        ? localStorage.getItem(DEVICE + id)"
+      },
+      {
+        "line": 24,
+        "source": "        : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 23,
+    "source": "? localStorage.getItem(DEVICE + id)",
+    "context": [
+      {
+        "line": 20,
+        "source": "    try {"
+      },
+      {
+        "line": 21,
+        "source": "      id = sessionStorage.getItem(STUDENT);"
+      },
+      {
+        "line": 22,
+        "source": "      token = /^\\d{8}$/.test(id || '')"
+      },
+      {
+        "line": 23,
+        "source": "        ? localStorage.getItem(DEVICE + id)"
+      },
+      {
+        "line": 24,
+        "source": "        : null;"
+      },
+      {
+        "line": 25,
+        "source": "    } catch (_) {"
+      },
+      {
+        "line": 26,
+        "source": "      output.textContent ="
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 12,
+    "source": "const id = sessionStorage.getItem(SESSION);",
+    "context": [
+      {
+        "line": 9,
+        "source": "  const SESSION = \"edupath_active_student_v1\";"
+      },
+      {
+        "line": 10,
+        "source": ""
+      },
+      {
+        "line": 11,
+        "source": "  function student() {"
+      },
+      {
+        "line": 12,
+        "source": "    const id = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 13,
+        "source": "    return /^\\d{8}$/.test(id || \"\") ? id : null;"
+      },
+      {
+        "line": 14,
+        "source": "  }"
+      },
+      {
+        "line": 15,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 96,
+    "source": "localStorage.getItem(k) || \"null\"",
+    "context": [
+      {
+        "line": 93,
+        "source": ""
+      },
+      {
+        "line": 94,
+        "source": "    try {"
+      },
+      {
+        "line": 95,
+        "source": "      const record = JSON.parse("
+      },
+      {
+        "line": 96,
+        "source": "        localStorage.getItem(k) || \"null\""
+      },
+      {
+        "line": 97,
+        "source": "      );"
+      },
+      {
+        "line": 98,
+        "source": ""
+      },
+      {
+        "line": 99,
+        "source": "      if (record?.version !== 1 ||"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 150,
+    "source": "const previousCurrent = localStorage.getItem(currentKey);",
+    "context": [
+      {
+        "line": 147,
+        "source": "    const currentKey = key(major);"
+      },
+      {
+        "line": 148,
+        "source": "    const archiveKey = historyKey(major, newPlanId);"
+      },
+      {
+        "line": 149,
+        "source": ""
+      },
+      {
+        "line": 150,
+        "source": "    const previousCurrent = localStorage.getItem(currentKey);"
+      },
+      {
+        "line": 151,
+        "source": "    const previousArchive = localStorage.getItem(archiveKey);"
+      },
+      {
+        "line": 152,
+        "source": ""
+      },
+      {
+        "line": 153,
+        "source": "    try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 151,
+    "source": "const previousArchive = localStorage.getItem(archiveKey);",
+    "context": [
+      {
+        "line": 148,
+        "source": "    const archiveKey = historyKey(major, newPlanId);"
+      },
+      {
+        "line": 149,
+        "source": ""
+      },
+      {
+        "line": 150,
+        "source": "    const previousCurrent = localStorage.getItem(currentKey);"
+      },
+      {
+        "line": 151,
+        "source": "    const previousArchive = localStorage.getItem(archiveKey);"
+      },
+      {
+        "line": 152,
+        "source": ""
+      },
+      {
+        "line": 153,
+        "source": "    try {"
+      },
+      {
+        "line": 154,
+        "source": "      localStorage.setItem("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 154,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 151,
+        "source": "    const previousArchive = localStorage.getItem(archiveKey);"
+      },
+      {
+        "line": 152,
+        "source": ""
+      },
+      {
+        "line": 153,
+        "source": "    try {"
+      },
+      {
+        "line": 154,
+        "source": "      localStorage.setItem("
+      },
+      {
+        "line": 155,
+        "source": "        archiveKey, JSON.stringify(record)"
+      },
+      {
+        "line": 156,
+        "source": "      );"
+      },
+      {
+        "line": 157,
+        "source": "      localStorage.setItem("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 157,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 154,
+        "source": "      localStorage.setItem("
+      },
+      {
+        "line": 155,
+        "source": "        archiveKey, JSON.stringify(record)"
+      },
+      {
+        "line": 156,
+        "source": "      );"
+      },
+      {
+        "line": 157,
+        "source": "      localStorage.setItem("
+      },
+      {
+        "line": 158,
+        "source": "        currentKey, JSON.stringify(record)"
+      },
+      {
+        "line": 159,
+        "source": "      );"
+      },
+      {
+        "line": 160,
+        "source": "    } catch (error) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 163,
+    "source": "localStorage.removeItem(archiveKey);",
+    "context": [
+      {
+        "line": 160,
+        "source": "    } catch (error) {"
+      },
+      {
+        "line": 161,
+        "source": "      try {"
+      },
+      {
+        "line": 162,
+        "source": "        if (previousArchive === null) {"
+      },
+      {
+        "line": 163,
+        "source": "          localStorage.removeItem(archiveKey);"
+      },
+      {
+        "line": 164,
+        "source": "        } else {"
+      },
+      {
+        "line": 165,
+        "source": "          localStorage.setItem("
+      },
+      {
+        "line": 166,
+        "source": "            archiveKey, previousArchive"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 165,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 162,
+        "source": "        if (previousArchive === null) {"
+      },
+      {
+        "line": 163,
+        "source": "          localStorage.removeItem(archiveKey);"
+      },
+      {
+        "line": 164,
+        "source": "        } else {"
+      },
+      {
+        "line": 165,
+        "source": "          localStorage.setItem("
+      },
+      {
+        "line": 166,
+        "source": "            archiveKey, previousArchive"
+      },
+      {
+        "line": 167,
+        "source": "          );"
+      },
+      {
+        "line": 168,
+        "source": "        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 171,
+    "source": "localStorage.removeItem(currentKey);",
+    "context": [
+      {
+        "line": 168,
+        "source": "        }"
+      },
+      {
+        "line": 169,
+        "source": ""
+      },
+      {
+        "line": 170,
+        "source": "        if (previousCurrent === null) {"
+      },
+      {
+        "line": 171,
+        "source": "          localStorage.removeItem(currentKey);"
+      },
+      {
+        "line": 172,
+        "source": "        } else {"
+      },
+      {
+        "line": 173,
+        "source": "          localStorage.setItem("
+      },
+      {
+        "line": 174,
+        "source": "            currentKey, previousCurrent"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 173,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 170,
+        "source": "        if (previousCurrent === null) {"
+      },
+      {
+        "line": 171,
+        "source": "          localStorage.removeItem(currentKey);"
+      },
+      {
+        "line": 172,
+        "source": "        } else {"
+      },
+      {
+        "line": 173,
+        "source": "          localStorage.setItem("
+      },
+      {
+        "line": 174,
+        "source": "            currentKey, previousCurrent"
+      },
+      {
+        "line": 175,
+        "source": "          );"
+      },
+      {
+        "line": 176,
+        "source": "        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 14,
+    "source": "const raw = sessionStorage.getItem(SESSION_KEY);",
+    "context": [
+      {
+        "line": 11,
+        "source": "  let busy = false;"
+      },
+      {
+        "line": 12,
+        "source": ""
+      },
+      {
+        "line": 13,
+        "source": "  function student() {"
+      },
+      {
+        "line": 14,
+        "source": "    const raw = sessionStorage.getItem(SESSION_KEY);"
+      },
+      {
+        "line": 15,
+        "source": "    if (!raw) return \"\";"
+      },
+      {
+        "line": 16,
+        "source": ""
+      },
+      {
+        "line": 17,
+        "source": "    try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 43,
+    "source": "return Object.keys(localStorage)",
+    "context": [
+      {
+        "line": 40,
+        "source": "  function savedMajors(studentId) {"
+      },
+      {
+        "line": 41,
+        "source": "    const prefix = STORAGE_PREFIX + studentId + \":\";"
+      },
+      {
+        "line": 42,
+        "source": ""
+      },
+      {
+        "line": 43,
+        "source": "    return Object.keys(localStorage)"
+      },
+      {
+        "line": 44,
+        "source": "      .filter(key => key.startsWith(prefix))"
+      },
+      {
+        "line": 45,
+        "source": "      .map(key => key.slice(prefix.length))"
+      },
+      {
+        "line": 46,
+        "source": "      .filter(Boolean);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 11,
+    "source": "const raw = sessionStorage.getItem(SESSION_KEY);",
+    "context": [
+      {
+        "line": 8,
+        "source": "  const HOST_ID = \"epMMProgressDashboardV1\";"
+      },
+      {
+        "line": 9,
+        "source": ""
+      },
+      {
+        "line": 10,
+        "source": "  function student() {"
+      },
+      {
+        "line": 11,
+        "source": "    const raw = sessionStorage.getItem(SESSION_KEY);"
+      },
+      {
+        "line": 12,
+        "source": "    if (!raw) return \"\";"
+      },
+      {
+        "line": 13,
+        "source": ""
+      },
+      {
+        "line": 14,
+        "source": "    try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 50,
+    "source": "for (let i = 0; i < localStorage.length; i++) {",
+    "context": [
+      {
+        "line": 47,
+        "source": ""
+      },
+      {
+        "line": 48,
+        "source": "    const records = [];"
+      },
+      {
+        "line": 49,
+        "source": ""
+      },
+      {
+        "line": 50,
+        "source": "    for (let i = 0; i < localStorage.length; i++) {"
+      },
+      {
+        "line": 51,
+        "source": "      const key = localStorage.key(i);"
+      },
+      {
+        "line": 52,
+        "source": ""
+      },
+      {
+        "line": 53,
+        "source": "      if (!key?.startsWith(prefix)) continue;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 51,
+    "source": "const key = localStorage.key(i);",
+    "context": [
+      {
+        "line": 48,
+        "source": "    const records = [];"
+      },
+      {
+        "line": 49,
+        "source": ""
+      },
+      {
+        "line": 50,
+        "source": "    for (let i = 0; i < localStorage.length; i++) {"
+      },
+      {
+        "line": 51,
+        "source": "      const key = localStorage.key(i);"
+      },
+      {
+        "line": 52,
+        "source": ""
+      },
+      {
+        "line": 53,
+        "source": "      if (!key?.startsWith(prefix)) continue;"
+      },
+      {
+        "line": 54,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 17,
+    "source": "return !!sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 14,
+        "source": "    }"
+      },
+      {
+        "line": 15,
+        "source": ""
+      },
+      {
+        "line": 16,
+        "source": "    function hasSession() {"
+      },
+      {
+        "line": 17,
+        "source": "        return !!sessionStorage.getItem("
+      },
+      {
+        "line": 18,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 19,
+        "source": "        );"
+      },
+      {
+        "line": 20,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 12,
+    "source": "const raw = sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 9,
+        "source": "  const HOST_ID = \"epUnifiedMajorSelectorV2\";"
+      },
+      {
+        "line": 10,
+        "source": ""
+      },
+      {
+        "line": 11,
+        "source": "  function studentId() {"
+      },
+      {
+        "line": 12,
+        "source": "    const raw = sessionStorage.getItem("
+      },
+      {
+        "line": 13,
+        "source": "      \"edupath_active_student_v1\""
+      },
+      {
+        "line": 14,
+        "source": "    );"
+      },
+      {
+        "line": 15,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 63,
+    "source": "for (const key of Object.keys(localStorage)) {",
+    "context": [
+      {
+        "line": 60,
+        "source": "    ];"
+      },
+      {
+        "line": 61,
+        "source": ""
+      },
+      {
+        "line": 62,
+        "source": "    for (const source of sources) {"
+      },
+      {
+        "line": 63,
+        "source": "      for (const key of Object.keys(localStorage)) {"
+      },
+      {
+        "line": 64,
+        "source": "        if (!key.startsWith(source.prefix)) continue;"
+      },
+      {
+        "line": 65,
+        "source": ""
+      },
+      {
+        "line": 66,
+        "source": "        try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 67,
+    "source": "const data = JSON.parse(localStorage.getItem(key));",
+    "context": [
+      {
+        "line": 64,
+        "source": "        if (!key.startsWith(source.prefix)) continue;"
+      },
+      {
+        "line": 65,
+        "source": ""
+      },
+      {
+        "line": 66,
+        "source": "        try {"
+      },
+      {
+        "line": 67,
+        "source": "          const data = JSON.parse(localStorage.getItem(key));"
+      },
+      {
+        "line": 68,
+        "source": ""
+      },
+      {
+        "line": 69,
+        "source": "          if (!data?.planId || !Array.isArray(data?.roadmap?.weeks)) {"
+      },
+      {
+        "line": 70,
+        "source": "            continue;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 93,
+    "source": "const value = sessionStorage.getItem(key);",
+    "context": [
+      {
+        "line": 90,
+        "source": ""
+      },
+      {
+        "line": 91,
+        "source": "    if (!key) return null;"
+      },
+      {
+        "line": 92,
+        "source": ""
+      },
+      {
+        "line": 93,
+        "source": "    const value = sessionStorage.getItem(key);"
+      },
+      {
+        "line": 94,
+        "source": "    const records = discover();"
+      },
+      {
+        "line": 95,
+        "source": ""
+      },
+      {
+        "line": 96,
+        "source": "    return records.find(record =>"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 113,
+    "source": "sessionStorage.setItem(key, major);",
+    "context": [
+      {
+        "line": 110,
+        "source": ""
+      },
+      {
+        "line": 111,
+        "source": "    if (!record) return false;"
+      },
+      {
+        "line": 112,
+        "source": ""
+      },
+      {
+        "line": 113,
+        "source": "    sessionStorage.setItem(key, major);"
+      },
+      {
+        "line": 114,
+        "source": ""
+      },
+      {
+        "line": 115,
+        "source": "    render();"
+      },
+      {
+        "line": 116,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 23,
+    "source": "return JSON.parse(localStorage.getItem(key) || \"null\");",
+    "context": [
+      {
+        "line": 20,
+        "source": ""
+      },
+      {
+        "line": 21,
+        "source": "  function read(key) {"
+      },
+      {
+        "line": 22,
+        "source": "    try {"
+      },
+      {
+        "line": 23,
+        "source": "      return JSON.parse(localStorage.getItem(key) || \"null\");"
+      },
+      {
+        "line": 24,
+        "source": "    } catch {"
+      },
+      {
+        "line": 25,
+        "source": "      return null;"
+      },
+      {
+        "line": 26,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 64,
+    "source": "const v2Raw = localStorage.getItem(v2Key);",
+    "context": [
+      {
+        "line": 61,
+        "source": "    const v2Key ="
+      },
+      {
+        "line": 62,
+        "source": "      `edupath_eaut_progress_v2:student:${id}:${planId}`;"
+      },
+      {
+        "line": 63,
+        "source": ""
+      },
+      {
+        "line": 64,
+        "source": "    const v2Raw = localStorage.getItem(v2Key);"
+      },
+      {
+        "line": 65,
+        "source": ""
+      },
+      {
+        "line": 66,
+        "source": "    if (v2Raw !== null) {"
+      },
+      {
+        "line": 67,
+        "source": "      const v2 = read(v2Key);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 50,
+    "source": "saved = JSON.parse(localStorage.getItem(key));",
+    "context": [
+      {
+        "line": 47,
+        "source": "    let saved;"
+      },
+      {
+        "line": 48,
+        "source": ""
+      },
+      {
+        "line": 49,
+        "source": "    try {"
+      },
+      {
+        "line": 50,
+        "source": "      saved = JSON.parse(localStorage.getItem(key));"
+      },
+      {
+        "line": 51,
+        "source": "    } catch {"
+      },
+      {
+        "line": 52,
+        "source": "      return null;"
+      },
+      {
+        "line": 53,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 39,
+    "source": "sessionStorage.getItem(\"edupath_active_student_v1\");",
+    "context": [
+      {
+        "line": 36,
+        "source": "        window.EduPathStudentProfile?.load?.()?.major;"
+      },
+      {
+        "line": 37,
+        "source": ""
+      },
+      {
+        "line": 38,
+        "source": "    const session = () =>"
+      },
+      {
+        "line": 39,
+        "source": "        sessionStorage.getItem(\"edupath_active_student_v1\");"
+      },
+      {
+        "line": 40,
+        "source": ""
+      },
+      {
+        "line": 41,
+        "source": "    const renderer = () =>"
+      },
+      {
+        "line": 42,
+        "source": "        window.EduPathRoadmapRendererV25;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 42,
+    "source": "sessionStorage.getItem(",
+    "context": [
+      {
+        "line": 39,
+        "source": "        window.EduPathRoadmapControllerV25;"
+      },
+      {
+        "line": 40,
+        "source": ""
+      },
+      {
+        "line": 41,
+        "source": "    const owner = () =>"
+      },
+      {
+        "line": 42,
+        "source": "        sessionStorage.getItem("
+      },
+      {
+        "line": 43,
+        "source": "            \"edupath_active_student_v1\""
+      },
+      {
+        "line": 44,
+        "source": "        );"
+      },
+      {
+        "line": 45,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_isolation_v25.js",
+    "line": 65,
+    "source": "const raw = sessionStorage.getItem(SESSION);",
+    "context": [
+      {
+        "line": 62,
+        "source": ""
+      },
+      {
+        "line": 63,
+        "source": "    function currentContext() {"
+      },
+      {
+        "line": 64,
+        "source": "        try {"
+      },
+      {
+        "line": 65,
+        "source": "            const raw = sessionStorage.getItem(SESSION);"
+      },
+      {
+        "line": 66,
+        "source": ""
+      },
+      {
+        "line": 67,
+        "source": "            const profile ="
+      },
+      {
+        "line": 68,
+        "source": "                window.EduPathStudentProfile?.load?.();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 91,
+    "source": "const raw = storage.getItem(key);",
+    "context": [
+      {
+        "line": 88,
+        "source": "                throw new Error(\"Invalid storage key\");"
+      },
+      {
+        "line": 89,
+        "source": "            }"
+      },
+      {
+        "line": 90,
+        "source": ""
+      },
+      {
+        "line": 91,
+        "source": "            const raw = storage.getItem(key);"
+      },
+      {
+        "line": 92,
+        "source": ""
+      },
+      {
+        "line": 93,
+        "source": "            if (raw === null) return null;"
+      },
+      {
+        "line": 94,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 218,
+    "source": "([key]) => [key, storage.getItem(key)]",
+    "context": [
+      {
+        "line": 215,
+        "source": "            ]);"
+      },
+      {
+        "line": 216,
+        "source": ""
+      },
+      {
+        "line": 217,
+        "source": "            const originals = writes.map("
+      },
+      {
+        "line": 218,
+        "source": "                ([key]) => [key, storage.getItem(key)]"
+      },
+      {
+        "line": 219,
+        "source": "            );"
+      },
+      {
+        "line": 220,
+        "source": ""
+      },
+      {
+        "line": 221,
+        "source": "            const applied = [];"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 231,
+    "source": "storage.setItem(key, value);",
+    "context": [
+      {
+        "line": 228,
+        "source": ""
+      },
+      {
+        "line": 229,
+        "source": "                    requireContext(ctx);"
+      },
+      {
+        "line": 230,
+        "source": ""
+      },
+      {
+        "line": 231,
+        "source": "                    storage.setItem(key, value);"
+      },
+      {
+        "line": 232,
+        "source": ""
+      },
+      {
+        "line": 233,
+        "source": "                    applied.push(key);"
+      },
+      {
+        "line": 234,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 235,
+    "source": "if (storage.getItem(key) !== value) {",
+    "context": [
+      {
+        "line": 232,
+        "source": ""
+      },
+      {
+        "line": 233,
+        "source": "                    applied.push(key);"
+      },
+      {
+        "line": 234,
+        "source": ""
+      },
+      {
+        "line": 235,
+        "source": "                    if (storage.getItem(key) !== value) {"
+      },
+      {
+        "line": 236,
+        "source": "                        throw new Error("
+      },
+      {
+        "line": 237,
+        "source": "                            \"Storage verification failed\""
+      },
+      {
+        "line": 238,
+        "source": "                        );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 261,
+    "source": "storage.removeItem(key);",
+    "context": [
+      {
+        "line": 258,
+        "source": ""
+      },
+      {
+        "line": 259,
+        "source": "                    try {"
+      },
+      {
+        "line": 260,
+        "source": "                        if (value === null) {"
+      },
+      {
+        "line": 261,
+        "source": "                            storage.removeItem(key);"
+      },
+      {
+        "line": 262,
+        "source": "                        } else {"
+      },
+      {
+        "line": 263,
+        "source": "                            storage.setItem(key, value);"
+      },
+      {
+        "line": 264,
+        "source": "                        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 263,
+    "source": "storage.setItem(key, value);",
+    "context": [
+      {
+        "line": 260,
+        "source": "                        if (value === null) {"
+      },
+      {
+        "line": 261,
+        "source": "                            storage.removeItem(key);"
+      },
+      {
+        "line": 262,
+        "source": "                        } else {"
+      },
+      {
+        "line": 263,
+        "source": "                            storage.setItem(key, value);"
+      },
+      {
+        "line": 264,
+        "source": "                        }"
+      },
+      {
+        "line": 265,
+        "source": ""
+      },
+      {
+        "line": 266,
+        "source": "                        if (storage.getItem(key) !== value) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 266,
+    "source": "if (storage.getItem(key) !== value) {",
+    "context": [
+      {
+        "line": 263,
+        "source": "                            storage.setItem(key, value);"
+      },
+      {
+        "line": 264,
+        "source": "                        }"
+      },
+      {
+        "line": 265,
+        "source": ""
+      },
+      {
+        "line": 266,
+        "source": "                        if (storage.getItem(key) !== value) {"
+      },
+      {
+        "line": 267,
+        "source": "                            throw new Error("
+      },
+      {
+        "line": 268,
+        "source": "                                \"Rollback verification failed\""
+      },
+      {
+        "line": 269,
+        "source": "                            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 361,
+    "source": "getItem: key => localStorage.getItem(key),",
+    "context": [
+      {
+        "line": 358,
+        "source": "    // ========================================="
+      },
+      {
+        "line": 359,
+        "source": ""
+      },
+      {
+        "line": 360,
+        "source": "    const adapter = {"
+      },
+      {
+        "line": 361,
+        "source": "        getItem: key => localStorage.getItem(key),"
+      },
+      {
+        "line": 362,
+        "source": ""
+      },
+      {
+        "line": 363,
+        "source": "        setItem: (key, value) =>"
+      },
+      {
+        "line": 364,
+        "source": "            localStorage.setItem(key, value),"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 364,
+    "source": "localStorage.setItem(key, value),",
+    "context": [
+      {
+        "line": 361,
+        "source": "        getItem: key => localStorage.getItem(key),"
+      },
+      {
+        "line": 362,
+        "source": ""
+      },
+      {
+        "line": 363,
+        "source": "        setItem: (key, value) =>"
+      },
+      {
+        "line": 364,
+        "source": "            localStorage.setItem(key, value),"
+      },
+      {
+        "line": 365,
+        "source": ""
+      },
+      {
+        "line": 366,
+        "source": "        removeItem: key =>"
+      },
+      {
+        "line": 367,
+        "source": "            localStorage.removeItem(key),"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 367,
+    "source": "localStorage.removeItem(key),",
+    "context": [
+      {
+        "line": 364,
+        "source": "            localStorage.setItem(key, value),"
+      },
+      {
+        "line": 365,
+        "source": ""
+      },
+      {
+        "line": 366,
+        "source": "        removeItem: key =>"
+      },
+      {
+        "line": 367,
+        "source": "            localStorage.removeItem(key),"
+      },
+      {
+        "line": 368,
+        "source": ""
+      },
+      {
+        "line": 369,
+        "source": "        keys: () => Object.keys(localStorage)"
+      },
+      {
+        "line": 370,
+        "source": "    };"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 369,
+    "source": "keys: () => Object.keys(localStorage)",
+    "context": [
+      {
+        "line": 366,
+        "source": "        removeItem: key =>"
+      },
+      {
+        "line": 367,
+        "source": "            localStorage.removeItem(key),"
+      },
+      {
+        "line": 368,
+        "source": ""
+      },
+      {
+        "line": 369,
+        "source": "        keys: () => Object.keys(localStorage)"
+      },
+      {
+        "line": 370,
+        "source": "    };"
+      },
+      {
+        "line": 371,
+        "source": ""
+      },
+      {
+        "line": 372,
+        "source": "    const store = createStore("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 421,
+    "source": "getItem(key) {",
+    "context": [
+      {
+        "line": 418,
+        "source": "        let failKey = null;"
+      },
+      {
+        "line": 419,
+        "source": ""
+      },
+      {
+        "line": 420,
+        "source": "        const memoryAdapter = {"
+      },
+      {
+        "line": 421,
+        "source": "            getItem(key) {"
+      },
+      {
+        "line": 422,
+        "source": "                return memory.has(key)"
+      },
+      {
+        "line": 423,
+        "source": "                    ? memory.get(key)"
+      },
+      {
+        "line": 424,
+        "source": "                    : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 427,
+    "source": "setItem(key, value) {",
+    "context": [
+      {
+        "line": 424,
+        "source": "                    : null;"
+      },
+      {
+        "line": 425,
+        "source": "            },"
+      },
+      {
+        "line": 426,
+        "source": ""
+      },
+      {
+        "line": 427,
+        "source": "            setItem(key, value) {"
+      },
+      {
+        "line": 428,
+        "source": ""
+      },
+      {
+        "line": 429,
+        "source": "                if (key === failKey) {"
+      },
+      {
+        "line": 430,
+        "source": "                    failKey = null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 439,
+    "source": "removeItem(key) {",
+    "context": [
+      {
+        "line": 436,
+        "source": "                memory.set(key, String(value));"
+      },
+      {
+        "line": 437,
+        "source": "            },"
+      },
+      {
+        "line": 438,
+        "source": ""
+      },
+      {
+        "line": 439,
+        "source": "            removeItem(key) {"
+      },
+      {
+        "line": 440,
+        "source": "                memory.delete(key);"
+      },
+      {
+        "line": 441,
+        "source": "            },"
+      },
+      {
+        "line": 442,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 98,
+    "source": "const raw = storage.getItem(scope.key);",
+    "context": [
+      {
+        "line": 95,
+        "source": "        function read(scope) {"
+      },
+      {
+        "line": 96,
+        "source": "            assertCurrent(scope);"
+      },
+      {
+        "line": 97,
+        "source": ""
+      },
+      {
+        "line": 98,
+        "source": "            const raw = storage.getItem(scope.key);"
+      },
+      {
+        "line": 99,
+        "source": ""
+      },
+      {
+        "line": 100,
+        "source": "            if (raw === null) {"
+      },
+      {
+        "line": 101,
+        "source": "                return null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 187,
+    "source": "const original = storage.getItem(scope.key);",
+    "context": [
+      {
+        "line": 184,
+        "source": "                }"
+      },
+      {
+        "line": 185,
+        "source": "            }"
+      },
+      {
+        "line": 186,
+        "source": ""
+      },
+      {
+        "line": 187,
+        "source": "            const original = storage.getItem(scope.key);"
+      },
+      {
+        "line": 188,
+        "source": "            const encoded = JSON.stringify(next);"
+      },
+      {
+        "line": 189,
+        "source": ""
+      },
+      {
+        "line": 190,
+        "source": "            assertCurrent(scope);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 193,
+    "source": "storage.setItem(scope.key, encoded);",
+    "context": [
+      {
+        "line": 190,
+        "source": "            assertCurrent(scope);"
+      },
+      {
+        "line": 191,
+        "source": ""
+      },
+      {
+        "line": 192,
+        "source": "            try {"
+      },
+      {
+        "line": 193,
+        "source": "                storage.setItem(scope.key, encoded);"
+      },
+      {
+        "line": 194,
+        "source": ""
+      },
+      {
+        "line": 195,
+        "source": "                if ("
+      },
+      {
+        "line": 196,
+        "source": "                    storage.getItem(scope.key) !== encoded"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 196,
+    "source": "storage.getItem(scope.key) !== encoded",
+    "context": [
+      {
+        "line": 193,
+        "source": "                storage.setItem(scope.key, encoded);"
+      },
+      {
+        "line": 194,
+        "source": ""
+      },
+      {
+        "line": 195,
+        "source": "                if ("
+      },
+      {
+        "line": 196,
+        "source": "                    storage.getItem(scope.key) !== encoded"
+      },
+      {
+        "line": 197,
+        "source": "                ) {"
+      },
+      {
+        "line": 198,
+        "source": "                    throw new Error(\"Write verification failed\");"
+      },
+      {
+        "line": 199,
+        "source": "                }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 217,
+    "source": "storage.getItem(scope.key) !== original",
+    "context": [
+      {
+        "line": 214,
+        "source": "            } catch (error) {"
+      },
+      {
+        "line": 215,
+        "source": "                try {"
+      },
+      {
+        "line": 216,
+        "source": "                    if ("
+      },
+      {
+        "line": 217,
+        "source": "                        storage.getItem(scope.key) !== original"
+      },
+      {
+        "line": 218,
+        "source": "                    ) {"
+      },
+      {
+        "line": 219,
+        "source": "                        if (original === null) {"
+      },
+      {
+        "line": 220,
+        "source": "                            storage.removeItem(scope.key);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 220,
+    "source": "storage.removeItem(scope.key);",
+    "context": [
+      {
+        "line": 217,
+        "source": "                        storage.getItem(scope.key) !== original"
+      },
+      {
+        "line": 218,
+        "source": "                    ) {"
+      },
+      {
+        "line": 219,
+        "source": "                        if (original === null) {"
+      },
+      {
+        "line": 220,
+        "source": "                            storage.removeItem(scope.key);"
+      },
+      {
+        "line": 221,
+        "source": "                        } else {"
+      },
+      {
+        "line": 222,
+        "source": "                            storage.setItem("
+      },
+      {
+        "line": 223,
+        "source": "                                scope.key,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 222,
+    "source": "storage.setItem(",
+    "context": [
+      {
+        "line": 219,
+        "source": "                        if (original === null) {"
+      },
+      {
+        "line": 220,
+        "source": "                            storage.removeItem(scope.key);"
+      },
+      {
+        "line": 221,
+        "source": "                        } else {"
+      },
+      {
+        "line": 222,
+        "source": "                            storage.setItem("
+      },
+      {
+        "line": 223,
+        "source": "                                scope.key,"
+      },
+      {
+        "line": 224,
+        "source": "                                original"
+      },
+      {
+        "line": 225,
+        "source": "                            );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 230,
+    "source": "storage.getItem(scope.key) !== original",
+    "context": [
+      {
+        "line": 227,
+        "source": "                    }"
+      },
+      {
+        "line": 228,
+        "source": ""
+      },
+      {
+        "line": 229,
+        "source": "                    if ("
+      },
+      {
+        "line": 230,
+        "source": "                        storage.getItem(scope.key) !== original"
+      },
+      {
+        "line": 231,
+        "source": "                    ) {"
+      },
+      {
+        "line": 232,
+        "source": "                        throw new Error(\"Rollback verification failed\");"
+      },
+      {
+        "line": 233,
+        "source": "                    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 267,
+    "source": "getItem(key) {",
+    "context": [
+      {
+        "line": 264,
+        "source": "        let writes = 0;"
+      },
+      {
+        "line": 265,
+        "source": ""
+      },
+      {
+        "line": 266,
+        "source": "        const adapter = {"
+      },
+      {
+        "line": 267,
+        "source": "            getItem(key) {"
+      },
+      {
+        "line": 268,
+        "source": "                return data.has(key)"
+      },
+      {
+        "line": 269,
+        "source": "                    ? data.get(key)"
+      },
+      {
+        "line": 270,
+        "source": "                    : null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 273,
+    "source": "setItem(key, value) {",
+    "context": [
+      {
+        "line": 270,
+        "source": "                    : null;"
+      },
+      {
+        "line": 271,
+        "source": "            },"
+      },
+      {
+        "line": 272,
+        "source": ""
+      },
+      {
+        "line": 273,
+        "source": "            setItem(key, value) {"
+      },
+      {
+        "line": 274,
+        "source": "                const mode = failure;"
+      },
+      {
+        "line": 275,
+        "source": "                failure = null;"
+      },
+      {
+        "line": 276,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 291,
+    "source": "removeItem(key) {",
+    "context": [
+      {
+        "line": 288,
+        "source": "                }"
+      },
+      {
+        "line": 289,
+        "source": "            },"
+      },
+      {
+        "line": 290,
+        "source": ""
+      },
+      {
+        "line": 291,
+        "source": "            removeItem(key) {"
+      },
+      {
+        "line": 292,
+        "source": "                data.delete(key);"
+      },
+      {
+        "line": 293,
+        "source": "            }"
+      },
+      {
+        "line": 294,
+        "source": "        };"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 347,
+    "source": "getItem: key => localStorage.getItem(key),",
+    "context": [
+      {
+        "line": 344,
+        "source": ""
+      },
+      {
+        "line": 345,
+        "source": "    const production = createStore("
+      },
+      {
+        "line": 346,
+        "source": "        {"
+      },
+      {
+        "line": 347,
+        "source": "            getItem: key => localStorage.getItem(key),"
+      },
+      {
+        "line": 348,
+        "source": ""
+      },
+      {
+        "line": 349,
+        "source": "            setItem() {"
+      },
+      {
+        "line": 350,
+        "source": "                throw new Error("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 349,
+    "source": "setItem() {",
+    "context": [
+      {
+        "line": 346,
+        "source": "        {"
+      },
+      {
+        "line": 347,
+        "source": "            getItem: key => localStorage.getItem(key),"
+      },
+      {
+        "line": 348,
+        "source": ""
+      },
+      {
+        "line": 349,
+        "source": "            setItem() {"
+      },
+      {
+        "line": 350,
+        "source": "                throw new Error("
+      },
+      {
+        "line": 351,
+        "source": "                    \"Production progress writes disabled\""
+      },
+      {
+        "line": 352,
+        "source": "                );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 355,
+    "source": "removeItem() {",
+    "context": [
+      {
+        "line": 352,
+        "source": "                );"
+      },
+      {
+        "line": 353,
+        "source": "            },"
+      },
+      {
+        "line": 354,
+        "source": ""
+      },
+      {
+        "line": 355,
+        "source": "            removeItem() {"
+      },
+      {
+        "line": 356,
+        "source": "                throw new Error("
+      },
+      {
+        "line": 357,
+        "source": "                    \"Production progress writes disabled\""
+      },
+      {
+        "line": 358,
+        "source": "                );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 141,
+    "source": "if (localStorage.getItem(key) !== previousRaw) {",
+    "context": [
+      {
+        "line": 138,
+        "source": "            throw new Error(\"Invalid storage namespace\");"
+      },
+      {
+        "line": 139,
+        "source": "        }"
+      },
+      {
+        "line": 140,
+        "source": ""
+      },
+      {
+        "line": 141,
+        "source": "        if (localStorage.getItem(key) !== previousRaw) {"
+      },
+      {
+        "line": 142,
+        "source": "            throw new Error(\"Progress changed concurrently\");"
+      },
+      {
+        "line": 143,
+        "source": "        }"
+      },
+      {
+        "line": 144,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 151,
+    "source": "localStorage.setItem(key,encoded);",
+    "context": [
+      {
+        "line": 148,
+        "source": ""
+      },
+      {
+        "line": 149,
+        "source": "        try {"
+      },
+      {
+        "line": 150,
+        "source": ""
+      },
+      {
+        "line": 151,
+        "source": "            localStorage.setItem(key,encoded);"
+      },
+      {
+        "line": 152,
+        "source": "            written = true;"
+      },
+      {
+        "line": 153,
+        "source": ""
+      },
+      {
+        "line": 154,
+        "source": "            const actual = localStorage.getItem(key);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 154,
+    "source": "const actual = localStorage.getItem(key);",
+    "context": [
+      {
+        "line": 151,
+        "source": "            localStorage.setItem(key,encoded);"
+      },
+      {
+        "line": 152,
+        "source": "            written = true;"
+      },
+      {
+        "line": 153,
+        "source": ""
+      },
+      {
+        "line": 154,
+        "source": "            const actual = localStorage.getItem(key);"
+      },
+      {
+        "line": 155,
+        "source": ""
+      },
+      {
+        "line": 156,
+        "source": "            if (actual !== encoded) {"
+      },
+      {
+        "line": 157,
+        "source": "                throw new Error(\"Write verification failed\");"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 177,
+    "source": "localStorage.getItem(key) === encoded",
+    "context": [
+      {
+        "line": 174,
+        "source": ""
+      },
+      {
+        "line": 175,
+        "source": "            if ("
+      },
+      {
+        "line": 176,
+        "source": "                written &&"
+      },
+      {
+        "line": 177,
+        "source": "                localStorage.getItem(key) === encoded"
+      },
+      {
+        "line": 178,
+        "source": "            ) {"
+      },
+      {
+        "line": 179,
+        "source": ""
+      },
+      {
+        "line": 180,
+        "source": "                if (previousRaw === null) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 181,
+    "source": "localStorage.removeItem(key);",
+    "context": [
+      {
+        "line": 178,
+        "source": "            ) {"
+      },
+      {
+        "line": 179,
+        "source": ""
+      },
+      {
+        "line": 180,
+        "source": "                if (previousRaw === null) {"
+      },
+      {
+        "line": 181,
+        "source": "                    localStorage.removeItem(key);"
+      },
+      {
+        "line": 182,
+        "source": "                } else {"
+      },
+      {
+        "line": 183,
+        "source": "                    localStorage.setItem("
+      },
+      {
+        "line": 184,
+        "source": "                        key,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 183,
+    "source": "localStorage.setItem(",
+    "context": [
+      {
+        "line": 180,
+        "source": "                if (previousRaw === null) {"
+      },
+      {
+        "line": 181,
+        "source": "                    localStorage.removeItem(key);"
+      },
+      {
+        "line": 182,
+        "source": "                } else {"
+      },
+      {
+        "line": 183,
+        "source": "                    localStorage.setItem("
+      },
+      {
+        "line": 184,
+        "source": "                        key,"
+      },
+      {
+        "line": 185,
+        "source": "                        previousRaw"
+      },
+      {
+        "line": 186,
+        "source": "                    );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 190,
+    "source": "localStorage.getItem(key) !== previousRaw",
+    "context": [
+      {
+        "line": 187,
+        "source": "                }"
+      },
+      {
+        "line": 188,
+        "source": ""
+      },
+      {
+        "line": 189,
+        "source": "                if ("
+      },
+      {
+        "line": 190,
+        "source": "                    localStorage.getItem(key) !== previousRaw"
+      },
+      {
+        "line": 191,
+        "source": "                ) {"
+      },
+      {
+        "line": 192,
+        "source": "                    throw new Error(\"Progress rollback failed\");"
+      },
+      {
+        "line": 193,
+        "source": "                }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 238,
+    "source": "localStorage.getItem(key);",
+    "context": [
+      {
+        "line": 235,
+        "source": "                    const key = scope.StorageKey;"
+      },
+      {
+        "line": 236,
+        "source": ""
+      },
+      {
+        "line": 237,
+        "source": "                    const previousRaw ="
+      },
+      {
+        "line": 238,
+        "source": "                        localStorage.getItem(key);"
+      },
+      {
+        "line": 239,
+        "source": ""
+      },
+      {
+        "line": 240,
+        "source": "                    const progress = previousRaw === null"
+      },
+      {
+        "line": 241,
+        "source": "                        ? C.createProgress(context,record)"
+      }
+    ]
+  }
+]

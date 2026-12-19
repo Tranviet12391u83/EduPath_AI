@@ -1,0 +1,31 @@
+/* EDUPATH PROFILE PAGE FIX 1P4I2 */
+
+#epProfileView1P4A {
+    display: none !important;
+    width: min(925px, calc(100% - 32px)) !important;
+    max-width: 925px !important;
+    margin: 32px auto !important;
+}
+
+main.eaut-container[data-ep-active-page="profile"]
+#epProfileView1P4A {
+    display: block !important;
+}
+
+#epProfileView1P4A .ep-1p4f-grid {
+    display: grid !important;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+}
+
+#epProfileView1P4A .ep-1p4f-field {
+    min-width: 0 !important;
+    overflow-wrap: break-word !important;
+}
+
+@media (max-width: 650px) {
+    #epProfileView1P4A .ep-1p4f-grid {
+        grid-template-columns: 1fr !important;
+    }
+}

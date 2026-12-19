@@ -1,0 +1,24 @@
+{
+  "stage": "V25.02.I.1.D.2.A.FIX02",
+  "status": "PASS",
+  "majors_expected": 20,
+  "majors_covered": 20,
+  "pass": 104,
+  "fail": 0,
+  "warn": 0,
+  "total": 104,
+  "sqlite_unchanged": true,
+  "sqlite_before": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "sqlite_after": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "endpoint": "/api/eaut/v25/roadmap/validate"
+}

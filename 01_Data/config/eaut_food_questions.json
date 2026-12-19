@@ -1,0 +1,83 @@
+[
+  {
+    "id": "FOOD01",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hóa học thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD02",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vi sinh thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD03",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Công nghệ chế biến ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD04",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Bảo quản thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD05",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kiểm nghiệm thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD06",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực HACCP ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD07",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý chất lượng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD08",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phát triển sản phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD09",
+    "group": "FOOD_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

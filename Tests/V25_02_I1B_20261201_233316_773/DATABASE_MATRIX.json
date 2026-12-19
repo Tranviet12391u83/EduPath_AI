@@ -1,0 +1,122 @@
+[
+  {
+    "Major": "IT",
+    "ExpectedCode": "EAUT001",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MECH",
+    "ExpectedCode": "EAUT002",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "AUTO",
+    "ExpectedCode": "EAUT003",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "THERMAL",
+    "ExpectedCode": "EAUT004",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CONTROL",
+    "ExpectedCode": "EAUT005",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ExpectedCode": "EAUT006",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CIVIL",
+    "ExpectedCode": "EAUT007",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD",
+    "ExpectedCode": "EAUT008",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ExpectedCode": "EAUT009",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ExpectedCode": "EAUT010",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BUSINESS",
+    "ExpectedCode": "EAUT011",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MARKETING",
+    "ExpectedCode": "EAUT012",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BANKING",
+    "ExpectedCode": "EAUT013",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ExpectedCode": "EAUT014",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "LAW",
+    "ExpectedCode": "EAUT015",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ENGLISH",
+    "ExpectedCode": "EAUT016",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "HOTEL",
+    "ExpectedCode": "EAUT017",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "TOURISM",
+    "ExpectedCode": "EAUT018",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "PHARMACY",
+    "ExpectedCode": "EAUT019",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "NURSING",
+    "ExpectedCode": "EAUT020",
+    "DatabaseCode": null,
+    "Status": "FAIL"
+  }
+]

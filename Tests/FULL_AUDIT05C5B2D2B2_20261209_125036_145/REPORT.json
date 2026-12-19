@@ -1,0 +1,13 @@
+﻿{
+    "Stage":  "05.C.5.B.2.D.2.B.2",
+    "Status":  "PASS",
+    "SandboxOnly":  true,
+    "ControllerInstalled":  true,
+    "ControllerActivated":  false,
+    "RuntimeVerified":  false,
+    "ProductionModified":  false,
+    "SQLiteUnchanged":  true,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2B2_20261209_125036_145",
+    "Sandbox":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "ControllerSHA256":  "0586D7208F47CD340D2411131C407275525235273E4A74E51CE0543E089C7AE8"
+}

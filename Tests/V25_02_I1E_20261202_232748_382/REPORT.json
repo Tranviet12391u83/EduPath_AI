@@ -1,0 +1,44 @@
+{
+  "stage": "V25.02.I.1.E",
+  "status": "FAIL",
+  "majors_expected": 20,
+  "majors_accepted": 0,
+  "tests_expected": 140,
+  "tests_total": 140,
+  "tests_pass": 120,
+  "tests_fail": 20,
+  "goal_groups": 6,
+  "goal_options": 34,
+  "engines": {
+    "LEGACY": 2,
+    "MULTI_MAJOR": 18
+  },
+  "verification_pass": 8,
+  "verification_total": 10,
+  "checks": {
+    "140 tests executed": true,
+    "140 tests passed": false,
+    "20 majors accepted": false,
+    "20 unique program codes": true,
+    "2 legacy majors": true,
+    "18 multi-major programs": true,
+    "6 goal groups": true,
+    "34 goal options": true,
+    "60 roadmap checkpoints": true,
+    "SQLite unchanged": true
+  },
+  "sqlite_unchanged": true,
+  "sqlite_before": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "sqlite_after": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "source_modified": false
+}

@@ -1,0 +1,848 @@
+{
+  "Version": "25.01.I.2",
+  "Status": "PASS",
+  "Pass": 205,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 205,
+  "AdapterInstalled": true,
+  "MajorsVerified": 20,
+  "SkillRulesVerified": 180,
+  "CareerOptionsVerified": 34,
+  "CareerPendingMajors": 18,
+  "RepositoryIntegrityVerified": true,
+  "MutationIsolationVerified": true,
+  "SyntheticRoadmapsIncluded": false,
+  "APIRegistered": false,
+  "FrontendConnected": false,
+  "BackendMainUnchanged": true,
+  "FrontendHTMLUnchanged": true,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "AdapterPath": "D:\\EduPath_AI\\06_Backend\\eaut_unified_data_v25.py",
+  "AdapterSHA256": "ea8601883065ebe4e0ee1327bc345e6b3ad32354afa02e823a0bc0059cb857c4",
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_01_I2_20261126_005853_842524",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_I2_20261126_005853_842524",
+  "Tests": [
+    {
+      "Test": "Previous_I1_PASS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Repository_Path",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Registry_Counts",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_Manifest_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_SHA256_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected_Files_Exist",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Adapter_Syntax_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Adapter_Repository_Loaded",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Returned",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Resolve_ID",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Resolve_Program_Code",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Case_Normalization",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Major_Lookup",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Bundle_Consistency",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Missing_Career_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Mutation_Isolation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_None",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_123",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_''",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_' '",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_'UNKNOWN_MAJOR'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_'EAUT999'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_Status_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Corrupted_Repository_Rejected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed_Adapter_Content_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Protected_Files_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Main_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_HTML_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

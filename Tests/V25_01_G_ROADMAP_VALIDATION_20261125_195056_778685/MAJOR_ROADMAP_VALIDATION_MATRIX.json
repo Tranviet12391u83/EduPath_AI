@@ -1,0 +1,182 @@
+[
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "RoadmapsGenerated": 3,
+    "TasksGenerated": 72,
+    "Pass": 48,
+    "Warn": 0,
+    "Fail": 0,
+    "Status": "PASS"
+  }
+]

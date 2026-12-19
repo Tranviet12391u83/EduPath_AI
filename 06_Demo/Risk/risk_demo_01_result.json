@@ -1,0 +1,12 @@
+﻿{
+    "risk_prediction":  {
+                            "predicted_status":  "Dropout",
+                            "probabilities":  {
+                                                  "Dropout":  0.543535,
+                                                  "Enrolled":  0.066149,
+                                                  "Graduate":  0.390316
+                                              }
+                        },
+    "student_cluster":  null,
+    "analysis_status":  "partial"
+}

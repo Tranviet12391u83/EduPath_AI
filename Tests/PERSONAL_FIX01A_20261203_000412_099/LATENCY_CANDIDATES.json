@@ -1,0 +1,2661 @@
+[
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "lines": 1321,
+    "weight": 68,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 920,
+          "source": "event.currentTarget?.id !== \"epSaveRoadmapV25\") {"
+        },
+        {
+          "line": 1113,
+          "source": "\"epSaveRoadmapActionsV25\""
+        },
+        {
+          "line": 1142,
+          "source": "actions.id = \"epSaveRoadmapActionsV25\";"
+        },
+        {
+          "line": 1170,
+          "source": "button.id = \"epSaveRoadmapV25\";"
+        },
+        {
+          "line": 1268,
+          "source": "\"epSaveRoadmapActionsV25\""
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 868,
+          "source": "setInterval(observeSaveContext, 100);"
+        },
+        {
+          "line": 1205,
+          "source": "view.feedbackUntil = Date.now() + 5000;"
+        },
+        {
+          "line": 1228,
+          "source": "view.feedbackUntil = Date.now() + 5000;"
+        },
+        {
+          "line": 1284,
+          "source": "setInterval(scheduleSaveUI, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 1203,
+          "source": "const result = await confirmAndSave(event);"
+        }
+      ],
+      "RENDER": [
+        {
+          "line": 1261,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 37,
+          "source": "// 1. STORAGE CORE"
+        },
+        {
+          "line": 40,
+          "source": "function createStore(storage, contextProvider) {"
+        },
+        {
+          "line": 88,
+          "source": "throw new Error(\"Invalid storage key\");"
+        },
+        {
+          "line": 91,
+          "source": "const raw = storage.getItem(key);"
+        },
+        {
+          "line": 218,
+          "source": "([key]) => [key, storage.getItem(key)]"
+        },
+        {
+          "line": 231,
+          "source": "storage.setItem(key, value);"
+        },
+        {
+          "line": 235,
+          "source": "if (storage.getItem(key) !== value) {"
+        },
+        {
+          "line": 237,
+          "source": "\"Storage verification failed\""
+        },
+        {
+          "line": 261,
+          "source": "storage.removeItem(key);"
+        },
+        {
+          "line": 263,
+          "source": "storage.setItem(key, value);"
+        },
+        {
+          "line": 266,
+          "source": "if (storage.getItem(key) !== value) {"
+        },
+        {
+          "line": 280,
+          "source": "\"Storage rollback incomplete: \" +"
+        },
+        {
+          "line": 310,
+          "source": "for (const key of storage.keys()) {"
+        },
+        {
+          "line": 357,
+          "source": "// 4. PRODUCTION STORAGE ADAPTER"
+        },
+        {
+          "line": 361,
+          "source": "getItem: key => localStorage.getItem(key),"
+        },
+        {
+          "line": 364,
+          "source": "localStorage.setItem(key, value),"
+        },
+        {
+          "line": 367,
+          "source": "localStorage.removeItem(key),"
+        },
+        {
+          "line": 369,
+          "source": "keys: () => Object.keys(localStorage)"
+        },
+        {
+          "line": 394,
+          "source": "StorageBackend: \"LOCAL_STORAGE\","
+        },
+        {
+          "line": 746,
+          "source": "StorageEvents: 0,"
+        },
+        {
+          "line": 771,
+          "source": "window.addEventListener(\"hashchange\", () => {"
+        },
+        {
+          "line": 803,
+          "source": "window.addEventListener(\"storage\", event => {"
+        },
+        {
+          "line": 813,
+          "source": "protectionStats.StorageEvents++;"
+        },
+        {
+          "line": 815,
+          "source": "saveRevision.invalidate(\"STORAGE\");"
+        },
+        {
+          "line": 1281,
+          "source": "window.addEventListener(\"hashchange\", scheduleSaveUI);"
+        },
+        {
+          "line": 1282,
+          "source": "window.addEventListener(\"storage\", scheduleSaveUI);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 899,
+          "source": "![\"#analysis\", \"#ai\", \"#roadmap\"].includes(location.hash) ||"
+        },
+        {
+          "line": 912,
+          "source": "route: location.hash"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "lines": 3667,
+    "weight": 66,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 3377,
+          "source": "syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);"
+        },
+        {
+          "line": 3436,
+          "source": "setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+        },
+        {
+          "line": 3439,
+          "source": "window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));"
+        },
+        {
+          "line": 3631,
+          "source": "setInterval(syncVisibleView, 30000);"
+        },
+        {
+          "line": 3646,
+          "source": "setTimeout(renderProfileExtras, 0);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 79,
+          "source": "const response = await fetch('/api/eaut/programs', {"
+        },
+        {
+          "line": 403,
+          "source": "return fetch(API + path, {cache: 'no-store', ...options}).then(async response => {"
+        },
+        {
+          "line": 1258,
+          "source": "'/api/simple/students/progress/status',"
+        },
+        {
+          "line": 1549,
+          "source": "const result = await jsonPost('/api/simple/students/progress', {"
+        },
+        {
+          "line": 1648,
+          "source": "await jsonPost('/api/simple/students/progress/stop', {student_id: id, device_token: device});"
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 112,
+          "source": "window.dispatchEvent(new Event('eaut:programs-loaded'));"
+        },
+        {
+          "line": 253,
+          "source": "let advisorToken = null; // Advisor token is memory-only, never browser storage."
+        },
+        {
+          "line": 367,
+          "source": "const id = sessionStorage.getItem(STUDENT);"
+        },
+        {
+          "line": 379,
+          "source": "const value = localStorage.getItem(COHORT + id) || '';"
+        },
+        {
+          "line": 391,
+          "source": "try { return JSON.parse(localStorage.getItem(NAME + id) || '{}').name || 'Sinh viên'; }"
+        },
+        {
+          "line": 922,
+          "source": "sessionStorage.removeItem(STUDENT);"
+        },
+        {
+          "line": 946,
+          "source": "const previous = sessionStorage.getItem(STUDENT);"
+        },
+        {
+          "line": 949,
+          "source": "sessionStorage.setItem(STUDENT, id);"
+        },
+        {
+          "line": 955,
+          "source": "if (previous === null) sessionStorage.removeItem(STUDENT);"
+        },
+        {
+          "line": 958,
+          "source": "else sessionStorage.setItem(STUDENT, previous);"
+        },
+        {
+          "line": 961,
+          "source": "const saved = localStorage.getItem(NAME + id);"
+        },
+        {
+          "line": 973,
+          "source": "if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';"
+        },
+        {
+          "line": 1039,
+          "source": "try { localStorage.setItem(probe, 'ok'); localStorage.removeItem(probe); }"
+        },
+        {
+          "line": 1057,
+          "source": "const device = localStorage.getItem(DEVICE + id);"
+        },
+        {
+          "line": 1078,
+          "source": "localStorage.setItem(DEVICE + id, token);"
+        },
+        {
+          "line": 1081,
+          "source": "const previous = sessionStorage.getItem(STUDENT);"
+        },
+        {
+          "line": 1084,
+          "source": "sessionStorage.setItem(STUDENT, id);"
+        },
+        {
+          "line": 1093,
+          "source": "if (previous === null) sessionStorage.removeItem(STUDENT);"
+        },
+        {
+          "line": 1096,
+          "source": "else sessionStorage.setItem(STUDENT, previous);"
+        },
+        {
+          "line": 1105,
+          "source": "localStorage.setItem(NAME + id, JSON.stringify({name}));"
+        },
+        {
+          "line": 1108,
+          "source": "localStorage.setItem(COHORT + id, 'K' + year);"
+        },
+        {
+          "line": 1183,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 1198,
+          "source": "// Storage may be disabled."
+        },
+        {
+          "line": 1216,
+          "source": "const device = id && localStorage.getItem(DEVICE + id);"
+        },
+        {
+          "line": 1327,
+          "source": "localStorage.setItem(SHARE + id, '1');"
+        },
+        {
+          "line": 1333,
+          "source": "localStorage.removeItem(SHARE + id);"
+        },
+        {
+          "line": 1507,
+          "source": "const device = localStorage.getItem(DEVICE + id);"
+        },
+        {
+          "line": 1564,
+          "source": "localStorage.setItem(SHARE + id, '1');"
+        },
+        {
+          "line": 1627,
+          "source": "const device = localStorage.getItem(DEVICE + id);"
+        },
+        {
+          "line": 1657,
+          "source": "localStorage.removeItem(SHARE + id);"
+        },
+        {
+          "line": 2000,
+          "source": "message.textContent = !localStorage.getItem(DEVICE + id)"
+        },
+        {
+          "line": 2006,
+          "source": ": localStorage.getItem(SHARE + id) === '1'"
+        },
+        {
+          "line": 3404,
+          "source": "if (id && localStorage.getItem(DEVICE + id)) {"
+        },
+        {
+          "line": 3430,
+          "source": "sessionStorage.removeItem('edupath_advisor_demo_v1');"
+        },
+        {
+          "line": 3439,
+          "source": "window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));"
+        },
+        {
+          "line": 3526,
+          "source": "window.addEventListener('storage', event => {"
+        },
+        {
+          "line": 3628,
+          "source": "// Other browsers cannot receive same-origin storage events."
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 925,
+          "source": "location.hash = '#profile';"
+        },
+        {
+          "line": 1114,
+          "source": "location.hash = '#profile';"
+        },
+        {
+          "line": 3215,
+          "source": "location.hash = '#profile';"
+        },
+        {
+          "line": 3272,
+          "source": "location.hash = '#profile';"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "lines": 378,
+    "weight": 28,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 332,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 356,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 141,
+          "source": "let debounce = null;"
+        },
+        {
+          "line": 323,
+          "source": "clearTimeout(debounce);"
+        },
+        {
+          "line": 324,
+          "source": "debounce = setTimeout(refresh,500);"
+        },
+        {
+          "line": 338,
+          "source": "const timer = setInterval(refresh,1000);"
+        },
+        {
+          "line": 349,
+          "source": "clearTimeout(debounce);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 335,
+          "source": "W.addEventListener(\"hashchange\",refresh);"
+        },
+        {
+          "line": 360,
+          "source": "\"hashchange\",refresh"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 10,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "lines": 443,
+    "weight": 28,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 391,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 418,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 106,
+          "source": "let debounce = null;"
+        },
+        {
+          "line": 374,
+          "source": "clearTimeout(debounce);"
+        },
+        {
+          "line": 375,
+          "source": "debounce = setTimeout(refresh,350);"
+        },
+        {
+          "line": 397,
+          "source": "const timer = setInterval(refresh,1000);"
+        },
+        {
+          "line": 409,
+          "source": "clearTimeout(debounce);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 394,
+          "source": "W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 422,
+          "source": "\"hashchange\",schedule"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 12,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "lines": 214,
+    "weight": 24,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 198,
+          "source": "setTimeout(render, 250);"
+        },
+        {
+          "line": 202,
+          "source": "setTimeout(render, 250);"
+        },
+        {
+          "line": 207,
+          "source": "setTimeout(render, 300);"
+        },
+        {
+          "line": 210,
+          "source": "setTimeout(render, 300);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 12,
+          "source": "const raw = sessionStorage.getItem("
+        },
+        {
+          "line": 36,
+          "source": "function storageKey() {"
+        },
+        {
+          "line": 63,
+          "source": "for (const key of Object.keys(localStorage)) {"
+        },
+        {
+          "line": 67,
+          "source": "const data = JSON.parse(localStorage.getItem(key));"
+        },
+        {
+          "line": 89,
+          "source": "const key = storageKey();"
+        },
+        {
+          "line": 93,
+          "source": "const value = sessionStorage.getItem(key);"
+        },
+        {
+          "line": 102,
+          "source": "const key = storageKey();"
+        },
+        {
+          "line": 113,
+          "source": "sessionStorage.setItem(key, major);"
+        },
+        {
+          "line": 117,
+          "source": "window.dispatchEvent("
+        },
+        {
+          "line": 118,
+          "source": "new CustomEvent(\"edupath:major-selected\", {"
+        },
+        {
+          "line": 197,
+          "source": "window.addEventListener(\"hashchange\", () => {"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 131,
+          "source": "if (location.hash !== \"#progress\") return false;"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "lines": 572,
+    "weight": 24,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 207,
+          "source": "const watcher = setInterval(sync,1000);"
+        },
+        {
+          "line": 394,
+          "source": "timer = setTimeout(() => {"
+        },
+        {
+          "line": 402,
+          "source": "if (performance.now()-started > 800) {"
+        },
+        {
+          "line": 523,
+          "source": "const timer = setInterval(sync,500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 185,
+          "source": "frame = requestAnimationFrame(() => {"
+        },
+        {
+          "line": 407,
+          "source": "frame = requestAnimationFrame(check);"
+        },
+        {
+          "line": 410,
+          "source": "frame = requestAnimationFrame(check);"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 197,
+          "source": "W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 277,
+          "source": "W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 414,
+          "source": "\"hashchange\",transition,true"
+        },
+        {
+          "line": 445,
+          "source": "\"hashchange\",transition,true"
+        },
+        {
+          "line": 518,
+          "source": "W.addEventListener(\"hashchange\",sync,true);"
+        },
+        {
+          "line": 557,
+          "source": "\"hashchange\",sync,true"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 21,
+          "source": "location.hash"
+        },
+        {
+          "line": 324,
+          "source": "const hash = location.hash.toLowerCase();"
+        },
+        {
+          "line": 479,
+          "source": "const hash = location.hash.toLowerCase();"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "lines": 979,
+    "weight": 23,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 798,
+          "source": "D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "line": 868,
+          "source": "D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 732,
+          "source": "timer = setTimeout(sync,100);"
+        },
+        {
+          "line": 800,
+          "source": "const watcher = setInterval(sync,1200);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 738,
+          "source": "frame = requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 794,
+          "source": "W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 864,
+          "source": "W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 923,
+          "source": "W.addEventListener(\"hashchange\",sync);"
+        },
+        {
+          "line": 965,
+          "source": "W.removeEventListener(\"hashchange\",sync);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 17,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        },
+        {
+          "line": 484,
+          "source": "location.hash = \"#progress\";"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "lines": 570,
+    "weight": 21,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 491,
+          "source": "\"edupath:mm-roadmap-saved\""
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 481,
+          "source": "timer = setTimeout(() => {"
+        },
+        {
+          "line": 500,
+          "source": "const watcher = setInterval(() => {"
+        },
+        {
+          "line": 504,
+          "source": "}, 1500);"
+        },
+        {
+          "line": 558,
+          "source": "timer = setInterval(attempt, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 498,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 527,
+          "source": "\"hashchange\", schedule"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 145,
+          "source": "link.href = \"#roadmap\";"
+        },
+        {
+          "line": 163,
+          "source": "location.hash.toLowerCase()"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "lines": 527,
+    "weight": 20,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 415,
+          "source": "\"edupath:mm-roadmap-saved\""
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 376,
+          "source": "timer = setTimeout(() => {"
+        },
+        {
+          "line": 425,
+          "source": "const watcher = setInterval(() => {"
+        },
+        {
+          "line": 439,
+          "source": "}, 1000);"
+        },
+        {
+          "line": 515,
+          "source": "timer = setInterval(attempt, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 422,
+          "source": "window.addEventListener(\"hashchange\", handleRoute);"
+        },
+        {
+          "line": 472,
+          "source": "\"hashchange\", handleRoute"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 100,
+          "source": "const route = location.hash"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "lines": 760,
+    "weight": 20,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 666,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 721,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 608,
+          "source": "timer = setTimeout(sync,150);"
+        },
+        {
+          "line": 669,
+          "source": "const watcher = setInterval(sync,1500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 524,
+          "source": "frame = requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 658,
+          "source": "W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 713,
+          "source": "W.removeEventListener(\"hashchange\",schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 14,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "lines": 495,
+    "weight": 19,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 427,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 478,
+          "source": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 413,
+          "source": "timer = setTimeout(apply,100);"
+        },
+        {
+          "line": 444,
+          "source": "const watcher = setInterval(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 430,
+          "source": "W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 481,
+          "source": "W.removeEventListener(\"hashchange\",schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 10,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "lines": 296,
+    "weight": 17,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 189,
+          "source": "\"edupath:mm-roadmap-saved\","
+        }
+      ],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 12,
+          "source": "const id = sessionStorage.getItem(SESSION);"
+        },
+        {
+          "line": 96,
+          "source": "localStorage.getItem(k) || \"null\""
+        },
+        {
+          "line": 150,
+          "source": "const previousCurrent = localStorage.getItem(currentKey);"
+        },
+        {
+          "line": 151,
+          "source": "const previousArchive = localStorage.getItem(archiveKey);"
+        },
+        {
+          "line": 154,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 157,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 163,
+          "source": "localStorage.removeItem(archiveKey);"
+        },
+        {
+          "line": 165,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 171,
+          "source": "localStorage.removeItem(currentKey);"
+        },
+        {
+          "line": 173,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 179,
+          "source": "\"[MM Bridge] Storage rollback failed:\","
+        },
+        {
+          "line": 188,
+          "source": "window.dispatchEvent(new CustomEvent("
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "lines": 566,
+    "weight": 16,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 52,
+          "source": "a.StorageKey === b.StorageKey &&"
+        },
+        {
+          "line": 138,
+          "source": "throw new Error(\"Invalid storage namespace\");"
+        },
+        {
+          "line": 141,
+          "source": "if (localStorage.getItem(key) !== previousRaw) {"
+        },
+        {
+          "line": 151,
+          "source": "localStorage.setItem(key,encoded);"
+        },
+        {
+          "line": 154,
+          "source": "const actual = localStorage.getItem(key);"
+        },
+        {
+          "line": 177,
+          "source": "localStorage.getItem(key) === encoded"
+        },
+        {
+          "line": 181,
+          "source": "localStorage.removeItem(key);"
+        },
+        {
+          "line": 183,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 190,
+          "source": "localStorage.getItem(key) !== previousRaw"
+        },
+        {
+          "line": 235,
+          "source": "const key = scope.StorageKey;"
+        },
+        {
+          "line": 238,
+          "source": "localStorage.getItem(key);"
+        },
+        {
+          "line": 422,
+          "source": "window.dispatchEvent("
+        },
+        {
+          "line": 423,
+          "source": "new CustomEvent("
+        },
+        {
+          "line": 540,
+          "source": "StorageBackend:\"LOCAL_STORAGE\","
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 41,
+          "source": "return [\"#roadmap\",\"#progress\"].includes("
+        },
+        {
+          "line": 42,
+          "source": "location.hash"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "lines": 377,
+    "weight": 15,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 310,
+          "source": "const timer = setInterval(schedule, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 276,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 42,
+          "source": "sessionStorage.getItem("
+        },
+        {
+          "line": 306,
+          "source": "window.addEventListener(\"hashchange\", onRoute);"
+        },
+        {
+          "line": 308,
+          "source": "window.addEventListener(\"storage\", schedule);"
+        },
+        {
+          "line": 358,
+          "source": "\"hashchange\", onRoute"
+        },
+        {
+          "line": 362,
+          "source": "\"storage\", schedule"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 25,
+          "source": "let lastRoute = location.hash;"
+        },
+        {
+          "line": 121,
+          "source": "![\"#analysis\", \"#ai\"].includes(location.hash)"
+        },
+        {
+          "line": 189,
+          "source": "if (location.hash !== \"#roadmap\") {"
+        },
+        {
+          "line": 283,
+          "source": "const next = location.hash;"
+        },
+        {
+          "line": 329,
+          "source": "Route: location.hash,"
+        },
+        {
+          "line": 332,
+          "source": "location.hash === \"#roadmap\" &&"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "lines": 250,
+    "weight": 14,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 220,
+          "source": "setTimeout(render, 100);"
+        },
+        {
+          "line": 221,
+          "source": "setTimeout(render, 500);"
+        },
+        {
+          "line": 238,
+          "source": "setTimeout(render, 100);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 11,
+          "source": "const raw = sessionStorage.getItem(SESSION_KEY);"
+        },
+        {
+          "line": 50,
+          "source": "for (let i = 0; i < localStorage.length; i++) {"
+        },
+        {
+          "line": 51,
+          "source": "const key = localStorage.key(i);"
+        },
+        {
+          "line": 224,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 83,
+          "source": "if (location.hash !== \"#progress\") return false;"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "lines": 214,
+    "weight": 12,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 193,
+          "source": "setTimeout(restore, 100);"
+        },
+        {
+          "line": 194,
+          "source": "setTimeout(restore, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 7,
+          "source": "const STORAGE_PREFIX = \"edupath_mm_roadmap_v1:student:\";"
+        },
+        {
+          "line": 14,
+          "source": "const raw = sessionStorage.getItem(SESSION_KEY);"
+        },
+        {
+          "line": 41,
+          "source": "const prefix = STORAGE_PREFIX + studentId + \":\";"
+        },
+        {
+          "line": 43,
+          "source": "return Object.keys(localStorage)"
+        },
+        {
+          "line": 197,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 67,
+          "source": "if (busy || location.hash !== \"#roadmap\") return false;"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "lines": 828,
+    "weight": 12,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 557,
+          "source": "const timer = setInterval(sync,400);"
+        },
+        {
+          "line": 757,
+          "source": "const timer = setInterval(sync,100);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 549,
+          "source": "W.addEventListener(\"hashchange\",sync,true);"
+        },
+        {
+          "line": 614,
+          "source": "\"hashchange\",sync,true"
+        },
+        {
+          "line": 759,
+          "source": "W.addEventListener(\"hashchange\",sync,true);"
+        },
+        {
+          "line": 806,
+          "source": "\"hashchange\",sync,true"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 42,
+          "source": "location.hash !== \"#progress\""
+        },
+        {
+          "line": 678,
+          "source": "location.hash === \"#progress\" &&"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "lines": 326,
+    "weight": 12,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 282,
+          "source": "window.setInterval("
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 76,
+          "source": "StorageKey: key,"
+        },
+        {
+          "line": 211,
+          "source": "StorageEvents: 0,"
+        },
+        {
+          "line": 227,
+          "source": "function handleStorage(event) {"
+        },
+        {
+          "line": 236,
+          "source": "eventStats.StorageEvents++;"
+        },
+        {
+          "line": 237,
+          "source": "guard.invalidate(\"STORAGE\");"
+        },
+        {
+          "line": 256,
+          "source": "\"hashchange\","
+        },
+        {
+          "line": 266,
+          "source": "\"storage\","
+        },
+        {
+          "line": 267,
+          "source": "handleStorage"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 200,
+          "source": "route: location.hash"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "lines": 503,
+    "weight": 12,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 415,
+          "source": "const timer = setInterval(schedule,500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 342,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 368,
+          "source": "function onStorage(event) {"
+        },
+        {
+          "line": 400,
+          "source": "\"hashchange\",onRoute"
+        },
+        {
+          "line": 412,
+          "source": "\"storage\",onStorage"
+        },
+        {
+          "line": 475,
+          "source": "\"hashchange\",onRoute"
+        },
+        {
+          "line": 487,
+          "source": "\"storage\",onStorage"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 102,
+          "source": "if (location.hash !== \"#roadmap\") {"
+        },
+        {
+          "line": 172,
+          "source": "location.hash !== \"#roadmap\" ||"
+        },
+        {
+          "line": 436,
+          "source": "Route:location.hash,"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "lines": 398,
+    "weight": 11,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 44,
+          "source": "storage,"
+        },
+        {
+          "line": 98,
+          "source": "const raw = storage.getItem(scope.key);"
+        },
+        {
+          "line": 187,
+          "source": "const original = storage.getItem(scope.key);"
+        },
+        {
+          "line": 193,
+          "source": "storage.setItem(scope.key, encoded);"
+        },
+        {
+          "line": 196,
+          "source": "storage.getItem(scope.key) !== encoded"
+        },
+        {
+          "line": 217,
+          "source": "storage.getItem(scope.key) !== original"
+        },
+        {
+          "line": 220,
+          "source": "storage.removeItem(scope.key);"
+        },
+        {
+          "line": 222,
+          "source": "storage.setItem("
+        },
+        {
+          "line": 230,
+          "source": "storage.getItem(scope.key) !== original"
+        },
+        {
+          "line": 347,
+          "source": "getItem: key => localStorage.getItem(key),"
+        },
+        {
+          "line": 376,
+          "source": "StorageBackend: \"LOCAL_STORAGE\","
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "lines": 516,
+    "weight": 10,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 467,
+          "source": "\"edupath:mm-roadmap-saved\""
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 504,
+          "source": "timer = setInterval(attempt, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 373,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 472,
+          "source": "window.addEventListener(\"hashchange\", getResult);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "lines": 438,
+    "weight": 10,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 156,
+          "source": "const validation = await api.validate(payload);"
+        },
+        {
+          "line": 170,
+          "source": "const result = await api.generate(payload);"
+        }
+      ],
+      "RENDER": [
+        {
+          "line": 381,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 39,
+          "source": "sessionStorage.getItem(\"edupath_active_student_v1\");"
+        },
+        {
+          "line": 207,
+          "source": "window.dispatchEvent(new CustomEvent("
+        },
+        {
+          "line": 399,
+          "source": "window.addEventListener(\"hashchange\", onRoute);"
+        },
+        {
+          "line": 426,
+          "source": "window.removeEventListener(\"hashchange\", onRoute);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 33,
+          "source": "[\"#analysis\", \"#ai\"].includes(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "lines": 257,
+    "weight": 9,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 166,
+          "source": "setTimeout("
+        }
+      ],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 6,
+          "source": "const API = 'http://127.0.0.1:8000/api/simple/students/progress/status';"
+        },
+        {
+          "line": 42,
+          "source": "const response = await fetch(API, {"
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 21,
+          "source": "id = sessionStorage.getItem(STUDENT);"
+        },
+        {
+          "line": 23,
+          "source": "? localStorage.getItem(DEVICE + id)"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "lines": 184,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 9,
+          "source": "const id = sessionStorage.getItem("
+        },
+        {
+          "line": 24,
+          "source": "function storageKey(major) {"
+        },
+        {
+          "line": 59,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 76,
+          "source": "const raw = localStorage.getItem("
+        },
+        {
+          "line": 125,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 126,
+          "source": "storageKey(major),"
+        },
+        {
+          "line": 143,
+          "source": "const raw = localStorage.getItem(storageKey(major));"
+        },
+        {
+          "line": 170,
+          "source": "localStorage.removeItem(storageKey(major));"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "lines": 269,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 215,
+          "source": "epTransitionTimer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 256,
+          "source": "window.addEventListener(\"hashchange\", () => {"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 235,
+          "source": "if (updateHistory && location.hash !== \"#\" + page) {"
+        },
+        {
+          "line": 253,
+          "source": "navigate(location.hash.slice(1), false);"
+        },
+        {
+          "line": 257,
+          "source": "navigate(location.hash.slice(1), false);"
+        },
+        {
+          "line": 266,
+          "source": "navigate(location.hash.slice(1), false);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "lines": 418,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 319,
+          "source": "timer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 50,
+          "source": "saved = JSON.parse(localStorage.getItem(key));"
+        },
+        {
+          "line": 347,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 390,
+          "source": "window.addEventListener(\"storage\", event => {"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 95,
+          "source": "if (location.hash !== \"#roadmap\") {"
+        },
+        {
+          "line": 356,
+          "source": "location.hash === \"#roadmap\" &&"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "lines": 588,
+    "weight": 8,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 540,
+          "source": "\"edupath:mm-roadmap-saved\""
+        }
+      ],
+      "TIMER": [
+        {
+          "line": 576,
+          "source": "timer = setInterval(attempt, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "lines": 209,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 23,
+          "source": "const timer = setTimeout("
+        }
+      ],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 5,
+          "source": "const BASE = \"/api/eaut/v25/roadmap\";"
+        },
+        {
+          "line": 49,
+          "source": "const response = await fetch("
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 188,
+          "source": "storageModified: false,"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "lines": 587,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 538,
+          "source": "const timer = setInterval(schedule,500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 509,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 527,
+          "source": "\"hashchange\","
+        },
+        {
+          "line": 528,
+          "source": "\"storage\","
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 75,
+          "source": "if (location.hash !== \"#roadmap\") {"
+        },
+        {
+          "line": 545,
+          "source": "Route:location.hash,"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "lines": 669,
+    "weight": 8,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 614,
+          "source": "const timer = setInterval(schedule,500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 585,
+          "source": "requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 592,
+          "source": "\"hashchange\","
+        },
+        {
+          "line": 593,
+          "source": "\"storage\","
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 104,
+          "source": "if (location.hash !== \"#progress\") {"
+        },
+        {
+          "line": 621,
+          "source": "Route:location.hash,"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "lines": 156,
+    "weight": 7,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 7,
+          "source": "const id = sessionStorage.getItem("
+        },
+        {
+          "line": 48,
+          "source": "function storageKey(planId) {"
+        },
+        {
+          "line": 55,
+          "source": "const raw = localStorage.getItem(storageKey(planId));"
+        },
+        {
+          "line": 86,
+          "source": "localStorage.setItem("
+        },
+        {
+          "line": 87,
+          "source": "storageKey(planId),"
+        },
+        {
+          "line": 111,
+          "source": "window.dispatchEvent("
+        },
+        {
+          "line": 112,
+          "source": "new CustomEvent(\"edupath:progress-updated\", {"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "lines": 307,
+    "weight": 7,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 272,
+          "source": "timer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 23,
+          "source": "return JSON.parse(localStorage.getItem(key) || \"null\");"
+        },
+        {
+          "line": 64,
+          "source": "const v2Raw = localStorage.getItem(v2Key);"
+        },
+        {
+          "line": 291,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 196,
+          "source": "if (location.hash !== \"#progress\") return false;"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "lines": 226,
+    "weight": 7,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 158,
+          "source": "timer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 197,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 99,
+          "source": "if (location.hash !== \"#roadmap\") {"
+        },
+        {
+          "line": 182,
+          "source": "route: location.hash,"
+        },
+        {
+          "line": 208,
+          "source": "if (location.hash === \"#roadmap\") {"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "lines": 194,
+    "weight": 7,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 158,
+          "source": "timer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 165,
+          "source": "\"hashchange\","
+        },
+        {
+          "line": 175,
+          "source": "window.addEventListener(\"storage\", event => {"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 95,
+          "source": "if (location.hash === \"#roadmap\") {"
+        },
+        {
+          "line": 121,
+          "source": "if (location.hash === \"#progress\" && changed) {"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "lines": 147,
+    "weight": 6,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 92,
+          "source": "timer = setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 17,
+          "source": "return !!sessionStorage.getItem("
+        },
+        {
+          "line": 128,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 13,
+          "source": "return location.hash === \"#progress\";"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "lines": 301,
+    "weight": 6,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 253,
+          "source": "setTimeout(() => {"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 259,
+          "source": "window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 266,
+          "source": "window.addEventListener(\"storage\", event => {"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 17,
+          "source": "location.hash !== \"#roadmap\" ||"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "lines": 305,
+    "weight": 6,
+    "matches": {
+      "SAVE": [
+        {
+          "line": 282,
+          "source": "\"edupath:mm-roadmap-saved\", renderStats"
+        }
+      ],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 285,
+          "source": "window.addEventListener(\"hashchange\", () => {"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "lines": 273,
+    "weight": 6,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 244,
+          "source": "const timer = setInterval(sync,1000);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 241,
+          "source": "W.addEventListener(\"hashchange\",sync);"
+        },
+        {
+          "line": 255,
+          "source": "W.removeEventListener(\"hashchange\",sync);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 14,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "lines": 218,
+    "weight": 5,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 205,
+          "source": "setTimeout(render, 200);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 10,
+          "source": "return JSON.parse(localStorage.getItem(key) || \"null\");"
+        },
+        {
+          "line": 208,
+          "source": "window.addEventListener(\"storage\", render);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "lines": 172,
+    "weight": 5,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 4,
+          "source": "* No localStorage writes, model calls or fabricated statistics."
+        },
+        {
+          "line": 165,
+          "source": "window.addEventListener('storage', refresh);"
+        },
+        {
+          "line": 167,
+          "source": "window.addEventListener('hashchange', () => { refresh(); refreshJumps(); });"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 81,
+          "source": "right.append(summary, pageLink('Mở lộ trình', '#roadmap'), pageLink('Xem tiến độ', '#progress'));"
+        },
+        {
+          "line": 93,
+          "source": "pageLink('Lộ trình', '#roadmap', 'Kế hoạch theo ngành'),"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_form.js",
+    "lines": 652,
+    "weight": 4,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 33,
+          "source": "const response = await fetch("
+        },
+        {
+          "line": 584,
+          "source": "const response = await fetch("
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "lines": 805,
+    "weight": 4,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 73,
+          "source": "const response = await fetch("
+        },
+        {
+          "line": 714,
+          "source": "const response = await fetch("
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "lines": 332,
+    "weight": 4,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 9,
+          "source": "const SVG_NS = \"http://www.w3.org/2000/svg\";"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 317,
+          "source": "for (const eventName of [\"edupath:progress-updated\", \"hashchange\", \"pageshow\", \"focus\", \"storage\"]) {"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "lines": 240,
+    "weight": 4,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 226,
+          "source": "timer = setInterval(attempt, 500);"
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 113,
+          "source": "mmSelect.dispatchEvent("
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "lines": 414,
+    "weight": 4,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 260,
+          "source": "frame = requestAnimationFrame(() => {"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 306,
+          "source": "\"hashchange\", schedule"
+        },
+        {
+          "line": 401,
+          "source": "\"hashchange\", schedule"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 37,
+          "source": "].includes(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "lines": 186,
+    "weight": 3,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 167,
+          "source": "window.addEventListener(\"hashchange\", render);"
+        },
+        {
+          "line": 170,
+          "source": "window.addEventListener(\"storage\", render);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 111,
+          "source": "header.appendChild(link(\"Xem lộ trình\", \"#roadmap\"));"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "lines": 163,
+    "weight": 3,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 4,
+          "source": "* Reads existing APIs only; no localStorage writes or model requests."
+        },
+        {
+          "line": 146,
+          "source": "window.addEventListener('hashchange', refresh);"
+        },
+        {
+          "line": 148,
+          "source": "window.addEventListener('storage', refresh);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_profile_roles_1p2.js",
+    "lines": 11,
+    "weight": 3,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [
+        {
+          "line": 5,
+          "source": "root.innerHTML=`<h2>Hồ sơ người dùng</h2><p>Chọn vai trò để chuẩn bị đăng nhập.</p><div class=\"ep-role-grid\"><button type=\"button\" class=\"ep-role-card\" data-role=\"student\"><span class=\"ep-role-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 10 10-5 10 5-10 5-10-5Z\"/><path d=\"M6 12v5c3.5 2.5 8.5 2.5 12 0v-5\"/><path d=\"M22 10v6\"/></svg></span><strong>Sinh viên</strong><span>Lộ trình và tiến độ học tập cá nhân</span></button><button type=\"button\" class=\"ep-role-card\" data-role=\"advisor\"><span class=\"ep-role-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v14\"/><path d=\"M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v7\"/><path d=\""
+        }
+      ],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_major_identity_v24.js",
+    "lines": 209,
+    "weight": 3,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 183,
+          "source": "W.addEventListener(\"hashchange\",sync);"
+        },
+        {
+          "line": 195,
+          "source": "W.removeEventListener(\"hashchange\",sync);"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 18,
+          "source": "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "lines": 84,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 71,
+          "source": "function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;render()})}"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 74,
+          "source": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "lines": 55,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 46,
+          "source": "function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;render()})}"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 49,
+          "source": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "lines": 61,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 52,
+          "source": "function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;render()})}"
+        }
+      ],
+      "EVENT": [
+        {
+          "line": 55,
+          "source": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_a4_navigation.js",
+    "lines": 118,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 96,
+          "source": "\"hashchange\", updateNavigation"
+        }
+      ],
+      "NAVIGATION": [
+        {
+          "line": 14,
+          "source": "const raw = (window.location.hash || \"#home\")"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "lines": 376,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [
+        {
+          "line": 22,
+          "source": "const response = await fetch(API + path, {"
+        }
+      ],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_assessment_bridge_v25.js",
+    "lines": 297,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [],
+      "NAVIGATION": [
+        {
+          "line": 209,
+          "source": "location.hash"
+        },
+        {
+          "line": 235,
+          "source": "location.hash"
+        }
+      ]
+    }
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "lines": 607,
+    "weight": 2,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 541,
+          "source": "\"hashchange\", onRouteChange"
+        },
+        {
+          "line": 598,
+          "source": "\"hashchange\", onRouteChange"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_multimajor_results_v1.js",
+    "lines": 136,
+    "weight": 1,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [
+        {
+          "line": 134,
+          "source": "renderRoadmap: roadmap"
+        }
+      ],
+      "EVENT": [],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_account_isolation_v25.js",
+    "lines": 158,
+    "weight": 1,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 65,
+          "source": "const raw = sessionStorage.getItem(SESSION);"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "lines": 228,
+    "weight": 1,
+    "matches": {
+      "SAVE": [],
+      "TIMER": [],
+      "RESTORE": [],
+      "API": [],
+      "RENDER": [],
+      "EVENT": [
+        {
+          "line": 211,
+          "source": "StorageConnected: false,"
+        }
+      ],
+      "NAVIGATION": []
+    }
+  }
+]

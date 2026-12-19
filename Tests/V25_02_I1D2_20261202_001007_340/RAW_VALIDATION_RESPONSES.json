@@ -1,0 +1,5034 @@
+[
+  {
+    "Test": "IT Goals omitted",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "Test": "IT Empty goals",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "Test": "MECH Goals omitted",
+    "Major": "MECH",
+    "Request": {
+      "major_id": "MECH",
+      "scores": {
+        "MECH01": 3,
+        "MECH02": 3,
+        "MECH03": 3,
+        "MECH04": 3,
+        "MECH05": 3,
+        "MECH06": 3,
+        "MECH07": 3,
+        "MECH08": 3,
+        "MECH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "MECH Empty goals",
+    "Major": "MECH",
+    "Request": {
+      "major_id": "MECH",
+      "scores": {
+        "MECH01": 3,
+        "MECH02": 3,
+        "MECH03": 3,
+        "MECH04": 3,
+        "MECH05": 3,
+        "MECH06": 3,
+        "MECH07": 3,
+        "MECH08": 3,
+        "MECH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "AUTO Goals omitted",
+    "Major": "AUTO",
+    "Request": {
+      "major_id": "AUTO",
+      "scores": {
+        "AUTO01": 3,
+        "AUTO02": 3,
+        "AUTO03": 3,
+        "AUTO04": 3,
+        "AUTO05": 3,
+        "AUTO06": 3,
+        "AUTO07": 3,
+        "AUTO08": 3,
+        "AUTO09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "AUTO Empty goals",
+    "Major": "AUTO",
+    "Request": {
+      "major_id": "AUTO",
+      "scores": {
+        "AUTO01": 3,
+        "AUTO02": 3,
+        "AUTO03": 3,
+        "AUTO04": 3,
+        "AUTO05": 3,
+        "AUTO06": 3,
+        "AUTO07": 3,
+        "AUTO08": 3,
+        "AUTO09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "THERMAL Goals omitted",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "Test": "THERMAL Empty goals",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "Test": "CONTROL Goals omitted",
+    "Major": "CONTROL",
+    "Request": {
+      "major_id": "CONTROL",
+      "scores": {
+        "CONTROL01": 3,
+        "CONTROL02": 3,
+        "CONTROL03": 3,
+        "CONTROL04": 3,
+        "CONTROL05": 3,
+        "CONTROL06": 3,
+        "CONTROL07": 3,
+        "CONTROL08": 3,
+        "CONTROL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "CONTROL Empty goals",
+    "Major": "CONTROL",
+    "Request": {
+      "major_id": "CONTROL",
+      "scores": {
+        "CONTROL01": 3,
+        "CONTROL02": 3,
+        "CONTROL03": 3,
+        "CONTROL04": 3,
+        "CONTROL05": 3,
+        "CONTROL06": 3,
+        "CONTROL07": 3,
+        "CONTROL08": 3,
+        "CONTROL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ELECTRIC Goals omitted",
+    "Major": "ELECTRIC",
+    "Request": {
+      "major_id": "ELECTRIC",
+      "scores": {
+        "ELECTRIC01": 3,
+        "ELECTRIC02": 3,
+        "ELECTRIC03": 3,
+        "ELECTRIC04": 3,
+        "ELECTRIC05": 3,
+        "ELECTRIC06": 3,
+        "ELECTRIC07": 3,
+        "ELECTRIC08": 3,
+        "ELECTRIC09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ELECTRIC Empty goals",
+    "Major": "ELECTRIC",
+    "Request": {
+      "major_id": "ELECTRIC",
+      "scores": {
+        "ELECTRIC01": 3,
+        "ELECTRIC02": 3,
+        "ELECTRIC03": 3,
+        "ELECTRIC04": 3,
+        "ELECTRIC05": 3,
+        "ELECTRIC06": 3,
+        "ELECTRIC07": 3,
+        "ELECTRIC08": 3,
+        "ELECTRIC09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "CIVIL Goals omitted",
+    "Major": "CIVIL",
+    "Request": {
+      "major_id": "CIVIL",
+      "scores": {
+        "CIVIL01": 3,
+        "CIVIL02": 3,
+        "CIVIL03": 3,
+        "CIVIL04": 3,
+        "CIVIL05": 3,
+        "CIVIL06": 3,
+        "CIVIL07": 3,
+        "CIVIL08": 3,
+        "CIVIL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "CIVIL Empty goals",
+    "Major": "CIVIL",
+    "Request": {
+      "major_id": "CIVIL",
+      "scores": {
+        "CIVIL01": 3,
+        "CIVIL02": 3,
+        "CIVIL03": 3,
+        "CIVIL04": 3,
+        "CIVIL05": 3,
+        "CIVIL06": 3,
+        "CIVIL07": 3,
+        "CIVIL08": 3,
+        "CIVIL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD Goals omitted",
+    "Major": "FOOD",
+    "Request": {
+      "major_id": "FOOD",
+      "scores": {
+        "FOOD01": 3,
+        "FOOD02": 3,
+        "FOOD03": 3,
+        "FOOD04": 3,
+        "FOOD05": 3,
+        "FOOD06": 3,
+        "FOOD07": 3,
+        "FOOD08": 3,
+        "FOOD09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD Empty goals",
+    "Major": "FOOD",
+    "Request": {
+      "major_id": "FOOD",
+      "scores": {
+        "FOOD01": 3,
+        "FOOD02": 3,
+        "FOOD03": 3,
+        "FOOD04": 3,
+        "FOOD05": 3,
+        "FOOD06": 3,
+        "FOOD07": 3,
+        "FOOD08": 3,
+        "FOOD09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD_BUSINESS Goals omitted",
+    "Major": "FOOD_BUSINESS",
+    "Request": {
+      "major_id": "FOOD_BUSINESS",
+      "scores": {
+        "FOOD_BUSINESS01": 3,
+        "FOOD_BUSINESS02": 3,
+        "FOOD_BUSINESS03": 3,
+        "FOOD_BUSINESS04": 3,
+        "FOOD_BUSINESS05": 3,
+        "FOOD_BUSINESS06": 3,
+        "FOOD_BUSINESS07": 3,
+        "FOOD_BUSINESS08": 3,
+        "FOOD_BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD_BUSINESS Empty goals",
+    "Major": "FOOD_BUSINESS",
+    "Request": {
+      "major_id": "FOOD_BUSINESS",
+      "scores": {
+        "FOOD_BUSINESS01": 3,
+        "FOOD_BUSINESS02": 3,
+        "FOOD_BUSINESS03": 3,
+        "FOOD_BUSINESS04": 3,
+        "FOOD_BUSINESS05": 3,
+        "FOOD_BUSINESS06": 3,
+        "FOOD_BUSINESS07": 3,
+        "FOOD_BUSINESS08": 3,
+        "FOOD_BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD_NUTRITION Goals omitted",
+    "Major": "FOOD_NUTRITION",
+    "Request": {
+      "major_id": "FOOD_NUTRITION",
+      "scores": {
+        "FOOD_NUTRITION01": 3,
+        "FOOD_NUTRITION02": 3,
+        "FOOD_NUTRITION03": 3,
+        "FOOD_NUTRITION04": 3,
+        "FOOD_NUTRITION05": 3,
+        "FOOD_NUTRITION06": 3,
+        "FOOD_NUTRITION07": 3,
+        "FOOD_NUTRITION08": 3,
+        "FOOD_NUTRITION09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "FOOD_NUTRITION Empty goals",
+    "Major": "FOOD_NUTRITION",
+    "Request": {
+      "major_id": "FOOD_NUTRITION",
+      "scores": {
+        "FOOD_NUTRITION01": 3,
+        "FOOD_NUTRITION02": 3,
+        "FOOD_NUTRITION03": 3,
+        "FOOD_NUTRITION04": 3,
+        "FOOD_NUTRITION05": 3,
+        "FOOD_NUTRITION06": 3,
+        "FOOD_NUTRITION07": 3,
+        "FOOD_NUTRITION08": 3,
+        "FOOD_NUTRITION09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "BUSINESS Goals omitted",
+    "Major": "BUSINESS",
+    "Request": {
+      "major_id": "BUSINESS",
+      "scores": {
+        "BUSINESS01": 3,
+        "BUSINESS02": 3,
+        "BUSINESS03": 3,
+        "BUSINESS04": 3,
+        "BUSINESS05": 3,
+        "BUSINESS06": 3,
+        "BUSINESS07": 3,
+        "BUSINESS08": 3,
+        "BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "BUSINESS Empty goals",
+    "Major": "BUSINESS",
+    "Request": {
+      "major_id": "BUSINESS",
+      "scores": {
+        "BUSINESS01": 3,
+        "BUSINESS02": 3,
+        "BUSINESS03": 3,
+        "BUSINESS04": 3,
+        "BUSINESS05": 3,
+        "BUSINESS06": 3,
+        "BUSINESS07": 3,
+        "BUSINESS08": 3,
+        "BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "MARKETING Goals omitted",
+    "Major": "MARKETING",
+    "Request": {
+      "major_id": "MARKETING",
+      "scores": {
+        "MARKETING01": 3,
+        "MARKETING02": 3,
+        "MARKETING03": 3,
+        "MARKETING04": 3,
+        "MARKETING05": 3,
+        "MARKETING06": 3,
+        "MARKETING07": 3,
+        "MARKETING08": 3,
+        "MARKETING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "MARKETING Empty goals",
+    "Major": "MARKETING",
+    "Request": {
+      "major_id": "MARKETING",
+      "scores": {
+        "MARKETING01": 3,
+        "MARKETING02": 3,
+        "MARKETING03": 3,
+        "MARKETING04": 3,
+        "MARKETING05": 3,
+        "MARKETING06": 3,
+        "MARKETING07": 3,
+        "MARKETING08": 3,
+        "MARKETING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "BANKING Goals omitted",
+    "Major": "BANKING",
+    "Request": {
+      "major_id": "BANKING",
+      "scores": {
+        "BANKING01": 3,
+        "BANKING02": 3,
+        "BANKING03": 3,
+        "BANKING04": 3,
+        "BANKING05": 3,
+        "BANKING06": 3,
+        "BANKING07": 3,
+        "BANKING08": 3,
+        "BANKING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "BANKING Empty goals",
+    "Major": "BANKING",
+    "Request": {
+      "major_id": "BANKING",
+      "scores": {
+        "BANKING01": 3,
+        "BANKING02": 3,
+        "BANKING03": 3,
+        "BANKING04": 3,
+        "BANKING05": 3,
+        "BANKING06": 3,
+        "BANKING07": 3,
+        "BANKING08": 3,
+        "BANKING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ACCOUNTING Goals omitted",
+    "Major": "ACCOUNTING",
+    "Request": {
+      "major_id": "ACCOUNTING",
+      "scores": {
+        "ACCOUNTING01": 3,
+        "ACCOUNTING02": 3,
+        "ACCOUNTING03": 3,
+        "ACCOUNTING04": 3,
+        "ACCOUNTING05": 3,
+        "ACCOUNTING06": 3,
+        "ACCOUNTING07": 3,
+        "ACCOUNTING08": 3,
+        "ACCOUNTING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ACCOUNTING Empty goals",
+    "Major": "ACCOUNTING",
+    "Request": {
+      "major_id": "ACCOUNTING",
+      "scores": {
+        "ACCOUNTING01": 3,
+        "ACCOUNTING02": 3,
+        "ACCOUNTING03": 3,
+        "ACCOUNTING04": 3,
+        "ACCOUNTING05": 3,
+        "ACCOUNTING06": 3,
+        "ACCOUNTING07": 3,
+        "ACCOUNTING08": 3,
+        "ACCOUNTING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "LAW Goals omitted",
+    "Major": "LAW",
+    "Request": {
+      "major_id": "LAW",
+      "scores": {
+        "LAW01": 3,
+        "LAW02": 3,
+        "LAW03": 3,
+        "LAW04": 3,
+        "LAW05": 3,
+        "LAW06": 3,
+        "LAW07": 3,
+        "LAW08": 3,
+        "LAW09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "LAW Empty goals",
+    "Major": "LAW",
+    "Request": {
+      "major_id": "LAW",
+      "scores": {
+        "LAW01": 3,
+        "LAW02": 3,
+        "LAW03": 3,
+        "LAW04": 3,
+        "LAW05": 3,
+        "LAW06": 3,
+        "LAW07": 3,
+        "LAW08": 3,
+        "LAW09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ENGLISH Goals omitted",
+    "Major": "ENGLISH",
+    "Request": {
+      "major_id": "ENGLISH",
+      "scores": {
+        "ENGLISH01": 3,
+        "ENGLISH02": 3,
+        "ENGLISH03": 3,
+        "ENGLISH04": 3,
+        "ENGLISH05": 3,
+        "ENGLISH06": 3,
+        "ENGLISH07": 3,
+        "ENGLISH08": 3,
+        "ENGLISH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "ENGLISH Empty goals",
+    "Major": "ENGLISH",
+    "Request": {
+      "major_id": "ENGLISH",
+      "scores": {
+        "ENGLISH01": 3,
+        "ENGLISH02": 3,
+        "ENGLISH03": 3,
+        "ENGLISH04": 3,
+        "ENGLISH05": 3,
+        "ENGLISH06": 3,
+        "ENGLISH07": 3,
+        "ENGLISH08": 3,
+        "ENGLISH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "HOTEL Goals omitted",
+    "Major": "HOTEL",
+    "Request": {
+      "major_id": "HOTEL",
+      "scores": {
+        "HOTEL01": 3,
+        "HOTEL02": 3,
+        "HOTEL03": 3,
+        "HOTEL04": 3,
+        "HOTEL05": 3,
+        "HOTEL06": 3,
+        "HOTEL07": 3,
+        "HOTEL08": 3,
+        "HOTEL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "HOTEL Empty goals",
+    "Major": "HOTEL",
+    "Request": {
+      "major_id": "HOTEL",
+      "scores": {
+        "HOTEL01": 3,
+        "HOTEL02": 3,
+        "HOTEL03": 3,
+        "HOTEL04": 3,
+        "HOTEL05": 3,
+        "HOTEL06": 3,
+        "HOTEL07": 3,
+        "HOTEL08": 3,
+        "HOTEL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "TOURISM Goals omitted",
+    "Major": "TOURISM",
+    "Request": {
+      "major_id": "TOURISM",
+      "scores": {
+        "TOURISM01": 3,
+        "TOURISM02": 3,
+        "TOURISM03": 3,
+        "TOURISM04": 3,
+        "TOURISM05": 3,
+        "TOURISM06": 3,
+        "TOURISM07": 3,
+        "TOURISM08": 3,
+        "TOURISM09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "TOURISM Empty goals",
+    "Major": "TOURISM",
+    "Request": {
+      "major_id": "TOURISM",
+      "scores": {
+        "TOURISM01": 3,
+        "TOURISM02": 3,
+        "TOURISM03": 3,
+        "TOURISM04": 3,
+        "TOURISM05": 3,
+        "TOURISM06": 3,
+        "TOURISM07": 3,
+        "TOURISM08": 3,
+        "TOURISM09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "PHARMACY Goals omitted",
+    "Major": "PHARMACY",
+    "Request": {
+      "major_id": "PHARMACY",
+      "scores": {
+        "PHARMACY01": 3,
+        "PHARMACY02": 3,
+        "PHARMACY03": 3,
+        "PHARMACY04": 3,
+        "PHARMACY05": 3,
+        "PHARMACY06": 3,
+        "PHARMACY07": 3,
+        "PHARMACY08": 3,
+        "PHARMACY09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "PHARMACY Empty goals",
+    "Major": "PHARMACY",
+    "Request": {
+      "major_id": "PHARMACY",
+      "scores": {
+        "PHARMACY01": 3,
+        "PHARMACY02": 3,
+        "PHARMACY03": 3,
+        "PHARMACY04": 3,
+        "PHARMACY05": 3,
+        "PHARMACY06": 3,
+        "PHARMACY07": 3,
+        "PHARMACY08": 3,
+        "PHARMACY09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "NURSING Goals omitted",
+    "Major": "NURSING",
+    "Request": {
+      "major_id": "NURSING",
+      "scores": {
+        "NURSING01": 3,
+        "NURSING02": 3,
+        "NURSING03": 3,
+        "NURSING04": 3,
+        "NURSING05": 3,
+        "NURSING06": 3,
+        "NURSING07": 3,
+        "NURSING08": 3,
+        "NURSING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "NURSING Empty goals",
+    "Major": "NURSING",
+    "Request": {
+      "major_id": "NURSING",
+      "scores": {
+        "NURSING01": 3,
+        "NURSING02": 3,
+        "NURSING03": 3,
+        "NURSING04": 3,
+        "NURSING05": 3,
+        "NURSING06": 3,
+        "NURSING07": 3,
+        "NURSING08": 3,
+        "NURSING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {}
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 1",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 2",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Trí tuệ nhân tạo và Khoa học dữ liệu",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 3",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Mạng máy tính và An toàn thông tin",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Mạng máy tính và An toàn thông tin",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 4",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Cơ sở dữ liệu và Hệ thống thông tin",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Cơ sở dữ liệu và Hệ thống thông tin",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 5",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Kiểm thử và Công nghệ phần mềm",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Kiểm thử và Công nghệ phần mềm",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT10 Option 6",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Chưa xác định",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Chưa xác định",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT11 Option 1",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT11 Option 2",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Xây dựng dự án thực hành",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Xây dựng dự án thực hành",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT11 Option 3",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Nâng cao kỹ năng lập trình",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Nâng cao kỹ năng lập trình",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT11 Option 4",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Chuẩn bị thực tập",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Chuẩn bị thực tập",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT11 Option 5",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Chuẩn bị việc làm",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Chuẩn bị việc làm",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 1",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 2",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Cơ sở dữ liệu"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Cơ sở dữ liệu"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 3",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Phát triển Web"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Phát triển Web"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 4",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Mạng máy tính"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Mạng máy tính"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 5",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Trí tuệ nhân tạo"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Trí tuệ nhân tạo"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C IT IT12 Option 6",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Công nghệ phần mềm"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Công nghệ phần mềm"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 1",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 2",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Hệ thống lạnh công nghiệp",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Hệ thống lạnh công nghiệp",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 3",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Thiết kế hệ thống HVAC",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Thiết kế hệ thống HVAC",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 4",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Bảo trì và vận hành thiết bị",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Bảo trì và vận hành thiết bị",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 5",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Năng lượng và tiết kiệm năng lượng",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Năng lượng và tiết kiệm năng lượng",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T10 Option 6",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Chưa xác định",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Chưa xác định",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T11 Option 1",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T11 Option 2",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Nâng cao kỹ năng thực hành",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Nâng cao kỹ năng thực hành",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T11 Option 3",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Học thiết kế và tính toán",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Học thiết kế và tính toán",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T11 Option 4",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Chuẩn bị thực tập",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Chuẩn bị thực tập",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T11 Option 5",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Chuẩn bị việc làm",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Chuẩn bị việc làm",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 1",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 2",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Đọc bản vẽ kỹ thuật"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Đọc bản vẽ kỹ thuật"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 3",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Thiết kế HVAC"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Thiết kế HVAC"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 4",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Vận hành và bảo trì"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Vận hành và bảo trì"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 5",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "An toàn kỹ thuật"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "An toàn kỹ thuật"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "C THERMAL T12 Option 6",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tiếng Anh chuyên ngành"
+      }
+    },
+    "HTTP": 200,
+    "Response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tiếng Anh chuyên ngành"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "Test": "D IT IT10 Unknown value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "__INVALID_GOAL_V25__",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT10"
+    }
+  },
+  {
+    "Test": "D IT IT10 Cross-major value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Điều hòa không khí và thông gió",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT10"
+    }
+  },
+  {
+    "Test": "D IT IT11 Unknown value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "__INVALID_GOAL_V25__",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT11"
+    }
+  },
+  {
+    "Test": "D IT IT11 Cross-major value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Điều hòa không khí và thông gió",
+        "IT12": "Lập trình"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT11"
+    }
+  },
+  {
+    "Test": "D IT IT12 Unknown value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "__INVALID_GOAL_V25__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT12"
+    }
+  },
+  {
+    "Test": "D IT IT12 Cross-major value",
+    "Major": "IT",
+    "Request": {
+      "major_id": "IT",
+      "scores": {
+        "IT01": 3,
+        "IT02": 3,
+        "IT03": 3,
+        "IT04": 3,
+        "IT05": 3,
+        "IT06": 3,
+        "IT07": 3,
+        "IT08": 3,
+        "IT09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web",
+        "IT11": "Củng cố kiến thức nền tảng",
+        "IT12": "Điều hòa không khí và thông gió"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: IT12"
+    }
+  },
+  {
+    "Test": "D THERMAL T10 Unknown value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "__INVALID_GOAL_V25__",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T10"
+    }
+  },
+  {
+    "Test": "D THERMAL T10 Cross-major value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Phát triển phần mềm và Web",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T10"
+    }
+  },
+  {
+    "Test": "D THERMAL T11 Unknown value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "__INVALID_GOAL_V25__",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T11"
+    }
+  },
+  {
+    "Test": "D THERMAL T11 Cross-major value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Phát triển phần mềm và Web",
+        "T12": "Tính toán nhiệt"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T11"
+    }
+  },
+  {
+    "Test": "D THERMAL T12 Unknown value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "__INVALID_GOAL_V25__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T12"
+    }
+  },
+  {
+    "Test": "D THERMAL T12 Cross-major value",
+    "Major": "THERMAL",
+    "Request": {
+      "major_id": "THERMAL",
+      "scores": {
+        "T01": 3,
+        "T02": 3,
+        "T03": 3,
+        "T04": 3,
+        "T05": 3,
+        "T06": 3,
+        "T07": 3,
+        "T08": 3,
+        "T09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "T10": "Điều hòa không khí và thông gió",
+        "T11": "Củng cố kiến thức cơ sở",
+        "T12": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "Invalid goal choice: T12"
+    }
+  },
+  {
+    "Test": "E MECH Unverified own goal",
+    "Major": "MECH",
+    "Request": {
+      "major_id": "MECH",
+      "scores": {
+        "MECH01": 3,
+        "MECH02": 3,
+        "MECH03": 3,
+        "MECH04": 3,
+        "MECH05": 3,
+        "MECH06": 3,
+        "MECH07": 3,
+        "MECH08": 3,
+        "MECH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "MECH10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E MECH Foreign legacy goal",
+    "Major": "MECH",
+    "Request": {
+      "major_id": "MECH",
+      "scores": {
+        "MECH01": 3,
+        "MECH02": 3,
+        "MECH03": 3,
+        "MECH04": 3,
+        "MECH05": 3,
+        "MECH06": 3,
+        "MECH07": 3,
+        "MECH08": 3,
+        "MECH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E AUTO Unverified own goal",
+    "Major": "AUTO",
+    "Request": {
+      "major_id": "AUTO",
+      "scores": {
+        "AUTO01": 3,
+        "AUTO02": 3,
+        "AUTO03": 3,
+        "AUTO04": 3,
+        "AUTO05": 3,
+        "AUTO06": 3,
+        "AUTO07": 3,
+        "AUTO08": 3,
+        "AUTO09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "AUTO10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E AUTO Foreign legacy goal",
+    "Major": "AUTO",
+    "Request": {
+      "major_id": "AUTO",
+      "scores": {
+        "AUTO01": 3,
+        "AUTO02": 3,
+        "AUTO03": 3,
+        "AUTO04": 3,
+        "AUTO05": 3,
+        "AUTO06": 3,
+        "AUTO07": 3,
+        "AUTO08": 3,
+        "AUTO09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E CONTROL Unverified own goal",
+    "Major": "CONTROL",
+    "Request": {
+      "major_id": "CONTROL",
+      "scores": {
+        "CONTROL01": 3,
+        "CONTROL02": 3,
+        "CONTROL03": 3,
+        "CONTROL04": 3,
+        "CONTROL05": 3,
+        "CONTROL06": 3,
+        "CONTROL07": 3,
+        "CONTROL08": 3,
+        "CONTROL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "CONTROL10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E CONTROL Foreign legacy goal",
+    "Major": "CONTROL",
+    "Request": {
+      "major_id": "CONTROL",
+      "scores": {
+        "CONTROL01": 3,
+        "CONTROL02": 3,
+        "CONTROL03": 3,
+        "CONTROL04": 3,
+        "CONTROL05": 3,
+        "CONTROL06": 3,
+        "CONTROL07": 3,
+        "CONTROL08": 3,
+        "CONTROL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ELECTRIC Unverified own goal",
+    "Major": "ELECTRIC",
+    "Request": {
+      "major_id": "ELECTRIC",
+      "scores": {
+        "ELECTRIC01": 3,
+        "ELECTRIC02": 3,
+        "ELECTRIC03": 3,
+        "ELECTRIC04": 3,
+        "ELECTRIC05": 3,
+        "ELECTRIC06": 3,
+        "ELECTRIC07": 3,
+        "ELECTRIC08": 3,
+        "ELECTRIC09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "ELECTRIC10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ELECTRIC Foreign legacy goal",
+    "Major": "ELECTRIC",
+    "Request": {
+      "major_id": "ELECTRIC",
+      "scores": {
+        "ELECTRIC01": 3,
+        "ELECTRIC02": 3,
+        "ELECTRIC03": 3,
+        "ELECTRIC04": 3,
+        "ELECTRIC05": 3,
+        "ELECTRIC06": 3,
+        "ELECTRIC07": 3,
+        "ELECTRIC08": 3,
+        "ELECTRIC09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E CIVIL Unverified own goal",
+    "Major": "CIVIL",
+    "Request": {
+      "major_id": "CIVIL",
+      "scores": {
+        "CIVIL01": 3,
+        "CIVIL02": 3,
+        "CIVIL03": 3,
+        "CIVIL04": 3,
+        "CIVIL05": 3,
+        "CIVIL06": 3,
+        "CIVIL07": 3,
+        "CIVIL08": 3,
+        "CIVIL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "CIVIL10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E CIVIL Foreign legacy goal",
+    "Major": "CIVIL",
+    "Request": {
+      "major_id": "CIVIL",
+      "scores": {
+        "CIVIL01": 3,
+        "CIVIL02": 3,
+        "CIVIL03": 3,
+        "CIVIL04": 3,
+        "CIVIL05": 3,
+        "CIVIL06": 3,
+        "CIVIL07": 3,
+        "CIVIL08": 3,
+        "CIVIL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD Unverified own goal",
+    "Major": "FOOD",
+    "Request": {
+      "major_id": "FOOD",
+      "scores": {
+        "FOOD01": 3,
+        "FOOD02": 3,
+        "FOOD03": 3,
+        "FOOD04": 3,
+        "FOOD05": 3,
+        "FOOD06": 3,
+        "FOOD07": 3,
+        "FOOD08": 3,
+        "FOOD09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "FOOD10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD Foreign legacy goal",
+    "Major": "FOOD",
+    "Request": {
+      "major_id": "FOOD",
+      "scores": {
+        "FOOD01": 3,
+        "FOOD02": 3,
+        "FOOD03": 3,
+        "FOOD04": 3,
+        "FOOD05": 3,
+        "FOOD06": 3,
+        "FOOD07": 3,
+        "FOOD08": 3,
+        "FOOD09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD_BUSINESS Unverified own goal",
+    "Major": "FOOD_BUSINESS",
+    "Request": {
+      "major_id": "FOOD_BUSINESS",
+      "scores": {
+        "FOOD_BUSINESS01": 3,
+        "FOOD_BUSINESS02": 3,
+        "FOOD_BUSINESS03": 3,
+        "FOOD_BUSINESS04": 3,
+        "FOOD_BUSINESS05": 3,
+        "FOOD_BUSINESS06": 3,
+        "FOOD_BUSINESS07": 3,
+        "FOOD_BUSINESS08": 3,
+        "FOOD_BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "FOOD_BUSINESS10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD_BUSINESS Foreign legacy goal",
+    "Major": "FOOD_BUSINESS",
+    "Request": {
+      "major_id": "FOOD_BUSINESS",
+      "scores": {
+        "FOOD_BUSINESS01": 3,
+        "FOOD_BUSINESS02": 3,
+        "FOOD_BUSINESS03": 3,
+        "FOOD_BUSINESS04": 3,
+        "FOOD_BUSINESS05": 3,
+        "FOOD_BUSINESS06": 3,
+        "FOOD_BUSINESS07": 3,
+        "FOOD_BUSINESS08": 3,
+        "FOOD_BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD_NUTRITION Unverified own goal",
+    "Major": "FOOD_NUTRITION",
+    "Request": {
+      "major_id": "FOOD_NUTRITION",
+      "scores": {
+        "FOOD_NUTRITION01": 3,
+        "FOOD_NUTRITION02": 3,
+        "FOOD_NUTRITION03": 3,
+        "FOOD_NUTRITION04": 3,
+        "FOOD_NUTRITION05": 3,
+        "FOOD_NUTRITION06": 3,
+        "FOOD_NUTRITION07": 3,
+        "FOOD_NUTRITION08": 3,
+        "FOOD_NUTRITION09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "FOOD_NUTRITION10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E FOOD_NUTRITION Foreign legacy goal",
+    "Major": "FOOD_NUTRITION",
+    "Request": {
+      "major_id": "FOOD_NUTRITION",
+      "scores": {
+        "FOOD_NUTRITION01": 3,
+        "FOOD_NUTRITION02": 3,
+        "FOOD_NUTRITION03": 3,
+        "FOOD_NUTRITION04": 3,
+        "FOOD_NUTRITION05": 3,
+        "FOOD_NUTRITION06": 3,
+        "FOOD_NUTRITION07": 3,
+        "FOOD_NUTRITION08": 3,
+        "FOOD_NUTRITION09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E BUSINESS Unverified own goal",
+    "Major": "BUSINESS",
+    "Request": {
+      "major_id": "BUSINESS",
+      "scores": {
+        "BUSINESS01": 3,
+        "BUSINESS02": 3,
+        "BUSINESS03": 3,
+        "BUSINESS04": 3,
+        "BUSINESS05": 3,
+        "BUSINESS06": 3,
+        "BUSINESS07": 3,
+        "BUSINESS08": 3,
+        "BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "BUSINESS10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E BUSINESS Foreign legacy goal",
+    "Major": "BUSINESS",
+    "Request": {
+      "major_id": "BUSINESS",
+      "scores": {
+        "BUSINESS01": 3,
+        "BUSINESS02": 3,
+        "BUSINESS03": 3,
+        "BUSINESS04": 3,
+        "BUSINESS05": 3,
+        "BUSINESS06": 3,
+        "BUSINESS07": 3,
+        "BUSINESS08": 3,
+        "BUSINESS09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E MARKETING Unverified own goal",
+    "Major": "MARKETING",
+    "Request": {
+      "major_id": "MARKETING",
+      "scores": {
+        "MARKETING01": 3,
+        "MARKETING02": 3,
+        "MARKETING03": 3,
+        "MARKETING04": 3,
+        "MARKETING05": 3,
+        "MARKETING06": 3,
+        "MARKETING07": 3,
+        "MARKETING08": 3,
+        "MARKETING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "MARKETING10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E MARKETING Foreign legacy goal",
+    "Major": "MARKETING",
+    "Request": {
+      "major_id": "MARKETING",
+      "scores": {
+        "MARKETING01": 3,
+        "MARKETING02": 3,
+        "MARKETING03": 3,
+        "MARKETING04": 3,
+        "MARKETING05": 3,
+        "MARKETING06": 3,
+        "MARKETING07": 3,
+        "MARKETING08": 3,
+        "MARKETING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E BANKING Unverified own goal",
+    "Major": "BANKING",
+    "Request": {
+      "major_id": "BANKING",
+      "scores": {
+        "BANKING01": 3,
+        "BANKING02": 3,
+        "BANKING03": 3,
+        "BANKING04": 3,
+        "BANKING05": 3,
+        "BANKING06": 3,
+        "BANKING07": 3,
+        "BANKING08": 3,
+        "BANKING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "BANKING10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E BANKING Foreign legacy goal",
+    "Major": "BANKING",
+    "Request": {
+      "major_id": "BANKING",
+      "scores": {
+        "BANKING01": 3,
+        "BANKING02": 3,
+        "BANKING03": 3,
+        "BANKING04": 3,
+        "BANKING05": 3,
+        "BANKING06": 3,
+        "BANKING07": 3,
+        "BANKING08": 3,
+        "BANKING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ACCOUNTING Unverified own goal",
+    "Major": "ACCOUNTING",
+    "Request": {
+      "major_id": "ACCOUNTING",
+      "scores": {
+        "ACCOUNTING01": 3,
+        "ACCOUNTING02": 3,
+        "ACCOUNTING03": 3,
+        "ACCOUNTING04": 3,
+        "ACCOUNTING05": 3,
+        "ACCOUNTING06": 3,
+        "ACCOUNTING07": 3,
+        "ACCOUNTING08": 3,
+        "ACCOUNTING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "ACCOUNTING10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ACCOUNTING Foreign legacy goal",
+    "Major": "ACCOUNTING",
+    "Request": {
+      "major_id": "ACCOUNTING",
+      "scores": {
+        "ACCOUNTING01": 3,
+        "ACCOUNTING02": 3,
+        "ACCOUNTING03": 3,
+        "ACCOUNTING04": 3,
+        "ACCOUNTING05": 3,
+        "ACCOUNTING06": 3,
+        "ACCOUNTING07": 3,
+        "ACCOUNTING08": 3,
+        "ACCOUNTING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E LAW Unverified own goal",
+    "Major": "LAW",
+    "Request": {
+      "major_id": "LAW",
+      "scores": {
+        "LAW01": 3,
+        "LAW02": 3,
+        "LAW03": 3,
+        "LAW04": 3,
+        "LAW05": 3,
+        "LAW06": 3,
+        "LAW07": 3,
+        "LAW08": 3,
+        "LAW09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "LAW10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E LAW Foreign legacy goal",
+    "Major": "LAW",
+    "Request": {
+      "major_id": "LAW",
+      "scores": {
+        "LAW01": 3,
+        "LAW02": 3,
+        "LAW03": 3,
+        "LAW04": 3,
+        "LAW05": 3,
+        "LAW06": 3,
+        "LAW07": 3,
+        "LAW08": 3,
+        "LAW09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ENGLISH Unverified own goal",
+    "Major": "ENGLISH",
+    "Request": {
+      "major_id": "ENGLISH",
+      "scores": {
+        "ENGLISH01": 3,
+        "ENGLISH02": 3,
+        "ENGLISH03": 3,
+        "ENGLISH04": 3,
+        "ENGLISH05": 3,
+        "ENGLISH06": 3,
+        "ENGLISH07": 3,
+        "ENGLISH08": 3,
+        "ENGLISH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "ENGLISH10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E ENGLISH Foreign legacy goal",
+    "Major": "ENGLISH",
+    "Request": {
+      "major_id": "ENGLISH",
+      "scores": {
+        "ENGLISH01": 3,
+        "ENGLISH02": 3,
+        "ENGLISH03": 3,
+        "ENGLISH04": 3,
+        "ENGLISH05": 3,
+        "ENGLISH06": 3,
+        "ENGLISH07": 3,
+        "ENGLISH08": 3,
+        "ENGLISH09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E HOTEL Unverified own goal",
+    "Major": "HOTEL",
+    "Request": {
+      "major_id": "HOTEL",
+      "scores": {
+        "HOTEL01": 3,
+        "HOTEL02": 3,
+        "HOTEL03": 3,
+        "HOTEL04": 3,
+        "HOTEL05": 3,
+        "HOTEL06": 3,
+        "HOTEL07": 3,
+        "HOTEL08": 3,
+        "HOTEL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "HOTEL10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E HOTEL Foreign legacy goal",
+    "Major": "HOTEL",
+    "Request": {
+      "major_id": "HOTEL",
+      "scores": {
+        "HOTEL01": 3,
+        "HOTEL02": 3,
+        "HOTEL03": 3,
+        "HOTEL04": 3,
+        "HOTEL05": 3,
+        "HOTEL06": 3,
+        "HOTEL07": 3,
+        "HOTEL08": 3,
+        "HOTEL09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E TOURISM Unverified own goal",
+    "Major": "TOURISM",
+    "Request": {
+      "major_id": "TOURISM",
+      "scores": {
+        "TOURISM01": 3,
+        "TOURISM02": 3,
+        "TOURISM03": 3,
+        "TOURISM04": 3,
+        "TOURISM05": 3,
+        "TOURISM06": 3,
+        "TOURISM07": 3,
+        "TOURISM08": 3,
+        "TOURISM09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "TOURISM10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E TOURISM Foreign legacy goal",
+    "Major": "TOURISM",
+    "Request": {
+      "major_id": "TOURISM",
+      "scores": {
+        "TOURISM01": 3,
+        "TOURISM02": 3,
+        "TOURISM03": 3,
+        "TOURISM04": 3,
+        "TOURISM05": 3,
+        "TOURISM06": 3,
+        "TOURISM07": 3,
+        "TOURISM08": 3,
+        "TOURISM09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E PHARMACY Unverified own goal",
+    "Major": "PHARMACY",
+    "Request": {
+      "major_id": "PHARMACY",
+      "scores": {
+        "PHARMACY01": 3,
+        "PHARMACY02": 3,
+        "PHARMACY03": 3,
+        "PHARMACY04": 3,
+        "PHARMACY05": 3,
+        "PHARMACY06": 3,
+        "PHARMACY07": 3,
+        "PHARMACY08": 3,
+        "PHARMACY09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "PHARMACY10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E PHARMACY Foreign legacy goal",
+    "Major": "PHARMACY",
+    "Request": {
+      "major_id": "PHARMACY",
+      "scores": {
+        "PHARMACY01": 3,
+        "PHARMACY02": 3,
+        "PHARMACY03": 3,
+        "PHARMACY04": 3,
+        "PHARMACY05": 3,
+        "PHARMACY06": 3,
+        "PHARMACY07": 3,
+        "PHARMACY08": 3,
+        "PHARMACY09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E NURSING Unverified own goal",
+    "Major": "NURSING",
+    "Request": {
+      "major_id": "NURSING",
+      "scores": {
+        "NURSING01": 3,
+        "NURSING02": 3,
+        "NURSING03": 3,
+        "NURSING04": 3,
+        "NURSING05": 3,
+        "NURSING06": 3,
+        "NURSING07": 3,
+        "NURSING08": 3,
+        "NURSING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "NURSING10": "__UNVERIFIED_GOAL__"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "Test": "E NURSING Foreign legacy goal",
+    "Major": "NURSING",
+    "Request": {
+      "major_id": "NURSING",
+      "scores": {
+        "NURSING01": 3,
+        "NURSING02": 3,
+        "NURSING03": 3,
+        "NURSING04": 3,
+        "NURSING05": 3,
+        "NURSING06": 3,
+        "NURSING07": 3,
+        "NURSING08": 3,
+        "NURSING09": 3
+      },
+      "duration_weeks": 8,
+      "weekly_hours": 5,
+      "goal_choices": {
+        "IT10": "Phát triển phần mềm và Web"
+      }
+    },
+    "HTTP": 422,
+    "Response": {
+      "detail": "No verified goal choices for this major"
+    }
+  }
+]

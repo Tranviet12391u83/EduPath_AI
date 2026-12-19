@@ -1,0 +1,133 @@
+#epTaskFilterV24 {
+    --tf-bg:#ffffff;
+    --tf-field:#f8fafc;
+    --tf-border:#e2e8f0;
+    --tf-text:#1e293b;
+    --tf-muted:#64748b;
+    --tf-accent:#7164dc;
+
+    box-sizing:border-box;
+    padding:20px;
+    margin:0 0 20px;
+    border:1px solid var(--tf-border);
+    border-radius:18px;
+    background:var(--tf-bg);
+    color:var(--tf-text);
+    animation:none!important;
+    transition:none!important;
+}
+
+html[data-ep-theme="dark"] #epTaskFilterV24 {
+    --tf-bg:#202534;
+    --tf-field:#292f40;
+    --tf-border:#3b4356;
+    --tf-text:#edf0f7;
+    --tf-muted:#aab5c9;
+    --tf-accent:#b4a7ff;
+}
+
+#epTaskFilterV24 .tf-header {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+#epTaskFilterV24 .tf-icon {
+    width:44px;
+    height:44px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    color:var(--tf-accent);
+    background:var(--tf-field);
+    border-radius:12px;
+}
+
+#epTaskFilterV24 h3 {
+    margin:0 0 4px;
+    font-size:18px;
+    color:var(--tf-text);
+}
+
+#epTaskFilterV24 p {
+    margin:0;
+    font-size:12px;
+    color:var(--tf-muted);
+}
+
+#epTaskFilterV24 .tf-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+    margin-top:12px;
+}
+
+#epTaskFilterV24 label {
+    display:block;
+    font-size:12px;
+    font-weight:600;
+    color:var(--tf-muted);
+}
+
+#epTaskFilterV24 input,
+#epTaskFilterV24 select {
+    display:block;
+    width:100%;
+    box-sizing:border-box;
+    min-height:42px;
+    margin-top:6px;
+    padding:10px 12px;
+    border:1px solid var(--tf-border);
+    border-radius:10px;
+    background:var(--tf-field);
+    color:var(--tf-text);
+    font:inherit;
+    font-size:13px;
+}
+
+#epTaskFilterV24 input:focus,
+#epTaskFilterV24 select:focus {
+    outline:2px solid var(--tf-accent);
+    outline-offset:1px;
+}
+
+#epTaskFilterV24 .tf-footer {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    margin-top:16px;
+    font-size:12px;
+    color:var(--tf-muted);
+}
+
+#epTaskFilterV24 button {
+    border:1px solid var(--tf-border);
+    border-radius:9px;
+    padding:8px 14px;
+    background:var(--tf-field);
+    color:var(--tf-accent);
+    cursor:pointer;
+    font-size:12px;
+    font-weight:600;
+}
+
+#epTaskFilterV24 .tf-empty {
+    text-align:center;
+    padding:20px 0 6px;
+    color:var(--tf-muted);
+    font-size:13px;
+}
+
+#epTaskFilterV24[hidden],
+#epTaskFilterV24 [hidden],
+#epLegacyRoadmapRendererV1 .ep24-filter-hidden {
+    display:none!important;
+}
+
+@media(max-width:700px) {
+    #epTaskFilterV24 .tf-grid {
+        grid-template-columns:1fr;
+    }
+}

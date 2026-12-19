@@ -1,0 +1,232 @@
+/* EduPath SIMPLIFY A1. Keeps K13 dashboard and all six SPA routes unchanged. */
+#epAccountHeader1P3E{display:flex;align-items:center;gap:12px;margin:0 14px;flex-wrap:wrap;color:inherit}
+#epAccountHeader1P3E .ep-account-info{display:flex;flex-direction:column;gap:3px;font-size:12px}
+#epAccountHeader1P3E strong{font-size:13px}
+#epAccountHeader1P3E button,.ep-simple-advisor button,.ep-simple-share button{border:1px solid #9581ff;border-radius:10px;background:transparent;color:inherit;padding:9px 13px;cursor:pointer}
+#epSimpleAdvisorPasswordWrap[hidden],#epSimplePrivacyNote[hidden],.ep-simple-share button[hidden]{display:none!important}
+#epSimpleAdvisorPasswordWrap label,#epSimpleCohort{display:block;margin:10px 0 7px}
+#epSimpleAdvisorPassword,#epSimpleCohort{width:100%;max-width:450px;box-sizing:border-box;padding:10px;border:1px solid #9581ff;border-radius:9px;background:transparent;color:inherit}
+#epSimpleCohort option{background:#fff;color:#202a4d}
+.ep-simple-note{font-size:13px;opacity:.82;line-height:1.6}
+.ep-simple-share{margin-top:18px;padding:18px;border:1px solid rgba(149,129,255,.4);border-radius:14px}
+.ep-simple-share h3{margin:0 0 8px;font-size:17px}
+.ep-simple-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.ep-simple-advisor{box-sizing:border-box;width:min(1050px,calc(100% - 32px));margin:32px auto;padding:25px;border:1px solid #9581ff;border-radius:20px;background:#242a3b;color:#f2f4ff}
+html[data-ep-theme="light"] .ep-simple-advisor{background:#fff;color:#202a4d;border-color:#ded8ff}
+.ep-simple-advisor-head h2{margin:0 0 12px}
+.ep-simple-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.ep-simple-stat{padding:14px;border:1px solid rgba(149,129,255,.35);border-radius:12px}
+.ep-simple-stat span{display:block;font-size:12px;opacity:.8}
+.ep-simple-stat strong{display:block;font-size:25px;margin-top:6px}
+.ep-simple-tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.ep-simple-tools input,.ep-simple-tools select{flex:1 1 220px;min-width:0;padding:10px;border:1px solid #9581ff;border-radius:10px;background:transparent;color:inherit}
+.ep-simple-tools option{background:#fff;color:#202a4d}
+.ep-simple-alert-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:14px 0}
+.ep-simple-alert{padding:14px;border:1px solid rgba(149,129,255,.3);border-left:4px solid #d4a35b;border-radius:12px}
+.ep-simple-alert[data-risk="high"]{border-left-color:#df7474}
+.ep-simple-alert p{margin:7px 0}
+.ep-simple-table-wrap{overflow-x:auto;margin-top:18px}
+.ep-simple-table-wrap table{width:100%;border-collapse:collapse}
+.ep-simple-table-wrap th,.ep-simple-table-wrap td{padding:11px;border-bottom:1px solid rgba(149,129,255,.25);text-align:left;white-space:nowrap}
+.ep-simple-table-wrap tbody tr{cursor:pointer}
+.ep-simple-table-wrap tbody tr:hover{background:rgba(149,129,255,.12)}
+.ep-simple-table-wrap tbody tr:focus-visible{outline:2px solid #9581ff}
+main.eaut-container:not([data-ep-active-page="profile"]) #epSimpleAdvisorPanel{display:none!important}
+main.eaut-container:not([data-ep-active-page="profile"]) #epRoleChooser1P2{display:none!important}
+html.ep-simple-advisor-active #epRoleChooser1P2{display:none!important}
+@media(max-width:760px){.ep-simple-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ep-simple-advisor{padding:16px}}
+
+html.ep-simple-advisor-active #studentProfileSection,html.ep-simple-advisor-active #profileUpdateActions,html.ep-simple-advisor-active #profileUpdateSection,html.ep-simple-advisor-active #epProfileView1P4A{display:none!important}
+
+/* A1.2: strict role isolation, including when older CSS ignores [hidden]. */
+#epRoleChooser1P2[hidden],
+#epRoleForm1P2[hidden],
+html.ep-simple-advisor-active #epRoleChooser1P2,
+html.ep-simple-advisor-active #epRoleForm1P2,
+html.ep-simple-advisor-active #epStudentFields1P2,
+html.ep-simple-advisor-active #epSimpleAdvisorPasswordWrap {
+  display: none !important;
+}
+
+/* SIMPLIFY A1.4 */
+/* Desktop: compact table. Mobile: allow horizontal scrolling. */
+.ep-simple-advisor {
+  min-width: 0;
+}
+
+.ep-simple-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 10px;
+}
+
+.ep-simple-tools input,
+.ep-simple-tools select,
+.ep-simple-tools button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.ep-simple-tools select:nth-child(4) {
+  grid-column: auto;
+}
+
+.ep-simple-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.ep-simple-table-wrap table {
+  width: 100%;
+  table-layout: fixed;
+  min-width: 0;
+}
+
+.ep-simple-table-wrap th,
+.ep-simple-table-wrap td {
+  box-sizing: border-box;
+  padding: 9px 7px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+.ep-simple-table-wrap th:nth-child(1) { width: 12%; }
+.ep-simple-table-wrap th:nth-child(2) { width: 18%; }
+.ep-simple-table-wrap th:nth-child(3) { width: 19%; }
+.ep-simple-table-wrap th:nth-child(4) { width: 7%; }
+.ep-simple-table-wrap th:nth-child(5) { width: 10%; }
+.ep-simple-table-wrap th:nth-child(6) { width: 18%; }
+.ep-simple-table-wrap th:nth-child(7) { width: 16%; }
+
+@media (max-width: 760px) {
+  .ep-simple-tools {
+    grid-template-columns: 1fr;
+  }
+  .ep-simple-tools select:nth-child(4) {
+    grid-column: auto;
+  }
+  .ep-simple-table-wrap table {
+    min-width: 720px;
+  }
+}
+
+/* SIMPLIFY A1.5 NO-FLICKER */
+
+html.ep-simple-advisor-active #epRoleChooser1P2,
+html.ep-simple-advisor-active #epRoleForm1P2,
+body:has(#epSimpleAdvisorPanel) #epRoleChooser1P2,
+body:has(#epSimpleAdvisorPanel) #epRoleForm1P2 {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.ep-simple-advisor {
+  overflow-anchor: none;
+}
+
+/* SIMPLIFY A1.6 */
+
+.ep-simple-table-wrap tbody tr[data-selected="true"] {
+  background: rgba(149,129,255,.22);
+  box-shadow: inset 3px 0 #9581ff;
+}
+
+.ep-simple-tools [data-ep-refresh="1"][aria-busy="true"] {
+  cursor: progress;
+  opacity: .75;
+}
+
+.ep-simple-tools :is(input,select,button):focus-visible {
+  outline: 2px solid #b5a8ff;
+  outline-offset: 2px;
+}
+
+#epSimpleAdvisorNotice {
+  min-height: 1.4em;
+}
+
+/* SIMPLIFY A4.1: pending consent actions */
+.ep-simple-share button:disabled {opacity:.65;cursor:wait;}
+
+/* SIMPLIFY A4.2: advisor filter usability */
+.ep-simple-empty-filter {
+  padding: 14px;
+  border: 1px dashed rgba(149,129,255,.5);
+  border-radius: 10px;
+  margin: 12px 0;
+}
+.ep-simple-empty-filter[hidden] {
+  display: none !important;
+}
+.ep-simple-tools [data-ep-reset-filters="1"] {
+  border: 1px solid #9581ff;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  padding: 10px;
+  cursor: pointer;
+}
+.ep-simple-tools [data-ep-reset-filters="1"]:focus-visible {
+  outline: 2px solid #b5a8ff;
+  outline-offset: 2px;
+}
+.ep-simple-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+/* SIMPLIFY A4.3 STUDENT UX */
+
+.ep-simple-progress-preview {
+  border: 1px solid rgba(149,129,255,.35);
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 12px;
+  background: rgba(149,129,255,.06);
+}
+
+.ep-simple-progress-preview strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ep-simple-progress-preview p {
+  margin: 7px 0;
+}
+
+.ep-simple-progress-preview progress {
+  display: block;
+  width: 100%;
+  height: 12px;
+  accent-color: #9581ff;
+}
+
+.ep-simple-share button:focus-visible {
+  outline: 2px solid #b5a8ff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .ep-simple-share {
+    padding: 14px;
+  }
+
+  .ep-simple-share .ep-simple-actions {
+    flex-direction: column;
+  }
+
+  .ep-simple-share .ep-simple-actions button {
+    width: 100%;
+    min-height: 44px;
+  }
+}

@@ -1,0 +1,284 @@
+﻿[
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  50,
+        "Code":  "let discardedDraftCount = 0;"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  52,
+        "Code":  "let baselineValues = null;"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  87,
+        "Code":  "function values(form) {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  122,
+        "Code":  "\"#epAcademicV2Save\""
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  140,
+        "Code":  "function clearAcademicPanel() {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  150,
+        "Code":  "baselineValues = null;"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  153,
+        "Code":  "function reconcile(reason = \"MANUAL\") {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  186,
+        "Code":  "baselineValues !== null \u0026\u0026"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  187,
+        "Code":  "values(currentForm) !== baselineValues"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  189,
+        "Code":  "discardedDraftCount++;"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  227,
+        "Code":  "baselineValues = values(currentForm);"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  276,
+        "Code":  "\"edupath:v25:profile-changed\","
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  291,
+        "Code":  "baselineValues = values(currentForm);"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_lifecycle_controller_v25.js",
+        "Line":  321,
+        "Code":  "discardedDraftCount,"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_student_form.js",
+        "Line":  378,
+        "Code":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_student_form.js",
+        "Line":  380,
+        "Code":  "// EDUPATH_ACADEMIC_STALE_FORM_GUARD"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_student_form.js",
+        "Line":  459,
+        "Code":  "localStorage.setItem(key, JSON.stringify(data));"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  156,
+        "Code":  "if (document.getElementById(\"epAcademicV2Save\")) {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  162,
+        "Code":  "button.id = \"epAcademicV2Save\";"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  166,
+        "Code":  "status.id = \"epAcademicV2SaveStatus\";"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  185,
+        "Code":  "const bindingGeneration = lifecycleGeneration;"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  187,
+        "Code":  "button.addEventListener(\"click\", () =\u003e {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  191,
+        "Code":  "bindingGeneration !== lifecycleGeneration ||"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  195,
+        "Code":  "\"epAcademicV2Save\""
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  275,
+        "Code":  "localStorage.setItem(key, JSON.stringify(data));"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  346,
+        "Code":  "\"#epAcademicV2Save\""
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_storage.js",
+        "Line":  350,
+        "Code":  "\"#epAcademicV2SaveStatus\""
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "eaut_academic_v2_restore.js",
+        "Line":  100,
+        "Code":  "document.getElementById(\"epAcademicV2Save\") \u0026\u0026"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "sandbox_bootstrap.js",
+        "Line":  49,
+        "Code":  "function transition(studentId, major) {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "sandbox_bootstrap.js",
+        "Line":  74,
+        "Code":  "\"edupath:v25:profile-changed\","
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "sandbox_bootstrap.js",
+        "Line":  101,
+        "Code":  "function logout() {"
+    },
+    {
+        "Scope":  "SANDBOX",
+        "File":  "sandbox_bootstrap.js",
+        "Line":  111,
+        "Code":  "\"edupath:v25:profile-changed\","
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_student_profile.js",
+        "Line":  87,
+        "Code":  "\"edupath:v25:profile-changed\","
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_student_profile.js",
+        "Line":  117,
+        "Code":  "localStorage.setItem("
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_student_profile.js",
+        "Line":  135,
+        "Code":  "function updateMajor(newMajor) {"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_student_profile.js",
+        "Line":  149,
+        "Code":  "localStorage.setItem("
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_profile_update_controller.js",
+        "Line":  128,
+        "Code":  "button.addEventListener(\"click\", showUpdate);"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  933,
+        "Code":  "location.reload();"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1046,
+        "Code":  "try { localStorage.setItem(probe, \u0027ok\u0027); localStorage.removeItem(probe); }"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1085,
+        "Code":  "localStorage.setItem(DEVICE + id, token);"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1112,
+        "Code":  "localStorage.setItem(NAME + id, JSON.stringify({name}));"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1115,
+        "Code":  "localStorage.setItem(COHORT + id, \u0027K\u0027 + year);"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1124,
+        "Code":  "location.reload();"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1190,
+        "Code":  "localStorage.setItem("
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1334,
+        "Code":  "localStorage.setItem(SHARE + id, \u00271\u0027);"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1571,
+        "Code":  "localStorage.setItem(SHARE + id, \u00271\u0027);"
+    },
+    {
+        "Scope":  "PRODUCTION",
+        "File":  "eaut_simple_portal_v1.js",
+        "Line":  1800,
+        "Code":  "if (window.confirm(\u0027Dừng chia sẻ tiến độ với cố vấn? Tiến độ đã gửi sẽ được xóa khỏi máy chủ.\u0027)) {"
+    }
+]

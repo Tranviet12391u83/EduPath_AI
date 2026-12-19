@@ -1,0 +1,216 @@
+EDUPATH AI - RISK CONTRACT REPORT
+Date: 10/18/2026 15:48:08
+
+
+FILE: 03_Machine_Learning\academic_service.py
+=================================================================
+    1: 
+    2: from risk_inference import predict_academic_risk
+    3: from cluster_inference import predict_student_cluster
+    4: 
+    5: 
+    6: def analyze_academic_profile(
+    7:     risk_data=None,
+    8:     cluster_data=None
+    9: ):
+   10:     if risk_data is None and cluster_data is None:
+   11:         raise ValueError(
+   12:             "At least one academic input is required."
+   13:         )
+   14: 
+   15:     result = {
+   16:         "risk_prediction": None,
+   17:         "student_cluster": None,
+   18:         "analysis_status": "partial"
+   19:     }
+   20: 
+   21:     if risk_data is not None:
+   22:         result["risk_prediction"] = (
+   23:             predict_academic_risk(risk_data)
+   24:         )
+   25: 
+   26:     if cluster_data is not None:
+   27:         result["student_cluster"] = (
+   28:             predict_student_cluster(cluster_data)
+   29:         )
+   30: 
+   31:     if (
+   32:         result["risk_prediction"] is not None
+   33:         and result["student_cluster"] is not None
+   34:     ):
+   35:         result["analysis_status"] = "complete"
+   36: 
+   37:     return result
+
+FILE: 03_Machine_Learning\risk_inference.py
+=================================================================
+   24: )
+   25: 
+   26: 
+   27: with open(
+   28:     MODELS_DIR
+   29:     / "risk_input_contract.json",
+   30:     "r",
+   31:     encoding="utf-8"
+   32: ) as file:
+   33:     RISK_CONTRACT = json.load(file)
+   34: 
+   35: 
+   36: RISK_FEATURES = (
+   37:     RISK_CONTRACT["features"]
+   38: )
+   39: 
+   40: 
+   41: def validate_risk_input(academic_data):
+   42:     if not isinstance(academic_data, dict):
+   43:         raise ValueError("Risk input must be a JSON object")
+   44: 
+   45:     missing = [
+   46:         feature
+   47:         for feature in RISK_FEATURES
+   48:         if feature not in academic_data
+   49:     ]
+   50: 
+   51:     extra = [
+   52:         feature
+   53:         for feature in academic_data
+   54:         if feature not in RISK_FEATURES
+   55:     ]
+   56: 
+   57:     if missing:
+   58:         raise ValueError(
+   59:             "Missing risk features: " + ", ".join(missing)
+   60:         )
+   61: 
+   62:     if extra:
+   63:         raise ValueError(
+   64:             "Unexpected risk features: " + ", ".join(extra)
+   65:         )
+   66: 
+   67:     for feature in RISK_FEATURES:
+   68:         value = academic_data[feature]
+   69: 
+   70:         if value is None:
+   71:             raise ValueError(f"{feature} cannot be None")
+   72: 
+   73:         if isinstance(value, bool):
+   74:             raise ValueError(
+   75:                 f"{feature} must not be Boolean"
+   76:             )
+   77: 
+   78:         if not isinstance(value, (int, float)):
+   79:             raise ValueError(
+   80:                 f"{feature} must be a numeric value"
+   81:             )
+   82: 
+   83:         if not math.isfinite(value):
+   84:             raise ValueError(
+   85:                 f"{feature} must be finite"
+   86:             )
+   87: 
+   88:         # Giới hạn phòng vệ tạm thời, không phải
+   89:         # miền giá trị chuẩn của từng đặc trưng UCI.
+   90:         if abs(value) > 1_000_000:
+   91:             raise ValueError(
+   92:                 f"{feature} exceeds the safety limit"
+   95:     return True
+   96: 
+   97: 
+   98: def predict_academic_risk(
+   99:     academic_data
+  100: ):
+  101:     validate_risk_input(
+  102:         academic_data
+  103:     )
+  104: 
+  105:     model_input = pd.DataFrame(
+  106:         [academic_data],
+  107:         columns=RISK_FEATURES
+  108:     )
+  109: 
+  110:     prediction = (
+  111:         RISK_MODEL
+  112:         .predict(
+  113:             model_input
+  114:         )[0]
+  115:     )
+  116: 
+  117:     probabilities = (
+  118:         RISK_MODEL
+  119:         .predict_proba(
+  120:             model_input
+  121:         )[0]
+  122:     )
+  123: 
+  124:     probability_map = {
+  125:         str(label):
+  126:             round(
+  127:                 float(probability),
+  128:                 6
+  129:             )
+  130: 
+  131:         for label, probability
+  132:         in zip(
+  133:             RISK_MODEL.classes_,
+  134:             probabilities
+  135:         )
+  136:     }
+  137: 
+  138:     return {
+  139:         "predicted_status":
+  140:             str(prediction),
+  141: 
+  142:         "probabilities":
+  143:             probability_map
+  144:     }
+
+FILE: 06_Backend\academic_router.py
+=================================================================
+   12: if str(ML_DIR) not in sys.path:
+   13:     sys.path.insert(0, str(ML_DIR))
+   14: 
+   15: from academic_service import analyze_academic_profile
+   16: 
+   17: 
+   18: router = APIRouter(
+   19:     prefix="/academic",
+   20:     tags=["Academic Intelligence"]
+   21: )
+   22: 
+   23: 
+   24: class AcademicRequest(BaseModel):
+   25:     model_config = ConfigDict(extra="forbid")
+   26: 
+   27:     risk_data: dict[str, float | int | str] | None = None
+   28:     cluster_data: dict[str, float | int | str] | None = None
+   29: 
+   30: 
+   31: @router.post("/analyze")
+   32: def academic_analyze(request: AcademicRequest):
+   33:     try:
+   34:         return analyze_academic_profile(
+   35:             risk_data=request.risk_data,
+   36:             cluster_data=request.cluster_data
+   37:         )
+   38:     except ValueError as error:
+   39:         raise HTTPException(
+   40:             status_code=422,
+   41:             detail=str(error)
+   42:         )
+
+MODEL METADATA FILES
+00_project-definition\.vscode\settings.json | 42 bytes
+04_Models\cluster_input_mapping.json | 491 bytes
+04_Models\cluster_metadata.json | 344 bytes
+04_Models\ml_feature_schema.json | 1769 bytes
+04_Models\risk_input_contract.json | 1547 bytes
+04_Models\risk_model_B_logistic.joblib | 14746 bytes
+04_Models\risk_test_input.json | 988 bytes
+04_Models\student_cluster_scaler.joblib | 1303 bytes
+04_Models\student_kmeans_k3.joblib | 18615 bytes
+06_Demo\Clustering\cluster_demo_01.json | 256 bytes
+06_Demo\Clustering\cluster_demo_01_result.json | 318 bytes
+06_Demo\Risk\risk_demo_01.json | 988 bytes
+06_Demo\Risk\risk_demo_01_result.json | 509 bytes
+06_Demo\SkillGap\skillgap_demo_01.json | 559 bytes
+06_Demo\SkillGap\skillgap_demo_01_result.json | 12435 bytes

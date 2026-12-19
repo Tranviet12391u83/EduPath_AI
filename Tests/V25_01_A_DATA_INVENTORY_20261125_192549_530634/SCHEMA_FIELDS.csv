@@ -1,0 +1,335 @@
+﻿Field,Occurrences
+topic,2237
+deliverable,2021
+week,1908
+activity,1908
+phase,1728
+id,443
+group,443
+type,393
+label,363
+required,363
+learning_objective,329
+learning_activity,329
+assessment_criteria,329
+4,301
+min,291
+max,282
+skill,244
+1,235
+2,227
+3,226
+5,226
+question_id,225
+score_range,225
+priority_rule,225
+suggested_activity,225
+skill_name,185
+name,83
+topics,83
+active,80
+durations,75
+8,75
+12,75
+source,71
+options,60
+status,40
+version,38
+major_id,35
+duration_weeks,27
+weeks,27
+student_id,26
+career_goal,24
+current_score,19
+required_score,19
+gap,19
+priority,19
+observed_codes,18
+labels_verified,18
+t01,17
+skills,15
+assessment_type,14
+t02,14
+t03,13
+t04,12
+observed_min,12
+observed_max,12
+observed_distinct_count,12
+limits_verified,12
+roadmaps,11
+t05,11
+learning_rank,11
+t06,10
+priority_weight,10
+it01,9
+it02,9
+it03,9
+it04,9
+it05,9
+it06,9
+it07,9
+it08,9
+it09,9
+description,9
+t07,9
+learning_level,9
+recommendation,9
+0,9
+t08,8
+learning_step,8
+recommendation_vi,8
+t09,7
+unmapped_goals,6
+tiếng anh chuyên ngành,6
+marital status,6
+daytime/evening attendance,6
+previous qualification (grade),6
+admission grade,6
+displaced,6
+educational special needs,6
+debtor,6
+tuition fees up to date,6
+gender,6
+scholarship holder,6
+age at enrollment,6
+international,6
+curricular units 1st sem (enrolled),6
+curricular units 1st sem (evaluations),6
+curricular units 1st sem (approved),6
+curricular units 1st sem (grade),6
+curricular units 1st sem (without evaluations),6
+sha256,5
+size_bytes,5
+chưa xác định,5
+credits_earned,5
+credits_expected,5
+study_hours_per_week,5
+attendance_rate,5
+application mode,5
+application order,5
+course,5
+previous qualification,5
+nacionality,5
+mother's qualification,5
+father's qualification,5
+mother's occupation,5
+father's occupation,5
+curricular units 1st sem (credited),5
+unemployment rate,5
+inflation rate,5
+gdp,5
+ch?a x?c ??nh,4
+skill_id,4
+chuẩn bị thực tập,4
+chuẩn bị việc làm,4
+semester,4
+gpa_4,4
+test,4
+it10,3
+it11,3
+it12,3
+t10,3
+t11,3
+t12,3
+tính toán nhiệt,3
+đọc bản vẽ kỹ thuật,3
+thiết kế hvac,3
+vận hành và bảo trì,3
+an toàn kỹ thuật,3
+củng cố kiến thức cơ sở,3
+nâng cao kỹ năng thực hành,3
+học thiết kế và tính toán,3
+điều hòa không khí và thông gió,3
+hệ thống lạnh công nghiệp,3
+thiết kế hệ thống hvac,3
+bảo trì và vận hành thiết bị,3
+năng lượng và tiết kiệm năng lượng,3
+show_if,3
+question,3
+equals,3
+major,3
+cluster,3
+admission_grade,3
+previous_qualification_grade,3
+age_at_enrollment,3
+sem1_enrolled,3
+sem1_evaluations,3
+sem1_approved,3
+sem1_grade,3
+sem1_without_evaluations,3
+support,3
+features,3
+l?p tr?nh,2
+c? s? d? li?u,2
+ph?t tri?n web,2
+m?ng m?y t?nh,2
+tr? tu? nh?n t?o,2
+c?ng ngh? ph?n m?m,2
+c?ng c? ki?n th?c n?n t?ng,2
+x?y d?ng d? ?n th?c h?nh,2
+n?ng cao k? n?ng l?p tr?nh,2
+chu?n b? th?c t?p,2
+chu?n b? vi?c l?m,2
+ph?t tri?n ph?n m?m v? web,2
+tr? tu? nh?n t?o v? khoa h?c d? li?u,2
+m?ng m?y t?nh v? an to?n th?ng tin,2
+c? s? d? li?u v? h? th?ng th?ng tin,2
+ki?m th? v? c?ng ngh? ph?n m?m,2
+schema_name,2
+columns,2
+allowed_majors,2
+allowed_sources,2
+allowed_consent,2
+numeric_ranges,2
+training_policy,2
+require_real_data,2
+require_consent,2
+exclude_synthetic,2
+exclude_unknown,2
+failed_courses,2
+data_source,2
+consent_status,2
+decision_mode,2
+risk_status,2
+skill_urgency,2
+top_skill_gaps,2
+first_priority_skill,2
+first_recommendation,2
+cluster_name,2
+"marital status;application mode;application order;course;""daytime/evening attendance	"";previous qualification;previous qualification (grade);nacionality;mother's qualification;father's qualification;mother's occupation;father's occupation;admission grade;displaced;educational special needs;debtor;tuition fees up to date;gender;scholarship holder;age at enrollment;international;curricular units 1st sem (credited);curricular units 1st sem (enrolled);curricular units 1st sem (evaluations);curricular units 1st sem (approved);curricular units 1st sem (grade);curricular units 1st sem (without evaluations);curricular units 2nd sem (credited);curricular units 2nd sem (enrolled);curricular units 2nd sem (evaluations);curricular units 2nd sem (approved);curricular units 2nd sem (grade);curricular units 2nd sem (without evaluations);unemployment rate;inflation rate;gdp;target",2
+algorithm,2
+scenario,2
+risk_prediction,2
+student_cluster,2
+analysis_status,2
+passed,2
+total,2
+details,2
+liveserver.settings.port,1
+created_at,1
+scope,1
+files,1
+07_frontend/eaut.html,1
+07_frontend/js/eaut.js,1
+07_frontend/js/eaut_form.js,1
+07_frontend/js/eaut_progress.js,1
+07_frontend/css/eaut.css,1
+duration,1
+week_or_topic,1
+field,1
+original_text,1
+lập trình,1
+cơ sở dữ liệu,1
+phát triển web,1
+mạng máy tính,1
+trí tuệ nhân tạo,1
+công nghệ phần mềm,1
+củng cố kiến thức nền tảng,1
+xây dựng dự án thực hành,1
+nâng cao kỹ năng lập trình,1
+phát triển phần mềm và web,1
+trí tuệ nhân tạo và khoa học dữ liệu,1
+mạng máy tính và an toàn thông tin,1
+cơ sở dữ liệu và hệ thống thông tin,1
+kiểm thử và công nghệ phần mềm,1
+allowed_academic_warning,1
+credit_definition,1
+date_format,1
+risk_training_status,1
+academic_year,1
+assessment_date,1
+academic_warning,1
+year_of_study,1
+age_group,1
+gpa,1
+programming_grade,1
+database_grade,1
+statistics_grade,1
+network_grade,1
+english_grade,1
+project_experience,1
+self_learning_frequency,1
+python_self_level,1
+sql_self_level,1
+statistics_self_level,1
+data_visualization_self_level,1
+power_bi_self_level,1
+machine_learning_self_level,1
+english_self_level,1
+communication_self_level,1
+problem_solving_self_level,1
+python_test_score,1
+sql_test_score,1
+statistics_test_score,1
+data_visualization_test_score,1
+power_bi_test_score,1
+machine_learning_test_score,1
+english_test_score,1
+communication_test_score,1
+problem_solving_test_score,1
+python_skill,1
+sql_skill,1
+statistics_skill,1
+data_visualization_skill,1
+power_bi_skill,1
+machine_learning_skill,1
+english_skill,1
+communication_skill,1
+problem_solving_skill,1
+skills_with_gap,1
+critical_gaps,1
+high_gaps,1
+medium_gaps,1
+decision_message,1
+curricular units 2nd sem (credited),1
+curricular units 2nd sem (enrolled),1
+curricular units 2nd sem (evaluations),1
+curricular units 2nd sem (approved),1
+curricular units 2nd sem (grade),1
+curricular units 2nd sem (without evaluations),1
+target,1
+sem1_approval_rate,1
+cluster_description,1
+risk_model,1
+clustering,1
+k,1
+source_url,1
+language,1
+labels,1
+6,1
+source_rows,1
+feature_count,1
+categorical_features,1
+numeric_features,1
+model,1
+input_type,1
+output_classes,1
+notes,1
+cluster_id,1
+support_level,1
+predicted_status,1
+probabilities,1
+dropout,1
+enrolled,1
+graduate,1
+current_skills,1
+python,1
+sql,1
+statistics,1
+data_visualization,1
+power_bi,1
+machine_learning,1
+english,1
+communication,1
+problem_solving,1
+success,1
+career_goal_vi,1
+skill_gaps,1
+learning_path,1
+decision,1
+evidence,1
+checked_at,1
+student_input,1
+skill_gap_output,1
+learning_path_output,1
+decision_output,1

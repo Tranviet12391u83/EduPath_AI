@@ -1,0 +1,176 @@
+{
+  "Version": "25.01.C.FIX1",
+  "Status": "WARN",
+  "Pass": 35,
+  "Warn": 3,
+  "Fail": 0,
+  "Total": 38,
+  "JSONMajors": 20,
+  "SQLitePrograms": 20,
+  "VerifiedMappings": 15,
+  "UnresolvedMappings": 5,
+  "UnmatchedSQLitePrograms": 5,
+  "MappingComplete": false,
+  "AIFlagSupported": 1,
+  "AIFlagNotSupported": 14,
+  "AIFlagUnknown": 5,
+  "SupportedWithoutModule": [],
+  "ProductionMappingInstalled": false,
+  "RuntimeAllMajorsVerified": false,
+  "SourceWriteOperations": 0,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_C_FIX1_20261125_193218_628543",
+  "Tests": [
+    {
+      "Test": "Data_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Snapshot_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Version_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Catalogs_Identical",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Catalog_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_All_Active",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Query_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Snapshot_Current",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_20_Active_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Code_Set_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Names_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Names_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Mapping_Major_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Mapping_Program_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Mapping_Name_Evidence_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Mapped",
+      "Status": "WARN"
+    },
+    {
+      "Test": "No_Unresolved_JSON_Majors",
+      "Status": "WARN"
+    },
+    {
+      "Test": "No_Unmatched_SQLite_Programs",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Mapped_AI_Flags_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Supported_AI_Modules_Declared",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_UNIFIED_MAJOR_MAPPING_CANDIDATE.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_UNRESOLVED_MAJOR_MAPPING.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SQLITE_PROGRAM_CATALOG.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_UNIFIED_MAJOR_MAPPING.csv",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

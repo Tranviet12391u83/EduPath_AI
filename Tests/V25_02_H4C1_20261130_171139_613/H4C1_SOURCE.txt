@@ -1,0 +1,2417 @@
+﻿===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_store_v25.js
+SHA256: 1A438B549304D9E865509865C3E6AAAF65D1E5E9C287069537FBF1C5C7271875
+LINES: 717
+===========================================================================
+0001: (() => {
+0002:     "use strict";
+0003: 
+0004:     const VERSION = "25.02.H.4.B";
+0005: 
+0006:     const I = window.EduPathAccountIsolationV25;
+0007:     const R = window.EduPathRoadmapRendererV25;
+0008: 
+0009:     if (!I || !R) {
+0010:         console.error(
+0011:             "[EduPath] Roadmap Store dependencies missing"
+0012:         );
+0013:         return;
+0014:     }
+0015: 
+0016:     const clone = value => structuredClone(value);
+0017: 
+0018:     function canonical(value) {
+0019:         if (Array.isArray(value)) {
+0020:             return "[" + value.map(canonical).join(",") + "]";
+0021:         }
+0022: 
+0023:         if (value !== null && typeof value === "object") {
+0024:             return "{" + Object.keys(value).sort().map(
+0025:                 key => JSON.stringify(key) + ":" +
+0026:                     canonical(value[key])
+0027:             ).join(",") + "}";
+0028:         }
+0029: 
+0030:         return JSON.stringify(value);
+0031:     }
+0032: 
+0033:     const equal = (a, b) =>
+0034:         canonical(a) === canonical(b);
+0035: 
+0036:     // =========================================
+0037:     // 1. STORAGE CORE
+0038:     // =========================================
+0039: 
+0040:     function createStore(storage, contextProvider) {
+0041: 
+0042:         function requireContext(context) {
+0043:             const active = contextProvider();
+0044: 
+0045:             if (!I.validContext(context) ||
+0046:                 !I.validContext(active) ||
+0047:                 active.studentId !== context.studentId ||
+0048:                 active.majorId !== context.majorId) {
+0049:                 throw new Error("Inactive student context");
+0050:             }
+0051: 
+0052:             return context;
+0053:         }
+0054: 
+0055:         function context() {
+0056:             return requireContext(contextProvider());
+0057:         }
+0058: 
+0059:         function validateRecord(ctx, record) {
+0060: 
+0061:             if (!I.ownsRecord(ctx, record)) {
+0062:                 throw new Error("Invalid record owner");
+0063:             }
+0064: 
+0065:             const plan = record.roadmap;
+0066: 
+0067:             if (!plan ||
+0068:                 plan.major_id !== ctx.majorId ||
+0069:                 plan.roadmap_fingerprint !== record.planId) {
+0070:                 throw new Error("Invalid roadmap identity");
+0071:             }
+0072: 
+0073:             if (typeof record.savedAt !== "string" ||
+0074:                 !Number.isFinite(Date.parse(record.savedAt))) {
+0075:                 throw new Error("Invalid saved timestamp");
+0076:             }
+0077: 
+0078:             R.validatePlan(plan);
+0079: 
+0080:             return true;
+0081:         }
+0082: 
+0083:         function readRecord(ctx, key) {
+0084: 
+0085:             requireContext(ctx);
+0086: 
+0087:             if (!key) {
+0088:                 throw new Error("Invalid storage key");
+0089:             }
+0090: 
+0091:             const raw = storage.getItem(key);
+0092: 
+0093:             if (raw === null) return null;
+0094: 
+0095:             const record = JSON.parse(raw);
+0096: 
+0097:             validateRecord(ctx, record);
+0098: 
+0099:             return clone(record);
+0100:         }
+0101: 
+0102:         function load(ctx = context()) {
+0103: 
+0104:             return readRecord(
+0105:                 ctx,
+0106:                 I.makeKey("current", ctx)
+0107:             );
+0108:         }
+0109: 
+0110:         function loadHistory(planId, ctx = context()) {
+0111: 
+0112:             const record = readRecord(
+0113:                 ctx,
+0114:                 I.makeKey("history", ctx, planId)
+0115:             );
+0116: 
+0117:             if (record && record.planId !== planId) {
+0118:                 throw new Error("History identity mismatch");
+0119:             }
+0120: 
+0121:             return record;
+0122:         }
+0123: 
+0124:         // =====================================
+0125:         // 2. SAVE AND ROLLBACK
+0126:         // =====================================
+0127: 
+0128:         function save(plan, ctx = context()) {
+0129: 
+0130:             requireContext(ctx);
+0131: 
+0132:             if (!plan ||
+0133:                 plan.major_id !== ctx.majorId ||
+0134:                 !I.validPlanId(plan.roadmap_fingerprint)) {
+0135:                 throw new Error("Invalid roadmap identity");
+0136:             }
+0137: 
+0138:             R.validatePlan(plan);
+0139: 
+0140:             const currentKey =
+0141:                 I.makeKey("current", ctx);
+0142: 
+0143:             const previous = load(ctx);
+0144: 
+0145:             if (previous &&
+0146:                 previous.planId === plan.roadmap_fingerprint) {
+0147: 
+0148:                 if (!equal(previous.roadmap, plan)) {
+0149:                     throw new Error("Fingerprint collision");
+0150:                 }
+0151: 
+0152:                 return {
+0153:                     changed: false,
+0154:                     record: clone(previous)
+0155:                 };
+0156:             }
+0157: 
+0158:             const historical = loadHistory(
+0159:                 plan.roadmap_fingerprint, ctx
+0160:             );
+0161: 
+0162:             if (historical &&
+0163:                 !equal(historical.roadmap, plan)) {
+0164:                 throw new Error(
+0165:                     "Historical fingerprint collision"
+0166:                 );
+0167:             }
+0168: 
+0169:             const record = {
+0170:                 version: 25,
+0171:                 schemaVersion: 1,
+0172:                 studentId: ctx.studentId,
+0173:                 majorId: ctx.majorId,
+0174:                 planId: plan.roadmap_fingerprint,
+0175:                 fingerprint: plan.roadmap_fingerprint,
+0176:                 savedAt: new Date().toISOString(),
+0177:                 roadmap: clone(plan)
+0178:             };
+0179: 
+0180:             validateRecord(ctx, record);
+0181: 
+0182:             const writes = [];
+0183: 
+0184:             if (previous) {
+0185: 
+0186:                 const historyKey = I.makeKey(
+0187:                     "history", ctx, previous.planId
+0188:                 );
+0189: 
+0190:                 const existing = loadHistory(
+0191:                     previous.planId, ctx
+0192:                 );
+0193: 
+0194:                 if (existing &&
+0195:                     !equal(
+0196:                         existing.roadmap,
+0197:                         previous.roadmap
+0198:                     )) {
+0199:                     throw new Error(
+0200:                         "History fingerprint collision"
+0201:                     );
+0202:                 }
+0203: 
+0204:                 if (!existing) {
+0205:                     writes.push([
+0206:                         historyKey,
+0207:                         JSON.stringify(previous)
+0208:                     ]);
+0209:                 }
+0210:             }
+0211: 
+0212:             writes.push([
+0213:                 currentKey,
+0214:                 JSON.stringify(record)
+0215:             ]);
+0216: 
+0217:             const originals = writes.map(
+0218:                 ([key]) => [key, storage.getItem(key)]
+0219:             );
+0220: 
+0221:             const applied = [];
+0222: 
+0223:             try {
+0224: 
+0225:                 requireContext(ctx);
+0226: 
+0227:                 for (const [key, value] of writes) {
+0228: 
+0229:                     requireContext(ctx);
+0230: 
+0231:                     storage.setItem(key, value);
+0232: 
+0233:                     applied.push(key);
+0234: 
+0235:                     if (storage.getItem(key) !== value) {
+0236:                         throw new Error(
+0237:                             "Storage verification failed"
+0238:                         );
+0239:                     }
+0240:                 }
+0241: 
+0242:                 requireContext(ctx);
+0243: 
+0244:                 if (!equal(load(ctx), record)) {
+0245:                     throw new Error(
+0246:                         "Current record verification failed"
+0247:                     );
+0248:                 }
+0249: 
+0250:             } catch (error) {
+0251: 
+0252:                 const rollbackErrors = [];
+0253: 
+0254:                 for (const [key, value] of
+0255:                     [...originals].reverse()) {
+0256: 
+0257:                     if (!applied.includes(key)) continue;
+0258: 
+0259:                     try {
+0260:                         if (value === null) {
+0261:                             storage.removeItem(key);
+0262:                         } else {
+0263:                             storage.setItem(key, value);
+0264:                         }
+0265: 
+0266:                         if (storage.getItem(key) !== value) {
+0267:                             throw new Error(
+0268:                                 "Rollback verification failed"
+0269:                             );
+0270:                         }
+0271:                     } catch (rollbackError) {
+0272:                         rollbackErrors.push(
+0273:                             rollbackError.message
+0274:                         );
+0275:                     }
+0276:                 }
+0277: 
+0278:                 if (rollbackErrors.length) {
+0279:                     throw new Error(
+0280:                         "Storage rollback incomplete: " +
+0281:                         rollbackErrors.join("; ")
+0282:                     );
+0283:                 }
+0284: 
+0285:                 throw error;
+0286:             }
+0287: 
+0288:             return {
+0289:                 changed: true,
+0290:                 record: clone(record)
+0291:             };
+0292:         }
+0293: 
+0294:         // =====================================
+0295:         // 3. HISTORY MANAGEMENT
+0296:         // =====================================
+0297: 
+0298:         function listHistory(ctx = context()) {
+0299: 
+0300:             requireContext(ctx);
+0301: 
+0302:             const sample = I.makeKey(
+0303:                 "history", ctx, "a".repeat(64)
+0304:             );
+0305: 
+0306:             const prefix = sample.slice(0, -64);
+0307: 
+0308:             const records = [];
+0309: 
+0310:             for (const key of storage.keys()) {
+0311: 
+0312:                 if (!key.startsWith(prefix)) continue;
+0313: 
+0314:                 const planId = key.slice(prefix.length);
+0315: 
+0316:                 if (!I.validPlanId(planId)) {
+0317:                     throw new Error("Invalid history key");
+0318:                 }
+0319: 
+0320:                 const record = loadHistory(planId, ctx);
+0321: 
+0322:                 if (record) records.push(record);
+0323:             }
+0324: 
+0325:             records.sort((a, b) =>
+0326:                 b.savedAt.localeCompare(a.savedAt) ||
+0327:                 a.planId.localeCompare(b.planId)
+0328:             );
+0329: 
+0330:             return clone(records);
+0331:         }
+0332: 
+0333:         function restore(planId, ctx = context()) {
+0334: 
+0335:             requireContext(ctx);
+0336: 
+0337:             const record = loadHistory(planId, ctx);
+0338: 
+0339:             if (!record) {
+0340:                 throw new Error("History not found");
+0341:             }
+0342: 
+0343:             return save(record.roadmap, ctx);
+0344:         }
+0345: 
+0346:         return Object.freeze({
+0347:             load,
+0348:             save,
+0349:             loadHistory,
+0350:             listHistory,
+0351:             restore,
+0352:             validateRecord
+0353:         });
+0354:     }
+0355: 
+0356:     // =========================================
+0357:     // 4. PRODUCTION STORAGE ADAPTER
+0358:     // =========================================
+0359: 
+0360:     const adapter = {
+0361:         getItem: key => localStorage.getItem(key),
+0362: 
+0363:         setItem: (key, value) =>
+0364:             localStorage.setItem(key, value),
+0365: 
+0366:         removeItem: key =>
+0367:             localStorage.removeItem(key),
+0368: 
+0369:         keys: () => Object.keys(localStorage)
+0370:     };
+0371: 
+0372:     const store = createStore(
+0373:         adapter,
+0374:         () => I.currentContext()
+0375:     );
+0376: 
+0377:     // Persistent writes remain locked until H.4.
+0378:     function saveDisabled() {
+0379:         throw new Error(
+0380:             "Persistent roadmap saving is not enabled yet"
+0381:         );
+0382:     }
+0383: 
+0384:     function getStatus() {
+0385: 
+0386:         const active = I.currentContext();
+0387: 
+0388:         return {
+0389:             Version: VERSION,
+0390:             Ready: true,
+0391:             ActiveContext: !!active,
+0392:             Major: active?.majorId ?? null,
+0393:             SupportedMajors: I.getMajors().length,
+0394:             StorageBackend: "LOCAL_STORAGE",
+0395:             SchemaVersion: 1,
+0396:             WriteEnabled: false,
+0397:             WebLocksIntegrated: true,
+0398:             WebLocksSupported: lockSupported(),
+0399:             AutoSave: false,
+0400:             ProgressConnected: false,
+0401:             LegacyModified: false
+0402:         };
+0403:     }
+0404: 
+0405:     // =========================================
+0406:     // 5. ISOLATED TEST STORE
+0407:     // =========================================
+0408: 
+0409:     function createMemoryStore(initialContext) {
+0410: 
+0411:         const memory = new Map();
+0412: 
+0413:         let active = initialContext;
+0414:         let failKey = null;
+0415: 
+0416:         const memoryAdapter = {
+0417:             getItem(key) {
+0418:                 return memory.has(key)
+0419:                     ? memory.get(key)
+0420:                     : null;
+0421:             },
+0422: 
+0423:             setItem(key, value) {
+0424: 
+0425:                 if (key === failKey) {
+0426:                     failKey = null;
+0427:                     throw new Error(
+0428:                         "Synthetic write failure"
+0429:                     );
+0430:                 }
+0431: 
+0432:                 memory.set(key, String(value));
+0433:             },
+0434: 
+0435:             removeItem(key) {
+0436:                 memory.delete(key);
+0437:             },
+0438: 
+0439:             keys() {
+0440:                 return [...memory.keys()];
+0441:             }
+0442:         };
+0443: 
+0444:         const isolated = createStore(
+0445:             memoryAdapter,
+0446:             () => active
+0447:         );
+0448: 
+0449:         return Object.freeze({
+0450:             ...isolated,
+0451: 
+0452:             setContext(ctx) {
+0453:                 active = ctx;
+0454:             },
+0455: 
+0456:             failNextWrite(key) {
+0457:                 failKey = key;
+0458:             },
+0459: 
+0460:             snapshot() {
+0461:                 return JSON.stringify(
+0462:                     [...memory].sort(
+0463:                         (a, b) => a[0].localeCompare(b[0])
+0464:                     )
+0465:                 );
+0466:             },
+0467: 
+0468:             count() {
+0469:                 return memory.size;
+0470:             }
+0471:         });
+0472:     }
+0473: 
+0474: 
+0475:     // EP_WEB_LOCKS_V25_BEGIN
+0476: 
+0477:     const LOCK_PREFIX =
+0478:         "edupath_v25_roadmap_write:";
+0479: 
+0480:     const lockStats = {
+0481:         Requested: 0,
+0482:         Acquired: 0,
+0483:         Completed: 0,
+0484:         Rejected: 0,
+0485:         Active: 0
+0486:     };
+0487: 
+0488:     function lockSupported() {
+0489:         return !!navigator.locks?.request;
+0490:     }
+0491: 
+0492:     function lockName(ctx) {
+0493:         if (!I.validContext(ctx)) {
+0494:             throw new Error("Invalid lock context");
+0495:         }
+0496: 
+0497:         return LOCK_PREFIX +
+0498:             I.makeKey("current", ctx);
+0499:     }
+0500: 
+0501:     function sameContext(a, b) {
+0502:         return !!(
+0503:             I.validContext(a) &&
+0504:             I.validContext(b) &&
+0505:             a.studentId === b.studentId &&
+0506:             a.majorId === b.majorId
+0507:         );
+0508:     }
+0509: 
+0510:     async function withWriteLock(
+0511:         ctx,
+0512:         contextProvider,
+0513:         operation,
+0514:         namespace = ""
+0515:     ) {
+0516:         lockStats.Requested++;
+0517: 
+0518:         try {
+0519:             if (!lockSupported()) {
+0520:                 throw new Error(
+0521:                     "Web Locks unavailable"
+0522:                 );
+0523:             }
+0524: 
+0525:             if (!I.validContext(ctx) ||
+0526:                 !sameContext(ctx, contextProvider())) {
+0527:                 throw new Error(
+0528:                     "Inactive lock context"
+0529:                 );
+0530:             }
+0531: 
+0532:             const expected = clone(ctx);
+0533: 
+0534:             const name = namespace +
+0535:                 lockName(expected);
+0536: 
+0537:             return await navigator.locks.request(
+0538:                 name,
+0539:                 { mode: "exclusive" },
+0540:                 async () => {
+0541: 
+0542:                     lockStats.Acquired++;
+0543:                     lockStats.Active++;
+0544: 
+0545:                     try {
+0546:                         if (!sameContext(
+0547:                             expected,
+0548:                             contextProvider()
+0549:                         )) {
+0550:                             throw new Error(
+0551:                                 "Context changed while waiting"
+0552:                             );
+0553:                         }
+0554: 
+0555:                         const result = await operation(
+0556:                             expected
+0557:                         );
+0558: 
+0559:                         lockStats.Completed++;
+0560: 
+0561:                         return result;
+0562: 
+0563:                     } finally {
+0564:                         lockStats.Active--;
+0565:                     }
+0566:                 }
+0567:             );
+0568: 
+0569:         } catch (error) {
+0570:             lockStats.Rejected++;
+0571:             throw error;
+0572:         }
+0573:     }
+0574: 
+0575:     function getLockStatus() {
+0576:         return {
+0577:             Supported: lockSupported(),
+0578:             Strategy: "EXCLUSIVE",
+0579:             Scope: "STUDENT_AND_MAJOR",
+0580:             ...lockStats
+0581:         };
+0582:     }
+0583: 
+0584:     // Production wrappers remain private
+0585:     // until the confirmation UI is installed.
+0586: 
+0587:     async function saveWithLock(
+0588:         plan,
+0589:         expectedContext
+0590:     ) {
+0591:         const capturedPlan = clone(plan);
+0592: 
+0593:         return withWriteLock(
+0594:             expectedContext,
+0595:             () => I.currentContext(),
+0596:             ctx => store.save(capturedPlan, ctx)
+0597:         );
+0598:     }
+0599: 
+0600:     async function restoreWithLock(
+0601:         planId,
+0602:         expectedContext
+0603:     ) {
+0604:         return withWriteLock(
+0605:             expectedContext,
+0606:             () => I.currentContext(),
+0607:             ctx => store.restore(planId, ctx)
+0608:         );
+0609:     }
+0610: 
+0611:     function createLockedMemoryStore(initialContext) {
+0612: 
+0613:         const memory = createMemoryStore(
+0614:             initialContext
+0615:         );
+0616: 
+0617:         let active = clone(initialContext);
+0618:         let revision = 0;
+0619: 
+0620:         const namespace =
+0621:             "edupath_test_v25:" +
+0622:             crypto.randomUUID() + ":";
+0623: 
+0624:         function setContext(ctx) {
+0625:             revision++;
+0626:             active = clone(ctx);
+0627:             memory.setContext(active);
+0628:         }
+0629: 
+0630:         async function runLocked(operation) {
+0631:             const expected = clone(active);
+0632:             const expectedRevision = revision;
+0633: 
+0634:             return withWriteLock(
+0635:                 expected,
+0636:                 () => active,
+0637:                 ctx => {
+0638:                     if (revision !== expectedRevision) {
+0639:                         throw new Error(
+0640:                             "Context revision changed"
+0641:                         );
+0642:                     }
+0643: 
+0644:                     return operation(ctx);
+0645:                 },
+0646:                 namespace
+0647:             );
+0648:         }
+0649: 
+0650:         async function save(plan) {
+0651:             const captured = clone(plan);
+0652: 
+0653:             return runLocked(
+0654:                 ctx => memory.save(captured, ctx)
+0655:             );
+0656:         }
+0657: 
+0658:         async function restore(planId) {
+0659:             return runLocked(
+0660:                 ctx => memory.restore(planId, ctx)
+0661:             );
+0662:         }
+0663: 
+0664:         async function holdLock(operation) {
+0665:             if (typeof operation !== "function") {
+0666:                 throw new Error(
+0667:                     "Invalid test operation"
+0668:                 );
+0669:             }
+0670: 
+0671:             return runLocked(operation);
+0672:         }
+0673: 
+0674:         return Object.freeze({
+0675:             load: () => memory.load(),
+0676:             listHistory: () => memory.listHistory(),
+0677:             loadHistory: id => memory.loadHistory(id),
+0678:             snapshot: () => memory.snapshot(),
+0679:             count: () => memory.count(),
+0680:             failNextWrite: key =>
+0681:                 memory.failNextWrite(key),
+0682:             setContext,
+0683:             save,
+0684:             restore,
+0685:             holdLock
+0686:         });
+0687:     }
+0688: 
+0689:     // EP_WEB_LOCKS_V25_END
+0690: 
+0691:     window.EduPathRoadmapStoreV25 = Object.freeze({
+0692:         version: VERSION,
+0693: 
+0694:         load: () => store.load(),
+0695: 
+0696:         loadHistory: planId =>
+0697:             store.loadHistory(planId),
+0698: 
+0699:         listHistory: () =>
+0700:             store.listHistory(),
+0701: 
+0702:         save: saveDisabled,
+0703: 
+0704:         restore: saveDisabled,
+0705: 
+0706:         createMemoryStore,
+0707:         createLockedMemoryStore,
+0708:         getLockStatus,
+0709: 
+0710:         getStatus
+0711:     });
+0712: 
+0713:     console.log(
+0714:         "[EduPath] Roadmap Store V25 ready"
+0715:     );
+0716: 
+0717: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_account_isolation_v25.js
+SHA256: 5E67B36FFA69BC28D3ECD01887F5D0F2FA9F24E888435A0198AA5B32EA3FB806
+LINES: 158
+===========================================================================
+0001: (() => {
+0002:     "use strict";
+0003: 
+0004:     const VERSION = "25.02.H.2.B";
+0005: 
+0006:     const SESSION =
+0007:         "edupath_active_student_v1";
+0008: 
+0009:     const MAJORS = Object.freeze([
+0010:         "IT", "MECH", "AUTO", "THERMAL",
+0011:         "CONTROL", "ELECTRIC", "CIVIL",
+0012:         "FOOD", "FOOD_BUSINESS",
+0013:         "FOOD_NUTRITION", "BUSINESS",
+0014:         "MARKETING", "BANKING",
+0015:         "ACCOUNTING", "LAW", "ENGLISH",
+0016:         "HOTEL", "TOURISM",
+0017:         "PHARMACY", "NURSING"
+0018:     ]);
+0019: 
+0020:     const PREFIX = Object.freeze({
+0021:         current: "edupath_v25_roadmap_current:",
+0022:         history: "edupath_v25_roadmap_history:",
+0023:         progress: "edupath_v25_progress:"
+0024:     });
+0025: 
+0026:     function validStudentId(value) {
+0027:         return typeof value === "string" &&
+0028:             /^\d{8}$/.test(value);
+0029:     }
+0030: 
+0031:     function validMajor(value) {
+0032:         return MAJORS.includes(value);
+0033:     }
+0034: 
+0035:     function validPlanId(value) {
+0036:         return typeof value === "string" &&
+0037:             /^[a-f0-9]{64}$/.test(value);
+0038:     }
+0039: 
+0040:     function resolveContext(raw, profile) {
+0041:         if (!validStudentId(raw)) return null;
+0042: 
+0043:         if (!profile ||
+0044:             profile.studentId !== raw ||
+0045:             !validMajor(profile.major)) {
+0046:             return null;
+0047:         }
+0048: 
+0049:         return Object.freeze({
+0050:             studentId: raw,
+0051:             majorId: profile.major
+0052:         });
+0053:     }
+0054: 
+0055:     function validContext(context) {
+0056:         return !!(
+0057:             context &&
+0058:             validStudentId(context.studentId) &&
+0059:             validMajor(context.majorId)
+0060:         );
+0061:     }
+0062: 
+0063:     function currentContext() {
+0064:         try {
+0065:             const raw = sessionStorage.getItem(SESSION);
+0066: 
+0067:             const profile =
+0068:                 window.EduPathStudentProfile?.load?.();
+0069: 
+0070:             return resolveContext(raw, profile);
+0071:         } catch {
+0072:             return null;
+0073:         }
+0074:     }
+0075: 
+0076:     function isCurrent(context) {
+0077:         if (!validContext(context)) return false;
+0078: 
+0079:         const active = currentContext();
+0080: 
+0081:         return !!(
+0082:             active &&
+0083:             active.studentId === context.studentId &&
+0084:             active.majorId === context.majorId
+0085:         );
+0086:     }
+0087: 
+0088:     function makeKey(type, context, planId) {
+0089:         if (!Object.hasOwn(PREFIX, type) ||
+0090:             !validContext(context)) {
+0091:             return null;
+0092:         }
+0093: 
+0094:         const base = PREFIX[type] +
+0095:             "student:" + context.studentId +
+0096:             ":" + context.majorId;
+0097: 
+0098:         if (type === "current") {
+0099:             return base;
+0100:         }
+0101: 
+0102:         if (!validPlanId(planId)) {
+0103:             return null;
+0104:         }
+0105: 
+0106:         return base + ":" + planId;
+0107:     }
+0108: 
+0109:     function ownsRecord(context, record) {
+0110:         return !!(
+0111:             validContext(context) &&
+0112:             record &&
+0113:             record.version === 25 &&
+0114:             record.schemaVersion === 1 &&
+0115:             record.studentId === context.studentId &&
+0116:             record.majorId === context.majorId &&
+0117:             validPlanId(record.planId) &&
+0118:             record.fingerprint === record.planId
+0119:         );
+0120:     }
+0121: 
+0122:     function getStatus() {
+0123:         const active = currentContext();
+0124: 
+0125:         return {
+0126:             Version: VERSION,
+0127:             Ready: true,
+0128:             SupportedMajors: MAJORS.length,
+0129:             ActiveContext: !!active,
+0130:             Major: active?.majorId ?? null,
+0131:             Namespaces: Object.keys(PREFIX),
+0132:             ReadOnly: true,
+0133:             AutoSave: false,
+0134:             ProgressConnected: false,
+0135:             LegacyModified: false
+0136:         };
+0137:     }
+0138: 
+0139:     window.EduPathAccountIsolationV25 =
+0140:         Object.freeze({
+0141:             version: VERSION,
+0142:             validStudentId,
+0143:             validMajor,
+0144:             validPlanId,
+0145:             validContext,
+0146:             resolveContext,
+0147:             currentContext,
+0148:             isCurrent,
+0149:             makeKey,
+0150:             ownsRecord,
+0151:             getMajors: () => [...MAJORS],
+0152:             getStatus
+0153:         });
+0154: 
+0155:     console.log(
+0156:         "[EduPath] Account Isolation V25 ready"
+0157:     );
+0158: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_page_v25.js
+SHA256: 4589B78978091773739A479CF400A18C22E7AABB159552D4DE0E41E7B42624B1
+LINES: 377
+===========================================================================
+0001: 
+0002: (() => {
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.E4";
+0006: 
+0007:     const EVENT = "edupath:v25:roadmap-generated";
+0008: 
+0009:     const ANCHOR_ID = "epRoadmapPageAnchorV25";
+0010: 
+0011:     const PANEL_ID = "epRoadmapRendererV25";
+0012: 
+0013:     window.EduPathRoadmapPagePreviewV25?.destroy?.();
+0014: 
+0015:     window.EduPathRoadmapPreviewStateV25?.destroy?.();
+0016: 
+0017:     window.EduPathRoadmapPageV25?.destroy?.();
+0018: 
+0019:     let record = null;
+0020:     let marker = null;
+0021:     let destroyed = false;
+0022:     let scheduled = false;
+0023:     let mountedFingerprint = null;
+0024:     let dismissed = false;
+0025:     let lastRoute = location.hash;
+0026: 
+0027:     const stats = {
+0028:         Captured: 0,
+0029:         Rendered: 0,
+0030:         Rejected: 0,
+0031:         OwnershipCleared: 0,
+0032:         Errors: 0
+0033:     };
+0034: 
+0035:     const renderer = () =>
+0036:         window.EduPathRoadmapRendererV25;
+0037: 
+0038:     const controller = () =>
+0039:         window.EduPathRoadmapControllerV25;
+0040: 
+0041:     const owner = () =>
+0042:         sessionStorage.getItem(
+0043:             "edupath_active_student_v1"
+0044:         );
+0045: 
+0046:     const profileMajor = () =>
+0047:         window.EduPathStudentProfile?.load?.()?.major;
+0048: 
+0049:     function visible(node) {
+0050:         if (!node?.isConnected) return false;
+0051: 
+0052:         if (!node.getClientRects().length)
+0053:             return false;
+0054: 
+0055:         for (let p = node; p; p = p.parentElement) {
+0056:             const style = getComputedStyle(p);
+0057: 
+0058:             if (
+0059:                 p.hidden ||
+0060:                 style.display === "none" ||
+0061:                 style.visibility === "hidden"
+0062:             ) return false;
+0063:         }
+0064: 
+0065:         return true;
+0066:     }
+0067: 
+0068:     function valid() {
+0069:         return !!record &&
+0070:             !!owner() &&
+0071:             record.owner === owner() &&
+0072:             record.major === profileMajor();
+0073:     }
+0074: 
+0075:     function getPlan() {
+0076:         return valid()
+0077:             ? structuredClone(record.plan)
+0078:             : null;
+0079:     }
+0080: 
+0081:     function findAnchor() {
+0082:         return [
+0083:             document.getElementById(
+0084:                 "epRoadmapDashboardV24"
+0085:             ),
+0086: 
+0087:             document.getElementById(
+0088:                 "epLegacyRoadmapRendererV1"
+0089:             )
+0090:         ].find(visible) || null;
+0091:     }
+0092: 
+0093:     function unmount() {
+0094:         if (!marker) return;
+0095: 
+0096:         const panel = document.getElementById(PANEL_ID);
+0097: 
+0098:         if (
+0099:             panel &&
+0100:             panel.previousElementSibling === marker
+0101:         ) {
+0102:             renderer()?.unmount();
+0103:         }
+0104: 
+0105:         marker.remove();
+0106: 
+0107:         marker = null;
+0108:         mountedFingerprint = null;
+0109:     }
+0110: 
+0111:     function clear() {
+0112:         record = null;
+0113:         dismissed = false;
+0114:         unmount();
+0115:     }
+0116: 
+0117:     function capture(event) {
+0118:         if (destroyed) return;
+0119: 
+0120:         if (
+0121:             !["#analysis", "#ai"].includes(location.hash)
+0122:         ) return;
+0123: 
+0124:         try {
+0125:             const R = renderer();
+0126:             const C = controller();
+0127: 
+0128:             const plan = R?.getPlan();
+0129:             const status = C?.getStatus();
+0130: 
+0131:             const student = owner();
+0132:             const major = profileMajor();
+0133: 
+0134:             if (
+0135:                 !R ||
+0136:                 !C ||
+0137:                 !plan ||
+0138:                 !student ||
+0139:                 !major ||
+0140:                 plan.major_id !== major ||
+0141:                 status?.Major !== major ||
+0142:                 status?.LastResult?.Major !== major ||
+0143:                 status?.LastResult?.StudentDataSaved !== false ||
+0144:                 plan.roadmap_fingerprint !==
+0145:                     event.detail?.fingerprint
+0146:             ) {
+0147:                 stats.Rejected++;
+0148:                 return;
+0149:             }
+0150: 
+0151:             R.validatePlan(plan);
+0152: 
+0153:             const select = document.getElementById(
+0154:                 "ep2350MajorSelect"
+0155:             );
+0156: 
+0157:             record = {
+0158:                 owner: student,
+0159:                 major,
+0160:                 majorName:
+0161:                     select?.selectedOptions[0]?.textContent
+0162:                     || major,
+0163:                 fingerprint: plan.roadmap_fingerprint,
+0164:                 plan: structuredClone(plan)
+0165:             };
+0166: 
+0167:             dismissed = false;
+0168: 
+0169:             stats.Captured++;
+0170: 
+0171:         } catch (error) {
+0172:             stats.Errors++;
+0173: 
+0174:             console.error(
+0175:                 "[EP25 Preview Capture]",
+0176:                 error
+0177:             );
+0178:         }
+0179:     }
+0180: 
+0181:     function sync() {
+0182:         if (destroyed) return false;
+0183: 
+0184:         if (record && !valid()) {
+0185:             stats.OwnershipCleared++;
+0186:             clear();
+0187:         }
+0188: 
+0189:         if (location.hash !== "#roadmap") {
+0190:             unmount();
+0191:             return false;
+0192:         }
+0193: 
+0194:         if (!valid() || dismissed) {
+0195:             unmount();
+0196:             return false;
+0197:         }
+0198: 
+0199:         const R = renderer();
+0200: 
+0201:         const anchor = findAnchor();
+0202: 
+0203:         if (!R || !anchor) {
+0204:             unmount();
+0205:             return false;
+0206:         }
+0207: 
+0208:         const existing =
+0209:             document.getElementById(PANEL_ID);
+0210: 
+0211:         if (
+0212:             marker?.isConnected &&
+0213:             mountedFingerprint === record.fingerprint
+0214:         ) {
+0215:             if (
+0216:                 existing &&
+0217:                 existing.previousElementSibling === marker &&
+0218:                 visible(existing)
+0219:             ) return true;
+0220: 
+0221:             // Renderer was closed by the user.
+0222:             if (!existing) {
+0223:                 dismissed = true;
+0224:                 unmount();
+0225:                 return false;
+0226:             }
+0227:         }
+0228: 
+0229:         unmount();
+0230: 
+0231:         marker = document.createElement("div");
+0232: 
+0233:         marker.id = ANCHOR_ID;
+0234: 
+0235:         marker.className = "ep25-roadmap-page-anchor";
+0236: 
+0237:         anchor.before(marker);
+0238: 
+0239:         try {
+0240:             R.render(
+0241:                 structuredClone(record.plan),
+0242:                 {
+0243:                     anchor: marker,
+0244:                     majorName: record.majorName,
+0245:                     synthetic: false
+0246:                 }
+0247:             );
+0248: 
+0249:             mountedFingerprint = record.fingerprint;
+0250: 
+0251:             stats.Rendered++;
+0252: 
+0253:             return true;
+0254: 
+0255:         } catch (error) {
+0256:             stats.Errors++;
+0257: 
+0258:             R.unmount();
+0259: 
+0260:             unmount();
+0261: 
+0262:             console.error(
+0263:                 "[EP25 Roadmap Page]",
+0264:                 error
+0265:             );
+0266: 
+0267:             return false;
+0268:         }
+0269:     }
+0270: 
+0271:     function schedule() {
+0272:         if (destroyed || scheduled) return;
+0273: 
+0274:         scheduled = true;
+0275: 
+0276:         requestAnimationFrame(() => {
+0277:             scheduled = false;
+0278:             sync();
+0279:         });
+0280:     }
+0281: 
+0282:     function onRoute() {
+0283:         const next = location.hash;
+0284: 
+0285:         if (next !== lastRoute) {
+0286:             dismissed = false;
+0287:             lastRoute = next;
+0288: 
+0289:             unmount();
+0290:         }
+0291: 
+0292:         schedule();
+0293:     }
+0294: 
+0295:     const observer = new MutationObserver(schedule);
+0296: 
+0297:     observer.observe(document.documentElement, {
+0298:         childList: true,
+0299:         subtree: true,
+0300:         attributes: true,
+0301:         attributeFilter: ["hidden", "style", "class"]
+0302:     });
+0303: 
+0304:     window.addEventListener(EVENT, capture);
+0305: 
+0306:     window.addEventListener("hashchange", onRoute);
+0307: 
+0308:     window.addEventListener("storage", schedule);
+0309: 
+0310:     const timer = setInterval(schedule, 500);
+0311: 
+0312:     window.EduPathRoadmapPageV25 = Object.freeze({
+0313:         version: VERSION,
+0314: 
+0315:         sync,
+0316: 
+0317:         getPlan,
+0318: 
+0319:         clear,
+0320: 
+0321:         getStatus() {
+0322:             const plan = getPlan();
+0323: 
+0324:             const panel = document.getElementById(PANEL_ID);
+0325: 
+0326:             return {
+0327:                 Version: VERSION,
+0328:                 Ready: !destroyed,
+0329:                 Route: location.hash,
+0330:                 HasPreview: !!plan,
+0331:                 Mounted:
+0332:                     location.hash === "#roadmap" &&
+0333:                     !!marker &&
+0334:                     panel?.previousElementSibling === marker &&
+0335:                     visible(panel),
+0336:                 Major: plan?.major_id || null,
+0337:                 Weeks: plan?.duration_weeks ?? null,
+0338:                 WeeklyHours: plan?.weekly_hours ?? null,
+0339:                 TotalHours: plan?.total_hours ?? null,
+0340:                 Tasks: plan?.total_tasks ?? null,
+0341:                 ...stats,
+0342:                 MemoryOnly: true,
+0343:                 AutoSave: false,
+0344:                 ProgressConnected: false
+0345:             };
+0346:         },
+0347: 
+0348:         destroy() {
+0349:             destroyed = true;
+0350: 
+0351:             observer.disconnect();
+0352: 
+0353:             clearInterval(timer);
+0354: 
+0355:             window.removeEventListener(EVENT, capture);
+0356: 
+0357:             window.removeEventListener(
+0358:                 "hashchange", onRoute
+0359:             );
+0360: 
+0361:             window.removeEventListener(
+0362:                 "storage", schedule
+0363:             );
+0364: 
+0365:             clear();
+0366: 
+0367:             delete window.EduPathRoadmapPageV25;
+0368:         }
+0369:     });
+0370: 
+0371:     schedule();
+0372: 
+0373:     console.log(
+0374:         "[EP25] Roadmap Page READY",
+0375:         VERSION
+0376:     );
+0377: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_renderer_v25.js
+SHA256: 9687CF4FCDCAA8E3924D3E1889DD34288C1E1555F872FBFE6E342709E13872B1
+LINES: 607
+===========================================================================
+0001: (function () {
+0002: 
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.C";
+0006:     const ID = "epRoadmapRendererV25";
+0007: 
+0008:     window.EduPathRoadmapRendererV25?.destroy();
+0009: 
+0010:     let panel = null;
+0011:     let currentPlan = null;
+0012: 
+0013:     function require(ok, message) {
+0014: 
+0015:         if (!ok) throw new Error(message);
+0016:     }
+0017: 
+0018:     function el(tag, text, className) {
+0019: 
+0020:         const node = document.createElement(tag);
+0021: 
+0022:         if (text !== undefined) {
+0023: 
+0024:             node.textContent = String(text);
+0025:         }
+0026: 
+0027:         if (className) {
+0028: 
+0029:             node.className = className;
+0030:         }
+0031: 
+0032:         return node;
+0033:     }
+0034: 
+0035:     function appendText(parent, label, value) {
+0036: 
+0037:         if (
+0038:             value === null ||
+0039:             value === undefined ||
+0040:             value === ""
+0041:         ) return;
+0042: 
+0043:         const row = el(
+0044:             "p", undefined, "ep25-meta"
+0045:         );
+0046: 
+0047:         row.appendChild(
+0048:             el("strong", label + ": ")
+0049:         );
+0050: 
+0051:         row.appendChild(
+0052:             document.createTextNode(
+0053:                 Array.isArray(value)
+0054:                     ? value.join("; ")
+0055:                     : String(value)
+0056:             )
+0057:         );
+0058: 
+0059:         parent.appendChild(row);
+0060:     }
+0061: 
+0062:     function validatePlan(plan) {
+0063: 
+0064:         require(
+0065:             plan && typeof plan === "object",
+0066:             "Invalid roadmap"
+0067:         );
+0068: 
+0069:         require(
+0070:             typeof plan.major_id === "string" &&
+0071:             plan.major_id.length > 0,
+0072:             "Invalid major"
+0073:         );
+0074: 
+0075:         require(
+0076:             [4, 8, 12].includes(
+0077:                 plan.duration_weeks
+0078:             ),
+0079:             "Invalid duration"
+0080:         );
+0081: 
+0082:         require(
+0083:             Number.isFinite(plan.weekly_hours) &&
+0084:             plan.weekly_hours >= 1 &&
+0085:             plan.weekly_hours <= 40,
+0086:             "Invalid weekly hours"
+0087:         );
+0088: 
+0089:         require(
+0090:             Array.isArray(plan.weeks) &&
+0091:             plan.weeks.length === plan.duration_weeks,
+0092:             "Invalid week count"
+0093:         );
+0094: 
+0095:         require(
+0096:             Number.isFinite(plan.total_hours) &&
+0097:             plan.total_hours >= 0,
+0098:             "Invalid total hours"
+0099:         );
+0100: 
+0101:         const ids = new Set();
+0102: 
+0103:         let total = 0;
+0104:         let count = 0;
+0105:         let deferred = 0;
+0106: 
+0107:         for (
+0108:             const [index, week] of
+0109:             plan.weeks.entries()
+0110:         ) {
+0111: 
+0112:             require(
+0113:                 week.week === index + 1,
+0114:                 "Invalid week sequence"
+0115:             );
+0116: 
+0117:             require(
+0118:                 Array.isArray(week.tasks),
+0119:                 "Invalid task list"
+0120:             );
+0121: 
+0122:             require(
+0123:                 Number.isFinite(week.total_hours) &&
+0124:                 week.total_hours >= 0 &&
+0125:                 week.total_hours <= plan.weekly_hours,
+0126:                 "Invalid weekly capacity"
+0127:             );
+0128: 
+0129:             let weekHours = 0;
+0130: 
+0131:             for (const task of week.tasks) {
+0132: 
+0133:                 require(
+0134:                     typeof task.task_uid === "string" &&
+0135:                     task.task_uid &&
+0136:                     !ids.has(task.task_uid),
+0137:                     "Duplicate or missing task UID"
+0138:                 );
+0139: 
+0140:                 require(
+0141:                     Number.isFinite(task.hours) &&
+0142:                     task.hours > 0,
+0143:                     "Invalid task hours"
+0144:                 );
+0145: 
+0146:                 ids.add(task.task_uid);
+0147: 
+0148:                 weekHours += task.hours;
+0149:                 count++;
+0150:             }
+0151: 
+0152:             require(
+0153:                 Math.abs(
+0154:                     weekHours - week.total_hours
+0155:                 ) < 0.000001,
+0156:                 "Weekly hour mismatch"
+0157:             );
+0158: 
+0159:             const pending = week.deferred_tasks ?? [];
+0160: 
+0161:             require(
+0162:                 Array.isArray(pending),
+0163:                 "Invalid deferred tasks"
+0164:             );
+0165: 
+0166:             deferred += pending.length;
+0167:             total += week.total_hours;
+0168:         }
+0169: 
+0170:         require(
+0171:             Math.abs(total - plan.total_hours)
+0172:                 < 0.000001,
+0173:             "Total hour mismatch"
+0174:         );
+0175: 
+0176:         require(
+0177:             count === plan.total_tasks,
+0178:             "Task count mismatch"
+0179:         );
+0180: 
+0181:         require(
+0182:             deferred ===
+0183:                 (plan.deferred_task_count ?? 0),
+0184:             "Deferred task count mismatch"
+0185:         );
+0186: 
+0187:         require(
+0188:             Array.isArray(
+0189:                 plan.skill_allocation_summary
+0190:             ),
+0191:             "Skill allocation missing"
+0192:         );
+0193: 
+0194:         let skillHours = 0;
+0195: 
+0196:         for (
+0197:             const skill of
+0198:             plan.skill_allocation_summary
+0199:         ) {
+0200: 
+0201:             require(
+0202:                 Number.isFinite(
+0203:                     skill.allocated_hours
+0204:                 ) &&
+0205:                 skill.allocated_hours >= 0,
+0206:                 "Invalid skill allocation"
+0207:             );
+0208: 
+0209:             skillHours += skill.allocated_hours;
+0210:         }
+0211: 
+0212:         require(
+0213:             Math.abs(
+0214:                 skillHours - plan.total_hours
+0215:             ) < 0.000001,
+0216:             "Skill allocation mismatch"
+0217:         );
+0218: 
+0219:         return {
+0220: 
+0221:             weeks: plan.weeks.length,
+0222: 
+0223:             tasks: count,
+0224: 
+0225:             deferred,
+0226: 
+0227:             hours: total
+0228:         };
+0229:     }
+0230: 
+0231:     function unmount() {
+0232: 
+0233:         panel?.remove();
+0234: 
+0235:         panel = null;
+0236:         currentPlan = null;
+0237:     }
+0238: 
+0239:     function render(plan, options = {}) {
+0240: 
+0241:         const metrics = validatePlan(plan);
+0242: 
+0243:         const anchor = options.anchor ||
+0244:             document.getElementById(
+0245:                 "epUnifiedAssessmentV2350"
+0246:             );
+0247: 
+0248:         require(
+0249:             anchor instanceof HTMLElement &&
+0250:             anchor.isConnected,
+0251:             "Renderer anchor missing"
+0252:         );
+0253: 
+0254:         const next = el("section");
+0255: 
+0256:         next.id = ID;
+0257: 
+0258:         next.dataset.major = plan.major_id;
+0259: 
+0260:         next.dataset.fingerprint =
+0261:             plan.roadmap_fingerprint || "";
+0262: 
+0263:         next.appendChild(
+0264:             el(
+0265:                 "h2",
+0266:                 "Lộ trình học tập cá nhân hóa"
+0267:             )
+0268:         );
+0269: 
+0270:         next.appendChild(
+0271:             el(
+0272:                 "p",
+0273:                 options.majorName || plan.major_id,
+0274:                 "ep25-subtitle"
+0275:             )
+0276:         );
+0277: 
+0278:         next.appendChild(
+0279:             el(
+0280:                 "p",
+0281:                 options.synthetic === true
+0282:                     ? "Dữ liệu kiểm thử - Chưa lưu"
+0283:                     : "Lộ trình xem trước - Chưa lưu",
+0284:                 "ep25-notice"
+0285:             )
+0286:         );
+0287: 
+0288:         const grid = el(
+0289:             "div", undefined, "ep25-grid"
+0290:         );
+0291: 
+0292:         const stats = [
+0293: 
+0294:             [
+0295:                 "Thời lượng",
+0296:                 metrics.weeks + " tuần"
+0297:             ],
+0298: 
+0299:             [
+0300:                 "Tổng giờ học",
+0301:                 metrics.hours + " giờ"
+0302:             ],
+0303: 
+0304:             [
+0305:                 "Nhiệm vụ học tập",
+0306:                 metrics.tasks
+0307:             ],
+0308: 
+0309:             [
+0310:                 "Giờ mỗi tuần",
+0311:                 plan.weekly_hours + " giờ"
+0312:             ],
+0313: 
+0314:             [
+0315:                 "Nhiệm vụ chờ phân bổ",
+0316:                 metrics.deferred
+0317:             ]
+0318:         ];
+0319: 
+0320:         for (const [label, value] of stats) {
+0321: 
+0322:             const card = el(
+0323:                 "div", undefined, "ep25-stat"
+0324:             );
+0325: 
+0326:             card.appendChild(
+0327:                 el("small", label)
+0328:             );
+0329: 
+0330:             card.appendChild(
+0331:                 el(
+0332:                     "div",
+0333:                     value,
+0334:                     "ep25-value"
+0335:                 )
+0336:             );
+0337: 
+0338:             grid.appendChild(card);
+0339:         }
+0340: 
+0341:         next.appendChild(grid);
+0342: 
+0343:         next.appendChild(
+0344:             el(
+0345:                 "h3",
+0346:                 "Phân bổ thời gian theo kỹ năng"
+0347:             )
+0348:         );
+0349: 
+0350:         for (
+0351:             const skill of
+0352:             plan.skill_allocation_summary
+0353:         ) {
+0354: 
+0355:             const hours =
+0356:                 skill.allocated_hours;
+0357: 
+0358:             next.appendChild(
+0359:                 el(
+0360:                     "div",
+0361:                     (skill.skill_name ||
+0362:                      skill.skill_id) +
+0363:                     " - " + hours + " giờ"
+0364:                 )
+0365:             );
+0366: 
+0367:             const track = el(
+0368:                 "div", undefined, "ep25-track"
+0369:             );
+0370: 
+0371:             const fill = el(
+0372:                 "div", undefined, "ep25-fill"
+0373:             );
+0374: 
+0375:             fill.style.width = Math.min(
+0376:                 100,
+0377:                 metrics.hours
+0378:                     ? hours / metrics.hours * 100
+0379:                     : 0
+0380:             ) + "%";
+0381: 
+0382:             track.appendChild(fill);
+0383:             next.appendChild(track);
+0384:         }
+0385: 
+0386:         next.appendChild(
+0387:             el(
+0388:                 "h3",
+0389:                 "Kế hoạch học tập theo tuần"
+0390:             )
+0391:         );
+0392: 
+0393:         for (const week of plan.weeks) {
+0394: 
+0395:             const details = el("details");
+0396: 
+0397:             details.dataset.week =
+0398:                 String(week.week);
+0399: 
+0400:             details.open = week.week === 1;
+0401: 
+0402:             details.appendChild(
+0403:                 el(
+0404:                     "summary",
+0405:                     "Tuần " + week.week +
+0406:                     " - " + week.tasks.length +
+0407:                     " nhiệm vụ - " +
+0408:                     week.total_hours + " giờ"
+0409:                 )
+0410:             );
+0411: 
+0412:             for (const task of week.tasks) {
+0413: 
+0414:                 const card = el(
+0415:                     "article",
+0416:                     undefined,
+0417:                     "ep25-task"
+0418:                 );
+0419: 
+0420:                 card.dataset.taskUid =
+0421:                     task.task_uid;
+0422: 
+0423:                 card.appendChild(
+0424:                     el(
+0425:                         "div",
+0426:                         task.title || "Nhiệm vụ học tập",
+0427:                         "ep25-task-title"
+0428:                     )
+0429:                 );
+0430: 
+0431:                 appendText(
+0432:                     card,
+0433:                     "Kỹ năng",
+0434:                     task.skill_name
+0435:                 );
+0436: 
+0437:                 appendText(
+0438:                     card,
+0439:                     "Thời lượng",
+0440:                     task.hours + " giờ"
+0441:                 );
+0442: 
+0443:                 appendText(
+0444:                     card,
+0445:                     "Chủ đề",
+0446:                     task.topic
+0447:                 );
+0448: 
+0449:                 appendText(
+0450:                     card,
+0451:                     "Mục tiêu học tập",
+0452:                     task.learning_objective
+0453:                 );
+0454: 
+0455:                 appendText(
+0456:                     card,
+0457:                     "Hoạt động học tập",
+0458:                     task.description
+0459:                 );
+0460: 
+0461:                 appendText(
+0462:                     card,
+0463:                     "Sản phẩm cần hoàn thành",
+0464:                     task.assessment_deliverable ||
+0465:                     task.deliverable
+0466:                 );
+0467: 
+0468:                 appendText(
+0469:                     card,
+0470:                     "Tiêu chí đánh giá",
+0471:                     task.assessment_criteria
+0472:                 );
+0473: 
+0474:                 details.appendChild(card);
+0475:             }
+0476: 
+0477:             for (
+0478:                 const task of
+0479:                 week.deferred_tasks || []
+0480:             ) {
+0481: 
+0482:                 const pending = el(
+0483:                     "article",
+0484:                     undefined,
+0485:                     "ep25-deferred"
+0486:                 );
+0487: 
+0488:                 pending.appendChild(
+0489:                     el(
+0490:                         "strong",
+0491:                         task.title ||
+0492:                         "Nhiệm vụ chờ phân bổ"
+0493:                     )
+0494:                 );
+0495: 
+0496:                 appendText(
+0497:                     pending,
+0498:                     "Trạng thái",
+0499:                     "Chưa được phân bổ thời gian"
+0500:                 );
+0501: 
+0502:                 details.appendChild(pending);
+0503:             }
+0504: 
+0505:             next.appendChild(details);
+0506:         }
+0507: 
+0508:         const close = el(
+0509:             "button",
+0510:             "Đóng lộ trình xem trước"
+0511:         );
+0512: 
+0513:         close.type = "button";
+0514: 
+0515:         close.addEventListener(
+0516:             "click", unmount
+0517:         );
+0518: 
+0519:         next.appendChild(close);
+0520: 
+0521:         const cloned = structuredClone(plan);
+0522: 
+0523:         unmount();
+0524: 
+0525:         anchor.insertAdjacentElement(
+0526:             "afterend", next
+0527:         );
+0528: 
+0529:         panel = next;
+0530:         currentPlan = cloned;
+0531: 
+0532:         return metrics;
+0533:     }
+0534: 
+0535:     function onRouteChange() {
+0536: 
+0537:         unmount();
+0538:     }
+0539: 
+0540:     window.addEventListener(
+0541:         "hashchange", onRouteChange
+0542:     );
+0543: 
+0544:     window.EduPathRoadmapRendererV25 =
+0545:         Object.freeze({
+0546: 
+0547:             version: VERSION,
+0548: 
+0549:             render,
+0550: 
+0551:             validatePlan,
+0552: 
+0553:             unmount,
+0554: 
+0555:             getPlan() {
+0556: 
+0557:                 return currentPlan
+0558:                     ? structuredClone(currentPlan)
+0559:                     : null;
+0560:             },
+0561: 
+0562:             getStatus() {
+0563: 
+0564:                 return {
+0565: 
+0566:                     Version: VERSION,
+0567: 
+0568:                     Mounted: !!panel?.isConnected,
+0569: 
+0570:                     Major:
+0571:                         currentPlan?.major_id || null,
+0572: 
+0573:                     Weeks:
+0574:                         currentPlan?.duration_weeks || 0,
+0575: 
+0576:                     Tasks:
+0577:                         currentPlan?.total_tasks || 0,
+0578: 
+0579:                     TotalHours:
+0580:                         currentPlan?.total_hours || 0,
+0581: 
+0582:                     Deferred:
+0583:                         currentPlan?.deferred_task_count || 0,
+0584: 
+0585:                     AutoSave: false,
+0586: 
+0587:                     AutoGenerate: false,
+0588: 
+0589:                     ProgressConnected: false,
+0590: 
+0591:                     LegacyHandlersReplaced: false
+0592:                 };
+0593:             },
+0594: 
+0595:             destroy() {
+0596: 
+0597:                 window.removeEventListener(
+0598:                     "hashchange", onRouteChange
+0599:                 );
+0600: 
+0601:                 unmount();
+0602: 
+0603:                 delete window.EduPathRoadmapRendererV25;
+0604:             }
+0605:         });
+0606: 
+0607: })();
+
+===========================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_controller_v25.js
+SHA256: 80F651EDA3C971798640DAE494CF0593CACCBA5324EBD73DD71A52DF66679674
+LINES: 438
+===========================================================================
+0001: 
+0002: (() => {
+0003:     "use strict";
+0004: 
+0005:     const VERSION = "25.02.G.5.D3";
+0006: 
+0007:     const ID = "epRoadmapControllerStatusV25";
+0008: 
+0009:     const LEGACY = new Set(["IT", "THERMAL"]);
+0010: 
+0011:     window.EduPathRoadmapControllerPreviewV25?.destroy?.();
+0012:     window.EduPathRoadmapControllerV25?.destroy?.();
+0013: 
+0014:     let destroyed = false;
+0015:     let binding = null;
+0016:     let busy = false;
+0017:     let revision = 0;
+0018:     let lastResult = null;
+0019:     let scheduled = false;
+0020: 
+0021:     const stats = {
+0022:         Requests: 0,
+0023:         ValidationCalls: 0,
+0024:         GenerateCalls: 0,
+0025:         RenderCalls: 0,
+0026:         DuplicateBlocked: 0,
+0027:         ProfileBlocked: 0,
+0028:         StaleBlocked: 0,
+0029:         Errors: 0
+0030:     };
+0031: 
+0032:     const routeOK = () =>
+0033:         ["#analysis", "#ai"].includes(location.hash);
+0034: 
+0035:     const profileMajor = () =>
+0036:         window.EduPathStudentProfile?.load?.()?.major;
+0037: 
+0038:     const session = () =>
+0039:         sessionStorage.getItem("edupath_active_student_v1");
+0040: 
+0041:     const renderer = () =>
+0042:         window.EduPathRoadmapRendererV25;
+0043: 
+0044:     function message(text, state = "idle") {
+0045:         if (!binding || destroyed) return;
+0046: 
+0047:         const node = binding.status;
+0048: 
+0049:         if (node.textContent !== text)
+0050:             node.textContent = text;
+0051: 
+0052:         if (node.dataset.state !== state)
+0053:             node.dataset.state = state;
+0054:     }
+0055: 
+0056:     function invalidate() {
+0057:         revision++;
+0058:         lastResult = null;
+0059:         renderer()?.unmount();
+0060: 
+0061:         message(
+0062:             "Hãy hoàn thành đánh giá và tạo lộ trình."
+0063:         );
+0064:     }
+0065: 
+0066:     function errorText(error) {
+0067:         const text = String(error?.message || error);
+0068: 
+0069:         if (/score|question/i.test(text))
+0070:             return "Vui lòng hoàn thành đủ 9 câu hỏi đánh giá.";
+0071: 
+0072:         if (/goal/i.test(text))
+0073:             return "Vui lòng chọn đầy đủ mục tiêu học tập.";
+0074: 
+0075:         if (/hour|duration|time/i.test(text))
+0076:             return "Vui lòng kiểm tra thời lượng học tập.";
+0077: 
+0078:         return "Không thể tạo lộ trình. Hãy kiểm tra dữ liệu và kết nối.";
+0079:     }
+0080: 
+0081:     async function generate() {
+0082:         if (destroyed || !binding || !routeOK())
+0083:             return false;
+0084: 
+0085:         if (busy) {
+0086:             stats.DuplicateBlocked++;
+0087:             return false;
+0088:         }
+0089: 
+0090:         const current = binding;
+0091:         const major = current.select.value;
+0092:         const owner = session();
+0093: 
+0094:         if (!owner || profileMajor() !== major) {
+0095:             stats.ProfileBlocked++;
+0096: 
+0097:             message(
+0098:                 "Chỉ được tạo lộ trình cho ngành trong hồ sơ sinh viên.",
+0099:                 "error"
+0100:             );
+0101: 
+0102:             return false;
+0103:         }
+0104: 
+0105:         const api = window.EduPathUnifiedRoadmapAPIV25;
+0106:         const duration = window.EduPathRoadmapDurationV25;
+0107:         const view = renderer();
+0108: 
+0109:         if (!api || !duration || !view) {
+0110:             stats.Errors++;
+0111:             message("Module tạo lộ trình chưa sẵn sàng.", "error");
+0112:             return false;
+0113:         }
+0114: 
+0115:         const token = revision;
+0116: 
+0117:         function isCurrent() {
+0118:             return !destroyed &&
+0119:                 binding === current &&
+0120:                 current.root.isConnected &&
+0121:                 revision === token &&
+0122:                 current.select.value === major &&
+0123:                 profileMajor() === major &&
+0124:                 session() === owner &&
+0125:                 routeOK();
+0126:         }
+0127: 
+0128:         function guard() {
+0129:             if (!isCurrent()) {
+0130:                 stats.StaleBlocked++;
+0131:                 return false;
+0132:             }
+0133:             return true;
+0134:         }
+0135: 
+0136:         busy = true;
+0137:         stats.Requests++;
+0138:         lastResult = null;
+0139: 
+0140:         current.root.setAttribute("aria-busy", "true");
+0141: 
+0142:         view.unmount();
+0143: 
+0144:         message("Đang kiểm tra dữ liệu đánh giá...", "busy");
+0145: 
+0146:         try {
+0147:             const payload = await duration.collectCurrent();
+0148: 
+0149:             if (!guard()) return false;
+0150: 
+0151:             if (payload.major_id !== major)
+0152:                 throw new Error("Major mismatch");
+0153: 
+0154:             stats.ValidationCalls++;
+0155: 
+0156:             const validation = await api.validate(payload);
+0157: 
+0158:             if (!guard()) return false;
+0159: 
+0160:             if (validation.status !== "valid")
+0161:                 throw new Error("Validation failed");
+0162: 
+0163:             message(
+0164:                 "Đang tạo lộ trình học tập cá nhân hóa...",
+0165:                 "busy"
+0166:             );
+0167: 
+0168:             stats.GenerateCalls++;
+0169: 
+0170:             const result = await api.generate(payload);
+0171: 
+0172:             if (!guard()) return false;
+0173: 
+0174:             if (
+0175:                 result.status !== "success" ||
+0176:                 result.student_data_saved !== false
+0177:             ) throw new Error("Invalid API result");
+0178: 
+0179:             const plan = result.roadmap;
+0180: 
+0181:             if (
+0182:                 plan.major_id !== major ||
+0183:                 plan.duration_weeks !== payload.duration_weeks ||
+0184:                 plan.weekly_hours !== payload.weekly_hours
+0185:             ) throw new Error("Roadmap mismatch");
+0186: 
+0187:             view.render(plan, {
+0188:                 anchor: current.root,
+0189:                 majorName:
+0190:                     current.select.selectedOptions[0]
+0191:                         ?.textContent || major,
+0192:                 synthetic: false
+0193:             });
+0194: 
+0195:             stats.RenderCalls++;
+0196: 
+0197:             lastResult = {
+0198:                 Major: plan.major_id,
+0199:                 Weeks: plan.duration_weeks,
+0200:                 WeeklyHours: plan.weekly_hours,
+0201:                 TotalHours: plan.total_hours,
+0202:                 Tasks: plan.total_tasks,
+0203:                 StudentDataSaved: false
+0204:             };
+0205: 
+0206:             // EP_ROADMAP_PAGE_EVENT_V25_BEGIN
+0207:             window.dispatchEvent(new CustomEvent(
+0208:                 "edupath:v25:roadmap-generated",
+0209:                 {
+0210:                     detail: {
+0211:                         fingerprint: plan.roadmap_fingerprint
+0212:                     }
+0213:                 }
+0214:             ));
+0215:             // EP_ROADMAP_PAGE_EVENT_V25_END
+0216: 
+0217: 
+0218:             message(
+0219:                 "Đã tạo lộ trình thành công. Lộ trình xem trước, chưa lưu.",
+0220:                 "success"
+0221:             );
+0222: 
+0223:             document.getElementById(
+0224:                 "epRoadmapRendererV25"
+0225:             )?.scrollIntoView({
+0226:                 behavior: "smooth",
+0227:                 block: "start"
+0228:             });
+0229: 
+0230:             return true;
+0231: 
+0232:         } catch (error) {
+0233:             stats.Errors++;
+0234: 
+0235:             if (isCurrent())
+0236:                 message(errorText(error), "error");
+0237: 
+0238:             console.error("[EP25 Controller]", error);
+0239: 
+0240:             return false;
+0241: 
+0242:         } finally {
+0243:             busy = false;
+0244:             current.root.removeAttribute("aria-busy");
+0245:         }
+0246:     }
+0247: 
+0248:     function onSubmit(event) {
+0249:         if (!binding || !routeOK()) return;
+0250: 
+0251:         const {itForm, thermalForm, select} = binding;
+0252: 
+0253:         if (
+0254:             event.target !== itForm &&
+0255:             event.target !== thermalForm
+0256:         ) return;
+0257: 
+0258:         event.preventDefault();
+0259:         event.stopImmediatePropagation();
+0260: 
+0261:         const expected =
+0262:             event.target === itForm ? "IT" : "THERMAL";
+0263: 
+0264:         if (select.value !== expected) return;
+0265: 
+0266:         void generate();
+0267:     }
+0268: 
+0269:     function onClick(event) {
+0270:         if (!binding || !routeOK()) return;
+0271: 
+0272:         const button = event.target?.closest?.("button");
+0273: 
+0274:         if (button !== binding.mmButton) return;
+0275: 
+0276:         event.preventDefault();
+0277:         event.stopImmediatePropagation();
+0278: 
+0279:         if (LEGACY.has(binding.select.value)) return;
+0280: 
+0281:         void generate();
+0282:     }
+0283: 
+0284:     function onInput(event) {
+0285:         if (event.target.matches?.("input,select,textarea"))
+0286:             invalidate();
+0287:     }
+0288: 
+0289:     function detach() {
+0290:         if (!binding) return;
+0291: 
+0292:         const root = binding.root;
+0293: 
+0294:         root.removeEventListener("submit", onSubmit, true);
+0295:         root.removeEventListener("click", onClick, true);
+0296:         root.removeEventListener("input", onInput, true);
+0297:         root.removeEventListener("change", onInput, true);
+0298: 
+0299:         root.removeAttribute("aria-busy");
+0300: 
+0301:         binding.status.remove();
+0302: 
+0303:         binding = null;
+0304: 
+0305:         revision++;
+0306:         lastResult = null;
+0307: 
+0308:         renderer()?.unmount();
+0309:     }
+0310: 
+0311:     function sync() {
+0312:         if (destroyed) return false;
+0313: 
+0314:         const root = document.getElementById(
+0315:             "epUnifiedAssessmentV2350"
+0316:         );
+0317: 
+0318:         const select = root?.querySelector("#ep2350MajorSelect");
+0319:         const itForm = root?.querySelector("#itForm");
+0320:         const thermalForm = root?.querySelector("#thermalForm");
+0321:         const panel = root?.querySelector("#epMultiMajorPanel");
+0322: 
+0323:         const buttons = Array.from(
+0324:             panel?.querySelectorAll("button") || []
+0325:         ).filter(button =>
+0326:             button.textContent.trim() === "Tạo lộ trình"
+0327:         );
+0328: 
+0329:         if (
+0330:             !root || !select ||
+0331:             !itForm || !thermalForm ||
+0332:             buttons.length !== 1
+0333:         ) {
+0334:             if (binding) detach();
+0335:             return false;
+0336:         }
+0337: 
+0338:         if (
+0339:             binding?.root === root &&
+0340:             binding.select === select &&
+0341:             binding.itForm === itForm &&
+0342:             binding.thermalForm === thermalForm &&
+0343:             binding.mmButton === buttons[0] &&
+0344:             binding.status.isConnected
+0345:         ) return true;
+0346: 
+0347:         detach();
+0348: 
+0349:         const status = document.createElement("p");
+0350: 
+0351:         status.id = ID;
+0352:         status.setAttribute("role", "status");
+0353:         status.setAttribute("aria-live", "polite");
+0354: 
+0355:         root.appendChild(status);
+0356: 
+0357:         binding = {
+0358:             root,
+0359:             select,
+0360:             itForm,
+0361:             thermalForm,
+0362:             mmButton: buttons[0],
+0363:             status
+0364:         };
+0365: 
+0366:         root.addEventListener("submit", onSubmit, true);
+0367:         root.addEventListener("click", onClick, true);
+0368:         root.addEventListener("input", onInput, true);
+0369:         root.addEventListener("change", onInput, true);
+0370: 
+0371:         message("Roadmap Controller V25 đã sẵn sàng.");
+0372: 
+0373:         return true;
+0374:     }
+0375: 
+0376:     function schedule() {
+0377:         if (scheduled || destroyed) return;
+0378: 
+0379:         scheduled = true;
+0380: 
+0381:         requestAnimationFrame(() => {
+0382:             scheduled = false;
+0383:             sync();
+0384:         });
+0385:     }
+0386: 
+0387:     function onRoute() {
+0388:         invalidate();
+0389:         schedule();
+0390:     }
+0391: 
+0392:     const observer = new MutationObserver(schedule);
+0393: 
+0394:     observer.observe(document.documentElement, {
+0395:         childList: true,
+0396:         subtree: true
+0397:     });
+0398: 
+0399:     window.addEventListener("hashchange", onRoute);
+0400: 
+0401:     window.EduPathRoadmapControllerV25 = Object.freeze({
+0402:         version: VERSION,
+0403: 
+0404:         sync,
+0405: 
+0406:         getStatus() {
+0407:             return {
+0408:                 Version: VERSION,
+0409:                 Ready: !!binding && !destroyed,
+0410:                 Busy: busy,
+0411:                 Major: binding?.select.value || null,
+0412:                 ProfileMajor: profileMajor(),
+0413:                 ...stats,
+0414:                 LastResult: structuredClone(lastResult),
+0415:                 AutoSave: false,
+0416:                 AutoGenerate: false,
+0417:                 ProgressConnected: false
+0418:             };
+0419:         },
+0420: 
+0421:         destroy() {
+0422:             destroyed = true;
+0423: 
+0424:             observer.disconnect();
+0425: 
+0426:             window.removeEventListener("hashchange", onRoute);
+0427: 
+0428:             detach();
+0429: 
+0430:             delete window.EduPathRoadmapControllerV25;
+0431:         }
+0432:     });
+0433: 
+0434:     sync();
+0435: 
+0436:     console.log("[EP25] Roadmap Controller READY", VERSION);
+0437: 
+0438: })();
+
+===========================================================================
+HTML REGISTRATION
+===========================================================================
+626: <link rel="stylesheet" href="css/eaut_roadmap_renderer_v25.css?v=2502G5C">
+629: <link rel="stylesheet" href="css/eaut_roadmap_controller_v25.css?v=2502G5D3">
+632: <link rel="stylesheet" href="css/eaut_roadmap_page_v25.css?v=2502G5E4">
+1032: <!-- EP_ROADMAP_RENDERER_V25_BEGIN -->
+1033: <script src="js/eaut_roadmap_renderer_v25.js?v=2502G5C"></script>
+1034: <!-- EP_ROADMAP_RENDERER_V25_END -->
+1035: <!-- EP_ROADMAP_CONTROLLER_V25_BEGIN -->
+1036: <script src="js/eaut_roadmap_controller_v25.js?v=2502G5E4"></script>
+1037: <!-- EP_ROADMAP_CONTROLLER_V25_END -->
+1038: <!-- EP_ROADMAP_PAGE_V25_BEGIN -->
+1039: <script src="js/eaut_roadmap_page_v25.js?v=2502G5E4"></script>
+1040: <!-- EP_ROADMAP_PAGE_V25_END -->
+1041: <!-- EP_ACCOUNT_ISOLATION_V25_BEGIN -->
+1042: <script src="js/eaut_account_isolation_v25.js?v=2502H2B"></script>
+1043: <!-- EP_ACCOUNT_ISOLATION_V25_END -->
+1044: <!-- EP_ROADMAP_STORE_V25_BEGIN -->
+1045: <script src="js/eaut_roadmap_store_v25.js?v=2502H4B"></script>
+1046: <!-- EP_ROADMAP_STORE_V25_END -->
+===========================================================================
+SESSION AND PROFILE EVENTS
+===========================================================================
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:112:         const logout = document.createElement("button");
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:113:         logout.type = "button";
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:114:         logout.textContent = "Thoát hồ sơ";
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:116:         logout.addEventListener("click", () => {
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:117:             sessionStorage.removeItem(SESSION);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:121:         panel.append(info, logout);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:156:         sessionStorage.setItem(SESSION, id);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:166:                 sessionStorage.removeItem(SESSION);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:168:                 sessionStorage.setItem(SESSION, previousSession);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:184:                     sessionStorage.removeItem(SESSION);
+D:\EduPath_AI\07_Frontend\js\eaut_account_ui_1p3e.js:186:                     sessionStorage.setItem(SESSION, previousSession);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_dashboard_1p4k10.js:123:     const oldLogout = [...card.querySelectorAll("button")]
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_dashboard_1p4k10.js:232:     if (oldLogout) {
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_dashboard_1p4k10.js:233:       oldLogout.remove();
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_dashboard_1p4k10.js:234:       dashboard.append(oldLogout);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:136:     const logout = document.createElement("button");
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:137:     logout.type = "button";
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:138:     logout.textContent = "Thoát chế độ Cố vấn";
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:140:     logout.addEventListener("click", () => {
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:141:       sessionStorage.removeItem(KEY);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:147:     card.append(title, field, logout);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_demo_1p4k8.js:172:     sessionStorage.setItem(KEY, id);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:36:     const logout = document.createElement("button");
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:37:     logout.type = "button";
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:38:     logout.textContent = "Thoát hồ sơ";
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:39:     logout.title = "Thoát chế độ Cố vấn thử nghiệm";
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:41:     logout.addEventListener("click", () => {
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:42:       sessionStorage.removeItem(ADVISOR_KEY);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_header_1p4k9.js:47:     panel.append(info, logout);
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_history_1p4k13.js:47:     sessionStorage.setItem(
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_management_1p4k11.js:338:         sessionStorage.setItem(
+D:\EduPath_AI\07_Frontend\js\eaut_advisor_management_1p4k11.js:348:         sessionStorage.removeItem(noteKey);
+D:\EduPath_AI\07_Frontend\js\eaut_header_final_1p3h.js:30:       const logout = account.querySelector("button");
+D:\EduPath_AI\07_Frontend\js\eaut_header_final_1p3h.js:31:       if (logout) {
+D:\EduPath_AI\07_Frontend\js\eaut_header_final_1p3h.js:32:         logout.title = "Thoát hồ sơ";
+D:\EduPath_AI\07_Frontend\js\eaut_header_final_1p3h.js:33:         logout.setAttribute(
+D:\EduPath_AI\07_Frontend\js\eaut_learning_recommendations_v1.js:55:  for(const event of ["edupath:progress-updated","edupath:roadmap-updated","edupath:profile-updated","edupath:dashboard-updated","storage","hashchange"])window.addEventListener(event,refresh);
+D:\EduPath_AI\07_Frontend\js\eaut_profile_session_1p4f.js:277:     // Recheck after login/logout interactions.
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:865:       const logout = el('button', 'Đăng xuất cố vấn');
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:868:       logout.type = 'button';
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:871:       logout.addEventListener('click', advisorLogout);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:874:       header.append(info, logout);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:913:     const logout = el('button', 'Thoát hồ sơ');
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:916:     logout.type = 'button';
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:919:     logout.addEventListener('click', () => {
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:922:       sessionStorage.removeItem(STUDENT);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:934:     header.append(info, logout);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:949:     sessionStorage.setItem(STUDENT, id);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:955:     if (previous === null) sessionStorage.removeItem(STUDENT);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:958:     else sessionStorage.setItem(STUDENT, previous);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:1084:       sessionStorage.setItem(STUDENT, id);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:1093:         if (previous === null) sessionStorage.removeItem(STUDENT);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:1096:         else sessionStorage.setItem(STUDENT, previous);
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:3176:         if (login.access_token) await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:3197:         await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:3236:   async function advisorLogout() {
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:3284:       try { await jsonPost('/api/k14/auth/logout', {}, token); }
+D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js:3430:     sessionStorage.removeItem('edupath_advisor_demo_v1');
+D:\EduPath_AI\07_Frontend\js\eaut_skill_gap_v1.js:49:  for(const evt of ["edupath:progress-updated","edupath:roadmap-updated","edupath:profile-updated","edupath:dashboard-updated","hashchange","storage"])window.addEventListener(evt,schedule);
+D:\EduPath_AI\07_Frontend\js\eaut_skill_overview_v1.js:74:    ["edupath:progress-updated","edupath:roadmap-updated","edupath:profile-updated","edupath:dashboard-updated","storage","hashchange"].forEach(name=>window.addEventListener(name,schedule));
+D:\EduPath_AI\07_Frontend\js\eaut_student_cohort_1p4k13c1.js:160:         sessionStorage.setItem(PENDING, c);
+D:\EduPath_AI\07_Frontend\js\eaut_student_cohort_1p4k13c1.js:162:         sessionStorage.removeItem(PENDING);
+D:\EduPath_AI\07_Frontend\js\eaut_student_cohort_1p4k13c1.js:183:         sessionStorage.removeItem(PENDING);
+D:\EduPath_AI\07_Frontend\js\eaut_student_cohort_1p4k13c1.js:186:       sessionStorage.removeItem(PENDING);
+D:\EduPath_AI\07_Frontend\js\eaut_student_cohort_1p4k13c1.js:423:       sessionStorage.removeItem(PENDING);
+D:\EduPath_AI\07_Frontend\js\eaut_unified_major_selector_v2.js:113:     sessionStorage.setItem(key, major);

@@ -1,0 +1,192 @@
+﻿[
+    {
+        "Method":  "GET",
+        "Path":  "/",
+        "Operation":  "root__get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/health",
+        "Operation":  "health_health_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/careers",
+        "Operation":  "careers_careers_get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/analyze",
+        "Operation":  "analyze_analyze_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/academic/analyze",
+        "Operation":  "academic_analyze_academic_analyze_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/eaut/thermal/roadmap",
+        "Operation":  "create_thermal_roadmap_eaut_thermal_roadmap_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/eaut/it/roadmap",
+        "Operation":  "create_it_roadmap_eaut_it_roadmap_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/eaut/cluster",
+        "Operation":  "predict_eaut_cluster_eaut_cluster_post"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/health",
+        "Operation":  "k14_health_api_k14_health_get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/k14/auth/login",
+        "Operation":  "login_api_k14_auth_login_post"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/auth/me",
+        "Operation":  "me_api_k14_auth_me_get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/k14/auth/logout",
+        "Operation":  "logout_api_k14_auth_logout_post"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/data/students/me",
+        "Operation":  "my_student_profile_api_k14_data_students_me_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/data/students/{student_id}",
+        "Operation":  "get_student_api_k14_data_students__student_id__get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/data/advisors/me/students",
+        "Operation":  "assigned_students_api_k14_data_advisors_me_students_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/k14/data/advisors/me/students/{student_id}/history",
+        "Operation":  "advisor_student_history_api_k14_data_advisors_me_students__student_id__history_get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/simple/students/register",
+        "Operation":  "register_student_api_simple_students_register_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/simple/students/progress",
+        "Operation":  "share_progress_api_simple_students_progress_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/simple/students/progress/status",
+        "Operation":  "student_progress_status_api_simple_students_progress_status_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/simple/students/progress/stop",
+        "Operation":  "stop_sharing_api_simple_students_progress_stop_post"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/simple/advisors/students",
+        "Operation":  "advisor_students_api_simple_advisors_students_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/programs",
+        "Operation":  "get_eaut_programs_api_eaut_programs_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/multimajor/majors",
+        "Operation":  "list_majors_api_eaut_multimajor_majors_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/multimajor/{major_id}/questions",
+        "Operation":  "major_questions_api_eaut_multimajor__major_id__questions_get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/eaut/multimajor/{major_id}/analyze",
+        "Operation":  "analyze_major_api_eaut_multimajor__major_id__analyze_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/eaut/multimajor/{major_id}/roadmap",
+        "Operation":  "major_roadmap_api_eaut_multimajor__major_id__roadmap_post"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/status",
+        "Operation":  "get_status_api_eaut_v25_status_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/majors",
+        "Operation":  "get_majors_api_eaut_v25_majors_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/majors/{identifier}",
+        "Operation":  "get_major_api_eaut_v25_majors__identifier__get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/majors/{identifier}/skills",
+        "Operation":  "get_skills_api_eaut_v25_majors__identifier__skills_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/majors/{identifier}/careers",
+        "Operation":  "get_careers_api_eaut_v25_majors__identifier__careers_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/majors/{identifier}/bundle",
+        "Operation":  "get_bundle_api_eaut_v25_majors__identifier__bundle_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/roadmap/status",
+        "Operation":  "status_api_eaut_v25_roadmap_status_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/roadmap/majors",
+        "Operation":  "majors_api_eaut_v25_roadmap_majors_get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/roadmap/contract/{major_id}",
+        "Operation":  "contract_api_eaut_v25_roadmap_contract__major_id__get"
+    },
+    {
+        "Method":  "GET",
+        "Path":  "/api/eaut/v25/roadmap/goals/{major_id}",
+        "Operation":  "goals_api_eaut_v25_roadmap_goals__major_id__get"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/eaut/v25/roadmap/validate",
+        "Operation":  "validate_api_eaut_v25_roadmap_validate_post"
+    },
+    {
+        "Method":  "POST",
+        "Path":  "/api/eaut/v25/roadmap/generate",
+        "Operation":  "generate_api_eaut_v25_roadmap_generate_post"
+    }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ENGLISH01",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Ngữ âm tiếng Anh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH02",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Ngữ pháp tiếng Anh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH03",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghe hiểu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH04",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nói tiếng Anh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH05",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đọc hiểu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH06",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Viết tiếng Anh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH07",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Biên dịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH08",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phiên dịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ENGLISH09",
+    "group": "ENGLISH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Giao tiếp liên văn hóa ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

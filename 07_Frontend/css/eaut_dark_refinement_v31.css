@@ -1,0 +1,921 @@
+/* EDUPATH DARK REFINEMENT V3.1 */
+
+/* Consistent action buttons */
+html[data-ep-theme="dark"] #updateProfileButton,
+html[data-ep-theme="dark"] #continueButton,
+html[data-ep-theme="dark"] #resumeRoadmapButton {
+    min-height: 52px !important;
+    padding: 13px 22px !important;
+    border-radius: 15px !important;
+    font-size: 16px !important;
+    font-weight: 650 !important;
+    line-height: 1.4 !important;
+    box-shadow: none !important;
+    transition: background .2s ease, border-color .2s ease,
+                transform .2s ease !important;
+}
+
+/* Primary buttons */
+html[data-ep-theme="dark"] #updateProfileButton,
+html[data-ep-theme="dark"] #continueButton {
+    background: #7354d8 !important;
+    color: #ffffff !important;
+    border: 1px solid #8b70e6 !important;
+}
+
+/* Secondary button */
+html[data-ep-theme="dark"] #resumeRoadmapButton {
+    background: #303b52 !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #7584a4 !important;
+}
+
+/* Hover */
+html[data-ep-theme="dark"] #updateProfileButton:hover,
+html[data-ep-theme="dark"] #continueButton:hover {
+    background: #8465e9 !important;
+}
+
+html[data-ep-theme="dark"] #resumeRoadmapButton:hover {
+    background: #3b4963 !important;
+}
+
+/* Roadmap progress text */
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-week-progress,
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-overall-progress {
+    color: #f1f5f9 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-week-progress *,
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-overall-progress * {
+    color: #e2e8f0 !important;
+}
+
+/* Progress track */
+html[data-ep-theme="dark"] #itRoadmapResult
+progress::-webkit-progress-bar {
+    background: #45506a !important;
+}
+
+/* Checkbox row */
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-progress-label {
+    background: #364158 !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #64748b !important;
+    border-radius: 13px !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-progress-label * {
+    color: #f1f5f9 !important;
+    opacity: 1 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-progress-checkbox {
+    accent-color: #a78bfa !important;
+    opacity: 1 !important;
+    cursor: pointer;
+}
+
+/* Major selection */
+html[data-ep-theme="dark"] #majorSelect {
+    background: #222b3b !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #46536d !important;
+}
+
+/* Focus accessibility */
+html[data-ep-theme="dark"] #updateProfileButton:focus-visible,
+html[data-ep-theme="dark"] #continueButton:focus-visible,
+html[data-ep-theme="dark"] #resumeRoadmapButton:focus-visible,
+html[data-ep-theme="dark"] #majorSelect:focus-visible,
+html[data-ep-theme="dark"] #itRoadmapResult
+.it-progress-checkbox:focus-visible {
+    outline: 3px solid #c4b5fd !important;
+    outline-offset: 3px !important;
+}
+
+/* END EDUPATH DARK REFINEMENT V3.1 */
+/* 21E.1I.6 HERO DASHBOARD FIX */
+
+/* Hero: balanced spacing */
+.hero {
+    padding: 28px 32px !important;
+    box-sizing: border-box;
+}
+
+.hero .eyebrow {
+    display: block;
+    margin: 0 0 14px !important;
+}
+
+.hero h1 {
+    margin: 0 0 16px !important;
+    line-height: 1.2;
+}
+
+.hero p {
+    margin: 0 !important;
+    line-height: 1.65;
+}
+
+/* Dark Mode: readable text */
+html[data-ep-theme="dark"] .hero .eyebrow {
+    color: #C4B5FD !important;
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection h2 {
+    color: #F1F5F9 !important;
+}
+
+html[data-ep-theme="dark"]
+#personalDashboardSection .eaut-dashboard-eyebrow {
+    color: #A5B4FC !important;
+}
+
+/* Light Mode: retain dark headings */
+html[data-ep-theme="light"] #personalDashboardSection h2 {
+    color: #172554 !important;
+}
+
+html[data-ep-theme="light"] .hero .eyebrow {
+    color: #6D28D9 !important;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    .hero {
+        padding: 24px 20px !important;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 7vw, 40px);
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* 21E.1K.3 HEADER LAYOUT FIX */
+
+.eaut-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+    box-sizing: border-box;
+}
+
+.eaut-header .back-link {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    white-space: nowrap !important;
+}
+
+.eaut-header #epThemeToggle {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 125px;
+    max-width: 180px;
+    margin-left: auto !important;
+    white-space: nowrap !important;
+    justify-content: center !important;
+    border-radius: 999px !important;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .eaut-header {
+        padding: 16px 20px !important;
+        gap: 12px !important;
+        flex-wrap: wrap;
+    }
+
+    .eaut-header #epThemeToggle {
+        min-width: 0;
+        max-width: 150px;
+    }
+}
+
+
+
+/* 21E.1M.3 STICKY HEADER */
+.eaut-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Keep navigation accessible while scrolling */
+.eaut-header .back-link,
+.eaut-header #epThemeToggle {
+    flex-shrink: 0;
+}
+
+
+/* 21E.1M.4C MAIN NAV DESIGN */
+
+/* Header layout */
+.eaut-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 22px;
+}
+
+/* Main navigation */
+#epMainNav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Navigation items */
+#epMainNav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    white-space: nowrap;
+    text-decoration: none;
+    color: inherit;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+#epMainNav a:hover {
+    background: rgba(125, 145, 255, 0.14);
+    transform: translateY(-1px);
+}
+
+#epMainNav a:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: 2px;
+}
+
+/* Selected page */
+#epMainNav a[aria-current="page"] {
+    background: rgba(110, 110, 255, 0.22);
+    color: #a5b4fc;
+}
+
+/* Mobile layout */
+@media (max-width: 760px) {
+    .eaut-header {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    #epMainNav {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: thin;
+        padding-bottom: 4px;
+    }
+
+    #epMainNav a {
+        flex: 0 0 auto;
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+}
+
+
+/* 21E.1M.4D HEADER REORDER */
+
+/* Desktop: Brand | Navigation | Theme */
+.eaut-header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Brand appears first */
+.eaut-header > span {
+    order: 1;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+/* Navigation appears in the middle */
+.eaut-header > #epMainNav {
+    order: 2;
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Theme toggle appears last */
+.eaut-header > #epThemeToggle {
+    order: 3;
+    flex: 0 0 auto;
+}
+
+/* Responsive layout */
+@media (max-width: 1050px) {
+    .eaut-header {
+        flex-wrap: wrap;
+    }
+
+    .eaut-header > span {
+        order: 1;
+    }
+
+    .eaut-header > #epThemeToggle {
+        order: 2;
+        margin-left: auto;
+    }
+
+    .eaut-header > #epMainNav {
+        order: 3;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+}
+
+
+/* 21E.1M.4E SINGLE ROW HEADER */
+
+@media (min-width: 1051px) {
+    .eaut-header {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+    }
+
+    .eaut-header > span {
+        order: 1;
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    .eaut-header > #epMainNav {
+        order: 2;
+        flex: 0 1 auto;
+        width: auto;
+        min-width: 0;
+        margin: 0 auto;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+
+    .eaut-header > #epThemeToggle {
+        order: 3;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+}
+
+
+/* 21E.1M.4G BRAND DESIGN */
+
+.eaut-header > .ep-brand {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 0 0 auto;
+    min-width: 0;
+}
+
+.ep-brand-logo {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #394567;
+    color: #c4cfff;
+}
+
+.ep-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    white-space: nowrap;
+}
+
+.ep-brand-text strong {
+    font-size: 18px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.ep-brand-text small {
+    font-size: 11px;
+    line-height: 1.2;
+    opacity: 0.75;
+}
+
+.eaut-header > #epMainNav {
+    order: 2;
+}
+
+.eaut-header > #epThemeToggle {
+    order: 3;
+}
+
+/* Navigation pills */
+#epMainNav a {
+    border-radius: 12px;
+    background: rgba(130, 143, 177, 0.12);
+}
+
+#epMainNav a:hover {
+    background: rgba(130, 143, 177, 0.24);
+}
+
+#epMainNav a[aria-current="page"] {
+    background: #4c437d;
+    color: #f2edff;
+}
+
+@media (max-width: 1050px) {
+    .eaut-header > .ep-brand {
+        order: 1;
+    }
+
+    .eaut-header > #epThemeToggle {
+        order: 2;
+    }
+
+    .eaut-header > #epMainNav {
+        order: 3;
+    }
+}
+
+
+/* 21E.1M.4H NAV RIGHT ALIGN */
+
+@media (min-width: 1051px) {
+    .eaut-header {
+        justify-content: flex-start;
+        gap: 18px;
+    }
+
+    .eaut-header > .ep-brand {
+        margin-right: 0;
+    }
+
+    .eaut-header > #epMainNav {
+        margin-left: auto;
+        margin-right: 0;
+        justify-content: flex-end;
+    }
+
+    .eaut-header > #epThemeToggle {
+        margin-left: 0;
+    }
+}
+
+
+/* 21E.1M.4I NAV GAP FIX */
+
+@media (min-width: 1051px) {
+    .eaut-header {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: center;
+        column-gap: 18px;
+    }
+
+    .eaut-header > .ep-brand {
+        order: 1;
+        margin-right: auto;
+        flex: 0 0 auto;
+    }
+
+    .eaut-header > #epMainNav {
+        order: 2;
+        flex: 0 0 auto;
+        width: max-content;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .eaut-header > #epThemeToggle {
+        order: 3;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+}
+
+
+/* 21E.1M.4K NAV RIGHT FINAL */
+
+@media (min-width: 1051px) {
+    .eaut-header {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 18px;
+    }
+
+    /* Brand remains on the left */
+    .eaut-header > .ep-brand {
+        order: 1;
+        flex: 0 0 auto;
+        margin-right: auto;
+    }
+
+    /* Navigation moves next to theme button */
+    .eaut-header > #epMainNav {
+        order: 2;
+        display: flex;
+        flex: 0 0 auto;
+        width: max-content;
+        min-width: 0;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        justify-content: flex-start;
+        gap: 6px;
+        overflow: visible;
+    }
+
+    /* Theme button stays on the far right */
+    .eaut-header > #epThemeToggle {
+        order: 3;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+}
+
+
+/* 21E.1M.4M VERIFIED HEADER GAP */
+
+@media (min-width: 1051px) {
+    .eaut-header {
+        justify-content: flex-start !important;
+        column-gap: 18px !important;
+    }
+
+    .eaut-header > .ep-brand {
+        margin-right: auto !important;
+    }
+
+    .eaut-header > #epMainNav {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        flex: 0 0 auto !important;
+        width: max-content !important;
+    }
+
+    .eaut-header > #epThemeToggle {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+}
+
+
+/* 21E.1M.4N NAV ICONS */
+
+#epMainNav > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+#epMainNav .ep-nav-icon {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 17px;
+    display: block;
+    color: currentColor;
+}
+
+#epMainNav .ep-nav-label {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+@media (min-width: 1051px) {
+    .eaut-header > #epMainNav {
+        gap: 6px;
+    }
+}
+
+
+/* 21E.1M.4P THEME AWARE BRAND LOGO */
+
+/* Smooth color transition */
+.ep-brand-logo {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* Dark Mode */
+html[data-ep-theme="dark"] .ep-brand-logo {
+    background: #394567 !important;
+    color: #C4CFFF !important;
+    border-color: rgba(196,207,255,0.22) !important;
+}
+
+/* Light Mode */
+html[data-ep-theme="light"] .ep-brand-logo {
+    background: #E4E7FF !important;
+    color: #5146A5 !important;
+    border-color: rgba(81,70,165,0.18) !important;
+}
+
+/* SVG inherits its color from logo container */
+html[data-ep-theme] .ep-brand-logo svg {
+    color: inherit !important;
+    stroke: currentColor !important;
+}
+
+
+/* 21E.1M.4Q HIGH CONTRAST NAV */
+
+/* Dark Mode: default navigation buttons */
+html[data-ep-theme="dark"] #epMainNav > a {
+    background: #353D52 !important;
+    color: #E9EDFF !important;
+    border: 1px solid #49536B !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+/* SVG icons inherit the readable text color */
+html[data-ep-theme="dark"] #epMainNav > a .ep-nav-icon {
+    color: inherit !important;
+    stroke: currentColor !important;
+}
+
+/* Hover and keyboard focus */
+html[data-ep-theme="dark"] #epMainNav > a:hover,
+html[data-ep-theme="dark"] #epMainNav > a:focus-visible {
+    background: #46516C !important;
+    color: #FFFFFF !important;
+    border-color: #8997C2 !important;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.18);
+}
+
+/* Visible keyboard focus */
+html[data-ep-theme="dark"] #epMainNav > a:focus-visible {
+    outline: 2px solid #B9B0FF;
+    outline-offset: 3px;
+}
+
+/* Active page */
+html[data-ep-theme="dark"] #epMainNav > a.active,
+html[data-ep-theme="dark"] #epMainNav > a.is-active,
+html[data-ep-theme="dark"] #epMainNav > a[aria-current="page"] {
+    background: #5446A5 !important;
+    color: #FFFFFF !important;
+    border-color: #8274E9 !important;
+    box-shadow: 0 3px 12px rgba(84,70,165,0.25);
+}
+
+/* Press feedback */
+html[data-ep-theme="dark"] #epMainNav > a:active {
+    transform: translateY(1px);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    #epMainNav > a {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+/* 21E.1M.4R STABLE NAV DIMENSIONS */
+
+/* Identical geometry in both themes */
+#epMainNav > a {
+    box-sizing: border-box !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 42px !important;
+    min-height: 42px !important;
+
+    padding: 0 12px !important;
+    gap: 7px !important;
+
+    border-width: 1px !important;
+    border-style: solid !important;
+
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+/* Fixed icon dimensions */
+#epMainNav > a .ep-nav-icon {
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px !important;
+    min-height: 17px !important;
+    flex: 0 0 17px !important;
+}
+
+/* Consistent text geometry */
+#epMainNav > a .ep-nav-label {
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+}
+
+/* Keep menu and theme button aligned */
+@media (min-width: 1051px) {
+    .eaut-header > #epMainNav {
+        gap: 6px !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: max-content !important;
+        flex: 0 0 auto !important;
+    }
+
+    .eaut-header > .ep-brand {
+        margin-right: auto !important;
+    }
+
+    .eaut-header {
+        column-gap: 18px !important;
+    }
+}
+
+/* No size animation during theme changes */
+#epMainNav > a {
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+/* 21E.1M.4S THEME INDEPENDENT NAV GEOMETRY */
+
+/* Use identical geometry in both themes */
+html[data-ep-theme="dark"] #epMainNav > a,
+html[data-ep-theme="light"] #epMainNav > a {
+    box-sizing: border-box !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+
+    padding: 0 12px !important;
+    gap: 7px !important;
+
+    border: 1px solid transparent !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+    letter-spacing: 0 !important;
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+    flex: 0 0 auto !important;
+
+    transform: none !important;
+}
+
+/* Restore visible borders without changing width */
+html[data-ep-theme="dark"] #epMainNav > a {
+    border-color: #49536B !important;
+}
+
+html[data-ep-theme="light"] #epMainNav > a {
+    border-color: rgba(81,70,165,0.18) !important;
+}
+
+/* Keep SVG dimensions fixed */
+html[data-ep-theme] #epMainNav > a .ep-nav-icon {
+    box-sizing: border-box !important;
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px !important;
+    max-width: 17px !important;
+    flex: 0 0 17px !important;
+}
+
+/* Keep labels consistent */
+html[data-ep-theme] #epMainNav > a .ep-nav-label {
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+}
+
+/* Preserve the 18px gap */
+@media (min-width: 1051px) {
+    html[data-ep-theme] .eaut-header > #epMainNav {
+        gap: 6px !important;
+        width: max-content !important;
+        flex: 0 0 auto !important;
+        margin: 0 !important;
+    }
+
+    html[data-ep-theme] .eaut-header > .ep-brand {
+        margin-right: auto !important;
+    }
+
+    html[data-ep-theme] .eaut-header {
+        column-gap: 18px !important;
+    }
+}
+
+
+/* 21E.1M.5D SPA NAVIGATION */
+
+/* Only the selected page is displayed. */
+/* Original hidden attributes remain under existing JS control. */
+main.eaut-container[data-ep-active-page] > [data-ep-page] {
+    display: none !important;
+}
+
+main.eaut-container[data-ep-active-page="home"]
+    > [data-ep-page="home"]:not([hidden]),
+main.eaut-container[data-ep-active-page="profile"]
+    > [data-ep-page="profile"]:not([hidden]),
+main.eaut-container[data-ep-active-page="analysis"]
+    > [data-ep-page="analysis"]:not([hidden]),
+main.eaut-container[data-ep-active-page="roadmap"]
+    > [data-ep-page="roadmap"]:not([hidden]),
+main.eaut-container[data-ep-active-page="progress"]
+    > [data-ep-page="progress"]:not([hidden]),
+main.eaut-container[data-ep-active-page="about"]
+    > [data-ep-page="about"]:not([hidden]) {
+    display: block !important;
+}
+
+/* Navigation active state */
+#epMainNav > a[aria-current="page"] {
+    font-weight: 600;
+}
+
+html[data-ep-theme="light"]
+#epMainNav > a[aria-current="page"] {
+    background: #E5E1FA !important;
+    color: #493C9C !important;
+    border-color: #A99BE7 !important;
+}

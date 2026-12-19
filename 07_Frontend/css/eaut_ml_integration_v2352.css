@@ -1,0 +1,105 @@
+/* EDUPATH ML INTEGRATION V2352B */
+
+#epMLIntegrationV2352 {
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 18px;
+    scroll-margin-top: 125px;
+    box-sizing: border-box;
+}
+
+html[data-ep-theme="dark"] #epMLIntegrationV2352 {
+    background: #252b3b;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"] #epMLIntegrationV2352 {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+#epMLIntegrationV2352 .ep2352ml-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#epMLIntegrationV2352 button {
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 10px;
+    background: #6258d9;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#epMLIntegrationV2352 button:disabled {
+    opacity: .5;
+    cursor: wait;
+}
+
+#epMLIntegrationV2352 .ep2352ml-card {
+    margin: 16px 0;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(128,128,128,.25);
+    background: rgba(128,128,128,.06);
+    overflow-wrap: anywhere;
+}
+
+#epMLIntegrationV2352 .ep2352ml-row {
+    margin: 18px 0;
+}
+
+#epMLIntegrationV2352 .ep2352ml-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+#epMLIntegrationV2352 .ep2352ml-track {
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: rgba(128,128,128,.18);
+}
+
+#epMLIntegrationV2352 .ep2352ml-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: #7770ef;
+}
+
+#epMLIntegrationV2352 .ep2352ml-cluster {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 16px 0;
+}
+
+#epMLIntegrationV2352 .ep2352ml-note {
+    padding: 12px;
+    border-left: 3px solid #d4a72c;
+    background: rgba(212,167,44,.07);
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#epMLIntegrationV2352 .ep2352ml-status {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media(max-width:768px) {
+    #epMLIntegrationV2352 {
+        padding: 16px;
+    }
+
+    #epMLIntegrationV2352 .ep2352ml-controls button {
+        width: 100%;
+    }
+}

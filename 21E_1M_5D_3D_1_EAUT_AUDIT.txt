@@ -1,0 +1,175 @@
+===== EAUT KMEANS PREPARATION AUDIT =====
+Date: 2026-11-09 19:11:12
+Project: D:\EduPath_AI
+FOLDER 01_Data : True
+FOLDER 03_Machine_Learning : True
+FOLDER 04_Models : True
+FOLDER 06_Backend : True
+FOLDER 07_Frontend : True
+
+===== CSV DATASETS =====
+CSV: 01_Data\backups\it_text_rebuild_20261102_145543\it_text_inventory.csv | SIZE_BYTES: 66047
+CSV: 01_Data\processed\edupath_pilot_processed.csv | SIZE_BYTES: 2358
+CSV: 01_Data\processed\real_student_decisions.csv | SIZE_BYTES: 2012
+CSV: 01_Data\processed\real_student_recommendations.csv | SIZE_BYTES: 6901
+CSV: 01_Data\processed\real_student_skill_gaps.csv | SIZE_BYTES: 3333
+CSV: 01_Data\processed\student_clustered.csv | SIZE_BYTES: 1075696
+CSV: 01_Data\raw\data.csv | SIZE_BYTES: 533230
+CSV: 01_Data\raw\predict+students+dropout+and+academic+success\data.csv | SIZE_BYTES: 533230
+
+===== MODEL ARTIFACTS =====
+MODEL: cluster_input_mapping.json
+MODEL: cluster_metadata.json
+MODEL: ml_feature_schema.json
+MODEL: risk_codebook.json
+MODEL: risk_code_labels_vi.json
+MODEL: risk_input_contract.json
+MODEL: risk_model_B_logistic.joblib
+MODEL: risk_test_input.json
+MODEL: student_cluster_scaler.joblib
+MODEL: student_kmeans_k3.joblib
+
+===== EAUT-RELATED FILES =====
+FILE: 01_Data\config\create_thermal_all_skill_roadmaps.py
+FILE: 01_Data\config\create_thermal_skill_rules.py
+FILE: 01_Data\config\eaut_common_questions.backup_20261029_001515_833917.json
+FILE: 01_Data\config\eaut_common_questions.backup_20261029_001639_297874.json
+FILE: 01_Data\config\eaut_common_questions.json
+FILE: 01_Data\config\eaut_it_goal_mapping.json
+FILE: 01_Data\config\eaut_it_learning_assessments.json
+FILE: 01_Data\config\eaut_it_questions.json
+FILE: 01_Data\config\eaut_it_roadmaps_4_8_12.json
+FILE: 01_Data\config\eaut_it_skill_rules.json
+FILE: 01_Data\config\eaut_majors.json
+FILE: 01_Data\config\eaut_majors.json.backup_20261028_235931
+FILE: 01_Data\config\eaut_thermal_all_skill_roadmaps.json
+FILE: 01_Data\config\eaut_thermal_goal_mapping.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.backup_20261101_192046.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T02_20261101_194919.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T03_20261101_222713.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T04_20261101_222847.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T05_20261101_223435.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T06_20261101_224146.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T07_20261101_224408.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T08_20261101_224640.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_T09_20261101_224938.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.before_unicode_fix_20261101_193059.json
+FILE: 01_Data\config\eaut_thermal_learning_assessments.json
+FILE: 01_Data\config\eaut_thermal_questions.json
+FILE: 01_Data\config\eaut_thermal_roadmaps_4_8_12.json
+FILE: 01_Data\config\eaut_thermal_roadmap_templates.json
+FILE: 01_Data\config\eaut_thermal_skill_rules.json
+FILE: 01_Data\config\fix_eaut_questions.py
+FILE: 01_Data\config\test_thermal_skill_rules.py
+FILE: 01_Data\processed\real_student_decisions.csv
+FILE: 01_Data\processed\real_student_recommendations.csv
+FILE: 01_Data\processed\real_student_skill_gaps.csv
+FILE: 01_Data\processed\student_clustered.csv
+FILE: 01_Data\raw\edupath_student_data_template.xlsx
+FILE: 03_Machine_Learning\academic_service.py
+FILE: 06_Backend\academic_router.py
+FILE: 06_Backend\eaut_it_router.py
+FILE: 06_Backend\eaut_thermal_router.py
+FILE: 07_Frontend\eaut.before_label_fix_20261102_000135.bak
+FILE: 07_Frontend\eaut.before_purple_link.bak
+FILE: 07_Frontend\eaut.html
+FILE: 07_Frontend\eaut.html.20261108_160504.bak
+FILE: 07_Frontend\eaut.html.backup_20261104_010224
+FILE: 07_Frontend\eaut.html.backup_before_dashboard_controller_20261105_182549
+FILE: 07_Frontend\eaut.html.backup_before_dashboard_css_20261106_131546
+FILE: 07_Frontend\eaut.html.backup_before_dashboard_renderer_20261106_132310
+FILE: 07_Frontend\eaut.html.backup_before_dashboard_ui_20261105_182926
+FILE: 07_Frontend\eaut.html.backup_before_vietnamese_20261106_135609
+FILE: 07_Frontend\eaut.html.bak_20261101_183129
+FILE: 07_Frontend\eaut.html.before_button_ui_20261103_225833.bak
+FILE: 07_Frontend\eaut.html.before_css_link_fix.bak
+FILE: 07_Frontend\eaut.html.before_dark_mode_fix.bak
+FILE: 07_Frontend\eaut.html.before_progress_sync_v1.bak
+FILE: 07_Frontend\eaut.html.before_resume_button_20261103_224314.bak
+FILE: 07_Frontend\eaut.html.before_theme_script_v1.bak
+FILE: 07_Frontend\eaut.html.before_timeline_auto_v1.bak
+FILE: 07_Frontend\eaut.html.before_timeline_v1.bak
+FILE: 07_Frontend\eaut_backup_20261101_165132.html
+FILE: 07_Frontend\eaut_before_api_20261101_165520.html
+FILE: 07_Frontend\eaut_before_utf8_fix_20261101_165247.html
+FILE: 07_Frontend\eaut_before_vi_fix_20261101_165636.html
+FILE: 07_Frontend\css\eaut.before_assessment_ui_20261101_235920.bak
+FILE: 07_Frontend\css\eaut.css
+FILE: 07_Frontend\css\eaut.css.before_button_ui_20261103_225833.bak
+FILE: 07_Frontend\css\eaut_before_progress_ui_20261102_011109.css
+FILE: 07_Frontend\css\eaut_buttons_v32.css
+FILE: 07_Frontend\css\eaut_dark_mode_fix.css
+FILE: 07_Frontend\css\eaut_dark_mode_fix.css.20261108_160504.bak
+FILE: 07_Frontend\css\eaut_dark_refinement_v31.css
+FILE: 07_Frontend\css\eaut_minimal_purple.css
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_dark_dashboard_fix.bak
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_dark_mode_v1.bak
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_dashboard_v1.bak
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_header_hero_v1.bak
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_kpi_v1.bak
+FILE: 07_Frontend\css\eaut_minimal_purple.css.before_theme_button_v1.bak
+FILE: 07_Frontend\css\eaut_personal_dashboard.css
+FILE: 07_Frontend\css\eaut_personal_dashboard.css.backup_before_border_fix_20261106_141714
+FILE: 07_Frontend\css\eaut_personal_dashboard.css.backup_before_header_progress_20261106_142525
+FILE: 07_Frontend\css\eaut_personal_dashboard.css.backup_before_stat_cards_20261106_141302
+FILE: 07_Frontend\css\eaut_roadmap_timeline.css
+FILE: 07_Frontend\css\eaut_roadmap_visual_v3.css
+FILE: 07_Frontend\css\eaut_ui_unified_v2.css
+FILE: 07_Frontend\data\eaut_it_questions.json
+FILE: 07_Frontend\data\eaut_majors.json
+FILE: 07_Frontend\data\eaut_thermal_questions.json
+FILE: 07_Frontend\js\academic.js
+FILE: 07_Frontend\js\academic_cluster_chart.js
+FILE: 07_Frontend\js\academic_cluster_explanation.js
+FILE: 07_Frontend\js\academic_form.js
+FILE: 07_Frontend\js\academic_risk_chart.js
+FILE: 07_Frontend\js\academic_risk_explanation.js
+FILE: 07_Frontend\js\eaut.before_text_fix_20261102_000308.bak
+FILE: 07_Frontend\js\eaut.js
+FILE: 07_Frontend\js\eaut.js.bak_20261101_183129
+FILE: 07_Frontend\js\eaut.js.bak_20261101_183807
+FILE: 07_Frontend\js\eaut_academic_integration.js
+FILE: 07_Frontend\js\eaut_academic_student_form.js
+FILE: 07_Frontend\js\eaut_backup_20261031_211245.js
+FILE: 07_Frontend\js\eaut_dashboard_controller.js
+FILE: 07_Frontend\js\eaut_dashboard_ui.js
+FILE: 07_Frontend\js\eaut_dashboard_ui.js.backup_before_auto_init_20261106_134704
+FILE: 07_Frontend\js\eaut_dashboard_ui.js.backup_before_live_progress_20261107_000458
+FILE: 07_Frontend\js\eaut_dashboard_ui.js.backup_before_progress_sync_20261107_000708
+FILE: 07_Frontend\js\eaut_dashboard_ui.js.backup_before_vietnamese_20261106_135609
+FILE: 07_Frontend\js\eaut_form.before_assessment_20261101_235020.bak
+FILE: 07_Frontend\js\eaut_form.before_unicode_fix_20261101_235238.bak
+FILE: 07_Frontend\js\eaut_form.js
+FILE: 07_Frontend\js\eaut_form.js.bak_20261101_183129
+FILE: 07_Frontend\js\eaut_form.js.bak_20261101_183807
+FILE: 07_Frontend\js\eaut_form.js.before_thermal_render_v2_20261103_161810.bak
+FILE: 07_Frontend\js\eaut_form.js.before_thermal_resume_20261103_162008.bak
+FILE: 07_Frontend\js\eaut_form.js.before_thermal_scope_fix_20261103_162924.bak
+FILE: 07_Frontend\js\eaut_form_before_api_20261101_165520.js
+FILE: 07_Frontend\js\eaut_form_before_overall_progress_20261102_010351.js
+FILE: 07_Frontend\js\eaut_form_before_utf8_fix_20261101_165247.js
+FILE: 07_Frontend\js\eaut_form_before_vi_fix_20261101_165636.js
+FILE: 07_Frontend\js\eaut_form_before_week_progress_20261102_010140.js
+FILE: 07_Frontend\js\eaut_it_form.js
+FILE: 07_Frontend\js\eaut_it_form.js.before_resume_20261103_010443.bak
+FILE: 07_Frontend\js\eaut_it_form.js.before_resume_function_20261103_105618.bak
+FILE: 07_Frontend\js\eaut_it_form.js.before_scope_fix_20261103_010605.bak
+FILE: 07_Frontend\js\eaut_profile_controller.js
+FILE: 07_Frontend\js\eaut_profile_ui.js
+FILE: 07_Frontend\js\eaut_profile_update.js
+FILE: 07_Frontend\js\eaut_profile_update_controller.js
+FILE: 07_Frontend\js\eaut_profile_update_controller.js.backup_before_dashboard_sync_20261106_143317
+FILE: 07_Frontend\js\eaut_progress.js
+FILE: 07_Frontend\js\eaut_progress.js.backup_before_live_progress_20261107_000458
+FILE: 07_Frontend\js\eaut_progress_summary.js
+FILE: 07_Frontend\js\eaut_roadmap_progress_sync.js
+FILE: 07_Frontend\js\eaut_roadmap_progress_sync.js.before_week_state_fix.bak
+FILE: 07_Frontend\js\eaut_roadmap_store.js
+FILE: 07_Frontend\js\eaut_roadmap_timeline.js
+FILE: 07_Frontend\js\eaut_roadmap_timeline_auto.js
+FILE: 07_Frontend\js\eaut_spa_navigation.js
+FILE: 07_Frontend\js\eaut_student_profile.js
+FILE: 07_Frontend\js\eaut_theme.js
+FILE: 07_Frontend\js\skill_explanation.js
+
+===== AUDIT FINISHED =====

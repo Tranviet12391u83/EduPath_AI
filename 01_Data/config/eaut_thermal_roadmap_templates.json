@@ -1,0 +1,160 @@
+{
+  "major_id": "THERMAL",
+  "version": "1.0",
+  "status": "prototype",
+  "skill_id": "T07",
+  "skill_name": "Đọc bản vẽ kỹ thuật",
+  "assessment_type": "self_rating",
+  "durations": {
+    "4": [
+      {
+        "week": 1,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Nhận biết ký hiệu các thiết bị trong hệ thống lạnh",
+        "deliverable": "Bảng ký hiệu và chức năng thiết bị"
+      },
+      {
+        "week": 2,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Đọc sơ đồ chu trình lạnh nén hơi",
+        "deliverable": "Sơ đồ có chú thích đường đi môi chất"
+      },
+      {
+        "week": 3,
+        "topic": "Phân tích hoạt động",
+        "activity": "Giải thích chức năng và mối liên hệ giữa các thiết bị",
+        "deliverable": "Bản phân tích sơ đồ mẫu"
+      },
+      {
+        "week": 4,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Phân tích một sơ đồ mới và đối chiếu đáp án",
+        "deliverable": "Bài kiểm tra đọc sơ đồ"
+      }
+    ],
+    "8": [
+      {
+        "week": 1,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Nhận biết ký hiệu các thiết bị trong hệ thống lạnh",
+        "deliverable": "Bảng ký hiệu và chức năng thiết bị"
+      },
+      {
+        "week": 2,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Luyện tập với ví dụ khác về: ký hiệu và thiết bị",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 3,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Đọc sơ đồ chu trình lạnh nén hơi",
+        "deliverable": "Sơ đồ có chú thích đường đi môi chất"
+      },
+      {
+        "week": 4,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Luyện tập với ví dụ khác về: sơ đồ nguyên lý",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 5,
+        "topic": "Phân tích hoạt động",
+        "activity": "Giải thích chức năng và mối liên hệ giữa các thiết bị",
+        "deliverable": "Bản phân tích sơ đồ mẫu"
+      },
+      {
+        "week": 6,
+        "topic": "Phân tích hoạt động",
+        "activity": "Luyện tập với ví dụ khác về: phân tích hoạt động",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 7,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Phân tích một sơ đồ mới và đối chiếu đáp án",
+        "deliverable": "Bài kiểm tra đọc sơ đồ"
+      },
+      {
+        "week": 8,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Luyện tập với ví dụ khác về: đánh giá kỹ năng",
+        "deliverable": "Bài luyện tập có nhận xét"
+      }
+    ],
+    "12": [
+      {
+        "week": 1,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Nhận biết ký hiệu các thiết bị trong hệ thống lạnh",
+        "deliverable": "Bảng ký hiệu và chức năng thiết bị"
+      },
+      {
+        "week": 2,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Luyện tập với ví dụ khác về: ký hiệu và thiết bị",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 3,
+        "topic": "Ký hiệu và thiết bị",
+        "activity": "Vận dụng vào tình huống thực tế về: ký hiệu và thiết bị",
+        "deliverable": "Báo cáo ứng dụng ngắn"
+      },
+      {
+        "week": 4,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Đọc sơ đồ chu trình lạnh nén hơi",
+        "deliverable": "Sơ đồ có chú thích đường đi môi chất"
+      },
+      {
+        "week": 5,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Luyện tập với ví dụ khác về: sơ đồ nguyên lý",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 6,
+        "topic": "Sơ đồ nguyên lý",
+        "activity": "Vận dụng vào tình huống thực tế về: sơ đồ nguyên lý",
+        "deliverable": "Báo cáo ứng dụng ngắn"
+      },
+      {
+        "week": 7,
+        "topic": "Phân tích hoạt động",
+        "activity": "Giải thích chức năng và mối liên hệ giữa các thiết bị",
+        "deliverable": "Bản phân tích sơ đồ mẫu"
+      },
+      {
+        "week": 8,
+        "topic": "Phân tích hoạt động",
+        "activity": "Luyện tập với ví dụ khác về: phân tích hoạt động",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 9,
+        "topic": "Phân tích hoạt động",
+        "activity": "Vận dụng vào tình huống thực tế về: phân tích hoạt động",
+        "deliverable": "Báo cáo ứng dụng ngắn"
+      },
+      {
+        "week": 10,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Phân tích một sơ đồ mới và đối chiếu đáp án",
+        "deliverable": "Bài kiểm tra đọc sơ đồ"
+      },
+      {
+        "week": 11,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Luyện tập với ví dụ khác về: đánh giá kỹ năng",
+        "deliverable": "Bài luyện tập có nhận xét"
+      },
+      {
+        "week": 12,
+        "topic": "Đánh giá kỹ năng",
+        "activity": "Vận dụng vào tình huống thực tế về: đánh giá kỹ năng",
+        "deliverable": "Báo cáo ứng dụng ngắn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+/* EDUPATH AUTO ANALYSIS V2353 FIX2 */
+
+#epSkillAnalyticsV2351.ep2353-auto-enabled > button,
+#epIntelligentAnalysisV2352.ep2353-auto-enabled > button,
+#epPersonalizedRecommendationsV2353.ep2353-auto-enabled > button {
+    display: none !important;
+}
+
+#epAIAnalysisPage .ep2353-auto-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 12px 0;
+    padding: 11px 14px;
+    border-radius: 9px;
+    background: rgba(119,112,239,.08);
+    border: 1px solid rgba(119,112,239,.18);
+}
+
+#epAIAnalysisPage .ep2353-auto-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #d4a72c;
+}
+
+#epAIAnalysisPage
+.ep2353-auto-status[data-state="ready"]
+.ep2353-auto-dot {
+    background: #22a06b;
+}
+
+#epAIAnalysisPage
+.ep2353-auto-status[data-state="error"]
+.ep2353-auto-dot {
+    background: #dc7650;
+}
+
+html[data-ep-theme="dark"]
+#epAIAnalysisPage .ep2353-auto-status {
+    color: #dce3f1;
+}
+
+html[data-ep-theme="light"]
+#epAIAnalysisPage .ep2353-auto-status {
+    color: #334155;
+}

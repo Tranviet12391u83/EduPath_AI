@@ -1,0 +1,82 @@
+﻿[
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_form.js",
+        "LineNumber":  452,
+        "Line":  "                        const saved = progressManager.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_form_before_overall_progress_20261102_010351.js",
+        "LineNumber":  447,
+        "Line":  "                        const saved = progressManager.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_form_before_week_progress_20261102_010140.js",
+        "LineNumber":  383,
+        "Line":  "                        const saved = progressManager.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_it_form.js",
+        "LineNumber":  514,
+        "Line":  "                        const saved = progressManager.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+        "LineNumber":  258,
+        "Line":  "          const ok = api.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+        "LineNumber":  395,
+        "Line":  "    const key = `edupath_eaut_progress_v1:${data.planId}`;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+        "LineNumber":  268,
+        "Line":  "      event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+        "LineNumber":  251,
+        "Line":  "        const ok = progressApi.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress.js",
+        "LineNumber":  4,
+        "Line":  "    const PREFIX = \"edupath_eaut_progress_v2:\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress.js",
+        "LineNumber":  97,
+        "Line":  "    function setCompleted(planId, activityId, completed) {"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress.js",
+        "LineNumber":  148,
+        "Line":  "    window.EduPathProgress = Object.freeze({"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_dashboard_v1.js",
+        "LineNumber":  38,
+        "Line":  "            ? readJSON(\"edupath_eaut_progress_v1:\" + plan.planId) || {}"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+        "LineNumber":  62,
+        "Line":  "      `edupath_eaut_progress_v2:student:${id}:${planId}`;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+        "LineNumber":  77,
+        "Line":  "    const v1 = read(`edupath_eaut_progress_v1:${planId}`);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+        "LineNumber":  499,
+        "Line":  "            E.setCompleted("
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_thermal_live_sync_v16.js",
+        "LineNumber":  177,
+        "Line":  "      event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+    }
+]

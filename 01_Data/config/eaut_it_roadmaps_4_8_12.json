@@ -1,0 +1,1619 @@
+{
+  "major_id": "IT",
+  "version": "1.0",
+  "status": "draft",
+  "assessment_type": "self_assessment",
+  "roadmaps": {
+    "IT01": {
+      "skill_name": "N\u1ec1n t\u1ea3ng l\u1eadp tr\u00ecnh",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. Vi\u1ebft 5 ch\u01b0\u01a1ng tr\u00ecnh nh\u1eadp d\u1eef li\u1ec7u, t\u00ednh to\u00e1n v\u00e0 xu\u1ea5t k\u1ebft qu\u1ea3.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. L\u1eadp tr\u00ecnh 6 b\u00e0i t\u1eadp \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 3,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. Vi\u1ebft ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd danh s\u00e1ch sinh vi\u00ean b\u1eb1ng h\u00e0m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd \u0111i\u1ec3m sinh vi\u00ean tr\u00ean console.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. S\u1eed d\u1ee5ng \u0111\u01b0\u1ee3c bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 ph\u00e9p to\u00e1n c\u01a1 b\u1ea3n.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. Vi\u1ebft 5 ch\u01b0\u01a1ng tr\u00ecnh nh\u1eadp d\u1eef li\u1ec7u, t\u00ednh to\u00e1n v\u00e0 xu\u1ea5t k\u1ebft qu\u1ea3.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. Gi\u1ea3i quy\u1ebft b\u00e0i to\u00e1n b\u1eb1ng if, for v\u00e0 while.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 4,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. L\u1eadp tr\u00ecnh 6 b\u00e0i t\u1eadp \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 5,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Bi\u1ebft chia ch\u01b0\u01a1ng tr\u00ecnh th\u00e0nh h\u00e0m v\u00e0 x\u1eed l\u00fd danh s\u00e1ch.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 6,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. Vi\u1ebft ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd danh s\u00e1ch sinh vi\u00ean b\u1eb1ng h\u00e0m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. K\u1ebft h\u1ee3p c\u00e1c ki\u1ebfn th\u1ee9c l\u1eadp tr\u00ecnh \u0111\u00e3 h\u1ecdc.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd \u0111i\u1ec3m sinh vi\u00ean tr\u00ean console.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. S\u1eed d\u1ee5ng \u0111\u01b0\u1ee3c bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 ph\u00e9p to\u00e1n c\u01a1 b\u1ea3n.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. Vi\u1ebft 5 ch\u01b0\u01a1ng tr\u00ecnh nh\u1eadp d\u1eef li\u1ec7u, t\u00ednh to\u00e1n v\u00e0 xu\u1ea5t k\u1ebft qu\u1ea3.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "Bi\u1ebfn, ki\u1ec3u d\u1eef li\u1ec7u v\u00e0 nh\u1eadp xu\u1ea5t",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 4/5 ch\u01b0\u01a1ng tr\u00ecnh ch\u1ea1y \u0111\u00fang.",
+            "deliverable": "5 ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 m\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 4,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. Gi\u1ea3i quy\u1ebft b\u00e0i to\u00e1n b\u1eb1ng if, for v\u00e0 while.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 5,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. L\u1eadp tr\u00ecnh 6 b\u00e0i t\u1eadp \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 6,
+            "topic": "C\u1ea5u tr\u00fac \u0111i\u1ec1u ki\u1ec7n v\u00e0 v\u00f2ng l\u1eb7p",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 5/6 b\u00e0i t\u1eadp \u0111\u00fang.",
+            "deliverable": "6 b\u00e0i t\u1eadp c\u00f3 k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 7,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Bi\u1ebft chia ch\u01b0\u01a1ng tr\u00ecnh th\u00e0nh h\u00e0m v\u00e0 x\u1eed l\u00fd danh s\u00e1ch.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 8,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. Vi\u1ebft ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd danh s\u00e1ch sinh vi\u00ean b\u1eb1ng h\u00e0m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 9,
+            "topic": "H\u00e0m v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u0110\u1ea1t \u00edt nh\u1ea5t 4/5 ca ki\u1ec3m th\u1eed.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. K\u1ebft h\u1ee3p c\u00e1c ki\u1ebfn th\u1ee9c l\u1eadp tr\u00ecnh \u0111\u00e3 h\u1ecdc.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd \u0111i\u1ec3m sinh vi\u00ean tr\u00ean console.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ef1 \u00e1n l\u1eadp tr\u00ecnh c\u01a1 b\u1ea3n",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00e1c ch\u1ee9c n\u0103ng th\u00eam, s\u1eeda, t\u00ecm ki\u1ebfm v\u00e0 t\u00ednh \u0111i\u1ec3m trung b\u00ecnh ho\u1ea1t \u0111\u1ed9ng \u0111\u00fang.",
+            "deliverable": "\u1ee8ng d\u1ee5ng, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ng\u1eafn."
+          }
+        ]
+      }
+    },
+    "IT02": {
+      "skill_name": "L\u1eadp tr\u00ecnh h\u01b0\u1edbng \u0111\u1ed1i t\u01b0\u1ee3ng",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. X\u00e2y d\u1ef1ng l\u1edbp SinhVien v\u00e0 t\u1ea1o 3 \u0111\u1ed1i t\u01b0\u1ee3ng.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o l\u1edbp NhanVien v\u1edbi constructor v\u00e0 thu\u1ed9c t\u00ednh private.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 3,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. Thi\u1ebft k\u1ebf l\u1edbp NhanVien, NhanVienFullTime v\u00e0 NhanVienPartTime.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. Hi\u1ec3u class, object, thu\u1ed9c t\u00ednh v\u00e0 ph\u01b0\u01a1ng th\u1ee9c.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. X\u00e2y d\u1ef1ng l\u1edbp SinhVien v\u00e0 t\u1ea1o 3 \u0111\u1ed1i t\u01b0\u1ee3ng.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. S\u1eed d\u1ee5ng constructor v\u00e0 ph\u1ea1m vi truy c\u1eadp.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 4,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o l\u1edbp NhanVien v\u1edbi constructor v\u00e0 thu\u1ed9c t\u00ednh private.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 5,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. \u00c1p d\u1ee5ng k\u1ebf th\u1eeba v\u00e0 ghi \u0111\u00e8 ph\u01b0\u01a1ng th\u1ee9c.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 6,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. Thi\u1ebft k\u1ebf l\u1edbp NhanVien, NhanVienFullTime v\u00e0 NhanVienPartTime.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Thi\u1ebft k\u1ebf \u1ee9ng d\u1ee5ng c\u00f3 nhi\u1ec1u l\u1edbp ph\u1ed1i h\u1ee3p.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. Hi\u1ec3u class, object, thu\u1ed9c t\u00ednh v\u00e0 ph\u01b0\u01a1ng th\u1ee9c.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. X\u00e2y d\u1ef1ng l\u1edbp SinhVien v\u00e0 t\u1ea1o 3 \u0111\u1ed1i t\u01b0\u1ee3ng.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "L\u1edbp v\u00e0 \u0111\u1ed1i t\u01b0\u1ee3ng",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Hi\u1ec3n th\u1ecb \u0111\u00fang th\u00f4ng tin c\u1ee7a 3 \u0111\u1ed1i t\u01b0\u1ee3ng.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 4,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. S\u1eed d\u1ee5ng constructor v\u00e0 ph\u1ea1m vi truy c\u1eadp.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 5,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o l\u1edbp NhanVien v\u1edbi constructor v\u00e0 thu\u1ed9c t\u00ednh private.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 6,
+            "topic": "Constructor v\u00e0 \u0111\u00f3ng g\u00f3i",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Kh\u1edfi t\u1ea1o v\u00e0 truy xu\u1ea5t d\u1eef li\u1ec7u \u0111\u00fang qua ph\u01b0\u01a1ng th\u1ee9c c\u00f4ng khai.",
+            "deliverable": "Ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd nh\u00e2n vi\u00ean."
+          },
+          {
+            "week": 7,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. \u00c1p d\u1ee5ng k\u1ebf th\u1eeba v\u00e0 ghi \u0111\u00e8 ph\u01b0\u01a1ng th\u1ee9c.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 8,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. Thi\u1ebft k\u1ebf l\u1edbp NhanVien, NhanVienFullTime v\u00e0 NhanVienPartTime.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 9,
+            "topic": "K\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Ph\u01b0\u01a1ng th\u1ee9c t\u00ednh l\u01b0\u01a1ng cho k\u1ebft qu\u1ea3 \u0111\u00fang v\u1edbi t\u1eebng lo\u1ea1i.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 m\u00e3 ngu\u1ed3n."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Thi\u1ebft k\u1ebf \u1ee9ng d\u1ee5ng c\u00f3 nhi\u1ec1u l\u1edbp ph\u1ed1i h\u1ee3p.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. X\u00e2y d\u1ef1ng \u1ee9ng d\u1ee5ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ef1 \u00e1n OOP",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u0110\u1ea1t \u00edt nh\u1ea5t 4/5 ca ki\u1ec3m th\u1eed.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 5 ca ki\u1ec3m th\u1eed."
+          }
+        ]
+      }
+    },
+    "IT03": {
+      "skill_name": "C\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 gi\u1ea3i thu\u1eadt",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. Vi\u1ebft 5 b\u00e0i t\u1eadp thao t\u00e1c tr\u00ean m\u1ea3ng v\u00e0 danh s\u00e1ch.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. C\u00e0i \u0111\u1eb7t stack, queue v\u00e0 m\u00f4 ph\u1ecfng h\u00e0ng \u0111\u1ee3i.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 3,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. Vi\u1ebft thu\u1eadt to\u00e1n v\u00e0 th\u1eed v\u1edbi 3 b\u1ed9 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 4,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. C\u00e0i \u0111\u1eb7t thu\u1eadt to\u00e1n Dijkstra tr\u00ean \u0111\u1ed3 th\u1ecb tr\u1ecdng s\u1ed1 kh\u00f4ng \u00e2m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. Hi\u1ec3u thao t\u00e1c duy\u1ec7t, th\u00eam, x\u00f3a v\u00e0 t\u00ecm ph\u1ea7n t\u1eed.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. Vi\u1ebft 5 b\u00e0i t\u1eadp thao t\u00e1c tr\u00ean m\u1ea3ng v\u00e0 danh s\u00e1ch.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. Ph\u00e2n bi\u1ec7t LIFO v\u00e0 FIFO.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 4,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. C\u00e0i \u0111\u1eb7t stack, queue v\u00e0 m\u00f4 ph\u1ecfng h\u00e0ng \u0111\u1ee3i.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 5,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. C\u00e0i \u0111\u1eb7t t\u00ecm ki\u1ebfm tuy\u1ebfn t\u00ednh, nh\u1ecb ph\u00e2n v\u00e0 s\u1eafp x\u1ebfp.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 6,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. Vi\u1ebft thu\u1eadt to\u00e1n v\u00e0 th\u1eed v\u1edbi 3 b\u1ed9 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 7,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Bi\u1ec3u di\u1ec5n \u0111\u1ed3 th\u1ecb v\u00e0 hi\u1ec3u \u0111\u01b0\u1eddng \u0111i ng\u1eafn nh\u1ea5t.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          },
+          {
+            "week": 8,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. C\u00e0i \u0111\u1eb7t thu\u1eadt to\u00e1n Dijkstra tr\u00ean \u0111\u1ed3 th\u1ecb tr\u1ecdng s\u1ed1 kh\u00f4ng \u00e2m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. Hi\u1ec3u thao t\u00e1c duy\u1ec7t, th\u00eam, x\u00f3a v\u00e0 t\u00ecm ph\u1ea7n t\u1eed.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 2,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. Vi\u1ebft 5 b\u00e0i t\u1eadp thao t\u00e1c tr\u00ean m\u1ea3ng v\u00e0 danh s\u00e1ch.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 3,
+            "topic": "M\u1ea3ng v\u00e0 danh s\u00e1ch",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 4/5 b\u00e0i t\u1eadp \u0111\u00fang.",
+            "deliverable": "M\u00e3 ngu\u1ed3n v\u00e0 k\u1ebft qu\u1ea3 ch\u1ea1y."
+          },
+          {
+            "week": 4,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. Ph\u00e2n bi\u1ec7t LIFO v\u00e0 FIFO.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 5,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. C\u00e0i \u0111\u1eb7t stack, queue v\u00e0 m\u00f4 ph\u1ecfng h\u00e0ng \u0111\u1ee3i.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 6,
+            "topic": "Stack v\u00e0 Queue",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Thao t\u00e1c th\u00eam, l\u1ea5y v\u00e0 ki\u1ec3m tra r\u1ed7ng \u0111\u00fang.",
+            "deliverable": "2 c\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 m\u00f4 ph\u1ecfng."
+          },
+          {
+            "week": 7,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. C\u00e0i \u0111\u1eb7t t\u00ecm ki\u1ebfm tuy\u1ebfn t\u00ednh, nh\u1ecb ph\u00e2n v\u00e0 s\u1eafp x\u1ebfp.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 8,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. Vi\u1ebft thu\u1eadt to\u00e1n v\u00e0 th\u1eed v\u1edbi 3 b\u1ed9 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 9,
+            "topic": "T\u00ecm ki\u1ebfm v\u00e0 s\u1eafp x\u1ebfp",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00e1c thu\u1eadt to\u00e1n tr\u1ea3 k\u1ebft qu\u1ea3 \u0111\u00fang tr\u00ean 3 b\u1ed9 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, b\u1ea3ng k\u1ebft qu\u1ea3 v\u00e0 ph\u00e2n t\u00edch \u0111\u1ed9 ph\u1ee9c t\u1ea1p."
+          },
+          {
+            "week": 10,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Bi\u1ec3u di\u1ec5n \u0111\u1ed3 th\u1ecb v\u00e0 hi\u1ec3u \u0111\u01b0\u1eddng \u0111i ng\u1eafn nh\u1ea5t.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          },
+          {
+            "week": 11,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. C\u00e0i \u0111\u1eb7t thu\u1eadt to\u00e1n Dijkstra tr\u00ean \u0111\u1ed3 th\u1ecb tr\u1ecdng s\u1ed1 kh\u00f4ng \u00e2m.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          },
+          {
+            "week": 12,
+            "topic": "\u0110\u1ed3 th\u1ecb v\u00e0 b\u00e0i to\u00e1n \u0111\u01b0\u1eddng \u0111i",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Kho\u1ea3ng c\u00e1ch \u0111\u00fang tr\u00ean \u00edt nh\u1ea5t 3 tr\u01b0\u1eddng h\u1ee3p ki\u1ec3m th\u1eed.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, \u0111\u1ed3 th\u1ecb m\u1eabu v\u00e0 b\u1ea3ng kho\u1ea3ng c\u00e1ch."
+          }
+        ]
+      }
+    },
+    "IT04": {
+      "skill_name": "C\u01a1 s\u1edf d\u1eef li\u1ec7u v\u00e0 SQL",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. Thi\u1ebft k\u1ebf CSDL qu\u1ea3n l\u00fd sinh vi\u00ean g\u1ed3m \u00edt nh\u1ea5t 4 b\u1ea3ng.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 2,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c hi\u1ec7n 10 truy v\u1ea5n tr\u00ean d\u1eef li\u1ec7u m\u1eabu.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 3,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. Vi\u1ebft 5 truy v\u1ea5n JOIN v\u00e0 ph\u00e2n t\u00edch chu\u1ea9n h\u00f3a \u0111\u1ebfn 3NF.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. X\u00e2y d\u1ef1ng CSDL qu\u1ea3n l\u00fd b\u00e1n h\u00e0ng v\u00e0 ki\u1ec3m th\u1eed.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. X\u00e1c \u0111\u1ecbnh b\u1ea3ng, kh\u00f3a ch\u00ednh v\u00e0 kh\u00f3a ngo\u1ea1i.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 2,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. Thi\u1ebft k\u1ebf CSDL qu\u1ea3n l\u00fd sinh vi\u00ean g\u1ed3m \u00edt nh\u1ea5t 4 b\u1ea3ng.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 3,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. Vi\u1ebft truy v\u1ea5n SELECT, WHERE, ORDER BY v\u00e0 GROUP BY.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 4,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c hi\u1ec7n 10 truy v\u1ea5n tr\u00ean d\u1eef li\u1ec7u m\u1eabu.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 5,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. K\u1ebft h\u1ee3p b\u1ea3ng v\u00e0 gi\u1ea3m d\u01b0 th\u1eeba d\u1eef li\u1ec7u.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 6,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. Vi\u1ebft 5 truy v\u1ea5n JOIN v\u00e0 ph\u00e2n t\u00edch chu\u1ea9n h\u00f3a \u0111\u1ebfn 3NF.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Tri\u1ec3n khai CSDL cho \u1ee9ng d\u1ee5ng th\u1ef1c t\u1ebf.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. X\u00e2y d\u1ef1ng CSDL qu\u1ea3n l\u00fd b\u00e1n h\u00e0ng v\u00e0 ki\u1ec3m th\u1eed.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. X\u00e1c \u0111\u1ecbnh b\u1ea3ng, kh\u00f3a ch\u00ednh v\u00e0 kh\u00f3a ngo\u1ea1i.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 2,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. Thi\u1ebft k\u1ebf CSDL qu\u1ea3n l\u00fd sinh vi\u00ean g\u1ed3m \u00edt nh\u1ea5t 4 b\u1ea3ng.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 3,
+            "topic": "M\u00f4 h\u00ecnh d\u1eef li\u1ec7u quan h\u1ec7",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00e1c kh\u00f3a v\u00e0 quan h\u1ec7 h\u1ee3p l\u00fd.",
+            "deliverable": "ERD v\u00e0 script t\u1ea1o b\u1ea3ng."
+          },
+          {
+            "week": 4,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. Vi\u1ebft truy v\u1ea5n SELECT, WHERE, ORDER BY v\u00e0 GROUP BY.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 5,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c hi\u1ec7n 10 truy v\u1ea5n tr\u00ean d\u1eef li\u1ec7u m\u1eabu.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 6,
+            "topic": "SQL c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 8/10 truy v\u1ea5n \u0111\u00fang.",
+            "deliverable": "File SQL v\u00e0 k\u1ebft qu\u1ea3 truy v\u1ea5n."
+          },
+          {
+            "week": 7,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. K\u1ebft h\u1ee3p b\u1ea3ng v\u00e0 gi\u1ea3m d\u01b0 th\u1eeba d\u1eef li\u1ec7u.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 8,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. Vi\u1ebft 5 truy v\u1ea5n JOIN v\u00e0 ph\u00e2n t\u00edch chu\u1ea9n h\u00f3a \u0111\u1ebfn 3NF.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 9,
+            "topic": "JOIN v\u00e0 chu\u1ea9n h\u00f3a",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 4/5 JOIN \u0111\u00fang v\u00e0 gi\u1ea3i th\u00edch \u0111\u01b0\u1ee3c 3NF.",
+            "deliverable": "File SQL v\u00e0 b\u00e1o c\u00e1o chu\u1ea9n h\u00f3a."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Tri\u1ec3n khai CSDL cho \u1ee9ng d\u1ee5ng th\u1ef1c t\u1ebf.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. X\u00e2y d\u1ef1ng CSDL qu\u1ea3n l\u00fd b\u00e1n h\u00e0ng v\u00e0 ki\u1ec3m th\u1eed.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ef1 \u00e1n c\u01a1 s\u1edf d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: T\u1ea1o b\u1ea3ng th\u00e0nh c\u00f4ng, r\u00e0ng bu\u1ed9c h\u1ee3p l\u00fd v\u00e0 5 truy v\u1ea5n ch\u1ea1y \u0111\u00fang.",
+            "deliverable": "ERD, script SQL, d\u1eef li\u1ec7u m\u1eabu v\u00e0 5 truy v\u1ea5n."
+          }
+        ]
+      }
+    },
+    "IT05": {
+      "skill_name": "Ph\u00e1t tri\u1ec3n \u1ee9ng d\u1ee5ng Web",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. T\u1ea1o trang h\u1ed3 s\u01a1 c\u00e1 nh\u00e2n b\u1eb1ng HTML v\u00e0 CSS.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 2,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o \u1ee9ng d\u1ee5ng danh s\u00e1ch c\u00f4ng vi\u1ec7c.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 3,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. X\u00e2y d\u1ef1ng API CRUD \u0111\u01a1n gi\u1ea3n v\u00e0 g\u1ecdi t\u1eeb frontend.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. X\u00e2y d\u1ef1ng website qu\u1ea3n l\u00fd c\u00f4ng vi\u1ec7c.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. X\u00e2y d\u1ef1ng trang web c\u00f3 c\u1ea5u tr\u00fac v\u00e0 b\u1ed1 c\u1ee5c responsive.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 2,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. T\u1ea1o trang h\u1ed3 s\u01a1 c\u00e1 nh\u00e2n b\u1eb1ng HTML v\u00e0 CSS.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 3,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. X\u1eed l\u00fd s\u1ef1 ki\u1ec7n v\u00e0 c\u1eadp nh\u1eadt giao di\u1ec7n b\u1eb1ng JavaScript.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 4,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o \u1ee9ng d\u1ee5ng danh s\u00e1ch c\u00f4ng vi\u1ec7c.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 5,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Hi\u1ec3u request, response v\u00e0 giao ti\u1ebfp JSON.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 6,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. X\u00e2y d\u1ef1ng API CRUD \u0111\u01a1n gi\u1ea3n v\u00e0 g\u1ecdi t\u1eeb frontend.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. K\u1ebft n\u1ed1i giao di\u1ec7n, API v\u00e0 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. X\u00e2y d\u1ef1ng website qu\u1ea3n l\u00fd c\u00f4ng vi\u1ec7c.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. X\u00e2y d\u1ef1ng trang web c\u00f3 c\u1ea5u tr\u00fac v\u00e0 b\u1ed1 c\u1ee5c responsive.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 2,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. T\u1ea1o trang h\u1ed3 s\u01a1 c\u00e1 nh\u00e2n b\u1eb1ng HTML v\u00e0 CSS.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 3,
+            "topic": "HTML v\u00e0 CSS",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Hi\u1ec3n th\u1ecb ph\u00f9 h\u1ee3p tr\u00ean m\u00e0n h\u00ecnh desktop v\u00e0 mobile.",
+            "deliverable": "Website g\u1ed3m \u00edt nh\u1ea5t 3 khu v\u1ef1c n\u1ed9i dung."
+          },
+          {
+            "week": 4,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. X\u1eed l\u00fd s\u1ef1 ki\u1ec7n v\u00e0 c\u1eadp nh\u1eadt giao di\u1ec7n b\u1eb1ng JavaScript.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 5,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. T\u1ea1o \u1ee9ng d\u1ee5ng danh s\u00e1ch c\u00f4ng vi\u1ec7c.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 6,
+            "topic": "JavaScript v\u00e0 DOM",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Ba ch\u1ee9c n\u0103ng ho\u1ea1t \u0111\u1ed9ng \u0111\u00fang.",
+            "deliverable": "Website c\u00f3 th\u00eam, x\u00f3a v\u00e0 \u0111\u00e1nh d\u1ea5u ho\u00e0n th\u00e0nh."
+          },
+          {
+            "week": 7,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Hi\u1ec3u request, response v\u00e0 giao ti\u1ebfp JSON.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 8,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. X\u00e2y d\u1ef1ng API CRUD \u0111\u01a1n gi\u1ea3n v\u00e0 g\u1ecdi t\u1eeb frontend.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 9,
+            "topic": "HTTP, API v\u00e0 Backend",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: GET, POST, PUT v\u00e0 DELETE \u0111\u01b0\u1ee3c ki\u1ec3m th\u1eed th\u00e0nh c\u00f4ng.",
+            "deliverable": "Backend, frontend v\u00e0 b\u1ed9 th\u1eed API."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. K\u1ebft n\u1ed1i giao di\u1ec7n, API v\u00e0 d\u1eef li\u1ec7u.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. X\u00e2y d\u1ef1ng website qu\u1ea3n l\u00fd c\u00f4ng vi\u1ec7c.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ef1 \u00e1n Web ho\u00e0n ch\u1ec9nh",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Th\u00eam, s\u1eeda, x\u00f3a, xem d\u1eef li\u1ec7u ho\u1ea1t \u0111\u1ed9ng \u0111\u00fang.",
+            "deliverable": "M\u00e3 ngu\u1ed3n, h\u01b0\u1edbng d\u1eabn ch\u1ea1y v\u00e0 b\u00e1o c\u00e1o ki\u1ec3m th\u1eed."
+          }
+        ]
+      }
+    },
+    "IT06": {
+      "skill_name": "M\u1ea1ng m\u00e1y t\u00ednh",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. L\u1eadp b\u1ea3ng so s\u00e1nh OSI/TCP-IP v\u00e0 ph\u00e2n t\u00edch 5 giao th\u1ee9c.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 2,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Gi\u1ea3i 10 b\u00e0i chia subnet IPv4.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 3,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. D\u1ef1ng m\u00f4 h\u00ecnh 3 VLAN trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. Tri\u1ec3n khai m\u1ea1ng c\u00f3 DHCP, DNS, Web trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. Ph\u00e2n bi\u1ec7t c\u00e1c t\u1ea7ng m\u1ea1ng v\u00e0 giao th\u1ee9c ph\u1ed5 bi\u1ebfn.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 2,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. L\u1eadp b\u1ea3ng so s\u00e1nh OSI/TCP-IP v\u00e0 ph\u00e2n t\u00edch 5 giao th\u1ee9c.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 3,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. T\u00ednh \u0111\u1ecba ch\u1ec9 m\u1ea1ng, broadcast v\u00e0 d\u1ea3i host.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 4,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Gi\u1ea3i 10 b\u00e0i chia subnet IPv4.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 5,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Hi\u1ec3u VLAN v\u00e0 \u0111\u1ecbnh tuy\u1ebfn gi\u1eefa c\u00e1c m\u1ea1ng.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 6,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. D\u1ef1ng m\u00f4 h\u00ecnh 3 VLAN trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. C\u1ea5u h\u00ecnh DHCP, DNS v\u00e0 ki\u1ec3m tra k\u1ebft n\u1ed1i.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. Tri\u1ec3n khai m\u1ea1ng c\u00f3 DHCP, DNS, Web trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. Ph\u00e2n bi\u1ec7t c\u00e1c t\u1ea7ng m\u1ea1ng v\u00e0 giao th\u1ee9c ph\u1ed5 bi\u1ebfn.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 2,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. L\u1eadp b\u1ea3ng so s\u00e1nh OSI/TCP-IP v\u00e0 ph\u00e2n t\u00edch 5 giao th\u1ee9c.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 3,
+            "topic": "M\u00f4 h\u00ecnh OSI v\u00e0 TCP/IP",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Ph\u00e2n lo\u1ea1i \u0111\u00fang \u00edt nh\u1ea5t 4/5 giao th\u1ee9c.",
+            "deliverable": "B\u1ea3ng so s\u00e1nh v\u00e0 s\u01a1 \u0111\u1ed3 giao th\u1ee9c."
+          },
+          {
+            "week": 4,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. T\u00ednh \u0111\u1ecba ch\u1ec9 m\u1ea1ng, broadcast v\u00e0 d\u1ea3i host.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 5,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Gi\u1ea3i 10 b\u00e0i chia subnet IPv4.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 6,
+            "topic": "\u0110\u1ecba ch\u1ec9 IP v\u00e0 Subnet",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 8/10 b\u00e0i \u0111\u00fang.",
+            "deliverable": "B\u1ea3ng t\u00ednh subnet c\u00f3 l\u1eddi gi\u1ea3i."
+          },
+          {
+            "week": 7,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Hi\u1ec3u VLAN v\u00e0 \u0111\u1ecbnh tuy\u1ebfn gi\u1eefa c\u00e1c m\u1ea1ng.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 8,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. D\u1ef1ng m\u00f4 h\u00ecnh 3 VLAN trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 9,
+            "topic": "Switching, VLAN v\u00e0 Routing",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00e1c VLAN li\u00ean l\u1ea1c theo \u0111\u00fang c\u1ea5u h\u00ecnh \u0111\u1ecbnh tuy\u1ebfn.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 s\u01a1 \u0111\u1ed3 \u0111\u1ecba ch\u1ec9 IP."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. C\u1ea5u h\u00ecnh DHCP, DNS v\u00e0 ki\u1ec3m tra k\u1ebft n\u1ed1i.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. Tri\u1ec3n khai m\u1ea1ng c\u00f3 DHCP, DNS, Web trong Packet Tracer.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ecbch v\u1ee5 m\u1ea1ng v\u00e0 ki\u1ec3m th\u1eed",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Client nh\u1eadn IP v\u00e0 truy c\u1eadp Web b\u1eb1ng t\u00ean mi\u1ec1n.",
+            "deliverable": "File m\u00f4 ph\u1ecfng v\u00e0 \u1ea3nh k\u1ebft qu\u1ea3 ki\u1ec3m th\u1eed."
+          }
+        ]
+      }
+    },
+    "IT07": {
+      "skill_name": "H\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 h\u1ec7 th\u1ed1ng",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. L\u1eadp s\u01a1 \u0111\u1ed3 th\u00e0nh ph\u1ea7n h\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 quan s\u00e1t ti\u1ebfn tr\u00ecnh.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 2,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c h\u00e0nh 15 l\u1ec7nh Linux trong m\u00e1y \u1ea3o.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 3,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. T\u1ea1o user, group v\u00e0 c\u1ea5u h\u00ecnh quy\u1ec1n th\u01b0 m\u1ee5c th\u1eed nghi\u1ec7m.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. C\u00e0i m\u1ed9t d\u1ecbch v\u1ee5 th\u1eed nghi\u1ec7m, ki\u1ec3m tra log v\u00e0 x\u1eed l\u00fd l\u1ed7i gi\u1ea3 l\u1eadp.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. Hi\u1ec3u ti\u1ebfn tr\u00ecnh, b\u1ed9 nh\u1edb, file v\u00e0 d\u1ecbch v\u1ee5.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 2,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. L\u1eadp s\u01a1 \u0111\u1ed3 th\u00e0nh ph\u1ea7n h\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 quan s\u00e1t ti\u1ebfn tr\u00ecnh.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 3,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. Thao t\u00e1c v\u1edbi file, th\u01b0 m\u1ee5c v\u00e0 ti\u1ebfn tr\u00ecnh.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 4,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c h\u00e0nh 15 l\u1ec7nh Linux trong m\u00e1y \u1ea3o.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 5,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Qu\u1ea3n l\u00fd user, group v\u00e0 quy\u1ec1n truy c\u1eadp.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 6,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. T\u1ea1o user, group v\u00e0 c\u1ea5u h\u00ecnh quy\u1ec1n th\u01b0 m\u1ee5c th\u1eed nghi\u1ec7m.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Ki\u1ec3m tra d\u1ecbch v\u1ee5, log v\u00e0 t\u00e0i nguy\u00ean h\u1ec7 th\u1ed1ng.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. C\u00e0i m\u1ed9t d\u1ecbch v\u1ee5 th\u1eed nghi\u1ec7m, ki\u1ec3m tra log v\u00e0 x\u1eed l\u00fd l\u1ed7i gi\u1ea3 l\u1eadp.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. Hi\u1ec3u ti\u1ebfn tr\u00ecnh, b\u1ed9 nh\u1edb, file v\u00e0 d\u1ecbch v\u1ee5.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 2,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. L\u1eadp s\u01a1 \u0111\u1ed3 th\u00e0nh ph\u1ea7n h\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 quan s\u00e1t ti\u1ebfn tr\u00ecnh.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 3,
+            "topic": "Ki\u1ebfn tr\u00fac h\u1ec7 \u0111i\u1ec1u h\u00e0nh",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Gi\u1ea3i th\u00edch \u0111\u00fang vai tr\u00f2 c\u1ee7a 4 th\u00e0nh ph\u1ea7n.",
+            "deliverable": "S\u01a1 \u0111\u1ed3 v\u00e0 b\u00e1o c\u00e1o quan s\u00e1t."
+          },
+          {
+            "week": 4,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. Thao t\u00e1c v\u1edbi file, th\u01b0 m\u1ee5c v\u00e0 ti\u1ebfn tr\u00ecnh.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 5,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Th\u1ef1c h\u00e0nh 15 l\u1ec7nh Linux trong m\u00e1y \u1ea3o.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 6,
+            "topic": "L\u1ec7nh Linux c\u01a1 b\u1ea3n",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: \u00cdt nh\u1ea5t 12/15 l\u1ec7nh ch\u1ea1y \u0111\u00fang.",
+            "deliverable": "Nh\u1eadt k\u00fd l\u1ec7nh v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c thi."
+          },
+          {
+            "week": 7,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Qu\u1ea3n l\u00fd user, group v\u00e0 quy\u1ec1n truy c\u1eadp.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 8,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. T\u1ea1o user, group v\u00e0 c\u1ea5u h\u00ecnh quy\u1ec1n th\u01b0 m\u1ee5c th\u1eed nghi\u1ec7m.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 9,
+            "topic": "Ng\u01b0\u1eddi d\u00f9ng v\u00e0 ph\u00e2n quy\u1ec1n",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Quy\u1ec1n \u0111\u1ecdc, ghi v\u00e0 th\u1ef1c thi \u0111\u00fang theo y\u00eau c\u1ea7u.",
+            "deliverable": "Script l\u1ec7nh v\u00e0 b\u1ea3ng quy\u1ec1n."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Ki\u1ec3m tra d\u1ecbch v\u1ee5, log v\u00e0 t\u00e0i nguy\u00ean h\u1ec7 th\u1ed1ng.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. C\u00e0i m\u1ed9t d\u1ecbch v\u1ee5 th\u1eed nghi\u1ec7m, ki\u1ec3m tra log v\u00e0 x\u1eed l\u00fd l\u1ed7i gi\u1ea3 l\u1eadp.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ecbch v\u1ee5 v\u00e0 x\u1eed l\u00fd s\u1ef1 c\u1ed1",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: D\u1ecbch v\u1ee5 ch\u1ea1y \u0111\u00fang v\u00e0 m\u00f4 t\u1ea3 \u0111\u01b0\u1ee3c nguy\u00ean nh\u00e2n l\u1ed7i.",
+            "deliverable": "Nh\u1eadt k\u00fd thao t\u00e1c v\u00e0 b\u00e1o c\u00e1o x\u1eed l\u00fd s\u1ef1 c\u1ed1."
+          }
+        ]
+      }
+    },
+    "IT08": {
+      "skill_name": "C\u00f4ng ngh\u1ec7 ph\u1ea7n m\u1ec1m v\u00e0 Git",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. Vi\u1ebft y\u00eau c\u1ea7u v\u00e0 v\u1ebd Use Case cho h\u1ec7 th\u1ed1ng \u0111\u1eb7t l\u1ecbch.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 2,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Thi\u1ebft k\u1ebf h\u1ec7 th\u1ed1ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n b\u1eb1ng UML.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 3,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. T\u1ea1o repository, nh\u00e1nh t\u00ednh n\u0103ng v\u00e0 h\u1ee3p nh\u1ea5t thay \u0111\u1ed5i.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 4,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. Thi\u1ebft k\u1ebf 10 test case cho m\u1ed9t ch\u1ee9c n\u0103ng CRUD.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. Ph\u00e2n t\u00edch y\u00eau c\u1ea7u ch\u1ee9c n\u0103ng v\u00e0 phi ch\u1ee9c n\u0103ng.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 2,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. Vi\u1ebft y\u00eau c\u1ea7u v\u00e0 v\u1ebd Use Case cho h\u1ec7 th\u1ed1ng \u0111\u1eb7t l\u1ecbch.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 3,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. S\u1eed d\u1ee5ng s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 s\u01a1 \u0111\u1ed3 tu\u1ea7n t\u1ef1.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 4,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Thi\u1ebft k\u1ebf h\u1ec7 th\u1ed1ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n b\u1eb1ng UML.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 5,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Th\u1ef1c hi\u1ec7n commit, branch v\u00e0 merge.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 6,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. T\u1ea1o repository, nh\u00e1nh t\u00ednh n\u0103ng v\u00e0 h\u1ee3p nh\u1ea5t thay \u0111\u1ed5i.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 7,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Vi\u1ebft test case v\u00e0 ghi nh\u1eadn l\u1ed7i.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 8,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. Thi\u1ebft k\u1ebf 10 test case cho m\u1ed9t ch\u1ee9c n\u0103ng CRUD.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. Ph\u00e2n t\u00edch y\u00eau c\u1ea7u ch\u1ee9c n\u0103ng v\u00e0 phi ch\u1ee9c n\u0103ng.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 2,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. Vi\u1ebft y\u00eau c\u1ea7u v\u00e0 v\u1ebd Use Case cho h\u1ec7 th\u1ed1ng \u0111\u1eb7t l\u1ecbch.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 3,
+            "topic": "Y\u00eau c\u1ea7u v\u00e0 Use Case",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00f3 \u00edt nh\u1ea5t 5 y\u00eau c\u1ea7u ch\u1ee9c n\u0103ng v\u00e0 3 phi ch\u1ee9c n\u0103ng.",
+            "deliverable": "T\u00e0i li\u1ec7u y\u00eau c\u1ea7u v\u00e0 s\u01a1 \u0111\u1ed3 Use Case."
+          },
+          {
+            "week": 4,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. S\u1eed d\u1ee5ng s\u01a1 \u0111\u1ed3 l\u1edbp v\u00e0 s\u01a1 \u0111\u1ed3 tu\u1ea7n t\u1ef1.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 5,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Thi\u1ebft k\u1ebf h\u1ec7 th\u1ed1ng qu\u1ea3n l\u00fd th\u01b0 vi\u1ec7n b\u1eb1ng UML.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 6,
+            "topic": "Thi\u1ebft k\u1ebf ph\u1ea7n m\u1ec1m",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00e1c l\u1edbp, quan h\u1ec7 v\u00e0 lu\u1ed3ng ch\u00ednh nh\u1ea5t qu\u00e1n.",
+            "deliverable": "Class Diagram v\u00e0 Sequence Diagram."
+          },
+          {
+            "week": 7,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Th\u1ef1c hi\u1ec7n commit, branch v\u00e0 merge.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 8,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. T\u1ea1o repository, nh\u00e1nh t\u00ednh n\u0103ng v\u00e0 h\u1ee3p nh\u1ea5t thay \u0111\u1ed5i.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 9,
+            "topic": "Git v\u00e0 qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00f3 \u00edt nh\u1ea5t 5 commit v\u00e0 1 merge th\u00e0nh c\u00f4ng.",
+            "deliverable": "Repository v\u00e0 l\u1ecbch s\u1eed commit."
+          },
+          {
+            "week": 10,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Vi\u1ebft test case v\u00e0 ghi nh\u1eadn l\u1ed7i.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 11,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. Thi\u1ebft k\u1ebf 10 test case cho m\u1ed9t ch\u1ee9c n\u0103ng CRUD.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 12,
+            "topic": "Ki\u1ec3m th\u1eed ph\u1ea7n m\u1ec1m",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00f3 \u0111\u1ee7 \u0111\u1ea7u v\u00e0o, k\u1ebft qu\u1ea3 mong \u0111\u1ee3i v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c t\u1ebf.",
+            "deliverable": "B\u1ea3ng test case v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ]
+      }
+    },
+    "IT09": {
+      "skill_name": "D\u1eef li\u1ec7u v\u00e0 tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o",
+      "durations": {
+        "4": [
+          {
+            "week": 1,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh n\u1ec1n t\u1ea3ng. D\u00f9ng pandas x\u1eed l\u00fd gi\u00e1 tr\u1ecb thi\u1ebfu v\u00e0 d\u1eef li\u1ec7u tr\u00f9ng.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 2,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "H\u1ecdc ki\u1ebfn th\u1ee9c v\u00e0 th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Ph\u00e2n t\u00edch dataset b\u1eb1ng pandas v\u00e0 matplotlib.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 3,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp v\u00e0 ki\u1ec3m th\u1eed k\u1ebft qu\u1ea3. Hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh ph\u00e2n lo\u1ea1i tr\u00ean dataset c\u00f3 nh\u00e3n.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 4,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n s\u1ea3n ph\u1ea9m v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. X\u00e2y d\u1ef1ng d\u1ef1 \u00e1n d\u1ef1 \u0111o\u00e1n tr\u00ean d\u1eef li\u1ec7u c\u00f4ng khai ph\u00f9 h\u1ee3p.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ],
+        "8": [
+          {
+            "week": 1,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u kh\u00e1i ni\u1ec7m v\u00e0 v\u00ed d\u1ee5. \u0110\u1ecdc v\u00e0 l\u00e0m s\u1ea1ch d\u1eef li\u1ec7u d\u1ea1ng b\u1ea3ng.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 2,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh b\u00e0i t\u1eadp n\u1ec1n t\u1ea3ng. D\u00f9ng pandas x\u1eed l\u00fd gi\u00e1 tr\u1ecb thi\u1ebfu v\u00e0 d\u1eef li\u1ec7u tr\u00f9ng.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 3,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt v\u00e0 quy tr\u00ecnh. T\u00ednh th\u1ed1ng k\u00ea m\u00f4 t\u1ea3 v\u00e0 x\u00e2y d\u1ef1ng bi\u1ec3u \u0111\u1ed3.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 4,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Ph\u00e2n t\u00edch dataset b\u1eb1ng pandas v\u00e0 matplotlib.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 5,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp \u1ee9ng d\u1ee5ng. Hi\u1ec3u quy tr\u00ecnh chia t\u1eadp v\u00e0 hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 6,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "Ki\u1ec3m th\u1eed v\u00e0 s\u1eeda l\u1ed7i. Hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh ph\u00e2n lo\u1ea1i tr\u00ean dataset c\u00f3 nh\u00e3n.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 7,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Tri\u1ec3n khai s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Ho\u00e0n thi\u1ec7n quy tr\u00ecnh d\u1eef li\u1ec7u \u0111\u1ebfn \u0111\u00e1nh gi\u00e1 m\u00f4 h\u00ecnh.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 8,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n, \u0111\u00e1nh gi\u00e1 v\u00e0 b\u00e1o c\u00e1o. X\u00e2y d\u1ef1ng d\u1ef1 \u00e1n d\u1ef1 \u0111o\u00e1n tr\u00ean d\u1eef li\u1ec7u c\u00f4ng khai ph\u00f9 h\u1ee3p.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ],
+        "12": [
+          {
+            "week": 1,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "T\u00ecm hi\u1ec3u l\u00fd thuy\u1ebft v\u00e0 thu\u1eadt ng\u1eef. \u0110\u1ecdc v\u00e0 l\u00e0m s\u1ea1ch d\u1eef li\u1ec7u d\u1ea1ng b\u1ea3ng.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 2,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "Th\u1ef1c h\u00e0nh v\u00ed d\u1ee5 c\u01a1 b\u1ea3n. D\u00f9ng pandas x\u1eed l\u00fd gi\u00e1 tr\u1ecb thi\u1ebfu v\u00e0 d\u1eef li\u1ec7u tr\u00f9ng.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 3,
+            "topic": "Python x\u1eed l\u00fd d\u1eef li\u1ec7u",
+            "phase": 1,
+            "activity": "Luy\u1ec7n t\u1eadp v\u00e0 ki\u1ec3m tra ki\u1ebfn th\u1ee9c. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Kh\u00f4ng c\u00f2n b\u1ea3n ghi tr\u00f9ng v\u00e0 c\u00f3 b\u00e1o c\u00e1o gi\u00e1 tr\u1ecb thi\u1ebfu.",
+            "deliverable": "Notebook v\u00e0 b\u1ea3ng d\u1eef li\u1ec7u sau x\u1eed l\u00fd."
+          },
+          {
+            "week": 4,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "T\u00ecm hi\u1ec3u k\u1ef9 thu\u1eadt m\u1edbi. T\u00ednh th\u1ed1ng k\u00ea m\u00f4 t\u1ea3 v\u00e0 x\u00e2y d\u1ef1ng bi\u1ec3u \u0111\u1ed3.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 5,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "Th\u1ef1c h\u00e0nh c\u00f3 h\u01b0\u1edbng d\u1eabn. Ph\u00e2n t\u00edch dataset b\u1eb1ng pandas v\u00e0 matplotlib.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 6,
+            "topic": "Th\u1ed1ng k\u00ea v\u00e0 tr\u1ef1c quan h\u00f3a",
+            "phase": 2,
+            "activity": "Gi\u1ea3i b\u00e0i t\u1eadp m\u1edf r\u1ed9ng. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: Bi\u1ec3u \u0111\u1ed3 c\u00f3 nh\u00e3n r\u00f5 r\u00e0ng v\u00e0 di\u1ec5n gi\u1ea3i \u0111\u00fang.",
+            "deliverable": "Notebook v\u1edbi \u00edt nh\u1ea5t 3 bi\u1ec3u \u0111\u1ed3."
+          },
+          {
+            "week": 7,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u b\u00e0i t\u1eadp. Hi\u1ec3u quy tr\u00ecnh chia t\u1eadp v\u00e0 hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 8,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "Tri\u1ec3n khai v\u00e0 ki\u1ec3m th\u1eed. Hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh ph\u00e2n lo\u1ea1i tr\u00ean dataset c\u00f3 nh\u00e3n.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 9,
+            "topic": "Machine Learning c\u01a1 b\u1ea3n",
+            "phase": 3,
+            "activity": "S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i ti\u1ebfn. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00f3 chia train/test v\u00e0 b\u00e1o c\u00e1o accuracy, precision, recall.",
+            "deliverable": "Notebook, d\u1ef1 \u0111o\u00e1n v\u00e0 b\u1ea3ng ch\u1ec9 s\u1ed1 \u0111\u00e1nh gi\u00e1."
+          },
+          {
+            "week": 10,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Thi\u1ebft k\u1ebf s\u1ea3n ph\u1ea9m t\u1ed5ng h\u1ee3p. Ho\u00e0n thi\u1ec7n quy tr\u00ecnh d\u1eef li\u1ec7u \u0111\u1ebfn \u0111\u00e1nh gi\u00e1 m\u00f4 h\u00ecnh.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 11,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "Ho\u00e0n thi\u1ec7n v\u00e0 ki\u1ec3m th\u1eed s\u1ea3n ph\u1ea9m. X\u00e2y d\u1ef1ng d\u1ef1 \u00e1n d\u1ef1 \u0111o\u00e1n tr\u00ean d\u1eef li\u1ec7u c\u00f4ng khai ph\u00f9 h\u1ee3p.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          },
+          {
+            "week": 12,
+            "topic": "D\u1ef1 \u00e1n d\u1eef li\u1ec7u",
+            "phase": 4,
+            "activity": "B\u00e1o c\u00e1o k\u1ebft qu\u1ea3 v\u00e0 t\u1ef1 \u0111\u00e1nh gi\u00e1. \u0110\u1ed1i chi\u1ebfu s\u1ea3n ph\u1ea9m v\u1edbi ti\u00eau ch\u00ed: C\u00f3 ti\u1ec1n x\u1eed l\u00fd, m\u00f4 h\u00ecnh, \u0111\u00e1nh gi\u00e1 v\u00e0 n\u00eau h\u1ea1n ch\u1ebf.",
+            "deliverable": "Notebook, README v\u00e0 b\u00e1o c\u00e1o k\u1ebft qu\u1ea3."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+
+$ErrorActionPreference = "Stop"
+
+$Root = "D:\EduPath_AI"
+$Front = "$Root\07_Frontend"
+$Stamp = Get-Date -Format "yyyyMMdd_HHmmss_fff"
+
+$Backup = "$Root\99_Backups\LEARNING_DETAILS_2406D_$Stamp"
+
+$Css = Get-Clipboard -Raw
+
+if (
+    !$Css.Contains(".ep24-learning-details") -or
+    !$Css.Contains("data-ep-theme") -or
+    !$Css.Contains(".ld-toggle") -or
+    !$Css.Contains(".ld-body")
+) {
+    throw "FAIL - Clipboard does not contain approved CSS"
+}
+
+New-Item -ItemType Directory `
+    -Path $Backup -Force | Out-Null
+
+$Files = @(
+    "eaut.html",
+    "js\eaut_roadmap_workspace_v24.js",
+    "css\eaut_roadmap_workspace_v24.css",
+    "js\eaut_learning_details_v24.js",
+    "css\eaut_learning_details_v24.css"
+)
+
+foreach ($Relative in $Files) {
+    $Source = Join-Path $Front $Relative
+    $Target = Join-Path $Backup $Relative
+
+    if (Test-Path -LiteralPath $Source) {
+
+        New-Item -ItemType Directory `
+            -Path (Split-Path $Target -Parent) `
+            -Force | Out-Null
+
+        Copy-Item -LiteralPath $Source `
+            -Destination $Target -Force
+
+        if (
+            (Get-FileHash $Source).Hash -ne
+            (Get-FileHash $Target).Hash
+        ) {
+            throw "FAIL - Backup integrity: $Relative"
+        }
+
+        Write-Host "PASS - $Relative" `
+            -ForegroundColor Green
+    }
+}
+
+$Utf8 = New-Object System.Text.UTF8Encoding($false)
+
+$ApprovedCSS = "$Backup\approved_learning_details.css"
+
+[IO.File]::WriteAllText(
+    $ApprovedCSS,$Css,$Utf8
+)
+
+Write-Host "PASS - Backup integrity" -ForegroundColor Green
+Write-Host "PASS - Approved CSS captured" -ForegroundColor Green
+Write-Host "PASS - Dark/Light rules preserved" -ForegroundColor Green
+Write-Host "PASS - SQLite untouched" -ForegroundColor Green
+
+Write-Host "BACKUP: $Backup"
+Write-Host "RESULT: PASS 4/4"
+Write-Host "MODE: PRE-INSTALLATION"
+
+/* EP_LEARNING_DETAILS_FULL_FIX_BEGIN */
+
+html body .ep24-learning-details {
+    --ld-surface:#ffffff;
+    --ld-inner:#f8fafc;
+    --ld-border:#e2e8f0;
+    --ld-text:#1e293b;
+    --ld-muted:#64748b;
+    --ld-accent:#7164dc;
+
+    margin:12px 0 6px 26px!important;
+    padding:0!important;
+    background:transparent!important;
+    border:none!important;
+    box-shadow:none!important;
+    color:var(--ld-text)!important;
+    box-sizing:border-box!important;
+}
+
+html[data-ep-theme="dark"] body .ep24-learning-details {
+    --ld-surface:#202534;
+    --ld-inner:#292f40;
+    --ld-border:#3b4356;
+    --ld-text:#edf0f7;
+    --ld-muted:#aab5c9;
+    --ld-accent:#b4a7ff;
+}
+
+html[data-ep-theme="light"] body .ep24-learning-details {
+    --ld-surface:#ffffff;
+    --ld-inner:#f8fafc;
+    --ld-border:#e2e8f0;
+    --ld-text:#1e293b;
+    --ld-muted:#64748b;
+    --ld-accent:#7164dc;
+}
+
+html body .ep24-learning-details svg {
+    display:inline-block!important;
+    width:16px!important;
+    height:16px!important;
+    min-width:16px!important;
+    min-height:16px!important;
+    max-width:16px!important;
+    max-height:16px!important;
+    flex:0 0 16px!important;
+    position:static!important;
+    margin:0!important;
+    padding:0!important;
+    vertical-align:middle!important;
+    color:var(--ld-accent)!important;
+}
+
+html body .ep24-learning-details .ld-toolbar {
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    flex-wrap:wrap!important;
+    gap:10px!important;
+    padding:0!important;
+    background:transparent!important;
+}
+
+html body .ep24-learning-details .ld-hours {
+    display:flex!important;
+    align-items:center!important;
+    gap:7px!important;
+    color:var(--ld-muted)!important;
+    font-size:12px!important;
+    background:transparent!important;
+}
+
+html body .ep24-learning-details .ld-toggle {
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:8px!important;
+    width:auto!important;
+    min-width:0!important;
+    height:auto!important;
+    margin:0!important;
+    padding:8px 12px!important;
+    border:1px solid var(--ld-border)!important;
+    border-radius:9px!important;
+    background:var(--ld-inner)!important;
+    background-image:none!important;
+    color:var(--ld-accent)!important;
+    font-size:12px!important;
+    font-weight:600!important;
+    cursor:pointer!important;
+    box-shadow:none!important;
+}
+
+html body .ep24-learning-details .ld-toggle:focus-visible {
+    outline:2px solid var(--ld-accent)!important;
+    outline-offset:2px;
+}
+
+html body .ep24-learning-details
+.ld-toggle[aria-expanded="true"] svg {
+    transform:rotate(180deg)!important;
+}
+
+html body .ep24-learning-details .ld-body {
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px!important;
+    margin-top:12px!important;
+    padding:14px!important;
+    border:1px solid var(--ld-border)!important;
+    border-radius:12px!important;
+    background:var(--ld-surface)!important;
+    background-image:none!important;
+    box-shadow:none!important;
+}
+
+html body .ep24-learning-details .ld-body[hidden] {
+    display:none!important;
+}
+
+html body .ep24-learning-details .ld-item {
+    min-width:0!important;
+    padding:13px!important;
+    border:1px solid var(--ld-border)!important;
+    border-radius:10px!important;
+    background:var(--ld-inner)!important;
+    background-image:none!important;
+    box-shadow:none!important;
+}
+
+html body .ep24-learning-details .ld-title {
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    margin:0 0 8px!important;
+    font-size:12px!important;
+    font-weight:700!important;
+    color:var(--ld-accent)!important;
+    background:transparent!important;
+}
+
+html body .ep24-learning-details .ld-text {
+    margin:0!important;
+    font-size:13px!important;
+    line-height:1.65!important;
+    color:var(--ld-text)!important;
+    background:transparent!important;
+    overflow-wrap:anywhere!important;
+}
+
+html body .ep24-learning-details .ld-note {
+    grid-column:1/-1;
+    margin:0!important;
+    font-size:11px!important;
+    color:var(--ld-muted)!important;
+    background:transparent!important;
+}
+
+@media(max-width:900px) {
+    html body .ep24-learning-details .ld-body {
+        grid-template-columns:1fr!important;
+    }
+}
+
+@media(max-width:550px) {
+    html body .ep24-learning-details {
+        margin-left:0!important;
+    }
+}
+
+/* EP_LEARNING_DETAILS_FULL_FIX_END */

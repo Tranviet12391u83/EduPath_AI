@@ -1,0 +1,127 @@
+[
+  {
+    "id": "T01",
+    "group": "T1",
+    "label": "Bạn hiểu các nguyên lý cơ bản của nhiệt động lực học ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T02",
+    "group": "T1",
+    "label": "Bạn có thể giải thích các hình thức truyền nhiệt không?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T03",
+    "group": "T1",
+    "label": "Bạn tự đánh giá kiến thức cơ học chất lưu của mình như thế nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T04",
+    "group": "T2",
+    "label": "Bạn hiểu nguyên lý hoạt động của chu trình lạnh nén hơi ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T05",
+    "group": "T2",
+    "label": "Bạn có khả năng phân tích hệ thống điều hòa không khí không?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T06",
+    "group": "T2",
+    "label": "Bạn hiểu cấu tạo và chức năng của các thiết bị trao đổi nhiệt ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T07",
+    "group": "T3",
+    "label": "Bạn có thể đọc sơ đồ nguyên lý hoặc bản vẽ hệ thống lạnh không?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T08",
+    "group": "T3",
+    "label": "Bạn tự đánh giá khả năng vận hành và kiểm tra thiết bị lạnh như thế nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T09",
+    "group": "T3",
+    "label": "Bạn hiểu các nguyên tắc an toàn điện và an toàn môi chất lạnh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "T10",
+    "group": "T4",
+    "label": "Bạn muốn phát triển theo lĩnh vực nào?",
+    "type": "select",
+    "options": [
+      "Điều hòa không khí và thông gió",
+      "Hệ thống lạnh công nghiệp",
+      "Thiết kế hệ thống HVAC",
+      "Bảo trì và vận hành thiết bị",
+      "Năng lượng và tiết kiệm năng lượng",
+      "Chưa xác định"
+    ],
+    "required": true
+  },
+  {
+    "id": "T11",
+    "group": "T4",
+    "label": "Mục tiêu chuyên môn trong thời gian tới của bạn là gì?",
+    "type": "select",
+    "options": [
+      "Củng cố kiến thức cơ sở",
+      "Nâng cao kỹ năng thực hành",
+      "Học thiết kế và tính toán",
+      "Chuẩn bị thực tập",
+      "Chuẩn bị việc làm"
+    ],
+    "required": true
+  },
+  {
+    "id": "T12",
+    "group": "T4",
+    "label": "Bạn muốn ưu tiên cải thiện kỹ năng nào?",
+    "type": "select",
+    "options": [
+      "Tính toán nhiệt",
+      "Đọc bản vẽ kỹ thuật",
+      "Thiết kế HVAC",
+      "Vận hành và bảo trì",
+      "An toàn kỹ thuật",
+      "Tiếng Anh chuyên ngành"
+    ],
+    "required": true
+  }
+]

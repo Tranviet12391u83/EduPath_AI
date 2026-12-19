@@ -1,0 +1,32 @@
+{
+  "version": "25.01.I.2",
+  "status": "ready",
+  "major_count": 20,
+  "skill_rule_count": 180,
+  "career_option_count": 34,
+  "career_coverage_majors": [
+    "IT",
+    "THERMAL"
+  ],
+  "career_pending_majors": [
+    "ACCOUNTING",
+    "AUTO",
+    "BANKING",
+    "BUSINESS",
+    "CIVIL",
+    "CONTROL",
+    "ELECTRIC",
+    "ENGLISH",
+    "FOOD",
+    "FOOD_BUSINESS",
+    "FOOD_NUTRITION",
+    "HOTEL",
+    "LAW",
+    "MARKETING",
+    "MECH",
+    "NURSING",
+    "PHARMACY",
+    "TOURISM"
+  ],
+  "synthetic_roadmaps_included": false
+}

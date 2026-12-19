@@ -1,0 +1,1258 @@
+[
+  {
+    "major": "IT",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "IT",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "IT",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT001"
+  },
+  {
+    "major": "IT",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "IT01",
+      "IT02",
+      "IT03",
+      "IT04",
+      "IT05",
+      "IT06",
+      "IT07",
+      "IT08",
+      "IT09"
+    ]
+  },
+  {
+    "major": "IT",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/IT",
+      "http_status": 200,
+      "actual": {
+        "IT10": [
+          "Phát triển phần mềm và Web",
+          "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "Mạng máy tính và An toàn thông tin",
+          "Cơ sở dữ liệu và Hệ thống thông tin",
+          "Kiểm thử và Công nghệ phần mềm",
+          "Chưa xác định"
+        ],
+        "IT11": [
+          "Củng cố kiến thức nền tảng",
+          "Xây dựng dự án thực hành",
+          "Nâng cao kỹ năng lập trình",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "IT12": [
+          "Lập trình",
+          "Cơ sở dữ liệu",
+          "Phát triển Web",
+          "Mạng máy tính",
+          "Trí tuệ nhân tạo",
+          "Công nghệ phần mềm"
+        ]
+      },
+      "expected": {
+        "IT10": [
+          "Phát triển phần mềm và Web",
+          "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "Mạng máy tính và An toàn thông tin",
+          "Cơ sở dữ liệu và Hệ thống thông tin",
+          "Kiểm thử và Công nghệ phần mềm",
+          "Chưa xác định"
+        ],
+        "IT11": [
+          "Củng cố kiến thức nền tảng",
+          "Xây dựng dự án thực hành",
+          "Nâng cao kỹ năng lập trình",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "IT12": [
+          "Lập trình",
+          "Cơ sở dữ liệu",
+          "Phát triển Web",
+          "Mạng máy tính",
+          "Trí tuệ nhân tạo",
+          "Công nghệ phần mềm"
+        ]
+      },
+      "retested": true
+    }
+  },
+  {
+    "major": "IT",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "IT",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MECH",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "MECH",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MECH",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT002"
+  },
+  {
+    "major": "MECH",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "MECH01",
+      "MECH02",
+      "MECH03",
+      "MECH04",
+      "MECH05",
+      "MECH06",
+      "MECH07",
+      "MECH08",
+      "MECH09"
+    ]
+  },
+  {
+    "major": "MECH",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/MECH",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "MECH",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MECH",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "AUTO",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "AUTO",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "AUTO",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT003"
+  },
+  {
+    "major": "AUTO",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "AUTO01",
+      "AUTO02",
+      "AUTO03",
+      "AUTO04",
+      "AUTO05",
+      "AUTO06",
+      "AUTO07",
+      "AUTO08",
+      "AUTO09"
+    ]
+  },
+  {
+    "major": "AUTO",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/AUTO",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "AUTO",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "AUTO",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "THERMAL",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "THERMAL",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "THERMAL",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT004"
+  },
+  {
+    "major": "THERMAL",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09"
+    ]
+  },
+  {
+    "major": "THERMAL",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/THERMAL",
+      "http_status": 200,
+      "actual": {
+        "T10": [
+          "Điều hòa không khí và thông gió",
+          "Hệ thống lạnh công nghiệp",
+          "Thiết kế hệ thống HVAC",
+          "Bảo trì và vận hành thiết bị",
+          "Năng lượng và tiết kiệm năng lượng",
+          "Chưa xác định"
+        ],
+        "T11": [
+          "Củng cố kiến thức cơ sở",
+          "Nâng cao kỹ năng thực hành",
+          "Học thiết kế và tính toán",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "T12": [
+          "Tính toán nhiệt",
+          "Đọc bản vẽ kỹ thuật",
+          "Thiết kế HVAC",
+          "Vận hành và bảo trì",
+          "An toàn kỹ thuật",
+          "Tiếng Anh chuyên ngành"
+        ]
+      },
+      "expected": {
+        "T10": [
+          "Điều hòa không khí và thông gió",
+          "Hệ thống lạnh công nghiệp",
+          "Thiết kế hệ thống HVAC",
+          "Bảo trì và vận hành thiết bị",
+          "Năng lượng và tiết kiệm năng lượng",
+          "Chưa xác định"
+        ],
+        "T11": [
+          "Củng cố kiến thức cơ sở",
+          "Nâng cao kỹ năng thực hành",
+          "Học thiết kế và tính toán",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "T12": [
+          "Tính toán nhiệt",
+          "Đọc bản vẽ kỹ thuật",
+          "Thiết kế HVAC",
+          "Vận hành và bảo trì",
+          "An toàn kỹ thuật",
+          "Tiếng Anh chuyên ngành"
+        ]
+      },
+      "retested": true
+    }
+  },
+  {
+    "major": "THERMAL",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "THERMAL",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CONTROL",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "CONTROL",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CONTROL",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT005"
+  },
+  {
+    "major": "CONTROL",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "CONTROL01",
+      "CONTROL02",
+      "CONTROL03",
+      "CONTROL04",
+      "CONTROL05",
+      "CONTROL06",
+      "CONTROL07",
+      "CONTROL08",
+      "CONTROL09"
+    ]
+  },
+  {
+    "major": "CONTROL",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/CONTROL",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "CONTROL",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CONTROL",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT006"
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "ELECTRIC01",
+      "ELECTRIC02",
+      "ELECTRIC03",
+      "ELECTRIC04",
+      "ELECTRIC05",
+      "ELECTRIC06",
+      "ELECTRIC07",
+      "ELECTRIC08",
+      "ELECTRIC09"
+    ]
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/ELECTRIC",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CIVIL",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "CIVIL",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CIVIL",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT007"
+  },
+  {
+    "major": "CIVIL",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "CIVIL01",
+      "CIVIL02",
+      "CIVIL03",
+      "CIVIL04",
+      "CIVIL05",
+      "CIVIL06",
+      "CIVIL07",
+      "CIVIL08",
+      "CIVIL09"
+    ]
+  },
+  {
+    "major": "CIVIL",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/CIVIL",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "CIVIL",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "CIVIL",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "FOOD",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT008"
+  },
+  {
+    "major": "FOOD",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "FOOD01",
+      "FOOD02",
+      "FOOD03",
+      "FOOD04",
+      "FOOD05",
+      "FOOD06",
+      "FOOD07",
+      "FOOD08",
+      "FOOD09"
+    ]
+  },
+  {
+    "major": "FOOD",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/FOOD",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "FOOD",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT009"
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "FOOD_BUSINESS01",
+      "FOOD_BUSINESS02",
+      "FOOD_BUSINESS03",
+      "FOOD_BUSINESS04",
+      "FOOD_BUSINESS05",
+      "FOOD_BUSINESS06",
+      "FOOD_BUSINESS07",
+      "FOOD_BUSINESS08",
+      "FOOD_BUSINESS09"
+    ]
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/FOOD_BUSINESS",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT010"
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "FOOD_NUTRITION01",
+      "FOOD_NUTRITION02",
+      "FOOD_NUTRITION03",
+      "FOOD_NUTRITION04",
+      "FOOD_NUTRITION05",
+      "FOOD_NUTRITION06",
+      "FOOD_NUTRITION07",
+      "FOOD_NUTRITION08",
+      "FOOD_NUTRITION09"
+    ]
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/FOOD_NUTRITION",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT011"
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "BUSINESS01",
+      "BUSINESS02",
+      "BUSINESS03",
+      "BUSINESS04",
+      "BUSINESS05",
+      "BUSINESS06",
+      "BUSINESS07",
+      "BUSINESS08",
+      "BUSINESS09"
+    ]
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/BUSINESS",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MARKETING",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "MARKETING",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MARKETING",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT012"
+  },
+  {
+    "major": "MARKETING",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "MARKETING01",
+      "MARKETING02",
+      "MARKETING03",
+      "MARKETING04",
+      "MARKETING05",
+      "MARKETING06",
+      "MARKETING07",
+      "MARKETING08",
+      "MARKETING09"
+    ]
+  },
+  {
+    "major": "MARKETING",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/MARKETING",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "MARKETING",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "MARKETING",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BANKING",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "BANKING",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BANKING",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT013"
+  },
+  {
+    "major": "BANKING",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "BANKING01",
+      "BANKING02",
+      "BANKING03",
+      "BANKING04",
+      "BANKING05",
+      "BANKING06",
+      "BANKING07",
+      "BANKING08",
+      "BANKING09"
+    ]
+  },
+  {
+    "major": "BANKING",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/BANKING",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "BANKING",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "BANKING",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT014"
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "ACCOUNTING01",
+      "ACCOUNTING02",
+      "ACCOUNTING03",
+      "ACCOUNTING04",
+      "ACCOUNTING05",
+      "ACCOUNTING06",
+      "ACCOUNTING07",
+      "ACCOUNTING08",
+      "ACCOUNTING09"
+    ]
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/ACCOUNTING",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "LAW",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "LAW",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "LAW",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT015"
+  },
+  {
+    "major": "LAW",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "LAW01",
+      "LAW02",
+      "LAW03",
+      "LAW04",
+      "LAW05",
+      "LAW06",
+      "LAW07",
+      "LAW08",
+      "LAW09"
+    ]
+  },
+  {
+    "major": "LAW",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/LAW",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "LAW",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "LAW",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT016"
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "ENGLISH01",
+      "ENGLISH02",
+      "ENGLISH03",
+      "ENGLISH04",
+      "ENGLISH05",
+      "ENGLISH06",
+      "ENGLISH07",
+      "ENGLISH08",
+      "ENGLISH09"
+    ]
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/ENGLISH",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "HOTEL",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "HOTEL",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "HOTEL",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT017"
+  },
+  {
+    "major": "HOTEL",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "HOTEL01",
+      "HOTEL02",
+      "HOTEL03",
+      "HOTEL04",
+      "HOTEL05",
+      "HOTEL06",
+      "HOTEL07",
+      "HOTEL08",
+      "HOTEL09"
+    ]
+  },
+  {
+    "major": "HOTEL",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/HOTEL",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "HOTEL",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "HOTEL",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "TOURISM",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "TOURISM",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "TOURISM",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT018"
+  },
+  {
+    "major": "TOURISM",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "TOURISM01",
+      "TOURISM02",
+      "TOURISM03",
+      "TOURISM04",
+      "TOURISM05",
+      "TOURISM06",
+      "TOURISM07",
+      "TOURISM08",
+      "TOURISM09"
+    ]
+  },
+  {
+    "major": "TOURISM",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/TOURISM",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "TOURISM",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "TOURISM",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT019"
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "PHARMACY01",
+      "PHARMACY02",
+      "PHARMACY03",
+      "PHARMACY04",
+      "PHARMACY05",
+      "PHARMACY06",
+      "PHARMACY07",
+      "PHARMACY08",
+      "PHARMACY09"
+    ]
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/PHARMACY",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "NURSING",
+    "test": "E01 Contract API",
+    "status": "PASS",
+    "detail": 200
+  },
+  {
+    "major": "NURSING",
+    "test": "E02 Major identity",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "NURSING",
+    "test": "E03 Program code",
+    "status": "PASS",
+    "detail": "EAUT020"
+  },
+  {
+    "major": "NURSING",
+    "test": "E04 Score identifiers",
+    "status": "PASS",
+    "detail": [
+      "NURSING01",
+      "NURSING02",
+      "NURSING03",
+      "NURSING04",
+      "NURSING05",
+      "NURSING06",
+      "NURSING07",
+      "NURSING08",
+      "NURSING09"
+    ]
+  },
+  {
+    "major": "NURSING",
+    "test": "E05 Goal metadata",
+    "status": "PASS",
+    "detail": {
+      "endpoint": "/api/eaut/v25/roadmap/goals/NURSING",
+      "http_status": 200,
+      "actual": {},
+      "expected": {},
+      "retested": true
+    }
+  },
+  {
+    "major": "NURSING",
+    "test": "E06 POST validate",
+    "status": "PASS",
+    "detail": null
+  },
+  {
+    "major": "NURSING",
+    "test": "E07 Roadmap regression",
+    "status": "PASS",
+    "detail": null
+  }
+]

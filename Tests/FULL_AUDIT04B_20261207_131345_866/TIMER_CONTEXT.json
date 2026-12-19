@@ -1,0 +1,3922 @@
+[
+  {
+    "file": "js/eaut_roadmap_timeline_auto.js",
+    "line": 51,
+    "source": "const observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 48,
+        "source": ""
+      },
+      {
+        "line": 49,
+        "source": "            if (!target || observers.has(major)) continue;"
+      },
+      {
+        "line": 50,
+        "source": ""
+      },
+      {
+        "line": 51,
+        "source": "            const observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 52,
+        "source": "                activate(major);"
+      },
+      {
+        "line": 53,
+        "source": "            });"
+      },
+      {
+        "line": 54,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 215,
+    "source": "epTransitionTimer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 212,
+        "source": ""
+      },
+      {
+        "line": 213,
+        "source": "        main.classList.add(\"ep-page-exiting\");"
+      },
+      {
+        "line": 214,
+        "source": ""
+      },
+      {
+        "line": 215,
+        "source": "        epTransitionTimer = setTimeout(() => {"
+      },
+      {
+        "line": 216,
+        "source": "            main.dataset.epActivePage = page;"
+      },
+      {
+        "line": 217,
+        "source": "            main.classList.remove(\"ep-page-exiting\");"
+      },
+      {
+        "line": 218,
+        "source": "            epTransitionTimer = null;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 194,
+    "source": "observer = new MutationObserver(run);",
+    "context": [
+      {
+        "line": 191,
+        "source": "    }"
+      },
+      {
+        "line": 192,
+        "source": ""
+      },
+      {
+        "line": 193,
+        "source": "    function start() {"
+      },
+      {
+        "line": 194,
+        "source": "        observer = new MutationObserver(run);"
+      },
+      {
+        "line": 195,
+        "source": ""
+      },
+      {
+        "line": 196,
+        "source": "        observer.observe(document.body, {"
+      },
+      {
+        "line": 197,
+        "source": "            childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 201,
+    "source": "timer = setInterval(run, 300);",
+    "context": [
+      {
+        "line": 198,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 199,
+        "source": "        });"
+      },
+      {
+        "line": 200,
+        "source": ""
+      },
+      {
+        "line": 201,
+        "source": "        timer = setInterval(run, 300);"
+      },
+      {
+        "line": 202,
+        "source": ""
+      },
+      {
+        "line": 203,
+        "source": "        window.addEventListener(\"hashchange\", run);"
+      },
+      {
+        "line": 204,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 147,
+    "source": "observer = new MutationObserver(run);",
+    "context": [
+      {
+        "line": 144,
+        "source": "    }"
+      },
+      {
+        "line": 145,
+        "source": ""
+      },
+      {
+        "line": 146,
+        "source": "    function start() {"
+      },
+      {
+        "line": 147,
+        "source": "        observer = new MutationObserver(run);"
+      },
+      {
+        "line": 148,
+        "source": ""
+      },
+      {
+        "line": 149,
+        "source": "        observer.observe(document.body, {"
+      },
+      {
+        "line": 150,
+        "source": "            childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 154,
+    "source": "timer = setInterval(run, 300);",
+    "context": [
+      {
+        "line": 151,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 152,
+        "source": "        });"
+      },
+      {
+        "line": 153,
+        "source": ""
+      },
+      {
+        "line": 154,
+        "source": "        timer = setInterval(run, 300);"
+      },
+      {
+        "line": 155,
+        "source": ""
+      },
+      {
+        "line": 156,
+        "source": "        window.addEventListener(\"hashchange\", run);"
+      },
+      {
+        "line": 157,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_reveal_v1.js",
+    "line": 36,
+    "source": "const observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 33,
+        "source": ""
+      },
+      {
+        "line": 34,
+        "source": "        if (!academic) return;"
+      },
+      {
+        "line": 35,
+        "source": ""
+      },
+      {
+        "line": 36,
+        "source": "        const observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 37,
+        "source": "            targets.forEach(id => {"
+      },
+      {
+        "line": 38,
+        "source": "                const element = document.getElementById(id);"
+      },
+      {
+        "line": 39,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 205,
+    "source": "setTimeout(render, 200);",
+    "context": [
+      {
+        "line": 202,
+        "source": ""
+      },
+      {
+        "line": 203,
+        "source": "        document.getElementById(\"epMainNav\")"
+      },
+      {
+        "line": 204,
+        "source": "            ?.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 205,
+        "source": "                setTimeout(render, 200);"
+      },
+      {
+        "line": 206,
+        "source": "            });"
+      },
+      {
+        "line": 207,
+        "source": ""
+      },
+      {
+        "line": 208,
+        "source": "        window.addEventListener(\"storage\", render);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "line": 103,
+    "source": "setTimeout(() => URL.revokeObjectURL(url), 1000);",
+    "context": [
+      {
+        "line": 100,
+        "source": "        link.click();"
+      },
+      {
+        "line": 101,
+        "source": "        link.remove();"
+      },
+      {
+        "line": 102,
+        "source": ""
+      },
+      {
+        "line": 103,
+        "source": "        setTimeout(() => URL.revokeObjectURL(url), 1000);"
+      },
+      {
+        "line": 104,
+        "source": ""
+      },
+      {
+        "line": 105,
+        "source": "        return true;"
+      },
+      {
+        "line": 106,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "line": 50,
+    "source": "const observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 47,
+        "source": "    function start() {"
+      },
+      {
+        "line": 48,
+        "source": "        if (init()) return;"
+      },
+      {
+        "line": 49,
+        "source": ""
+      },
+      {
+        "line": 50,
+        "source": "        const observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 51,
+        "source": "            if (init()) observer.disconnect();"
+      },
+      {
+        "line": 52,
+        "source": "        });"
+      },
+      {
+        "line": 53,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 136,
+    "source": "const observer = new MutationObserver(refresh);",
+    "context": [
+      {
+        "line": 133,
+        "source": ""
+      },
+      {
+        "line": 134,
+        "source": "  // Only watch original dashboard output fields, not the entire subtree; no observer loop."
+      },
+      {
+        "line": 135,
+        "source": "  const watched = ['dashboardMajorBadge', 'dashboardCompletedTasks', 'dashboardTotalTasks', 'dashboardProgressPercent'];"
+      },
+      {
+        "line": 136,
+        "source": "  const observer = new MutationObserver(refresh);"
+      },
+      {
+        "line": 137,
+        "source": "  watched.forEach(id => {"
+      },
+      {
+        "line": 138,
+        "source": "    const target = document.getElementById(id);"
+      },
+      {
+        "line": 139,
+        "source": "    if (target) observer.observe(target, { childList: true, characterData: true, subtree: true });"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 153,
+    "source": "const watcher = new MutationObserver(refresh);",
+    "context": [
+      {
+        "line": 150,
+        "source": "  window.addEventListener('edupath:roadmap-updated', refresh);"
+      },
+      {
+        "line": 151,
+        "source": ""
+      },
+      {
+        "line": 152,
+        "source": "  // Dashboard rerenders after profile/roadmap updates; observe only the four numbers."
+      },
+      {
+        "line": 153,
+        "source": "  const watcher = new MutationObserver(refresh);"
+      },
+      {
+        "line": 154,
+        "source": "  for (const id of ['dashboardMajorBadge','dashboardTotalTasks','dashboardCompletedTasks','dashboardNextWeek']) {"
+      },
+      {
+        "line": 155,
+        "source": "    const target = document.getElementById(id);"
+      },
+      {
+        "line": 156,
+        "source": "    if (target) watcher.observe(target, {subtree:true, childList:true, characterData:true});"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 77,
+    "source": "if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{",
+    "context": [
+      {
+        "line": 74,
+        "source": "   [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+      },
+      {
+        "line": 75,
+        "source": "   // Existing modules may mutate the dashboard without emitting an event."
+      },
+      {
+        "line": 76,
+        "source": "   const dashboard=document.getElementById(\"personalDashboardSection\");"
+      },
+      {
+        "line": 77,
+        "source": "   if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{"
+      },
+      {
+        "line": 78,
+        "source": "     const current=[document.getElementById(\"dashboardCompletedTasks\")?.textContent,document.getElementById(\"dashboardMajorBadge\")?.textContent].join(\"|\");"
+      },
+      {
+        "line": 79,
+        "source": "     if(current!==previous){previous=current;schedule()}"
+      },
+      {
+        "line": 80,
+        "source": "   });obs.observe(dashboard,{subtree:true,characterData:true,childList:true});}"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "line": 51,
+    "source": "if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}",
+    "context": [
+      {
+        "line": 48,
+        "source": " render();"
+      },
+      {
+        "line": 49,
+        "source": " for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+      },
+      {
+        "line": 50,
+        "source": " const skill=document.getElementById(\"epSkillOverview\");"
+      },
+      {
+        "line": 51,
+        "source": " if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}"
+      },
+      {
+        "line": 52,
+        "source": " window.EduPathSkillGap=Object.freeze({refresh:schedule,getData});"
+      },
+      {
+        "line": 53,
+        "source": "}"
+      },
+      {
+        "line": 54,
+        "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "line": 57,
+    "source": "if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});",
+    "context": [
+      {
+        "line": 54,
+        "source": " render();"
+      },
+      {
+        "line": 55,
+        "source": " for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+      },
+      {
+        "line": 56,
+        "source": " const gap=document.getElementById(\"epSkillGap\");"
+      },
+      {
+        "line": 57,
+        "source": " if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});"
+      },
+      {
+        "line": 58,
+        "source": " window.EduPathLearningRecommendations=Object.freeze({refresh,getData});"
+      },
+      {
+        "line": 59,
+        "source": "}"
+      },
+      {
+        "line": 60,
+        "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 258,
+    "source": "const observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 255,
+        "source": "        const header = document.querySelector(\".eaut-header\");"
+      },
+      {
+        "line": 256,
+        "source": ""
+      },
+      {
+        "line": 257,
+        "source": "        if (header) {"
+      },
+      {
+        "line": 258,
+        "source": "            const observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 259,
+        "source": "                cleanup();"
+      },
+      {
+        "line": 260,
+        "source": "            });"
+      },
+      {
+        "line": 261,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 775,
+    "source": "advisorGuard = new MutationObserver(enforceAdvisorView);",
+    "context": [
+      {
+        "line": 772,
+        "source": "      if (!advisorGuard) {"
+      },
+      {
+        "line": 773,
+        "source": ""
+      },
+      {
+        "line": 774,
+        "source": ""
+      },
+      {
+        "line": 775,
+        "source": "        advisorGuard = new MutationObserver(enforceAdvisorView);"
+      },
+      {
+        "line": 776,
+        "source": ""
+      },
+      {
+        "line": 777,
+        "source": ""
+      },
+      {
+        "line": 778,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3377,
+    "source": "syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);",
+    "context": [
+      {
+        "line": 3374,
+        "source": "    if (syncTimer) clearTimeout(syncTimer);"
+      },
+      {
+        "line": 3375,
+        "source": ""
+      },
+      {
+        "line": 3376,
+        "source": ""
+      },
+      {
+        "line": 3377,
+        "source": "    syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);"
+      },
+      {
+        "line": 3378,
+        "source": ""
+      },
+      {
+        "line": 3379,
+        "source": ""
+      },
+      {
+        "line": 3380,
+        "source": "  }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3436,
+    "source": "setTimeout(afterRender, 80); // K13 profile card is created by a later script.",
+    "context": [
+      {
+        "line": 3433,
+        "source": "    afterRender();"
+      },
+      {
+        "line": 3434,
+        "source": ""
+      },
+      {
+        "line": 3435,
+        "source": ""
+      },
+      {
+        "line": 3436,
+        "source": "    setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+      },
+      {
+        "line": 3437,
+        "source": ""
+      },
+      {
+        "line": 3438,
+        "source": ""
+      },
+      {
+        "line": 3439,
+        "source": "    window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3439,
+    "source": "window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));",
+    "context": [
+      {
+        "line": 3436,
+        "source": "    setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+      },
+      {
+        "line": 3437,
+        "source": ""
+      },
+      {
+        "line": 3438,
+        "source": ""
+      },
+      {
+        "line": 3439,
+        "source": "    window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));"
+      },
+      {
+        "line": 3440,
+        "source": ""
+      },
+      {
+        "line": 3441,
+        "source": ""
+      },
+      {
+        "line": 3442,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3631,
+    "source": "setInterval(syncVisibleView, 30000);",
+    "context": [
+      {
+        "line": 3628,
+        "source": "    // Other browsers cannot receive same-origin storage events."
+      },
+      {
+        "line": 3629,
+        "source": ""
+      },
+      {
+        "line": 3630,
+        "source": ""
+      },
+      {
+        "line": 3631,
+        "source": "    setInterval(syncVisibleView, 30000);"
+      },
+      {
+        "line": 3632,
+        "source": ""
+      },
+      {
+        "line": 3633,
+        "source": ""
+      },
+      {
+        "line": 3634,
+        "source": "    document.addEventListener('click', () => {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3646,
+    "source": "setTimeout(renderProfileExtras, 0);",
+    "context": [
+      {
+        "line": 3643,
+        "source": "      } else {"
+      },
+      {
+        "line": 3644,
+        "source": ""
+      },
+      {
+        "line": 3645,
+        "source": ""
+      },
+      {
+        "line": 3646,
+        "source": "        setTimeout(renderProfileExtras, 0);"
+      },
+      {
+        "line": 3647,
+        "source": ""
+      },
+      {
+        "line": 3648,
+        "source": ""
+      },
+      {
+        "line": 3649,
+        "source": "      }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 279,
+    "source": "setTimeout(refresh, 0);",
+    "context": [
+      {
+        "line": 276,
+        "source": ""
+      },
+      {
+        "line": 277,
+        "source": "    // Recheck after login/logout interactions."
+      },
+      {
+        "line": 278,
+        "source": "    document.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 279,
+        "source": "      setTimeout(refresh, 0);"
+      },
+      {
+        "line": 280,
+        "source": "      setTimeout(refresh, 150);"
+      },
+      {
+        "line": 281,
+        "source": "    });"
+      },
+      {
+        "line": 282,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 280,
+    "source": "setTimeout(refresh, 150);",
+    "context": [
+      {
+        "line": 277,
+        "source": "    // Recheck after login/logout interactions."
+      },
+      {
+        "line": 278,
+        "source": "    document.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 279,
+        "source": "      setTimeout(refresh, 0);"
+      },
+      {
+        "line": 280,
+        "source": "      setTimeout(refresh, 150);"
+      },
+      {
+        "line": 281,
+        "source": "    });"
+      },
+      {
+        "line": 282,
+        "source": ""
+      },
+      {
+        "line": 283,
+        "source": "    window.addEventListener(\"hashchange\", refresh);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 59,
+    "source": "setTimeout(sync, 0);",
+    "context": [
+      {
+        "line": 56,
+        "source": "    window.addEventListener(\"popstate\", sync);"
+      },
+      {
+        "line": 57,
+        "source": ""
+      },
+      {
+        "line": 58,
+        "source": "    document.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 59,
+        "source": "      setTimeout(sync, 0);"
+      },
+      {
+        "line": 60,
+        "source": "      setTimeout(sync, 150);"
+      },
+      {
+        "line": 61,
+        "source": "    });"
+      },
+      {
+        "line": 62,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 60,
+    "source": "setTimeout(sync, 150);",
+    "context": [
+      {
+        "line": 57,
+        "source": ""
+      },
+      {
+        "line": 58,
+        "source": "    document.addEventListener(\"click\", () => {"
+      },
+      {
+        "line": 59,
+        "source": "      setTimeout(sync, 0);"
+      },
+      {
+        "line": 60,
+        "source": "      setTimeout(sync, 150);"
+      },
+      {
+        "line": 61,
+        "source": "    });"
+      },
+      {
+        "line": 62,
+        "source": ""
+      },
+      {
+        "line": 63,
+        "source": "    console.log("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_a4_navigation.js",
+    "line": 100,
+    "source": "const observer = new MutationObserver(",
+    "context": [
+      {
+        "line": 97,
+        "source": "        );"
+      },
+      {
+        "line": 98,
+        "source": ""
+      },
+      {
+        "line": 99,
+        "source": "        if (typeof MutationObserver !== \"undefined\") {"
+      },
+      {
+        "line": 100,
+        "source": "            const observer = new MutationObserver("
+      },
+      {
+        "line": 101,
+        "source": "                updateNavigation"
+      },
+      {
+        "line": 102,
+        "source": "            );"
+      },
+      {
+        "line": 103,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 166,
+    "source": "setTimeout(",
+    "context": [
+      {
+        "line": 163,
+        "source": "      link.click();"
+      },
+      {
+        "line": 164,
+        "source": "      link.remove();"
+      },
+      {
+        "line": 165,
+        "source": ""
+      },
+      {
+        "line": 166,
+        "source": "      setTimeout("
+      },
+      {
+        "line": 167,
+        "source": "        () => URL.revokeObjectURL(url),"
+      },
+      {
+        "line": 168,
+        "source": "        30000"
+      },
+      {
+        "line": 169,
+        "source": "      );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 233,
+    "source": "const observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 230,
+        "source": "  function start() {"
+      },
+      {
+        "line": 231,
+        "source": "    attach();"
+      },
+      {
+        "line": 232,
+        "source": ""
+      },
+      {
+        "line": 233,
+        "source": "    const observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 234,
+        "source": "      if (!document.getElementById('epA45Tools')) {"
+      },
+      {
+        "line": 235,
+        "source": "        attach();"
+      },
+      {
+        "line": 236,
+        "source": "      }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 193,
+    "source": "setTimeout(restore, 100);",
+    "context": [
+      {
+        "line": 190,
+        "source": "  }"
+      },
+      {
+        "line": 191,
+        "source": ""
+      },
+      {
+        "line": 192,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 193,
+        "source": "    setTimeout(restore, 100);"
+      },
+      {
+        "line": 194,
+        "source": "    setTimeout(restore, 500);"
+      },
+      {
+        "line": 195,
+        "source": "  }"
+      },
+      {
+        "line": 196,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 194,
+    "source": "setTimeout(restore, 500);",
+    "context": [
+      {
+        "line": 191,
+        "source": ""
+      },
+      {
+        "line": 192,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 193,
+        "source": "    setTimeout(restore, 100);"
+      },
+      {
+        "line": 194,
+        "source": "    setTimeout(restore, 500);"
+      },
+      {
+        "line": 195,
+        "source": "  }"
+      },
+      {
+        "line": 196,
+        "source": ""
+      },
+      {
+        "line": 197,
+        "source": "  window.addEventListener(\"hashchange\", schedule);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 220,
+    "source": "setTimeout(render, 100);",
+    "context": [
+      {
+        "line": 217,
+        "source": "  }"
+      },
+      {
+        "line": 218,
+        "source": ""
+      },
+      {
+        "line": 219,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 220,
+        "source": "    setTimeout(render, 100);"
+      },
+      {
+        "line": 221,
+        "source": "    setTimeout(render, 500);"
+      },
+      {
+        "line": 222,
+        "source": "  }"
+      },
+      {
+        "line": 223,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 221,
+    "source": "setTimeout(render, 500);",
+    "context": [
+      {
+        "line": 218,
+        "source": ""
+      },
+      {
+        "line": 219,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 220,
+        "source": "    setTimeout(render, 100);"
+      },
+      {
+        "line": 221,
+        "source": "    setTimeout(render, 500);"
+      },
+      {
+        "line": 222,
+        "source": "  }"
+      },
+      {
+        "line": 223,
+        "source": ""
+      },
+      {
+        "line": 224,
+        "source": "  window.addEventListener(\"hashchange\", schedule);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 238,
+    "source": "setTimeout(render, 100);",
+    "context": [
+      {
+        "line": 235,
+        "source": "        '#epMMTaskTracker input[type=\"checkbox\"]'"
+      },
+      {
+        "line": 236,
+        "source": "      )"
+      },
+      {
+        "line": 237,
+        "source": "    ) {"
+      },
+      {
+        "line": 238,
+        "source": "      setTimeout(render, 100);"
+      },
+      {
+        "line": 239,
+        "source": "    }"
+      },
+      {
+        "line": 240,
+        "source": "  });"
+      },
+      {
+        "line": 241,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 92,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 89,
+        "source": ""
+      },
+      {
+        "line": 90,
+        "source": "        if (timer !== null) clearTimeout(timer);"
+      },
+      {
+        "line": 91,
+        "source": ""
+      },
+      {
+        "line": 92,
+        "source": "        timer = setTimeout(() => {"
+      },
+      {
+        "line": 93,
+        "source": "            timer = null;"
+      },
+      {
+        "line": 94,
+        "source": "            refresh();"
+      },
+      {
+        "line": 95,
+        "source": "        }, 100);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 101,
+    "source": "observer = new MutationObserver(() => {",
+    "context": [
+      {
+        "line": 98,
+        "source": "    function watchDOM() {"
+      },
+      {
+        "line": 99,
+        "source": "        if (observer) return;"
+      },
+      {
+        "line": 100,
+        "source": ""
+      },
+      {
+        "line": 101,
+        "source": "        observer = new MutationObserver(() => {"
+      },
+      {
+        "line": 102,
+        "source": "            if (!active() || refreshing) return;"
+      },
+      {
+        "line": 103,
+        "source": ""
+      },
+      {
+        "line": 104,
+        "source": "            const record = getRecord();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 198,
+    "source": "setTimeout(render, 250);",
+    "context": [
+      {
+        "line": 195,
+        "source": "  };"
+      },
+      {
+        "line": 196,
+        "source": ""
+      },
+      {
+        "line": 197,
+        "source": "  window.addEventListener(\"hashchange\", () => {"
+      },
+      {
+        "line": 198,
+        "source": "    setTimeout(render, 250);"
+      },
+      {
+        "line": 199,
+        "source": "  });"
+      },
+      {
+        "line": 200,
+        "source": ""
+      },
+      {
+        "line": 201,
+        "source": "  window.addEventListener(\"pageshow\", () => {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 202,
+    "source": "setTimeout(render, 250);",
+    "context": [
+      {
+        "line": 199,
+        "source": "  });"
+      },
+      {
+        "line": 200,
+        "source": ""
+      },
+      {
+        "line": 201,
+        "source": "  window.addEventListener(\"pageshow\", () => {"
+      },
+      {
+        "line": 202,
+        "source": "    setTimeout(render, 250);"
+      },
+      {
+        "line": 203,
+        "source": "  });"
+      },
+      {
+        "line": 204,
+        "source": ""
+      },
+      {
+        "line": 205,
+        "source": "  if (document.readyState === \"loading\") {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 207,
+    "source": "setTimeout(render, 300);",
+    "context": [
+      {
+        "line": 204,
+        "source": ""
+      },
+      {
+        "line": 205,
+        "source": "  if (document.readyState === \"loading\") {"
+      },
+      {
+        "line": 206,
+        "source": "    document.addEventListener(\"DOMContentLoaded\", () => {"
+      },
+      {
+        "line": 207,
+        "source": "      setTimeout(render, 300);"
+      },
+      {
+        "line": 208,
+        "source": "    });"
+      },
+      {
+        "line": 209,
+        "source": "  } else {"
+      },
+      {
+        "line": 210,
+        "source": "    setTimeout(render, 300);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 210,
+    "source": "setTimeout(render, 300);",
+    "context": [
+      {
+        "line": 207,
+        "source": "      setTimeout(render, 300);"
+      },
+      {
+        "line": 208,
+        "source": "    });"
+      },
+      {
+        "line": 209,
+        "source": "  } else {"
+      },
+      {
+        "line": 210,
+        "source": "    setTimeout(render, 300);"
+      },
+      {
+        "line": 211,
+        "source": "  }"
+      },
+      {
+        "line": 212,
+        "source": ""
+      },
+      {
+        "line": 213,
+        "source": "  console.log(\"[EduPath] Unified Major Selector V2 ready\");"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 272,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 269,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 270,
+        "source": "    if (timer !== null) clearTimeout(timer);"
+      },
+      {
+        "line": 271,
+        "source": ""
+      },
+      {
+        "line": 272,
+        "source": "    timer = setTimeout(() => {"
+      },
+      {
+        "line": 273,
+        "source": "      timer = null;"
+      },
+      {
+        "line": 274,
+        "source": "      try {"
+      },
+      {
+        "line": 275,
+        "source": "        apply();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 158,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 155,
+        "source": "      clearTimeout(timer);"
+      },
+      {
+        "line": 156,
+        "source": "    }"
+      },
+      {
+        "line": 157,
+        "source": ""
+      },
+      {
+        "line": 158,
+        "source": "    timer = setTimeout(() => {"
+      },
+      {
+        "line": 159,
+        "source": "      timer = null;"
+      },
+      {
+        "line": 160,
+        "source": ""
+      },
+      {
+        "line": 161,
+        "source": "      try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 319,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 316,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 317,
+        "source": "    if (timer !== null) clearTimeout(timer);"
+      },
+      {
+        "line": 318,
+        "source": ""
+      },
+      {
+        "line": 319,
+        "source": "    timer = setTimeout(() => {"
+      },
+      {
+        "line": 320,
+        "source": "      timer = null;"
+      },
+      {
+        "line": 321,
+        "source": ""
+      },
+      {
+        "line": 322,
+        "source": "      try {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 253,
+    "source": "setTimeout(() => {",
+    "context": [
+      {
+        "line": 250,
+        "source": ""
+      },
+      {
+        "line": 251,
+        "source": "    scheduled = true;"
+      },
+      {
+        "line": 252,
+        "source": ""
+      },
+      {
+        "line": 253,
+        "source": "    setTimeout(() => {"
+      },
+      {
+        "line": 254,
+        "source": "      scheduled = false;"
+      },
+      {
+        "line": 255,
+        "source": "      render();"
+      },
+      {
+        "line": 256,
+        "source": "    }, 60);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 273,
+    "source": "const observer = new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 270,
+        "source": "    ) schedule();"
+      },
+      {
+        "line": 271,
+        "source": "  });"
+      },
+      {
+        "line": 272,
+        "source": ""
+      },
+      {
+        "line": 273,
+        "source": "  const observer = new MutationObserver(schedule);"
+      },
+      {
+        "line": 274,
+        "source": ""
+      },
+      {
+        "line": 275,
+        "source": "  function start() {"
+      },
+      {
+        "line": 276,
+        "source": "    if (!document.body) return;"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 158,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 155,
+        "source": "  function schedule() {"
+      },
+      {
+        "line": 156,
+        "source": "    if (timer !== null) clearTimeout(timer);"
+      },
+      {
+        "line": 157,
+        "source": ""
+      },
+      {
+        "line": 158,
+        "source": "    timer = setTimeout(() => {"
+      },
+      {
+        "line": 159,
+        "source": "      timer = null;"
+      },
+      {
+        "line": 160,
+        "source": "      sync();"
+      },
+      {
+        "line": 161,
+        "source": "    }, 100);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 267,
+    "source": "const observer = new MutationObserver(scheduleMount);",
+    "context": [
+      {
+        "line": 264,
+        "source": "    });"
+      },
+      {
+        "line": 265,
+        "source": "  }"
+      },
+      {
+        "line": 266,
+        "source": ""
+      },
+      {
+        "line": 267,
+        "source": "  const observer = new MutationObserver(scheduleMount);"
+      },
+      {
+        "line": 268,
+        "source": ""
+      },
+      {
+        "line": 269,
+        "source": "  function init() {"
+      },
+      {
+        "line": 270,
+        "source": "    mount();"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 358,
+    "source": "new MutationObserver(schedule).observe(document.body, {",
+    "context": [
+      {
+        "line": 355,
+        "source": "  function init() {"
+      },
+      {
+        "line": 356,
+        "source": "    mount();"
+      },
+      {
+        "line": 357,
+        "source": ""
+      },
+      {
+        "line": 358,
+        "source": "    new MutationObserver(schedule).observe(document.body, {"
+      },
+      {
+        "line": 359,
+        "source": "      childList: true,"
+      },
+      {
+        "line": 360,
+        "source": "      subtree: true"
+      },
+      {
+        "line": 361,
+        "source": "    });"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 219,
+    "source": "observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 216,
+        "source": "            }"
+      },
+      {
+        "line": 217,
+        "source": "        }"
+      },
+      {
+        "line": 218,
+        "source": ""
+      },
+      {
+        "line": 219,
+        "source": "        observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 220,
+        "source": ""
+      },
+      {
+        "line": 221,
+        "source": "        observer.observe(document.body, {"
+      },
+      {
+        "line": 222,
+        "source": "            childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 226,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 223,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 224,
+        "source": "        });"
+      },
+      {
+        "line": 225,
+        "source": ""
+      },
+      {
+        "line": 226,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 227,
+        "source": ""
+      },
+      {
+        "line": 228,
+        "source": "        attempt();"
+      },
+      {
+        "line": 229,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 470,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 467,
+        "source": "    function start() {"
+      },
+      {
+        "line": 468,
+        "source": "        let timer;"
+      },
+      {
+        "line": 469,
+        "source": ""
+      },
+      {
+        "line": 470,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 471,
+        "source": ""
+      },
+      {
+        "line": 472,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 473,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 484,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 481,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 482,
+        "source": "        });"
+      },
+      {
+        "line": 483,
+        "source": ""
+      },
+      {
+        "line": 484,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 485,
+        "source": ""
+      },
+      {
+        "line": 486,
+        "source": "        attempt();"
+      },
+      {
+        "line": 487,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 562,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 559,
+        "source": "    function start() {"
+      },
+      {
+        "line": 560,
+        "source": "        let timer;"
+      },
+      {
+        "line": 561,
+        "source": ""
+      },
+      {
+        "line": 562,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 563,
+        "source": ""
+      },
+      {
+        "line": 564,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 565,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 576,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 573,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 574,
+        "source": "        });"
+      },
+      {
+        "line": 575,
+        "source": ""
+      },
+      {
+        "line": 576,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 577,
+        "source": ""
+      },
+      {
+        "line": 578,
+        "source": "        attempt();"
+      },
+      {
+        "line": 579,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 621,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 618,
+        "source": "    function start() {"
+      },
+      {
+        "line": 619,
+        "source": "        let timer;"
+      },
+      {
+        "line": 620,
+        "source": ""
+      },
+      {
+        "line": 621,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 622,
+        "source": ""
+      },
+      {
+        "line": 623,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 624,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 635,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 632,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 633,
+        "source": "        });"
+      },
+      {
+        "line": 634,
+        "source": ""
+      },
+      {
+        "line": 635,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 636,
+        "source": "        attempt();"
+      },
+      {
+        "line": 637,
+        "source": "    }"
+      },
+      {
+        "line": 638,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 269,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 266,
+        "source": "    function start() {"
+      },
+      {
+        "line": 267,
+        "source": "        let timer;"
+      },
+      {
+        "line": 268,
+        "source": ""
+      },
+      {
+        "line": 269,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 270,
+        "source": ""
+      },
+      {
+        "line": 271,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 272,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 283,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 280,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 281,
+        "source": "        });"
+      },
+      {
+        "line": 282,
+        "source": ""
+      },
+      {
+        "line": 283,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 284,
+        "source": "        attempt();"
+      },
+      {
+        "line": 285,
+        "source": "    }"
+      },
+      {
+        "line": 286,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 39,
+    "source": "const timer = setInterval(sync, 200);",
+    "context": [
+      {
+        "line": 36,
+        "source": "    window.addEventListener(\"popstate\", sync);"
+      },
+      {
+        "line": 37,
+        "source": "    window.addEventListener(\"pageshow\", sync);"
+      },
+      {
+        "line": 38,
+        "source": ""
+      },
+      {
+        "line": 39,
+        "source": "    const timer = setInterval(sync, 200);"
+      },
+      {
+        "line": 40,
+        "source": ""
+      },
+      {
+        "line": 41,
+        "source": "    sync();"
+      },
+      {
+        "line": 42,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 490,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 487,
+        "source": "    function start() {"
+      },
+      {
+        "line": 488,
+        "source": "        let timer;"
+      },
+      {
+        "line": 489,
+        "source": ""
+      },
+      {
+        "line": 490,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 491,
+        "source": ""
+      },
+      {
+        "line": 492,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 493,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 504,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 501,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 502,
+        "source": "        });"
+      },
+      {
+        "line": 503,
+        "source": ""
+      },
+      {
+        "line": 504,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 505,
+        "source": ""
+      },
+      {
+        "line": 506,
+        "source": "        attempt();"
+      },
+      {
+        "line": 507,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 376,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 373,
+        "source": ""
+      },
+      {
+        "line": 374,
+        "source": "            clearTimeout(timer);"
+      },
+      {
+        "line": 375,
+        "source": ""
+      },
+      {
+        "line": 376,
+        "source": "            timer = setTimeout(() => {"
+      },
+      {
+        "line": 377,
+        "source": "                timer = null;"
+      },
+      {
+        "line": 378,
+        "source": "                run(force);"
+      },
+      {
+        "line": 379,
+        "source": "            }, 650);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 425,
+    "source": "const watcher = setInterval(() => {",
+    "context": [
+      {
+        "line": 422,
+        "source": "        window.addEventListener(\"hashchange\", handleRoute);"
+      },
+      {
+        "line": 423,
+        "source": "        window.addEventListener(\"pageshow\", handleRoute);"
+      },
+      {
+        "line": 424,
+        "source": ""
+      },
+      {
+        "line": 425,
+        "source": "        const watcher = setInterval(() => {"
+      },
+      {
+        "line": 426,
+        "source": "            if ("
+      },
+      {
+        "line": 427,
+        "source": "                !isAnalysisRoute() ||"
+      },
+      {
+        "line": 428,
+        "source": "                running ||"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 501,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 498,
+        "source": "    function start() {"
+      },
+      {
+        "line": 499,
+        "source": "        let timer;"
+      },
+      {
+        "line": 500,
+        "source": ""
+      },
+      {
+        "line": 501,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 502,
+        "source": ""
+      },
+      {
+        "line": 503,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 504,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 515,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 512,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 513,
+        "source": "        });"
+      },
+      {
+        "line": 514,
+        "source": ""
+      },
+      {
+        "line": 515,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 516,
+        "source": ""
+      },
+      {
+        "line": 517,
+        "source": "        attempt();"
+      },
+      {
+        "line": 518,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 481,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 478,
+        "source": "        function schedule() {"
+      },
+      {
+        "line": 479,
+        "source": "            clearTimeout(timer);"
+      },
+      {
+        "line": 480,
+        "source": ""
+      },
+      {
+        "line": 481,
+        "source": "            timer = setTimeout(() => {"
+      },
+      {
+        "line": 482,
+        "source": "                timer = null;"
+      },
+      {
+        "line": 483,
+        "source": "                refresh();"
+      },
+      {
+        "line": 484,
+        "source": "            }, 850);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 500,
+    "source": "const watcher = setInterval(() => {",
+    "context": [
+      {
+        "line": 497,
+        "source": ""
+      },
+      {
+        "line": 498,
+        "source": "        window.addEventListener(\"hashchange\", schedule);"
+      },
+      {
+        "line": 499,
+        "source": ""
+      },
+      {
+        "line": 500,
+        "source": "        const watcher = setInterval(() => {"
+      },
+      {
+        "line": 501,
+        "source": "            if (activeRoute() && timer === null) {"
+      },
+      {
+        "line": 502,
+        "source": "                refresh();"
+      },
+      {
+        "line": 503,
+        "source": "            }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 544,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 541,
+        "source": "    function start() {"
+      },
+      {
+        "line": 542,
+        "source": "        let timer;"
+      },
+      {
+        "line": 543,
+        "source": ""
+      },
+      {
+        "line": 544,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 545,
+        "source": ""
+      },
+      {
+        "line": 546,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 547,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 558,
+    "source": "timer = setInterval(attempt, 500);",
+    "context": [
+      {
+        "line": 555,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 556,
+        "source": "        });"
+      },
+      {
+        "line": 557,
+        "source": ""
+      },
+      {
+        "line": 558,
+        "source": "        timer = setInterval(attempt, 500);"
+      },
+      {
+        "line": 559,
+        "source": ""
+      },
+      {
+        "line": 560,
+        "source": "        attempt();"
+      },
+      {
+        "line": 561,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 426,
+    "source": "const watcher = setInterval(sync, 1000);",
+    "context": [
+      {
+        "line": 423,
+        "source": "            \"hashchange\", sync"
+      },
+      {
+        "line": 424,
+        "source": "        );"
+      },
+      {
+        "line": 425,
+        "source": ""
+      },
+      {
+        "line": 426,
+        "source": "        const watcher = setInterval(sync, 1000);"
+      },
+      {
+        "line": 427,
+        "source": ""
+      },
+      {
+        "line": 428,
+        "source": "        window.EduPathAIWorkspaceV2353 = {"
+      },
+      {
+        "line": 429,
+        "source": "            version: VERSION,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 507,
+    "source": "const observer = new MutationObserver(attempt);",
+    "context": [
+      {
+        "line": 504,
+        "source": "    function start() {"
+      },
+      {
+        "line": 505,
+        "source": "        let timer;"
+      },
+      {
+        "line": 506,
+        "source": ""
+      },
+      {
+        "line": 507,
+        "source": "        const observer = new MutationObserver(attempt);"
+      },
+      {
+        "line": 508,
+        "source": ""
+      },
+      {
+        "line": 509,
+        "source": "        function attempt() {"
+      },
+      {
+        "line": 510,
+        "source": "            if (mount()) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 521,
+    "source": "timer = setInterval(attempt,500);",
+    "context": [
+      {
+        "line": 518,
+        "source": "            subtree: true"
+      },
+      {
+        "line": 519,
+        "source": "        });"
+      },
+      {
+        "line": 520,
+        "source": ""
+      },
+      {
+        "line": 521,
+        "source": "        timer = setInterval(attempt,500);"
+      },
+      {
+        "line": 522,
+        "source": ""
+      },
+      {
+        "line": 523,
+        "source": "        attempt();"
+      },
+      {
+        "line": 524,
+        "source": "    }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 324,
+    "source": "debounce = setTimeout(refresh,500);",
+    "context": [
+      {
+        "line": 321,
+        "source": ""
+      },
+      {
+        "line": 322,
+        "source": "    function schedule() {"
+      },
+      {
+        "line": 323,
+        "source": "        clearTimeout(debounce);"
+      },
+      {
+        "line": 324,
+        "source": "        debounce = setTimeout(refresh,500);"
+      },
+      {
+        "line": 325,
+        "source": "    }"
+      },
+      {
+        "line": 326,
+        "source": ""
+      },
+      {
+        "line": 327,
+        "source": "    D.addEventListener("
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 338,
+    "source": "const timer = setInterval(refresh,1000);",
+    "context": [
+      {
+        "line": 335,
+        "source": "    W.addEventListener(\"hashchange\",refresh);"
+      },
+      {
+        "line": 336,
+        "source": "    W.addEventListener(\"pageshow\",refresh);"
+      },
+      {
+        "line": 337,
+        "source": ""
+      },
+      {
+        "line": 338,
+        "source": "    const timer = setInterval(refresh,1000);"
+      },
+      {
+        "line": 339,
+        "source": ""
+      },
+      {
+        "line": 340,
+        "source": "    W.EduPathRoadmapDashboardV24 = {"
+      },
+      {
+        "line": 341,
+        "source": "        version: \"24.02.B\","
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 375,
+    "source": "debounce = setTimeout(refresh,350);",
+    "context": [
+      {
+        "line": 372,
+        "source": ""
+      },
+      {
+        "line": 373,
+        "source": "    function schedule() {"
+      },
+      {
+        "line": 374,
+        "source": "        clearTimeout(debounce);"
+      },
+      {
+        "line": 375,
+        "source": "        debounce = setTimeout(refresh,350);"
+      },
+      {
+        "line": 376,
+        "source": "    }"
+      },
+      {
+        "line": 377,
+        "source": ""
+      },
+      {
+        "line": 378,
+        "source": "    function onChange(event) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 397,
+    "source": "const timer = setInterval(refresh,1000);",
+    "context": [
+      {
+        "line": 394,
+        "source": "    W.addEventListener(\"hashchange\",schedule);"
+      },
+      {
+        "line": 395,
+        "source": "    W.addEventListener(\"pageshow\",schedule);"
+      },
+      {
+        "line": 396,
+        "source": ""
+      },
+      {
+        "line": 397,
+        "source": "    const timer = setInterval(refresh,1000);"
+      },
+      {
+        "line": 398,
+        "source": ""
+      },
+      {
+        "line": 399,
+        "source": "    W.EduPathLearningTimelineV24 = {"
+      },
+      {
+        "line": 400,
+        "source": "        version:\"24.03.C\","
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "line": 244,
+    "source": "const timer = setInterval(sync,1000);",
+    "context": [
+      {
+        "line": 241,
+        "source": "    W.addEventListener(\"hashchange\",sync);"
+      },
+      {
+        "line": 242,
+        "source": "    W.addEventListener(\"pageshow\",sync);"
+      },
+      {
+        "line": 243,
+        "source": ""
+      },
+      {
+        "line": 244,
+        "source": "    const timer = setInterval(sync,1000);"
+      },
+      {
+        "line": 245,
+        "source": ""
+      },
+      {
+        "line": 246,
+        "source": "    W.EduPathRoadmapCleanupV24 = {"
+      },
+      {
+        "line": 247,
+        "source": "        version:\"24.03.D2\","
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_major_identity_v24.js",
+    "line": 175,
+    "source": "const observer = new MutationObserver(sync);",
+    "context": [
+      {
+        "line": 172,
+        "source": "        };"
+      },
+      {
+        "line": 173,
+        "source": "    }"
+      },
+      {
+        "line": 174,
+        "source": ""
+      },
+      {
+        "line": 175,
+        "source": "    const observer = new MutationObserver(sync);"
+      },
+      {
+        "line": 176,
+        "source": ""
+      },
+      {
+        "line": 177,
+        "source": "    observer.observe(D.documentElement,{"
+      },
+      {
+        "line": 178,
+        "source": "        childList:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 413,
+    "source": "timer = setTimeout(apply,100);",
+    "context": [
+      {
+        "line": 410,
+        "source": ""
+      },
+      {
+        "line": 411,
+        "source": "    function schedule() {"
+      },
+      {
+        "line": 412,
+        "source": "        clearTimeout(timer);"
+      },
+      {
+        "line": 413,
+        "source": "        timer = setTimeout(apply,100);"
+      },
+      {
+        "line": 414,
+        "source": "    }"
+      },
+      {
+        "line": 415,
+        "source": ""
+      },
+      {
+        "line": 416,
+        "source": "    panel.addEventListener(\"input\",apply);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 433,
+    "source": "const observer = new MutationObserver(records => {",
+    "context": [
+      {
+        "line": 430,
+        "source": "    W.addEventListener(\"hashchange\",schedule);"
+      },
+      {
+        "line": 431,
+        "source": "    W.addEventListener(\"pageshow\",schedule);"
+      },
+      {
+        "line": 432,
+        "source": ""
+      },
+      {
+        "line": 433,
+        "source": "    const observer = new MutationObserver(records => {"
+      },
+      {
+        "line": 434,
+        "source": "        if (records.some(r => !panel.contains(r.target))) {"
+      },
+      {
+        "line": 435,
+        "source": "            schedule();"
+      },
+      {
+        "line": 436,
+        "source": "        }"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 444,
+    "source": "const watcher = setInterval(() => {",
+    "context": [
+      {
+        "line": 441,
+        "source": "        subtree:true"
+      },
+      {
+        "line": 442,
+        "source": "    });"
+      },
+      {
+        "line": 443,
+        "source": ""
+      },
+      {
+        "line": 444,
+        "source": "    const watcher = setInterval(() => {"
+      },
+      {
+        "line": 445,
+        "source": "        if (active()) apply();"
+      },
+      {
+        "line": 446,
+        "source": "    },1200);"
+      },
+      {
+        "line": 447,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 732,
+    "source": "timer = setTimeout(sync,100);",
+    "context": [
+      {
+        "line": 729,
+        "source": ""
+      },
+      {
+        "line": 730,
+        "source": "    function schedule() {"
+      },
+      {
+        "line": 731,
+        "source": "        clearTimeout(timer);"
+      },
+      {
+        "line": 732,
+        "source": "        timer = setTimeout(sync,100);"
+      },
+      {
+        "line": 733,
+        "source": "    }"
+      },
+      {
+        "line": 734,
+        "source": ""
+      },
+      {
+        "line": 735,
+        "source": "    function scheduleFrame() {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 769,
+    "source": "const themeObserver = new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 766,
+        "source": "        if (button) navigate(button.dataset.rwKey);"
+      },
+      {
+        "line": 767,
+        "source": "    });"
+      },
+      {
+        "line": 768,
+        "source": ""
+      },
+      {
+        "line": 769,
+        "source": "    const themeObserver = new MutationObserver(schedule);"
+      },
+      {
+        "line": 770,
+        "source": ""
+      },
+      {
+        "line": 771,
+        "source": "    themeObserver.observe(D.documentElement,{"
+      },
+      {
+        "line": 772,
+        "source": "        attributes:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 776,
+    "source": "const domObserver = new MutationObserver(records => {",
+    "context": [
+      {
+        "line": 773,
+        "source": "        attributeFilter:[\"data-ep-theme\"]"
+      },
+      {
+        "line": 774,
+        "source": "    });"
+      },
+      {
+        "line": 775,
+        "source": ""
+      },
+      {
+        "line": 776,
+        "source": "    const domObserver = new MutationObserver(records => {"
+      },
+      {
+        "line": 777,
+        "source": "        if (records.some(r =>"
+      },
+      {
+        "line": 778,
+        "source": "            !panel.contains(r.target) &&"
+      },
+      {
+        "line": 779,
+        "source": "            !sidebar.contains(r.target)"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 800,
+    "source": "const watcher = setInterval(sync,1200);",
+    "context": [
+      {
+        "line": 797,
+        "source": "    D.addEventListener(\"edupath:progress-updated\",schedule);"
+      },
+      {
+        "line": 798,
+        "source": "    D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+      },
+      {
+        "line": 799,
+        "source": ""
+      },
+      {
+        "line": 800,
+        "source": "    const watcher = setInterval(sync,1200);"
+      },
+      {
+        "line": 801,
+        "source": ""
+      },
+      {
+        "line": 802,
+        "source": "    W.EduPathPriorityTasksV24 = {"
+      },
+      {
+        "line": 803,
+        "source": "        version:\"24.05.C2\","
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 916,
+    "source": "const observer = new MutationObserver(sync);",
+    "context": [
+      {
+        "line": 913,
+        "source": "        group.classList.add(\"ep24-hide-progress-group\");"
+      },
+      {
+        "line": 914,
+        "source": "    }"
+      },
+      {
+        "line": 915,
+        "source": ""
+      },
+      {
+        "line": 916,
+        "source": "    const observer = new MutationObserver(sync);"
+      },
+      {
+        "line": 917,
+        "source": ""
+      },
+      {
+        "line": 918,
+        "source": "    observer.observe(D.documentElement,{"
+      },
+      {
+        "line": 919,
+        "source": "        childList:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 608,
+    "source": "timer = setTimeout(sync,150);",
+    "context": [
+      {
+        "line": 605,
+        "source": ""
+      },
+      {
+        "line": 606,
+        "source": "    function schedule() {"
+      },
+      {
+        "line": 607,
+        "source": "        clearTimeout(timer);"
+      },
+      {
+        "line": 608,
+        "source": "        timer = setTimeout(sync,150);"
+      },
+      {
+        "line": 609,
+        "source": "    }"
+      },
+      {
+        "line": 610,
+        "source": ""
+      },
+      {
+        "line": 611,
+        "source": "    function toggle(id,open) {"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 626,
+    "source": "const themeObserver = new MutationObserver(scheduleTheme);",
+    "context": [
+      {
+        "line": 623,
+        "source": "        );"
+      },
+      {
+        "line": 624,
+        "source": "    }"
+      },
+      {
+        "line": 625,
+        "source": ""
+      },
+      {
+        "line": 626,
+        "source": "    const themeObserver = new MutationObserver(scheduleTheme);"
+      },
+      {
+        "line": 627,
+        "source": ""
+      },
+      {
+        "line": 628,
+        "source": "    themeObserver.observe(D.documentElement,{"
+      },
+      {
+        "line": 629,
+        "source": "        attributes:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 633,
+    "source": "const domObserver = new MutationObserver(records => {",
+    "context": [
+      {
+        "line": 630,
+        "source": "        attributeFilter:[\"data-ep-theme\"]"
+      },
+      {
+        "line": 631,
+        "source": "    });"
+      },
+      {
+        "line": 632,
+        "source": ""
+      },
+      {
+        "line": 633,
+        "source": "    const domObserver = new MutationObserver(records => {"
+      },
+      {
+        "line": 634,
+        "source": ""
+      },
+      {
+        "line": 635,
+        "source": "        if (records.some(r =>"
+      },
+      {
+        "line": 636,
+        "source": "            r.type === \"childList\" &&"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 669,
+    "source": "const watcher = setInterval(sync,1500);",
+    "context": [
+      {
+        "line": 666,
+        "source": "        \"edupath:mm-roadmap-saved\",schedule"
+      },
+      {
+        "line": 667,
+        "source": "    );"
+      },
+      {
+        "line": 668,
+        "source": ""
+      },
+      {
+        "line": 669,
+        "source": "    const watcher = setInterval(sync,1500);"
+      },
+      {
+        "line": 670,
+        "source": ""
+      },
+      {
+        "line": 671,
+        "source": "    W.EduPathLearningDetailsV24 = {"
+      },
+      {
+        "line": 672,
+        "source": "        version:VERSION,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 200,
+    "source": "const observer = new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 197,
+        "source": "    W.addEventListener(\"hashchange\",schedule);"
+      },
+      {
+        "line": 198,
+        "source": "    W.addEventListener(\"pageshow\",schedule);"
+      },
+      {
+        "line": 199,
+        "source": ""
+      },
+      {
+        "line": 200,
+        "source": "    const observer = new MutationObserver(schedule);"
+      },
+      {
+        "line": 201,
+        "source": ""
+      },
+      {
+        "line": 202,
+        "source": "    observer.observe(D.body,{"
+      },
+      {
+        "line": 203,
+        "source": "        childList:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 207,
+    "source": "const watcher = setInterval(sync,1000);",
+    "context": [
+      {
+        "line": 204,
+        "source": "        subtree:true"
+      },
+      {
+        "line": 205,
+        "source": "    });"
+      },
+      {
+        "line": 206,
+        "source": ""
+      },
+      {
+        "line": 207,
+        "source": "    const watcher = setInterval(sync,1000);"
+      },
+      {
+        "line": 208,
+        "source": ""
+      },
+      {
+        "line": 209,
+        "source": "    W.EduPathAIWorkspaceAlignmentV24 = {"
+      },
+      {
+        "line": 210,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 394,
+    "source": "timer = setTimeout(() => {",
+    "context": [
+      {
+        "line": 391,
+        "source": ""
+      },
+      {
+        "line": 392,
+        "source": "                animated++;"
+      },
+      {
+        "line": 393,
+        "source": ""
+      },
+      {
+        "line": 394,
+        "source": "                timer = setTimeout(() => {"
+      },
+      {
+        "line": 395,
+        "source": "                    if (token === generation)"
+      },
+      {
+        "line": 396,
+        "source": "                        clearAnimation();"
+      },
+      {
+        "line": 397,
+        "source": "                },180);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 511,
+    "source": "const observer = new MutationObserver(sync);",
+    "context": [
+      {
+        "line": 508,
+        "source": "        }"
+      },
+      {
+        "line": 509,
+        "source": "    }"
+      },
+      {
+        "line": 510,
+        "source": ""
+      },
+      {
+        "line": 511,
+        "source": "    const observer = new MutationObserver(sync);"
+      },
+      {
+        "line": 512,
+        "source": ""
+      },
+      {
+        "line": 513,
+        "source": "    observer.observe(ROOT,{"
+      },
+      {
+        "line": 514,
+        "source": "        attributes:true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 523,
+    "source": "const timer = setInterval(sync,500);",
+    "context": [
+      {
+        "line": 520,
+        "source": ""
+      },
+      {
+        "line": 521,
+        "source": "    D.addEventListener(\"DOMContentLoaded\",sync);"
+      },
+      {
+        "line": 522,
+        "source": ""
+      },
+      {
+        "line": 523,
+        "source": "    const timer = setInterval(sync,500);"
+      },
+      {
+        "line": 524,
+        "source": ""
+      },
+      {
+        "line": 525,
+        "source": "    sync();"
+      },
+      {
+        "line": 526,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 557,
+    "source": "const timer = setInterval(sync,400);",
+    "context": [
+      {
+        "line": 554,
+        "source": "        onProgress"
+      },
+      {
+        "line": 555,
+        "source": "    );"
+      },
+      {
+        "line": 556,
+        "source": ""
+      },
+      {
+        "line": 557,
+        "source": "    const timer = setInterval(sync,400);"
+      },
+      {
+        "line": 558,
+        "source": ""
+      },
+      {
+        "line": 559,
+        "source": "    W.EduPathProgressTasksV24 = {"
+      },
+      {
+        "line": 560,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 757,
+    "source": "const timer = setInterval(sync,100);",
+    "context": [
+      {
+        "line": 754,
+        "source": "        return active;"
+      },
+      {
+        "line": 755,
+        "source": "    }"
+      },
+      {
+        "line": 756,
+        "source": ""
+      },
+      {
+        "line": 757,
+        "source": "    const timer = setInterval(sync,100);"
+      },
+      {
+        "line": 758,
+        "source": ""
+      },
+      {
+        "line": 759,
+        "source": "    W.addEventListener(\"hashchange\",sync,true);"
+      },
+      {
+        "line": 760,
+        "source": "    W.addEventListener(\"pageshow\",sync);"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 23,
+    "source": "const timer = setTimeout(",
+    "context": [
+      {
+        "line": 20,
+        "source": ""
+      },
+      {
+        "line": 21,
+        "source": "        const controller = new AbortController();"
+      },
+      {
+        "line": 22,
+        "source": ""
+      },
+      {
+        "line": 23,
+        "source": "        const timer = setTimeout("
+      },
+      {
+        "line": 24,
+        "source": "            () => controller.abort(),"
+      },
+      {
+        "line": 25,
+        "source": "            30000"
+      },
+      {
+        "line": 26,
+        "source": "        );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 282,
+    "source": "const observer = new MutationObserver(",
+    "context": [
+      {
+        "line": 279,
+        "source": "        }"
+      },
+      {
+        "line": 280,
+        "source": "    }"
+      },
+      {
+        "line": 281,
+        "source": ""
+      },
+      {
+        "line": 282,
+        "source": "    const observer = new MutationObserver("
+      },
+      {
+        "line": 283,
+        "source": "        schedule"
+      },
+      {
+        "line": 284,
+        "source": "    );"
+      },
+      {
+        "line": 285,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 392,
+    "source": "const observer = new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 389,
+        "source": "        schedule();"
+      },
+      {
+        "line": 390,
+        "source": "    }"
+      },
+      {
+        "line": 391,
+        "source": ""
+      },
+      {
+        "line": 392,
+        "source": "    const observer = new MutationObserver(schedule);"
+      },
+      {
+        "line": 393,
+        "source": ""
+      },
+      {
+        "line": 394,
+        "source": "    observer.observe(document.documentElement, {"
+      },
+      {
+        "line": 395,
+        "source": "        childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 295,
+    "source": "const observer = new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 292,
+        "source": "        schedule();"
+      },
+      {
+        "line": 293,
+        "source": "    }"
+      },
+      {
+        "line": 294,
+        "source": ""
+      },
+      {
+        "line": 295,
+        "source": "    const observer = new MutationObserver(schedule);"
+      },
+      {
+        "line": 296,
+        "source": ""
+      },
+      {
+        "line": 297,
+        "source": "    observer.observe(document.documentElement, {"
+      },
+      {
+        "line": 298,
+        "source": "        childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 315,
+    "source": "const timer = setInterval(schedule, 500);",
+    "context": [
+      {
+        "line": 312,
+        "source": ""
+      },
+      {
+        "line": 313,
+        "source": "    window.addEventListener(\"storage\", schedule);"
+      },
+      {
+        "line": 314,
+        "source": ""
+      },
+      {
+        "line": 315,
+        "source": "    const timer = setInterval(schedule, 500);"
+      },
+      {
+        "line": 316,
+        "source": ""
+      },
+      {
+        "line": 317,
+        "source": "    window.EduPathRoadmapPageV25 = Object.freeze({"
+      },
+      {
+        "line": 318,
+        "source": "        version: VERSION,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 868,
+    "source": "setInterval(observeSaveContext, 100);",
+    "context": [
+      {
+        "line": 865,
+        "source": "        }"
+      },
+      {
+        "line": 866,
+        "source": "    );"
+      },
+      {
+        "line": 867,
+        "source": ""
+      },
+      {
+        "line": 868,
+        "source": "    setInterval(observeSaveContext, 100);"
+      },
+      {
+        "line": 869,
+        "source": ""
+      },
+      {
+        "line": 870,
+        "source": "    function getProtectionStatus() {"
+      },
+      {
+        "line": 871,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1279,
+    "source": "const saveObserver = new MutationObserver(scheduleSaveUI);",
+    "context": [
+      {
+        "line": 1276,
+        "source": "        });"
+      },
+      {
+        "line": 1277,
+        "source": "    }"
+      },
+      {
+        "line": 1278,
+        "source": ""
+      },
+      {
+        "line": 1279,
+        "source": "    const saveObserver = new MutationObserver(scheduleSaveUI);"
+      },
+      {
+        "line": 1280,
+        "source": ""
+      },
+      {
+        "line": 1281,
+        "source": "    saveObserver.observe(document.documentElement, {"
+      },
+      {
+        "line": 1282,
+        "source": "        childList: true,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1289,
+    "source": "setInterval(scheduleSaveUI, 500);",
+    "context": [
+      {
+        "line": 1286,
+        "source": "    window.addEventListener(\"hashchange\", scheduleSaveUI);"
+      },
+      {
+        "line": 1287,
+        "source": "    window.addEventListener(\"storage\", scheduleSaveUI);"
+      },
+      {
+        "line": 1288,
+        "source": ""
+      },
+      {
+        "line": 1289,
+        "source": "    setInterval(scheduleSaveUI, 500);"
+      },
+      {
+        "line": 1290,
+        "source": ""
+      },
+      {
+        "line": 1291,
+        "source": "    scheduleSaveUI();"
+      },
+      {
+        "line": 1292,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 282,
+    "source": "window.setInterval(",
+    "context": [
+      {
+        "line": 279,
+        "source": ""
+      },
+      {
+        "line": 280,
+        "source": "    guard.observe();"
+      },
+      {
+        "line": 281,
+        "source": ""
+      },
+      {
+        "line": 282,
+        "source": "    window.setInterval("
+      },
+      {
+        "line": 283,
+        "source": "        () => guard.observe(),"
+      },
+      {
+        "line": 284,
+        "source": "        100"
+      },
+      {
+        "line": 285,
+        "source": "    );"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 515,
+    "source": "const observer = new MutationObserver(",
+    "context": [
+      {
+        "line": 512,
+        "source": "        });"
+      },
+      {
+        "line": 513,
+        "source": "    }"
+      },
+      {
+        "line": 514,
+        "source": ""
+      },
+      {
+        "line": 515,
+        "source": "    const observer = new MutationObserver("
+      },
+      {
+        "line": 516,
+        "source": "        schedule"
+      },
+      {
+        "line": 517,
+        "source": "    );"
+      },
+      {
+        "line": 518,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 539,
+    "source": "const timer = setInterval(schedule,500);",
+    "context": [
+      {
+        "line": 536,
+        "source": "        window.addEventListener(event,schedule);"
+      },
+      {
+        "line": 537,
+        "source": "    }"
+      },
+      {
+        "line": 538,
+        "source": ""
+      },
+      {
+        "line": 539,
+        "source": "    const timer = setInterval(schedule,500);"
+      },
+      {
+        "line": 540,
+        "source": ""
+      },
+      {
+        "line": 541,
+        "source": "    function getStatus() {"
+      },
+      {
+        "line": 542,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 603,
+    "source": "const observer = new MutationObserver(",
+    "context": [
+      {
+        "line": 600,
+        "source": "        window.addEventListener(event,schedule);"
+      },
+      {
+        "line": 601,
+        "source": "    }"
+      },
+      {
+        "line": 602,
+        "source": ""
+      },
+      {
+        "line": 603,
+        "source": "    const observer = new MutationObserver("
+      },
+      {
+        "line": 604,
+        "source": "        schedule"
+      },
+      {
+        "line": 605,
+        "source": "    );"
+      },
+      {
+        "line": 606,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 614,
+    "source": "const timer = setInterval(schedule,500);",
+    "context": [
+      {
+        "line": 611,
+        "source": "        attributeFilter:[\"open\",\"hidden\"]"
+      },
+      {
+        "line": 612,
+        "source": "    });"
+      },
+      {
+        "line": 613,
+        "source": ""
+      },
+      {
+        "line": 614,
+        "source": "    const timer = setInterval(schedule,500);"
+      },
+      {
+        "line": 615,
+        "source": ""
+      },
+      {
+        "line": 616,
+        "source": "    function getStatus() {"
+      },
+      {
+        "line": 617,
+        "source": ""
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 387,
+    "source": "new MutationObserver(schedule);",
+    "context": [
+      {
+        "line": 384,
+        "source": "    }"
+      },
+      {
+        "line": 385,
+        "source": ""
+      },
+      {
+        "line": 386,
+        "source": "    const observer ="
+      },
+      {
+        "line": 387,
+        "source": "        new MutationObserver(schedule);"
+      },
+      {
+        "line": 388,
+        "source": ""
+      },
+      {
+        "line": 389,
+        "source": "    observer.observe("
+      },
+      {
+        "line": 390,
+        "source": "        document.documentElement,"
+      }
+    ]
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 420,
+    "source": "const timer = setInterval(schedule,500);",
+    "context": [
+      {
+        "line": 417,
+        "source": "        \"edupath:v25:roadmap-saved\",schedule"
+      },
+      {
+        "line": 418,
+        "source": "    );"
+      },
+      {
+        "line": 419,
+        "source": ""
+      },
+      {
+        "line": 420,
+        "source": "    const timer = setInterval(schedule,500);"
+      },
+      {
+        "line": 421,
+        "source": ""
+      },
+      {
+        "line": 422,
+        "source": "    window.EduPathRoadmapRestoreV25 ="
+      },
+      {
+        "line": 423,
+        "source": "        Object.freeze({"
+      }
+    ]
+  }
+]

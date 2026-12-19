@@ -1,0 +1,18 @@
+﻿
+Check                                    Status Detail             
+-----                                    ------ ------             
+Backend Health                           PASS   Request successful 
+Frontend HTTP                            PASS   HTTP 200           
+07_Frontend\index.html                   PASS   File exists        
+07_Frontend\js\app.js                    PASS   File exists        
+07_Frontend\js\academic.js               PASS   File exists        
+07_Frontend\js\academic_form.js          PASS   File exists        
+07_Frontend\js\academic_risk_chart.js    PASS   File exists        
+07_Frontend\js\academic_cluster_chart.js PASS   File exists        
+Academic API                             PASS   Endpoint registered
+Skill Gap API                            PASS   Endpoint registered
+K-Means Inference                        PASS   Cluster=1          
+Risk Inference                           PASS   Dropout            
+
+
+

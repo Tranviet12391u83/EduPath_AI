@@ -1,0 +1,111 @@
+﻿[
+    {
+        "Feature":  "edupath:v25:profile-changed",
+        "References":  1,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_student_profile.js"
+                  ]
+    },
+    {
+        "Feature":  "edupath:v25:academic-save-success",
+        "References":  0,
+        "Files":  [
+
+                  ]
+    },
+    {
+        "Feature":  "edupath:v25:progress-updated",
+        "References":  3,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_progress_tasks_v25.js",
+                      "07_Frontend\\js\\eaut_progress_writer_v25.js",
+                      "07_Frontend\\js\\eaut_roadmap_tasks_v25.js"
+                  ]
+    },
+    {
+        "Feature":  "progress-updated",
+        "References":  39,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_ai_dashboard_v2348.js",
+                      "07_Frontend\\js\\eaut_auto_analysis_v2353.js",
+                      "07_Frontend\\js\\eaut_daily_tasks_v1.js",
+                      "07_Frontend\\js\\eaut_dashboard_ui.js",
+                      "07_Frontend\\js\\eaut_home_layout_v1.js",
+                      "07_Frontend\\js\\eaut_home_sticky_summary_v1.js",
+                      "07_Frontend\\js\\eaut_intelligent_analysis_v2352.js",
+                      "07_Frontend\\js\\eaut_learning_analytics_v1.js",
+                      "07_Frontend\\js\\eaut_learning_details_v24.js",
+                      "07_Frontend\\js\\eaut_learning_recommendations_v1.js",
+                      "07_Frontend\\js\\eaut_learning_timeline_v24.js",
+                      "07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+                      "07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+                      "07_Frontend\\js\\eaut_personalized_recommendations_v2353.js",
+                      "07_Frontend\\js\\eaut_progress.js",
+                      "07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+                      "07_Frontend\\js\\eaut_progress_stable_v24.js",
+                      "07_Frontend\\js\\eaut_progress_tasks_v25.js",
+                      "07_Frontend\\js\\eaut_progress_unified_v1.js",
+                      "07_Frontend\\js\\eaut_progress_writer_v25.js",
+                      "07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+                      "07_Frontend\\js\\eaut_roadmap_progress_sync.js",
+                      "07_Frontend\\js\\eaut_roadmap_tasks_v25.js",
+                      "07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+                      "07_Frontend\\js\\eaut_simple_portal_v1.js",
+                      "07_Frontend\\js\\eaut_skill_gap_v1.js",
+                      "07_Frontend\\js\\eaut_skill_overview_v1.js",
+                      "07_Frontend\\js\\eaut_smart_tasks_v2353.js",
+                      "07_Frontend\\js\\eaut_task_filter_v24.js",
+                      "07_Frontend\\js\\eaut_thermal_live_sync_v16.js"
+                  ]
+    },
+    {
+        "Feature":  "EduPathAcademicLifecycleControllerV25",
+        "References":  0,
+        "Files":  [
+
+                  ]
+    },
+    {
+        "Feature":  "EduPathAcademicStorageLifecycleV25",
+        "References":  1,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_academic_v2_storage.js"
+                  ]
+    },
+    {
+        "Feature":  "EduPathAcademicRestoreLifecycleV25",
+        "References":  1,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_academic_v2_restore.js"
+                  ]
+    },
+    {
+        "Feature":  "EduPathProfileCatalogV25",
+        "References":  11,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_academic_student_form.js",
+                      "07_Frontend\\js\\eaut_academic_v2_restore.js",
+                      "07_Frontend\\js\\eaut_academic_v2_storage.js",
+                      "07_Frontend\\js\\eaut_profile_catalog_v25.js",
+                      "07_Frontend\\js\\eaut_profile_session_1p4f.js",
+                      "07_Frontend\\js\\eaut_profile_ui.js",
+                      "07_Frontend\\js\\eaut_profile_update.js",
+                      "07_Frontend\\js\\eaut_simple_portal_v1.js",
+                      "07_Frontend\\js\\eaut_student_profile.js"
+                  ]
+    },
+    {
+        "Feature":  "EduPathAcademicConfigV25",
+        "References":  1,
+        "Files":  [
+                      "07_Frontend\\js\\eaut_academic_student_form.js"
+                  ]
+    },
+    {
+        "Feature":  "beforeunload",
+        "References":  0,
+        "Files":  [
+
+                  ]
+    }
+]

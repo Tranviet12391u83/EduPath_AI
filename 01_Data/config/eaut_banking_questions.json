@@ -1,0 +1,83 @@
+[
+  {
+    "id": "BANKING01",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nguyên lý tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING02",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiệp vụ ngân hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING03",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phân tích tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING04",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Tín dụng ngân hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING05",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị rủi ro ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING06",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thị trường tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING07",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thanh toán quốc tế ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING08",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Công nghệ tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BANKING09",
+    "group": "BANKING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đạo đức nghề nghiệp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

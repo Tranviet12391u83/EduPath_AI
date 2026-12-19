@@ -1,0 +1,68 @@
+﻿
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:7:import urllib.error
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:8:import webbrowser
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:9:from pathlib import Path
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:10:from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:11:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:12:ROOT = Path(r"D:\EduPath_AI")
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:13:PY = ROOT / ".venv" / "Scripts" / "python.exe"
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:14:FRONT = ROOT / "07_Frontend"
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:15:BACKEND = "http://127.0.0.1:8000"
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:16:FRONTEND = "http://127.0.0.1:5501"
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:17:JUPYTER = "http://127.0.0.1:8888"
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:18:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:19:def request(url, timeout=3):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:57:    except Exception:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:58:        return False
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:59:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:60:class ProxyHandler(SimpleHTTPRequestHandler):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:61:    def __init__(self, *args, **kwargs):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:62:        super().__init__(*args, directory=str(FRONT), **kwargs)
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:63:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:64:    def do_GET(self):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:65:        if self.path.startswith("/api/"):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:66:            self.proxy_api()
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:67:        else:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:68:            super().do_GET()
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:69:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:70:    def do_POST(self):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:71:        if self.path.startswith("/api/"):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:102:        body = self.rfile.read(length) if length else None
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:103:        headers = {}
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:104:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:105:        for key in ("Content-Type", "Authorization",
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:106:                    "X-Device-Token", "X-CSRF-Token"):
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:107:            if key in self.headers:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:108:                headers[key] = self.headers[key]
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:125:            }
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:126:            for key, value in response.getheaders():
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:127:                if key.lower() not in excluded:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:128:                    self.send_header(key, value)
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:129:
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:130:            self.send_header("Content-Length", str(len(data)))
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:131:            self.end_headers()
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:132:            self.wfile.write(data)
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:133:            conn.close()
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:185:    # Frontend reverse proxy
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:186:    print("\n[2/4] Frontend")
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:187:    if frontend_ok():
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:188:        print("PASS: Frontend 5501 + API proxy")
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:189:    elif port_busy(5501):
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:190:        print("FAIL: Port 5501 occupied by old frontend")
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:191:        print("Close only the old Live Server / HTTP server")
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:192:        print("on port 5501, then run this BAT again.")
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:193:        return 1
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:194:    else:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:195:        start_service(
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:263:if __name__ == "__main__":
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:264:    if "--proxy" in sys.argv:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:265:        server = ThreadingHTTPServer(
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:266:            ("127.0.0.1", 5501), ProxyHandler
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:267:        )
+> D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:268:        print("Frontend proxy listening on 5501", flush=True)
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:269:        server.serve_forever()
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:270:    else:
+  D:\EduPath_AI\06_Backend\edupath_launcher_v2.py:271:        sys.exit(main())
+
+
+

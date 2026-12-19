@@ -1,0 +1,4009 @@
+﻿
+===========================================================================
+FILE: js/eaut_profile_catalog_v25.js
+===========================================================================
+    1: 
+    2: /* EDUPATH_PROFILE_CATALOG_V25 */
+    3: /* FULL AUDIT 05.B.2 */
+    4: (function () {
+    5:     "use strict";
+    6: 
+    7:     const DATA = [
+    8:   {
+    9:     "id": "IT",
+   10:     "code": "EAUT001",
+   11:     "name": "Công nghệ thông tin",
+   12:     "sqliteName": "Công nghệ thông tin",
+   13:     "group": "IT",
+   14:     "programType": "major",
+   15:     "active": true,
+   16:     "profileSupported": true,
+   17:     "roadmapSupported": true,
+   18:     "legacyAISupported": true,
+   19:     "engine": "LEGACY",
+   20:     "skills": [
+   21:       {
+   22:         "id": "IT01",
+   23:         "name": "Nền tảng lập trình",
+   24:         "min": 1,
+   25:         "max": 5
+   26:       },
+   27:       {
+   28:         "id": "IT02",
+   29:         "name": "Lập trình hướng đối tượng",
+   30:         "min": 1,
+   31:         "max": 5
+   32:       },
+   33:       {
+   34:         "id": "IT03",
+   35:         "name": "Cấu trúc dữ liệu và giải thuật",
+   36:         "min": 1,
+   37:         "max": 5
+   38:       },
+   39:       {
+   40:         "id": "IT04",
+   41:         "name": "Cơ sở dữ liệu và SQL",
+   42:         "min": 1,
+   43:         "max": 5
+   44:       },
+   45:       {
+   46:         "id": "IT05",
+   47:         "name": "Phát triển ứng dụng Web",
+   48:         "min": 1,
+   49:         "max": 5
+   50:       },
+   51:       {
+   52:         "id": "IT06",
+   53:         "name": "Mạng máy tính",
+   54:         "min": 1,
+   55:         "max": 5
+   56:       },
+   57:       {
+   58:         "id": "IT07",
+   59:         "name": "Hệ điều hành và hệ thống",
+   60:         "min": 1,
+   61:         "max": 5
+   62:       },
+   63:       {
+   64:         "id": "IT08",
+   65:         "name": "Công nghệ phần mềm và Git",
+   66:         "min": 1,
+   67:         "max": 5
+   68:       },
+   69:       {
+   70:         "id": "IT09",
+   71:         "name": "Dữ liệu và trí tuệ nhân tạo",
+   72:         "min": 1,
+   73:         "max": 5
+   74:       }
+   75:     ]
+   76:   },
+   77:   {
+   78:     "id": "THERMAL",
+   79:     "code": "EAUT004",
+   80:     "name": "Công nghệ Kỹ thuật Nhiệt (Nhiệt - Điện lạnh)",
+   81:     "sqliteName": "Công nghệ Kỹ thuật Nhiệt",
+   82:     "group": "ENGINEERING",
+   83:     "programType": "major",
+   84:     "active": true,
+   85:     "profileSupported": true,
+   86:     "roadmapSupported": true,
+   87:     "legacyAISupported": true,
+   88:     "engine": "LEGACY",
+   89:     "skills": [
+   90:       {
+   91:         "id": "T01",
+   92:         "name": "Nhiệt động lực học",
+   93:         "min": 1,
+   94:         "max": 5
+   95:       },
+   96:       {
+   97:         "id": "T02",
+   98:         "name": "Truyền nhiệt",
+   99:         "min": 1,
+  100:         "max": 5
+  101:       },
+  102:       {
+  103:         "id": "T03",
+  104:         "name": "Cơ học chất lưu",
+  105:         "min": 1,
+  106:         "max": 5
+  107:       },
+  108:       {
+  109:         "id": "T04",
+  110:         "name": "Chu trình lạnh",
+  111:         "min": 1,
+  112:         "max": 5
+  113:       },
+  114:       {
+  115:         "id": "T05",
+  116:         "name": "Điều hòa không khí",
+  117:         "min": 1,
+  118:         "max": 5
+  119:       },
+  120:       {
+  121:         "id": "T06",
+  122:         "name": "Thiết bị trao đổi nhiệt",
+  123:         "min": 1,
+  124:         "max": 5
+  125:       },
+  126:       {
+  127:         "id": "T07",
+  128:         "name": "Đọc bản vẽ kỹ thuật",
+  129:         "min": 1,
+  130:         "max": 5
+  131:       },
+  132:       {
+  133:         "id": "T08",
+  134:         "name": "Vận hành thiết bị lạnh",
+  135:         "min": 1,
+  136:         "max": 5
+  137:       },
+  138:       {
+  139:         "id": "T09",
+  140:         "name": "An toàn kỹ thuật",
+  141:         "min": 1,
+  142:         "max": 5
+  143:       }
+  144:     ]
+  145:   },
+  146:   {
+  147:     "id": "MECH",
+  148:     "code": "EAUT002",
+  149:     "name": "Công nghệ Chế tạo máy",
+  150:     "sqliteName": "Công nghệ Chế tạo máy",
+  151:     "group": "ENGINEERING",
+  152:     "programType": "major",
+  153:     "active": true,
+  154:     "profileSupported": true,
+  155:     "roadmapSupported": true,
+  156:     "legacyAISupported": false,
+  157:     "engine": "MULTI_MAJOR",
+  158:     "skills": [
+  159:       {
+  160:         "id": "MECH01",
+  161:         "name": "Vẽ kỹ thuật cơ khí",
+  162:         "min": 1,
+  163:         "max": 5
+  164:       },
+  165:       {
+  166:         "id": "MECH02",
+  167:         "name": "Cơ học kỹ thuật",
+  168:         "min": 1,
+  169:         "max": 5
+  170:       },
+  171:       {
+  172:         "id": "MECH03",
+  173:         "name": "Vật liệu cơ khí",
+  174:         "min": 1,
+  175:         "max": 5
+  176:       },
+  177:       {
+  178:         "id": "MECH04",
+  179:         "name": "Gia công cơ khí",
+  180:         "min": 1,
+  181:         "max": 5
+  182:       },
+  183:       {
+  184:         "id": "MECH05",
+  185:         "name": "Công nghệ CNC",
+  186:         "min": 1,
+  187:         "max": 5
+  188:       },
+  189:       {
+  190:         "id": "MECH06",
+  191:         "name": "CAD/CAM",
+  192:         "min": 1,
+  193:         "max": 5
+  194:       },
+  195:       {
+  196:         "id": "MECH07",
+  197:         "name": "Đo lường cơ khí",
+  198:         "min": 1,
+  199:         "max": 5
+  200:       },
+  201:       {
+  202:         "id": "MECH08",
+  203:         "name": "Thiết kế chi tiết máy",
+  204:         "min": 1,
+  205:         "max": 5
+  206:       },
+  207:       {
+  208:         "id": "MECH09",
+  209:         "name": "An toàn sản xuất",
+  210:         "min": 1,
+  211:         "max": 5
+  212:       }
+  213:     ]
+  214:   },
+  215:   {
+  216:     "id": "AUTO",
+  217:     "code": "EAUT003",
+  218:     "name": "Công nghệ Kỹ thuật Ô tô",
+  219:     "sqliteName": "Công nghệ Kỹ thuật Ô tô",
+  220:     "group": "ENGINEERING",
+  221:     "programType": "major",
+  222:     "active": true,
+  223:     "profileSupported": true,
+  224:     "roadmapSupported": true,
+  225:     "legacyAISupported": false,
+  226:     "engine": "MULTI_MAJOR",
+  227:     "skills": [
+  228:       {
+  229:         "id": "AUTO01",
+  230:         "name": "Cấu tạo ô tô",
+  231:         "min": 1,
+  232:         "max": 5
+  233:       },
+  234:       {
+  235:         "id": "AUTO02",
+  236:         "name": "Động cơ ô tô",
+  237:         "min": 1,
+  238:         "max": 5
+  239:       },
+  240:       {
+  241:         "id": "AUTO03",
+  242:         "name": "Hệ thống truyền lực",
+  243:         "min": 1,
+  244:         "max": 5
+  245:       },
+  246:       {
+  247:         "id": "AUTO04",
+  248:         "name": "Điện và điện tử ô tô",
+  249:         "min": 1,
+  250:         "max": 5
+  251:       },
+  252:       {
+  253:         "id": "AUTO05",
+  254:         "name": "Chẩn đoán kỹ thuật",
+  255:         "min": 1,
+  256:         "max": 5
+  257:       },
+  258:       {
+  259:         "id": "AUTO06",
+  260:         "name": "Bảo dưỡng ô tô",
+  261:         "min": 1,
+  262:         "max": 5
+  263:       },
+  264:       {
+  265:         "id": "AUTO07",
+  266:         "name": "Hệ thống điều khiển ô tô",
+  267:         "min": 1,
+  268:         "max": 5
+  269:       },
+  270:       {
+  271:         "id": "AUTO08",
+  272:         "name": "Công nghệ ô tô điện",
+  273:         "min": 1,
+  274:         "max": 5
+  275:       },
+  276:       {
+  277:         "id": "AUTO09",
+  278:         "name": "An toàn kỹ thuật",
+  279:         "min": 1,
+  280:         "max": 5
+  281:       }
+  282:     ]
+  283:   },
+  284:   {
+  285:     "id": "CONTROL",
+  286:     "code": "EAUT005",
+  287:     "name": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+  288:     "sqliteName": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+  289:     "group": "ENGINEERING",
+  290:     "programType": "major",
+  291:     "active": true,
+  292:     "profileSupported": true,
+  293:     "roadmapSupported": true,
+  294:     "legacyAISupported": false,
+  295:     "engine": "MULTI_MAJOR",
+  296:     "skills": [
+  297:       {
+  298:         "id": "CONTROL01",
+  299:         "name": "Lý thuyết điều khiển",
+  300:         "min": 1,
+  301:         "max": 5
+  302:       },
+  303:       {
+  304:         "id": "CONTROL02",
+  305:         "name": "Cảm biến công nghiệp",
+  306:         "min": 1,
+  307:         "max": 5
+  308:       },
+  309:       {
+  310:         "id": "CONTROL03",
+  311:         "name": "PLC",
+  312:         "min": 1,
+  313:         "max": 5
+  314:       },
+  315:       {
+  316:         "id": "CONTROL04",
+  317:         "name": "Hệ thống SCADA",
+  318:         "min": 1,
+  319:         "max": 5
+  320:       },
+  321:       {
+  322:         "id": "CONTROL05",
+  323:         "name": "Điều khiển tự động",
+  324:         "min": 1,
+  325:         "max": 5
+  326:       },
+  327:       {
+  328:         "id": "CONTROL06",
+  329:         "name": "Vi điều khiển",
+  330:         "min": 1,
+  331:         "max": 5
+  332:       },
+  333:       {
+  334:         "id": "CONTROL07",
+  335:         "name": "Mạng truyền thông công nghiệp",
+  336:         "min": 1,
+  337:         "max": 5
+  338:       },
+  339:       {
+  340:         "id": "CONTROL08",
+  341:         "name": "Robot công nghiệp",
+  342:         "min": 1,
+  343:         "max": 5
+  344:       },
+  345:       {
+  346:         "id": "CONTROL09",
+  347:         "name": "An toàn tự động hóa",
+  348:         "min": 1,
+  349:         "max": 5
+  350:       }
+  351:     ]
+  352:   },
+  353:   {
+  354:     "id": "ELECTRIC",
+  355:     "code": "EAUT006",
+  356:     "name": "Công nghệ Kỹ thuật Điện - Điện tử",
+  357:     "sqliteName": "Công nghệ Kỹ thuật Điện - Điện tử",
+  358:     "group": "ENGINEERING",
+  359:     "programType": "major",
+  360:     "active": true,
+  361:     "profileSupported": true,
+  362:     "roadmapSupported": true,
+  363:     "legacyAISupported": false,
+  364:     "engine": "MULTI_MAJOR",
+  365:     "skills": [
+  366:       {
+  367:         "id": "ELECTRIC01",
+  368:         "name": "Mạch điện",
+  369:         "min": 1,
+  370:         "max": 5
+  371:       },
+  372:       {
+  373:         "id": "ELECTRIC02",
+  374:         "name": "Điện tử tương tự",
+  375:         "min": 1,
+  376:         "max": 5
+  377:       },
+  378:       {
+  379:         "id": "ELECTRIC03",
+  380:         "name": "Điện tử số",
+  381:         "min": 1,
+  382:         "max": 5
+  383:       },
+  384:       {
+  385:         "id": "ELECTRIC04",
+  386:         "name": "Máy điện",
+  387:         "min": 1,
+  388:         "max": 5
+  389:       },
+  390:       {
+  391:         "id": "ELECTRIC05",
+  392:         "name": "Hệ thống cung cấp điện",
+  393:         "min": 1,
+  394:         "max": 5
+  395:       },
+  396:       {
+  397:         "id": "ELECTRIC06",
+  398:         "name": "Vi điều khiển",
+  399:         "min": 1,
+  400:         "max": 5
+  401:       },
+  402:       {
+  403:         "id": "ELECTRIC07",
+  404:         "name": "Thiết kế mạch điện",
+  405:         "min": 1,
+  406:         "max": 5
+  407:       },
+  408:       {
+  409:         "id": "ELECTRIC08",
+  410:         "name": "Đo lường điện",
+  411:         "min": 1,
+  412:         "max": 5
+  413:       },
+  414:       {
+  415:         "id": "ELECTRIC09",
+  416:         "name": "An toàn điện",
+  417:         "min": 1,
+  418:         "max": 5
+  419:       }
+  420:     ]
+  421:   },
+  422:   {
+  423:     "id": "CIVIL",
+  424:     "code": "EAUT007",
+  425:     "name": "Kỹ thuật Xây dựng",
+  426:     "sqliteName": "Kỹ thuật Xây dựng",
+  427:     "group": "ENGINEERING",
+  428:     "programType": "major",
+  429:     "active": true,
+  430:     "profileSupported": true,
+  431:     "roadmapSupported": true,
+  432:     "legacyAISupported": false,
+  433:     "engine": "MULTI_MAJOR",
+  434:     "skills": [
+  435:       {
+  436:         "id": "CIVIL01",
+  437:         "name": "Cơ học kết cấu",
+  438:         "min": 1,
+  439:         "max": 5
+  440:       },
+  441:       {
+  442:         "id": "CIVIL02",
+  443:         "name": "Vật liệu xây dựng",
+  444:         "min": 1,
+  445:         "max": 5
+  446:       },
+  447:       {
+  448:         "id": "CIVIL03",
+  449:         "name": "Trắc địa",
+  450:         "min": 1,
+  451:         "max": 5
+  452:       },
+  453:       {
+  454:         "id": "CIVIL04",
+  455:         "name": "Kết cấu bê tông cốt thép",
+  456:         "min": 1,
+  457:         "max": 5
+  458:       },
+  459:       {
+  460:         "id": "CIVIL05",
+  461:         "name": "Nền móng",
+  462:         "min": 1,
+  463:         "max": 5
+  464:       },
+  465:       {
+  466:         "id": "CIVIL06",
+  467:         "name": "Đọc bản vẽ xây dựng",
+  468:         "min": 1,
+  469:         "max": 5
+  470:       },
+  471:       {
+  472:         "id": "CIVIL07",
+  473:         "name": "Dự toán công trình",
+  474:         "min": 1,
+  475:         "max": 5
+  476:       },
+  477:       {
+  478:         "id": "CIVIL08",
+  479:         "name": "Quản lý thi công",
+  480:         "min": 1,
+  481:         "max": 5
+  482:       },
+  483:       {
+  484:         "id": "CIVIL09",
+  485:         "name": "An toàn xây dựng",
+  486:         "min": 1,
+  487:         "max": 5
+  488:       }
+  489:     ]
+  490:   },
+  491:   {
+  492:     "id": "FOOD",
+  493:     "code": "EAUT008",
+  494:     "name": "Công nghệ Thực phẩm",
+  495:     "sqliteName": "Công nghệ Thực phẩm",
+  496:     "group": "FOOD",
+  497:     "programType": "major",
+  498:     "active": true,
+  499:     "profileSupported": true,
+  500:     "roadmapSupported": true,
+  501:     "legacyAISupported": false,
+  502:     "engine": "MULTI_MAJOR",
+  503:     "skills": [
+  504:       {
+  505:         "id": "FOOD01",
+  506:         "name": "Hóa học thực phẩm",
+  507:         "min": 1,
+  508:         "max": 5
+  509:       },
+  510:       {
+  511:         "id": "FOOD02",
+  512:         "name": "Vi sinh thực phẩm",
+  513:         "min": 1,
+  514:         "max": 5
+  515:       },
+  516:       {
+  517:         "id": "FOOD03",
+  518:         "name": "Công nghệ chế biến",
+  519:         "min": 1,
+  520:         "max": 5
+  521:       },
+  522:       {
+  523:         "id": "FOOD04",
+  524:         "name": "Bảo quản thực phẩm",
+  525:         "min": 1,
+  526:         "max": 5
+  527:       },
+  528:       {
+  529:         "id": "FOOD05",
+  530:         "name": "Kiểm nghiệm thực phẩm",
+  531:         "min": 1,
+  532:         "max": 5
+  533:       },
+  534:       {
+  535:         "id": "FOOD06",
+  536:         "name": "HACCP",
+  537:         "min": 1,
+  538:         "max": 5
+  539:       },
+  540:       {
+  541:         "id": "FOOD07",
+  542:         "name": "Quản lý chất lượng",
+  543:         "min": 1,
+  544:         "max": 5
+  545:       },
+  546:       {
+  547:         "id": "FOOD08",
+  548:         "name": "Phát triển sản phẩm",
+  549:         "min": 1,
+  550:         "max": 5
+  551:       },
+  552:       {
+  553:         "id": "FOOD09",
+  554:         "name": "An toàn thực phẩm",
+  555:         "min": 1,
+  556:         "max": 5
+  557:       }
+  558:     ]
+  559:   },
+  560:   {
+  561:     "id": "FOOD_BUSINESS",
+  562:     "code": "EAUT009",
+  563:     "name": "Chuyên ngành Công nghệ & Kinh doanh Thực phẩm",
+  564:     "sqliteName": "Công nghệ và Kinh doanh Thực phẩm",
+  565:     "group": "FOOD",
+  566:     "programType": "specialization",
+  567:     "active": true,
+  568:     "profileSupported": true,
+  569:     "roadmapSupported": true,
+  570:     "legacyAISupported": false,
+  571:     "engine": "MULTI_MAJOR",
+  572:     "skills": [
+  573:       {
+  574:         "id": "FOOD_BUSINESS01",
+  575:         "name": "Công nghệ chế biến",
+  576:         "min": 1,
+  577:         "max": 5
+  578:       },
+  579:       {
+  580:         "id": "FOOD_BUSINESS02",
+  581:         "name": "Quản lý chất lượng",
+  582:         "min": 1,
+  583:         "max": 5
+  584:       },
+  585:       {
+  586:         "id": "FOOD_BUSINESS03",
+  587:         "name": "Phát triển sản phẩm thực phẩm",
+  588:         "min": 1,
+  589:         "max": 5
+  590:       },
+  591:       {
+  592:         "id": "FOOD_BUSINESS04",
+  593:         "name": "Nghiên cứu thị trường",
+  594:         "min": 1,
+  595:         "max": 5
+  596:       },
+  597:       {
+  598:         "id": "FOOD_BUSINESS05",
+  599:         "name": "Marketing thực phẩm",
+  600:         "min": 1,
+  601:         "max": 5
+  602:       },
+  603:       {
+  604:         "id": "FOOD_BUSINESS06",
+  605:         "name": "Quản lý chuỗi cung ứng",
+  606:         "min": 1,
+  607:         "max": 5
+  608:       },
+  609:       {
+  610:         "id": "FOOD_BUSINESS07",
+  611:         "name": "Phân tích chi phí",
+  612:         "min": 1,
+  613:         "max": 5
+  614:       },
+  615:       {
+  616:         "id": "FOOD_BUSINESS08",
+  617:         "name": "Kinh doanh thực phẩm",
+  618:         "min": 1,
+  619:         "max": 5
+  620:       },
+  621:       {
+  622:         "id": "FOOD_BUSINESS09",
+  623:         "name": "An toàn thực phẩm",
+  624:         "min": 1,
+  625:         "max": 5
+  626:       }
+  627:     ]
+  628:   },
+  629:   {
+  630:     "id": "FOOD_NUTRITION",
+  631:     "code": "EAUT010",
+  632:     "name": "Chuyên ngành Khoa học Thực phẩm & Dinh dưỡng",
+  633:     "sqliteName": "Khoa học Thực phẩm và Dinh dưỡng",
+  634:     "group": "FOOD",
+  635:     "programType": "specialization",
+  636:     "active": true,
+  637:     "profileSupported": true,
+  638:     "roadmapSupported": true,
+  639:     "legacyAISupported": false,
+  640:     "engine": "MULTI_MAJOR",
+  641:     "skills": [
+  642:       {
+  643:         "id": "FOOD_NUTRITION01",
+  644:         "name": "Hóa sinh dinh dưỡng",
+  645:         "min": 1,
+  646:         "max": 5
+  647:       },
+  648:       {
+  649:         "id": "FOOD_NUTRITION02",
+  650:         "name": "Sinh lý dinh dưỡng",
+  651:         "min": 1,
+  652:         "max": 5
+  653:       },
+  654:       {
+  655:         "id": "FOOD_NUTRITION03",
+  656:         "name": "Thành phần thực phẩm",
+  657:         "min": 1,
+  658:         "max": 5
+  659:       },
+  660:       {
+  661:         "id": "FOOD_NUTRITION04",
+  662:         "name": "Đánh giá khẩu phần",
+  663:         "min": 1,
+  664:         "max": 5
+  665:       },
+  666:       {
+  667:         "id": "FOOD_NUTRITION05",
+  668:         "name": "Vi sinh thực phẩm",
+  669:         "min": 1,
+  670:         "max": 5
+  671:       },
+  672:       {
+  673:         "id": "FOOD_NUTRITION06",
+  674:         "name": "Dinh dưỡng cộng đồng",
+  675:         "min": 1,
+  676:         "max": 5
+  677:       },
+  678:       {
+  679:         "id": "FOOD_NUTRITION07",
+  680:         "name": "Kiểm nghiệm thực phẩm",
+  681:         "min": 1,
+  682:         "max": 5
+  683:       },
+  684:       {
+  685:         "id": "FOOD_NUTRITION08",
+  686:         "name": "An toàn thực phẩm",
+  687:         "min": 1,
+  688:         "max": 5
+  689:       },
+  690:       {
+  691:         "id": "FOOD_NUTRITION09",
+  692:         "name": "Nghiên cứu khoa học dinh dưỡng",
+  693:         "min": 1,
+  694:         "max": 5
+  695:       }
+  696:     ]
+  697:   },
+  698:   {
+  699:     "id": "BUSINESS",
+  700:     "code": "EAUT011",
+  701:     "name": "Quản trị Kinh doanh",
+  702:     "sqliteName": "Quản trị Kinh doanh",
+  703:     "group": "BUSINESS",
+  704:     "programType": "major",
+  705:     "active": true,
+  706:     "profileSupported": true,
+  707:     "roadmapSupported": true,
+  708:     "legacyAISupported": false,
+  709:     "engine": "MULTI_MAJOR",
+  710:     "skills": [
+  711:       {
+  712:         "id": "BUSINESS01",
+  713:         "name": "Quản trị học",
+  714:         "min": 1,
+  715:         "max": 5
+  716:       },
+  717:       {
+  718:         "id": "BUSINESS02",
+  719:         "name": "Marketing căn bản",
+  720:         "min": 1,
+  721:         "max": 5
+  722:       },
+  723:       {
+  724:         "id": "BUSINESS03",
+  725:         "name": "Quản trị nhân lực",
+  726:         "min": 1,
+  727:         "max": 5
+  728:       },
+  729:       {
+  730:         "id": "BUSINESS04",
+  731:         "name": "Quản trị tài chính",
+  732:         "min": 1,
+  733:         "max": 5
+  734:       },
+  735:       {
+  736:         "id": "BUSINESS05",
+  737:         "name": "Quản trị chiến lược",
+  738:         "min": 1,
+  739:         "max": 5
+  740:       },
+  741:       {
+  742:         "id": "BUSINESS06",
+  743:         "name": "Quản trị vận hành",
+  744:         "min": 1,
+  745:         "max": 5
+  746:       },
+  747:       {
+  748:         "id": "BUSINESS07",
+  749:         "name": "Phân tích kinh doanh",
+  750:         "min": 1,
+  751:         "max": 5
+  752:       },
+  753:       {
+  754:         "id": "BUSINESS08",
+  755:         "name": "Quản lý dự án",
+  756:         "min": 1,
+  757:         "max": 5
+  758:       },
+  759:       {
+  760:         "id": "BUSINESS09",
+  761:         "name": "Khởi nghiệp",
+  762:         "min": 1,
+  763:         "max": 5
+  764:       }
+  765:     ]
+  766:   },
+  767:   {
+  768:     "id": "MARKETING",
+  769:     "code": "EAUT012",
+  770:     "name": "Chuyên ngành Marketing",
+  771:     "sqliteName": "Marketing",
+  772:     "group": "BUSINESS",
+  773:     "programType": "specialization",
+  774:     "active": true,
+  775:     "profileSupported": true,
+  776:     "roadmapSupported": true,
+  777:     "legacyAISupported": false,
+  778:     "engine": "MULTI_MAJOR",
+  779:     "skills": [
+  780:       {
+  781:         "id": "MARKETING01",
+  782:         "name": "Nghiên cứu thị trường",
+  783:         "min": 1,
+  784:         "max": 5
+  785:       },
+  786:       {
+  787:         "id": "MARKETING02",
+  788:         "name": "Hành vi khách hàng",
+  789:         "min": 1,
+  790:         "max": 5
+  791:       },
+  792:       {
+  793:         "id": "MARKETING03",
+  794:         "name": "Marketing số",
+  795:         "min": 1,
+  796:         "max": 5
+  797:       },
+  798:       {
+  799:         "id": "MARKETING04",
+  800:         "name": "SEO",
+  801:         "min": 1,
+  802:         "max": 5
+  803:       },
+  804:       {
+  805:         "id": "MARKETING05",
+  806:         "name": "Quảng cáo trực tuyến",
+  807:         "min": 1,
+  808:         "max": 5
+  809:       },
+  810:       {
+  811:         "id": "MARKETING06",
+  812:         "name": "Xây dựng thương hiệu",
+  813:         "min": 1,
+  814:         "max": 5
+  815:       },
+  816:       {
+  817:         "id": "MARKETING07",
+  818:         "name": "Content Marketing",
+  819:         "min": 1,
+  820:         "max": 5
+  821:       },
+  822:       {
+  823:         "id": "MARKETING08",
+  824:         "name": "Phân tích dữ liệu Marketing",
+  825:         "min": 1,
+  826:         "max": 5
+  827:       },
+  828:       {
+  829:         "id": "MARKETING09",
+  830:         "name": "Quản lý chiến dịch",
+  831:         "min": 1,
+  832:         "max": 5
+  833:       }
+  834:     ]
+  835:   },
+  836:   {
+  837:     "id": "BANKING",
+  838:     "code": "EAUT013",
+  839:     "name": "Tài chính Ngân hàng",
+  840:     "sqliteName": "Tài chính Ngân hàng",
+  841:     "group": "BUSINESS",
+  842:     "programType": "major",
+  843:     "active": true,
+  844:     "profileSupported": true,
+  845:     "roadmapSupported": true,
+  846:     "legacyAISupported": false,
+  847:     "engine": "MULTI_MAJOR",
+  848:     "skills": [
+  849:       {
+  850:         "id": "BANKING01",
+  851:         "name": "Nguyên lý tài chính",
+  852:         "min": 1,
+  853:         "max": 5
+  854:       },
+  855:       {
+  856:         "id": "BANKING02",
+  857:         "name": "Nghiệp vụ ngân hàng",
+  858:         "min": 1,
+  859:         "max": 5
+  860:       },
+  861:       {
+  862:         "id": "BANKING03",
+  863:         "name": "Phân tích tài chính",
+  864:         "min": 1,
+  865:         "max": 5
+  866:       },
+  867:       {
+  868:         "id": "BANKING04",
+  869:         "name": "Tín dụng ngân hàng",
+  870:         "min": 1,
+  871:         "max": 5
+  872:       },
+  873:       {
+  874:         "id": "BANKING05",
+  875:         "name": "Quản trị rủi ro",
+  876:         "min": 1,
+  877:         "max": 5
+  878:       },
+  879:       {
+  880:         "id": "BANKING06",
+  881:         "name": "Thị trường tài chính",
+  882:         "min": 1,
+  883:         "max": 5
+  884:       },
+  885:       {
+  886:         "id": "BANKING07",
+  887:         "name": "Thanh toán quốc tế",
+  888:         "min": 1,
+  889:         "max": 5
+  890:       },
+  891:       {
+  892:         "id": "BANKING08",
+  893:         "name": "Công nghệ tài chính",
+  894:         "min": 1,
+  895:         "max": 5
+  896:       },
+  897:       {
+  898:         "id": "BANKING09",
+  899:         "name": "Đạo đức nghề nghiệp",
+  900:         "min": 1,
+  901:         "max": 5
+  902:       }
+  903:     ]
+  904:   },
+  905:   {
+  906:     "id": "ACCOUNTING",
+  907:     "code": "EAUT014",
+  908:     "name": "Kế toán",
+  909:     "sqliteName": "Kế toán",
+  910:     "group": "BUSINESS",
+  911:     "programType": "major",
+  912:     "active": true,
+  913:     "profileSupported": true,
+  914:     "roadmapSupported": true,
+  915:     "legacyAISupported": false,
+  916:     "engine": "MULTI_MAJOR",
+  917:     "skills": [
+  918:       {
+  919:         "id": "ACCOUNTING01",
+  920:         "name": "Nguyên lý kế toán",
+  921:         "min": 1,
+  922:         "max": 5
+  923:       },
+  924:       {
+  925:         "id": "ACCOUNTING02",
+  926:         "name": "Kế toán tài chính",
+  927:         "min": 1,
+  928:         "max": 5
+  929:       },
+  930:       {
+  931:         "id": "ACCOUNTING03",
+  932:         "name": "Kế toán quản trị",
+  933:         "min": 1,
+  934:         "max": 5
+  935:       },
+  936:       {
+  937:         "id": "ACCOUNTING04",
+  938:         "name": "Kế toán thuế",
+  939:         "min": 1,
+  940:         "max": 5
+  941:       },
+  942:       {
+  943:         "id": "ACCOUNTING05",
+  944:         "name": "Kiểm toán",
+  945:         "min": 1,
+  946:         "max": 5
+  947:       },
+  948:       {
+  949:         "id": "ACCOUNTING06",
+  950:         "name": "Báo cáo tài chính",
+  951:         "min": 1,
+  952:         "max": 5
+  953:       },
+  954:       {
+  955:         "id": "ACCOUNTING07",
+  956:         "name": "Phần mềm kế toán",
+  957:         "min": 1,
+  958:         "max": 5
+  959:       },
+  960:       {
+  961:         "id": "ACCOUNTING08",
+  962:         "name": "Phân tích tài chính",
+  963:         "min": 1,
+  964:         "max": 5
+  965:       },
+  966:       {
+  967:         "id": "ACCOUNTING09",
+  968:         "name": "Chuẩn mực kế toán",
+  969:         "min": 1,
+  970:         "max": 5
+  971:       }
+  972:     ]
+  973:   },
+  974:   {
+  975:     "id": "LAW",
+  976:     "code": "EAUT015",
+  977:     "name": "Luật",
+  978:     "sqliteName": "Luật",
+  979:     "group": "LAW",
+  980:     "programType": "major",
+  981:     "active": true,
+  982:     "profileSupported": true,
+  983:     "roadmapSupported": true,
+  984:     "legacyAISupported": false,
+  985:     "engine": "MULTI_MAJOR",
+  986:     "skills": [
+  987:       {
+  988:         "id": "LAW01",
+  989:         "name": "Lý luận nhà nước và pháp luật",
+  990:         "min": 1,
+  991:         "max": 5
+  992:       },
+  993:       {
+  994:         "id": "LAW02",
+  995:         "name": "Luật hiến pháp",
+  996:         "min": 1,
+  997:         "max": 5
+  998:       },
+  999:       {
+ 1000:         "id": "LAW03",
+ 1001:         "name": "Luật dân sự",
+ 1002:         "min": 1,
+ 1003:         "max": 5
+ 1004:       },
+ 1005:       {
+ 1006:         "id": "LAW04",
+ 1007:         "name": "Luật hình sự",
+ 1008:         "min": 1,
+ 1009:         "max": 5
+ 1010:       },
+ 1011:       {
+ 1012:         "id": "LAW05",
+ 1013:         "name": "Luật thương mại",
+ 1014:         "min": 1,
+ 1015:         "max": 5
+ 1016:       },
+ 1017:       {
+ 1018:         "id": "LAW06",
+ 1019:         "name": "Luật hành chính",
+ 1020:         "min": 1,
+ 1021:         "max": 5
+ 1022:       },
+ 1023:       {
+ 1024:         "id": "LAW07",
+ 1025:         "name": "Tố tụng",
+ 1026:         "min": 1,
+ 1027:         "max": 5
+ 1028:       },
+ 1029:       {
+ 1030:         "id": "LAW08",
+ 1031:         "name": "Nghiên cứu văn bản pháp luật",
+ 1032:         "min": 1,
+ 1033:         "max": 5
+ 1034:       },
+ 1035:       {
+ 1036:         "id": "LAW09",
+ 1037:         "name": "Kỹ năng tư vấn pháp lý",
+ 1038:         "min": 1,
+ 1039:         "max": 5
+ 1040:       }
+ 1041:     ]
+ 1042:   },
+ 1043:   {
+ 1044:     "id": "ENGLISH",
+ 1045:     "code": "EAUT016",
+ 1046:     "name": "Ngôn ngữ Anh",
+ 1047:     "sqliteName": "Ngôn ngữ Anh",
+ 1048:     "group": "LANGUAGE",
+ 1049:     "programType": "major",
+ 1050:     "active": true,
+ 1051:     "profileSupported": true,
+ 1052:     "roadmapSupported": true,
+ 1053:     "legacyAISupported": false,
+ 1054:     "engine": "MULTI_MAJOR",
+ 1055:     "skills": [
+ 1056:       {
+ 1057:         "id": "ENGLISH01",
+ 1058:         "name": "Ngữ âm tiếng Anh",
+ 1059:         "min": 1,
+ 1060:         "max": 5
+ 1061:       },
+ 1062:       {
+ 1063:         "id": "ENGLISH02",
+ 1064:         "name": "Ngữ pháp tiếng Anh",
+ 1065:         "min": 1,
+ 1066:         "max": 5
+ 1067:       },
+ 1068:       {
+ 1069:         "id": "ENGLISH03",
+ 1070:         "name": "Nghe hiểu",
+ 1071:         "min": 1,
+ 1072:         "max": 5
+ 1073:       },
+ 1074:       {
+ 1075:         "id": "ENGLISH04",
+ 1076:         "name": "Nói tiếng Anh",
+ 1077:         "min": 1,
+ 1078:         "max": 5
+ 1079:       },
+ 1080:       {
+ 1081:         "id": "ENGLISH05",
+ 1082:         "name": "Đọc hiểu",
+ 1083:         "min": 1,
+ 1084:         "max": 5
+ 1085:       },
+ 1086:       {
+ 1087:         "id": "ENGLISH06",
+ 1088:         "name": "Viết tiếng Anh",
+ 1089:         "min": 1,
+ 1090:         "max": 5
+ 1091:       },
+ 1092:       {
+ 1093:         "id": "ENGLISH07",
+ 1094:         "name": "Biên dịch",
+ 1095:         "min": 1,
+ 1096:         "max": 5
+ 1097:       },
+ 1098:       {
+ 1099:         "id": "ENGLISH08",
+ 1100:         "name": "Phiên dịch",
+ 1101:         "min": 1,
+ 1102:         "max": 5
+ 1103:       },
+ 1104:       {
+ 1105:         "id": "ENGLISH09",
+ 1106:         "name": "Giao tiếp liên văn hóa",
+ 1107:         "min": 1,
+ 1108:         "max": 5
+ 1109:       }
+ 1110:     ]
+ 1111:   },
+ 1112:   {
+ 1113:     "id": "HOTEL",
+ 1114:     "code": "EAUT017",
+ 1115:     "name": "Quản trị Khách sạn",
+ 1116:     "sqliteName": "Quản trị Khách sạn",
+ 1117:     "group": "TOURISM",
+ 1118:     "programType": "major",
+ 1119:     "active": true,
+ 1120:     "profileSupported": true,
+ 1121:     "roadmapSupported": true,
+ 1122:     "legacyAISupported": false,
+ 1123:     "engine": "MULTI_MAJOR",
+ 1124:     "skills": [
+ 1125:       {
+ 1126:         "id": "HOTEL01",
+ 1127:         "name": "Nghiệp vụ lễ tân",
+ 1128:         "min": 1,
+ 1129:         "max": 5
+ 1130:       },
+ 1131:       {
+ 1132:         "id": "HOTEL02",
+ 1133:         "name": "Nghiệp vụ buồng phòng",
+ 1134:         "min": 1,
+ 1135:         "max": 5
+ 1136:       },
+ 1137:       {
+ 1138:         "id": "HOTEL03",
+ 1139:         "name": "Quản trị nhà hàng",
+ 1140:         "min": 1,
+ 1141:         "max": 5
+ 1142:       },
+ 1143:       {
+ 1144:         "id": "HOTEL04",
+ 1145:         "name": "Quản trị khách sạn",
+ 1146:         "min": 1,
+ 1147:         "max": 5
+ 1148:       },
+ 1149:       {
+ 1150:         "id": "HOTEL05",
+ 1151:         "name": "Chăm sóc khách hàng",
+ 1152:         "min": 1,
+ 1153:         "max": 5
+ 1154:       },
+ 1155:       {
+ 1156:         "id": "HOTEL06",
+ 1157:         "name": "Quản trị nhân sự",
+ 1158:         "min": 1,
+ 1159:         "max": 5
+ 1160:       },
+ 1161:       {
+ 1162:         "id": "HOTEL07",
+ 1163:         "name": "Quản trị doanh thu",
+ 1164:         "min": 1,
+ 1165:         "max": 5
+ 1166:       },
+ 1167:       {
+ 1168:         "id": "HOTEL08",
+ 1169:         "name": "Marketing khách sạn",
+ 1170:         "min": 1,
+ 1171:         "max": 5
+ 1172:       },
+ 1173:       {
+ 1174:         "id": "HOTEL09",
+ 1175:         "name": "An toàn và chất lượng dịch vụ",
+ 1176:         "min": 1,
+ 1177:         "max": 5
+ 1178:       }
+ 1179:     ]
+ 1180:   },
+ 1181:   {
+ 1182:     "id": "TOURISM",
+ 1183:     "code": "EAUT018",
+ 1184:     "name": "Quản trị Dịch vụ Du lịch & Lữ hành",
+ 1185:     "sqliteName": "Quản trị Dịch vụ Du lịch và Lữ hành",
+ 1186:     "group": "TOURISM",
+ 1187:     "programType": "major",
+ 1188:     "active": true,
+ 1189:     "profileSupported": true,
+ 1190:     "roadmapSupported": true,
+ 1191:     "legacyAISupported": false,
+ 1192:     "engine": "MULTI_MAJOR",
+ 1193:     "skills": [
+ 1194:       {
+ 1195:         "id": "TOURISM01",
+ 1196:         "name": "Địa lý du lịch",
+ 1197:         "min": 1,
+ 1198:         "max": 5
+ 1199:       },
+ 1200:       {
+ 1201:         "id": "TOURISM02",
+ 1202:         "name": "Tuyến điểm du lịch",
+ 1203:         "min": 1,
+ 1204:         "max": 5
+ 1205:       },
+ 1206:       {
+ 1207:         "id": "TOURISM03",
+ 1208:         "name": "Thiết kế chương trình du lịch",
+ 1209:         "min": 1,
+ 1210:         "max": 5
+ 1211:       },
+ 1212:       {
+ 1213:         "id": "TOURISM04",
+ 1214:         "name": "Điều hành tour",
+ 1215:         "min": 1,
+ 1216:         "max": 5
+ 1217:       },
+ 1218:       {
+ 1219:         "id": "TOURISM05",
+ 1220:         "name": "Hướng dẫn du lịch",
+ 1221:         "min": 1,
+ 1222:         "max": 5
+ 1223:       },
+ 1224:       {
+ 1225:         "id": "TOURISM06",
+ 1226:         "name": "Marketing du lịch",
+ 1227:         "min": 1,
+ 1228:         "max": 5
+ 1229:       },
+ 1230:       {
+ 1231:         "id": "TOURISM07",
+ 1232:         "name": "Quản trị lữ hành",
+ 1233:         "min": 1,
+ 1234:         "max": 5
+ 1235:       },
+ 1236:       {
+ 1237:         "id": "TOURISM08",
+ 1238:         "name": "Chăm sóc khách hàng",
+ 1239:         "min": 1,
+ 1240:         "max": 5
+ 1241:       },
+ 1242:       {
+ 1243:         "id": "TOURISM09",
+ 1244:         "name": "Du lịch bền vững",
+ 1245:         "min": 1,
+ 1246:         "max": 5
+ 1247:       }
+ 1248:     ]
+ 1249:   },
+ 1250:   {
+ 1251:     "id": "PHARMACY",
+ 1252:     "code": "EAUT019",
+ 1253:     "name": "Dược học",
+ 1254:     "sqliteName": "Dược học",
+ 1255:     "group": "HEALTH",
+ 1256:     "programType": "major",
+ 1257:     "active": true,
+ 1258:     "profileSupported": true,
+ 1259:     "roadmapSupported": true,
+ 1260:     "legacyAISupported": false,
+ 1261:     "engine": "MULTI_MAJOR",
+ 1262:     "skills": [
+ 1263:       {
+ 1264:         "id": "PHARMACY01",
+ 1265:         "name": "Hóa dược",
+ 1266:         "min": 1,
+ 1267:         "max": 5
+ 1268:       },
+ 1269:       {
+ 1270:         "id": "PHARMACY02",
+ 1271:         "name": "Dược lý học",
+ 1272:         "min": 1,
+ 1273:         "max": 5
+ 1274:       },
+ 1275:       {
+ 1276:         "id": "PHARMACY03",
+ 1277:         "name": "Dược liệu",
+ 1278:         "min": 1,
+ 1279:         "max": 5
+ 1280:       },
+ 1281:       {
+ 1282:         "id": "PHARMACY04",
+ 1283:         "name": "Bào chế",
+ 1284:         "min": 1,
+ 1285:         "max": 5
+ 1286:       },
+ 1287:       {
+ 1288:         "id": "PHARMACY05",
+ 1289:         "name": "Kiểm nghiệm thuốc",
+ 1290:         "min": 1,
+ 1291:         "max": 5
+ 1292:       },
+ 1293:       {
+ 1294:         "id": "PHARMACY06",
+ 1295:         "name": "Dược lâm sàng",
+ 1296:         "min": 1,
+ 1297:         "max": 5
+ 1298:       },
+ 1299:       {
+ 1300:         "id": "PHARMACY07",
+ 1301:         "name": "Quản lý dược",
+ 1302:         "min": 1,
+ 1303:         "max": 5
+ 1304:       },
+ 1305:       {
+ 1306:         "id": "PHARMACY08",
+ 1307:         "name": "Thông tin thuốc",
+ 1308:         "min": 1,
+ 1309:         "max": 5
+ 1310:       },
+ 1311:       {
+ 1312:         "id": "PHARMACY09",
+ 1313:         "name": "Đạo đức và an toàn nghề dược",
+ 1314:         "min": 1,
+ 1315:         "max": 5
+ 1316:       }
+ 1317:     ]
+ 1318:   },
+ 1319:   {
+ 1320:     "id": "NURSING",
+ 1321:     "code": "EAUT020",
+ 1322:     "name": "Điều dưỡng",
+ 1323:     "sqliteName": "Điều dưỡng",
+ 1324:     "group": "HEALTH",
+ 1325:     "programType": "major",
+ 1326:     "active": true,
+ 1327:     "profileSupported": true,
+ 1328:     "roadmapSupported": true,
+ 1329:     "legacyAISupported": false,
+ 1330:     "engine": "MULTI_MAJOR",
+ 1331:     "skills": [
+ 1332:       {
+ 1333:         "id": "NURSING01",
+ 1334:         "name": "Giải phẫu sinh lý",
+ 1335:         "min": 1,
+ 1336:         "max": 5
+ 1337:       },
+ 1338:       {
+ 1339:         "id": "NURSING02",
+ 1340:         "name": "Điều dưỡng cơ bản",
+ 1341:         "min": 1,
+ 1342:         "max": 5
+ 1343:       },
+ 1344:       {
+ 1345:         "id": "NURSING03",
+ 1346:         "name": "Kiểm soát nhiễm khuẩn",
+ 1347:         "min": 1,
+ 1348:         "max": 5
+ 1349:       },
+ 1350:       {
+ 1351:         "id": "NURSING04",
+ 1352:         "name": "Chăm sóc người bệnh",
+ 1353:         "min": 1,
+ 1354:         "max": 5
+ 1355:       },
+ 1356:       {
+ 1357:         "id": "NURSING05",
+ 1358:         "name": "Dược lý cơ bản",
+ 1359:         "min": 1,
+ 1360:         "max": 5
+ 1361:       },
+ 1362:       {
+ 1363:         "id": "NURSING06",
+ 1364:         "name": "Giao tiếp điều dưỡng",
+ 1365:         "min": 1,
+ 1366:         "max": 5
+ 1367:       },
+ 1368:       {
+ 1369:         "id": "NURSING07",
+ 1370:         "name": "Đánh giá tình trạng người bệnh",
+ 1371:         "min": 1,
+ 1372:         "max": 5
+ 1373:       },
+ 1374:       {
+ 1375:         "id": "NURSING08",
+ 1376:         "name": "Quản lý chăm sóc",
+ 1377:         "min": 1,
+ 1378:         "max": 5
+ 1379:       },
+ 1380:       {
+ 1381:         "id": "NURSING09",
+ 1382:         "name": "Đạo đức điều dưỡng",
+ 1383:         "min": 1,
+ 1384:         "max": 5
+ 1385:       }
+ 1386:     ]
+ 1387:   }
+ 1388: ];
+ 1389: 
+ 1390:     const copy = value =>
+ 1391:         JSON.parse(JSON.stringify(value));
+ 1392: 
+ 1393:     const normalize = value =>
+ 1394:         String(value ?? "").trim().toUpperCase();
+ 1395: 
+ 1396:     function find(value) {
+ 1397:         const key = normalize(value);
+ 1398: 
+ 1399:         return DATA.find(item =>
+ 1400:             normalize(item.id) === key ||
+ 1401:             normalize(item.code) === key ||
+ 1402:             normalize(item.name) === key ||
+ 1403:             normalize(item.sqliteName) === key
+ 1404:         ) || null;
+ 1405:     }
+ 1406: 
+ 1407:     function getMajor(value) {
+ 1408:         const item = find(value);
+ 1409:         return item ? copy(item) : null;
+ 1410:     }
+ 1411: 
+ 1412:     function getMajors() {
+ 1413:         return copy(DATA);
+ 1414:     }
+ 1415: 
+ 1416:     function getMajorId(value) {
+ 1417:         return find(value)?.id ?? null;
+ 1418:     }
+ 1419: 
+ 1420:     function getProgramCode(value) {
+ 1421:         return find(value)?.code ?? null;
+ 1422:     }
+ 1423: 
+ 1424:     function getSkills(value) {
+ 1425:         const item = find(value);
+ 1426:         return item ? copy(item.skills) : [];
+ 1427:     }
+ 1428: 
+ 1429:     function isSupported(value) {
+ 1430:         return find(value)?.profileSupported === true;
+ 1431:     }
+ 1432: 
+ 1433:     function getStatus() {
+ 1434:         return {
+ 1435:             version: "25.02.AUDIT05B2",
+ 1436:             ready: true,
+ 1437:             total: DATA.length,
+ 1438:             profileSupported: DATA.filter(
+ 1439:                 m => m.profileSupported
+ 1440:             ).length,
+ 1441:             roadmapSupported: DATA.filter(
+ 1442:                 m => m.roadmapSupported
+ 1443:             ).length,
+ 1444:             legacyAISupported: DATA.filter(
+ 1445:                 m => m.legacyAISupported
+ 1446:             ).length,
+ 1447:             totalSkills: DATA.reduce(
+ 1448:                 (n, m) => n + m.skills.length, 0
+ 1449:             ),
+ 1450:             source: "V25_API_SNAPSHOT",
+ 1451:             readOnly: true
+ 1452:         };
+ 1453:     }
+ 1454: 
+ 1455:     window.EduPathProfileCatalogV25 = Object.freeze({
+ 1456:         getMajor,
+ 1457:         getMajors,
+ 1458:         getMajorId,
+ 1459:         getProgramCode,
+ 1460:         getSkills,
+ 1461:         isSupported,
+ 1462:         getStatus
+ 1463:     });
+ 1464: 
+ 1465:     console.info(
+ 1466:         "[EduPath Profile Catalog V25]",
+ 1467:         getStatus()
+ 1468:     );
+ 1469: })();
+
+===========================================================================
+FILE: js/eaut_student_profile.js
+===========================================================================
+    1: /* EDUPATH STUDENT PROFILE V1 */
+    2: (function () {
+    3:     "use strict";
+    4: 
+    5:     const KEY = "edupath_eaut_student_profile_v2:";
+    6:     // EDUPATH_ACCOUNT_SCOPE_1P3C
+    7:     function activeStudentId() {
+    8:         const id = sessionStorage.getItem(
+    9:             "edupath_active_student_v1"
+   10:         );
+   11:         return /^\d{8}$/.test(id || "") ? id : null;
+   12:     }
+   13: 
+   14:     function scopedKey(prefix, suffix) {
+   15:         const id = activeStudentId();
+   16:         return id ? prefix + "student:" + id + ":" + suffix : null;
+   17:     }
+   18:     // EDUPATH_PROFILE_MANAGER_20_MAJORS
+   19:     const MAJORS = Object.freeze(
+   20:         window.EduPathProfileCatalogV25
+   21:             ?.getMajors()
+   22:             ?.filter(item =>
+   23:                 item.active === true &&
+   24:                 item.profileSupported === true
+   25:             )
+   26:             ?.map(item => item.id)
+   27:         ?? ["IT", "THERMAL"]
+   28:     );
+   29: 
+   30:     function validMajor(major) {
+   31:         return MAJORS.includes(major);
+   32:     }
+   33: 
+   34:     function validStudentId(studentId) {
+   35:         return typeof studentId === "string" &&
+   36:             studentId.trim().length > 0 &&
+   37:             studentId.trim().length <= 100;
+   38:     }
+   39: 
+   40:     function validProfile(profile) {
+   41:         return !!(
+   42:             profile &&
+   43:             typeof profile === "object" &&
+   44:             !Array.isArray(profile) &&
+   45:             profile.version === 1 &&
+   46:             validStudentId(profile.studentId) &&
+   47:             validMajor(profile.major)
+   48:         );
+   49:     }
+   50: 
+   51:     function load() {
+   52:         try {
+   53:             const raw = localStorage.getItem(scopedKey(KEY, "profile"));
+   54: 
+   55:             if (!raw) return null;
+   56: 
+   57:             const profile = JSON.parse(raw);
+   58: 
+   59:             return validProfile(profile)
+   60:                 ? profile
+   61:                 : null;
+   62:         } catch (error) {
+   63:             console.warn("Student profile load failed:", error);
+   64:             return null;
+   65:         }
+   66:     }
+   67: 
+   68:     function hasProfile() {
+   69:         return load() !== null;
+   70:     }
+   71: 
+   72:     function create(studentId, major) {
+   73:         if (!activeStudentId() || hasProfile()) return false;
+   74: 
+   75:         if (!validStudentId(studentId) ||
+   76:             !validMajor(major) ||
+   77:             studentId.trim() !== activeStudentId()) {
+   78:             return false;
+   79:         }
+   80: 
+   81:         const profile = {
+   82:             version: 1,
+   83:             studentId: studentId.trim(),
+   84:             major: major,
+   85:             createdAt: new Date().toISOString(),
+   86:             updatedAt: new Date().toISOString()
+   87:         };
+   88: 
+   89:         try {
+   90:             localStorage.setItem(
+   91:                 scopedKey(KEY, "profile"),
+   92:                 JSON.stringify(profile)
+   93:             );
+   94:             return true;
+   95:         } catch (error) {
+   96:             console.warn("Student profile create failed:", error);
+   97:             return false;
+   98:         }
+   99:     }
+  100: 
+  101:     function updateMajor(newMajor) {
+  102:         if (!activeStudentId() || !validMajor(newMajor)) return false;
+  103: 
+  104:         const profile = load();
+  105: 
+  106:         if (!profile) return false;
+  107: 
+  108:         const updated = {
+  109:             ...profile,
+  110:             major: newMajor,
+  111:             updatedAt: new Date().toISOString()
+  112:         };
+  113: 
+  114:         try {
+  115:             localStorage.setItem(
+  116:                 scopedKey(KEY, "profile"),
+  117:                 JSON.stringify(updated)
+  118:             );
+  119:             return true;
+  120:         } catch (error) {
+  121:             console.warn("Student profile update failed:", error);
+  122:             return false;
+  123:         }
+  124:     }
+  125: 
+  126:     function getMajor() {
+  127:         const profile = load();
+  128:         return profile ? profile.major : null;
+  129:     }
+  130: 
+  131:     window.EduPathStudentProfile = Object.freeze({
+  132:         load,
+  133:         hasProfile,
+  134:         create,
+  135:         updateMajor,
+  136:         getMajor
+  137:     });
+  138: })();
+
+===========================================================================
+FILE: js/eaut_academic_student_form.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const manager = window.EduPathStudentProfile;
+    5:     const section = document.getElementById("academicSection");
+    6: 
+    7:     if (!manager || !section) {
+    8:         console.error("[Student Academic Form] Dependencies missing");
+    9:         return;
+   10:     }
+   11: 
+   12:     const profile = manager.load();
+   13: 
+   14:     const major = manager.getMajor();
+   15: 
+   16:     const subjects = {
+   17:         IT: [
+   18:             ["programming", "Lập trình"],
+   19:             ["database", "Cơ sở dữ liệu"],
+   20:             ["network", "Mạng máy tính"],
+   21:             ["analysis", "Phân tích hệ thống"]
+   22:         ],
+   23:         THERMAL: [
+   24:             ["thermodynamics", "Nhiệt động lực học"],
+   25:             ["refrigeration", "Kỹ thuật lạnh"],
+   26:             ["hvac", "Hệ thống HVAC"],
+   27:             ["control", "Điều khiển và tự động hóa"]
+   28:         ]
+   29:     };
+   30: 
+   31:     const names = {
+   32:         IT: "Công nghệ thông tin",
+   33:         THERMAL: "Công nghệ kỹ thuật nhiệt"
+   34:     };
+   35: 
+   36:     const key = profile && major
+   37:         ? "edupath_academic_form_v1_" +
+   38:           encodeURIComponent(profile.studentId) +
+   39:           "_" + major
+   40:         : null;
+   41: 
+   42:     const panel = document.createElement("div");
+   43:     panel.id = "epStudentAcademicForm";
+   44:     panel.className = "ep-academic-panel academic-box";
+   45: 
+   46:     if (!key || !subjects[major]) {
+   47:         panel.innerHTML = `
+   48:             <h3>Thông tin học tập cá nhân</h3>
+   49:             <p>Vui lòng tạo hồ sơ và chọn ngành chính
+   50:             trước khi thực hiện đánh giá.</p>
+   51:         `;
+   52:     } else {
+   53:         panel.innerHTML = `
+   54:             <h3>Thông tin học tập cá nhân</h3>
+   55:             <p>Biểu mẫu dành cho sinh viên EAUT.</p>
+   56: 
+   57:             <div class="ep-student-major">
+   58:                 <strong>Ngành học chính</strong>
+   59:                 <p id="epStudentMajorName"></p>
+   60:                 <small>Được lấy từ hồ sơ sinh viên.</small>
+   61:             </div>
+   62: 
+   63:             <form id="epStudentAcademicDataForm">
+   64:                 <div class="ep-student-fields">
+   65:                     <label>
+   66:                         Học kỳ hiện tại
+   67:                         <select name="semester" required>
+   68:                             <option value="">Chọn học kỳ</option>
+   69:                         </select>
+   70:                     </label>
+   71: 
+   72:                     <label>
+   73:                         GPA tích lũy (hệ 4)
+   74:                         <input name="gpa" type="number"
+   75:                             min="0" max="4" step="0.01"
+   76:                             placeholder="Ví dụ: 2.80" required>
+   77:                     </label>
+   78: 
+   79:                     <label>
+   80:                         Tín chỉ đã tích lũy
+   81:                         <input name="credits" type="number"
+   82:                             min="0" max="300" step="1"
+   83:                             placeholder="Ví dụ: 81" required>
+   84:                     </label>
+   85:                 </div>
+   86: 
+   87:                 <h4>Tự đánh giá kỹ năng chuyên ngành</h4>
+   88:                 <p>1 = Cần hỗ trợ, 5 = Thành thạo</p>
+   89: 
+   90:                 <div id="epStudentSkillFields"></div>
+   91: 
+   92:                 <button type="submit" class="ep-student-save">
+   93:                     Lưu thông tin học tập
+   94:                 </button>
+   95: 
+   96:                 <p id="epStudentFormStatus"
+   97:                    role="status" aria-live="polite"></p>
+   98:             </form>
+   99:         `;
+  100:     }
+  101: 
+  102:     const firstPanel = section.querySelector(".ep-academic-panel");
+  103: 
+  104:     if (firstPanel) {
+  105:         firstPanel.before(panel);
+  106:     } else {
+  107:         section.appendChild(panel);
+  108:     }
+  109: 
+  110:     if (!key || !subjects[major]) return;
+  111: 
+  112:     document.getElementById("epStudentMajorName").textContent =
+  113:         names[major];
+  114: 
+  115:     const form = document.getElementById(
+  116:         "epStudentAcademicDataForm"
+  117:     );
+  118: 
+  119:     const semester = form.elements.namedItem("semester");
+  120: 
+  121:     for (let i = 1; i <= 12; i++) {
+  122:         const option = document.createElement("option");
+  123:         option.value = String(i);
+  124:         option.textContent = "Học kỳ " + i;
+  125:         semester.appendChild(option);
+  126:     }
+  127: 
+  128:     const skillContainer = document.getElementById(
+  129:         "epStudentSkillFields"
+  130:     );
+  131: 
+  132:     subjects[major].forEach(([id, label]) => {
+  133:         const wrapper = document.createElement("label");
+  134:         wrapper.className = "ep-student-skill";
+  135: 
+  136:         const title = document.createElement("span");
+  137:         title.textContent = label;
+  138: 
+  139:         const select = document.createElement("select");
+  140:         select.name = "skill_" + id;
+  141:         select.required = true;
+  142: 
+  143:         const placeholder = document.createElement("option");
+  144:         placeholder.value = "";
+  145:         placeholder.textContent = "Chọn mức độ";
+  146:         select.appendChild(placeholder);
+  147: 
+  148:         for (let i = 1; i <= 5; i++) {
+  149:             const option = document.createElement("option");
+  150:             option.value = String(i);
+  151:             option.textContent = i + "/5";
+  152:             select.appendChild(option);
+  153:         }
+  154: 
+  155:         wrapper.append(title, select);
+  156:         skillContainer.appendChild(wrapper);
+  157:     });
+  158: 
+  159:     try {
+  160:         const raw = localStorage.getItem(key);
+  161: 
+  162:         if (raw) {
+  163:             const saved = JSON.parse(raw);
+  164: 
+  165:             if (
+  166:                 saved &&
+  167:                 saved.version === 1 &&
+  168:                 saved.major === major &&
+  169:                 saved.studentId === profile.studentId
+  170:             ) {
+  171:                 const values = {
+  172:                     semester: saved.semester,
+  173:                     gpa: saved.gpa,
+  174:                     credits: saved.credits
+  175:                 };
+  176: 
+  177:                 for (const [name, value] of Object.entries(values)) {
+  178:                     const field = form.elements.namedItem(name);
+  179: 
+  180:                     if (field && value !== null && value !== undefined) {
+  181:                         field.value = String(value);
+  182:                     }
+  183:                 }
+  184: 
+  185:                 for (const [id] of subjects[major]) {
+  186:                     const field = form.elements.namedItem("skill_" + id);
+  187:                     const value = saved.skills?.[id];
+  188: 
+  189:                     if (field && value != null) {
+  190:                         field.value = String(value);
+  191:                     }
+  192:                 }
+  193:             }
+  194:         }
+  195:     } catch (error) {
+  196:         console.warn("Cannot restore academic form:", error);
+  197:     }
+  198: 
+  199:     form.addEventListener("submit", event => {
+  200:         event.preventDefault();
+  201: 
+  202:         const status = document.getElementById(
+  203:             "epStudentFormStatus"
+  204:         );
+  205: 
+  206:         const currentProfile = manager.load();
+  207: 
+  208:         if (
+  209:             !currentProfile ||
+  210:             currentProfile.studentId !== profile.studentId ||
+  211:             currentProfile.major !== major
+  212:         ) {
+  213:             status.textContent =
+  214:                 "Hồ sơ đã thay đổi. Vui lòng tải lại trang.";
+  215:             return;
+  216:         }
+  217: 
+  218:         const gpa = Number(form.elements.namedItem("gpa").value);
+  219:         const credits = Number(
+  220:             form.elements.namedItem("credits").value
+  221:         );
+  222:         const semesterValue = Number(
+  223:             form.elements.namedItem("semester").value
+  224:         );
+  225: 
+  226:         const skills = {};
+  227: 
+  228:         for (const [id] of subjects[major]) {
+  229:             skills[id] = Number(
+  230:                 form.elements.namedItem("skill_" + id).value
+  231:             );
+  232:         }
+  233: 
+  234:         const valid =
+  235:             form.checkValidity() &&
+  236:             Number.isFinite(gpa) &&
+  237:             gpa >= 0 && gpa <= 4 &&
+  238:             Number.isInteger(credits) &&
+  239:             credits >= 0 && credits <= 300 &&
+  240:             Number.isInteger(semesterValue) &&
+  241:             semesterValue >= 1 && semesterValue <= 12 &&
+  242:             Object.values(skills).every(
+  243:                 value => Number.isInteger(value) &&
+  244:                          value >= 1 && value <= 5
+  245:             );
+  246: 
+  247:         if (!valid) {
+  248:             status.textContent = "Vui lòng kiểm tra dữ liệu nhập.";
+  249:             form.reportValidity();
+  250:             return;
+  251:         }
+  252: 
+  253:         const data = {
+  254:             version: 1,
+  255:             studentId: profile.studentId,
+  256:             major,
+  257:             semester: semesterValue,
+  258:             gpa,
+  259:             credits,
+  260:             skills,
+  261:             updatedAt: new Date().toISOString()
+  262:         };
+  263: 
+  264:         try {
+  265:             localStorage.setItem(key, JSON.stringify(data));
+  266:             status.textContent = "Đã lưu thông tin học tập.";
+  267:         } catch (error) {
+  268:             status.textContent =
+  269:                 "Không thể lưu dữ liệu trên trình duyệt.";
+  270:             console.error(error);
+  271:         }
+  272:     });
+  273: 
+  274:     const style = document.createElement("style");
+  275:     style.id = "epStudentAcademicFormStyle";
+  276: 
+  277:     style.textContent = `
+  278:         #epStudentAcademicForm {
+  279:             color: inherit;
+  280:         }
+  281: 
+  282:         #epStudentAcademicForm .ep-student-major {
+  283:             padding: 16px;
+  284:             border-radius: 14px;
+  285:             background: rgba(120,130,150,.09);
+  286:             margin: 16px 0;
+  287:         }
+  288: 
+  289:         #epStudentAcademicForm .ep-student-fields {
+  290:             display: grid;
+  291:             grid-template-columns:
+  292:                 repeat(auto-fit, minmax(190px, 1fr));
+  293:             gap: 14px;
+  294:         }
+  295: 
+  296:         #epStudentAcademicForm label {
+  297:             display: flex;
+  298:             flex-direction: column;
+  299:             gap: 7px;
+  300:             margin: 12px 0;
+  301:         }
+  302: 
+  303:         #epStudentAcademicForm input,
+  304:         #epStudentAcademicForm select {
+  305:             width: 100%;
+  306:             box-sizing: border-box;
+  307:             padding: 11px;
+  308:             border-radius: 11px;
+  309:             border: 1px solid #94a3b8;
+  310:             background: var(--ep-input-bg, #fff);
+  311:             color: var(--ep-text, #111827);
+  312:             font: inherit;
+  313:         }
+  314: 
+  315:         #epStudentAcademicForm .ep-student-save {
+  316:             margin-top: 18px;
+  317:             padding: 12px 20px;
+  318:             border: none;
+  319:             border-radius: 12px;
+  320:             background: #635bdb;
+  321:             color: white;
+  322:             cursor: pointer;
+  323:         }
+  324: 
+  325:         #epStudentFormStatus {
+  326:             margin-top: 12px;
+  327:         }
+  328:     `;
+  329: 
+  330:     document.head.appendChild(style);
+  331: 
+  332:     window.EduPathStudentAcademicForm = Object.freeze({
+  333:         ready: true,
+  334:         version: "21E.1M.5D.3C.3A",
+  335:         major
+  336:     });
+  337: 
+  338:     console.log("[Student Academic Form] READY", major);
+  339: })();
+
+===========================================================================
+FILE: js/eaut_academic_v2_extension.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const form = document.getElementById(
+    5:         "epStudentAcademicDataForm"
+    6:     );
+    7: 
+    8:     const manager = window.EduPathStudentProfile;
+    9:     const profile = manager?.load?.();
+   10: 
+   11:     if (!form || !profile?.studentId || !profile?.major) {
+   12:         console.warn("[EAUT V2] Dependencies unavailable");
+   13:         return;
+   14:     }
+   15: 
+   16:     if (document.getElementById("epAcademicV2Fields")) {
+   17:         return;
+   18:     }
+   19: 
+   20:     const container = document.createElement("fieldset");
+   21:     container.id = "epAcademicV2Fields";
+   22: 
+   23:     container.innerHTML = `
+   24:         <legend>Thông tin học thuật bổ sung</legend>
+   25: 
+   26:         <label>
+   27:             Năm học
+   28:             <input name="academic_year"
+   29:                    placeholder="2026-2027"
+   30:                    pattern="[0-9]{4}-[0-9]{4}">
+   31:         </label>
+   32: 
+   33:         <label>
+   34:             Tín chỉ tích lũy dự kiến đến học kỳ hiện tại
+   35:             <input name="credits_expected"
+   36:                    type="number" min="1" max="300"
+   37:                    step="1">
+   38:         </label>
+   39: 
+   40:         <label>
+   41:             Số học phần chưa đạt
+   42:             <input name="failed_courses"
+   43:                    type="number" min="0" max="100"
+   44:                    step="1">
+   45:         </label>
+   46: 
+   47:         <label>
+   48:             Trạng thái cảnh báo học vụ chính thức
+   49:             <select name="academic_warning">
+   50:                 <option value="">Chọn trạng thái</option>
+   51:                 <option value="none">Không bị cảnh báo</option>
+   52:                 <option value="warning">Cảnh báo học vụ</option>
+   53:                 <option value="probation">Theo dõi học vụ đặc biệt</option>
+   54:                 <option value="unknown">Chưa xác minh</option>
+   55:             </select>
+   56:         </label>
+   57: 
+   58:         <label>
+   59:             Số giờ tự học mỗi tuần
+   60:             <input name="study_hours_per_week"
+   61:                    type="number" min="0" max="168"
+   62:                    step="0.5">
+   63:         </label>
+   64: 
+   65:         <label>
+   66:             Tỷ lệ tham gia học tập (%)
+   67:             <input name="attendance_rate"
+   68:                    type="number" min="0" max="100"
+   69:                    step="0.1">
+   70:         </label>
+   71: 
+   72:         <label>
+   73:             Nguồn dữ liệu
+   74:             <select name="data_source">
+   75:                 <option value="">Chọn nguồn</option>
+   76:                 <option value="real">Dữ liệu thực</option>
+   77:                 <option value="synthetic">Dữ liệu giả lập</option>
+   78:                 <option value="unknown">Chưa xác định</option>
+   79:             </select>
+   80:         </label>
+   81: 
+   82:         <label>
+   83:             Đồng ý sử dụng dữ liệu cho nghiên cứu
+   84:             <select name="consent_status">
+   85:                 <option value="">Chọn trạng thái</option>
+   86:                 <option value="yes">Đồng ý</option>
+   87:                 <option value="no">Không đồng ý</option>
+   88:                 <option value="unknown">Chưa xác định</option>
+   89:             </select>
+   90:         </label>
+   91:     `;
+   92: 
+   93:     const submitButton = form.querySelector(
+   94:         'button[type="submit"]'
+   95:     );
+   96: 
+   97:     if (!submitButton) {
+   98:         console.warn("[EAUT V2] Submit button unavailable");
+   99:         return;
+  100:     }
+  101: 
+  102:     submitButton.before(container);
+  103: 
+  104:     console.log("[EAUT V2] Extension mounted");
+  105: })();
+
+===========================================================================
+FILE: js/eaut_academic_v2_storage.js
+===========================================================================
+    1: /* EP2349_READY_WRAPPER */
+    2: (() => {
+    3:     "use strict";
+    4: 
+    5:     let initialized = false;
+    6:     let observer = null;
+    7:     let timer = null;
+    8: 
+    9:     function ready() {
+   10:         try {
+   11:             const form = document.getElementById(
+   12:                 "epStudentAcademicDataForm"
+   13:             );
+   14: 
+   15:             const profile =
+   16:                 window.EduPathStudentProfile?.load?.();
+   17: 
+   18:             const fields = [
+   19:                 "academic_year",
+   20:                 "credits_expected",
+   21:                 "failed_courses",
+   22:                 "academic_warning",
+   23:                 "study_hours_per_week",
+   24:                 "attendance_rate",
+   25:                 "data_source",
+   26:                 "consent_status"
+   27:             ];
+   28: 
+   29:             return !!(
+   30:                 form &&
+   31:                 profile?.studentId &&
+   32:                 profile?.major &&
+   33:                 fields.every(
+   34:                     name => form.elements.namedItem(name)
+   35:                 )
+   36:             );
+   37:         } catch {
+   38:             return false;
+   39:         }
+   40:     }
+   41: 
+   42:     function run() {
+   43:         if (initialized || !ready()) return;
+   44: 
+   45:         initialized = true;
+   46: 
+   47:         observer?.disconnect();
+   48: 
+   49:         if (timer !== null) {
+   50:             clearInterval(timer);
+   51:         }
+   52: 
+   53:         window.removeEventListener("hashchange", run);
+   54: 
+   55:         try {
+   56: 
+   57: (() => {
+   58:     "use strict";
+   59: 
+   60:     const form = document.getElementById(
+   61:         "epStudentAcademicDataForm"
+   62:     );
+   63:     const fields = document.getElementById(
+   64:         "epAcademicV2Fields"
+   65:     );
+   66:     const manager = window.EduPathStudentProfile;
+   67: 
+   68:     if (!form || !fields || !manager) {
+   69:         console.warn("[EAUT V2] Storage dependencies missing");
+   70:         return;
+   71:     }
+   72: 
+   73:     const button = document.createElement("button");
+   74:     button.type = "button";
+   75:     button.id = "epAcademicV2Save";
+   76:     button.textContent = "Lưu dữ liệu học thuật EAUT v2";
+   77: 
+   78:     const status = document.createElement("p");
+   79:     status.id = "epAcademicV2SaveStatus";
+   80:     status.setAttribute("role", "status");
+   81: 
+   82:     fields.after(button, status);
+   83: 
+   84:     const read = name =>
+   85:         form.elements.namedItem(name)?.value.trim() ?? "";
+   86: 
+   87:     const integer = value =>
+   88:         /^\d+$/.test(value) ? Number(value) : NaN;
+   89: 
+   90:     const decimal = value =>
+   91:         value !== "" ? Number(value) : NaN;
+   92: 
+   93:     const validYear = value => {
+   94:         const m = /^(\d{4})-(\d{4})$/.exec(value);
+   95:         return !!m && Number(m[2]) === Number(m[1]) + 1;
+   96:     };
+   97: 
+   98:     button.addEventListener("click", () => {
+   99:         const profile = manager.load();
+  100: 
+  101:         if (!profile?.studentId ||
+  102:             !["IT", "THERMAL"].includes(profile.major)) {
+  103:             status.textContent = "Hồ sơ sinh viên không hợp lệ.";
+  104:             return;
+  105:         }
+  106: 
+  107:         const data = {
+  108:             student_id: profile.studentId,
+  109:             major: profile.major,
+  110:             semester: integer(read("semester")),
+  111:             academic_year: read("academic_year"),
+  112:             assessment_date: (() => {
+  113:                 const d = new Date();
+  114:                 const y = d.getFullYear();
+  115:                 const m = String(d.getMonth() + 1).padStart(2, "0");
+  116:                 const day = String(d.getDate()).padStart(2, "0");
+  117:                 return `${y}-${m}-${day}`;
+  118:             })(),
+  119:             gpa_4: decimal(read("gpa")),
+  120:             credits_earned: integer(read("credits")),
+  121:             credits_expected: integer(read("credits_expected")),
+  122:             failed_courses: integer(read("failed_courses")),
+  123:             academic_warning: read("academic_warning"),
+  124:             study_hours_per_week: decimal(
+  125:                 read("study_hours_per_week")
+  126:             ),
+  127:             attendance_rate: decimal(read("attendance_rate")),
+  128:             data_source: read("data_source"),
+  129:             consent_status: read("consent_status")
+  130:         };
+  131: 
+  132:         const valid =
+  133:             Number.isInteger(data.semester) &&
+  134:             data.semester >= 1 && data.semester <= 20 &&
+  135:             validYear(data.academic_year) &&
+  136:             Number.isFinite(data.gpa_4) &&
+  137:             data.gpa_4 >= 0 && data.gpa_4 <= 4 &&
+  138:             Number.isInteger(data.credits_earned) &&
+  139:             data.credits_earned >= 0 &&
+  140:             data.credits_earned <= 300 &&
+  141:             Number.isInteger(data.credits_expected) &&
+  142:             data.credits_expected >= 1 &&
+  143:             data.credits_expected <= 300 &&
+  144:             Number.isInteger(data.failed_courses) &&
+  145:             data.failed_courses >= 0 &&
+  146:             data.failed_courses <= 100 &&
+  147:             ["none", "warning", "probation", "unknown"]
+  148:                 .includes(data.academic_warning) &&
+  149:             Number.isFinite(data.study_hours_per_week) &&
+  150:             data.study_hours_per_week >= 0 &&
+  151:             data.study_hours_per_week <= 168 &&
+  152:             Number.isFinite(data.attendance_rate) &&
+  153:             data.attendance_rate >= 0 &&
+  154:             data.attendance_rate <= 100 &&
+  155:             ["real", "synthetic", "unknown"]
+  156:                 .includes(data.data_source) &&
+  157:             ["yes", "no", "unknown"]
+  158:                 .includes(data.consent_status);
+  159: 
+  160:         if (!valid) {
+  161:             status.textContent =
+  162:                 "Dữ liệu v2 chưa hợp lệ hoặc còn thiếu.";
+  163:             return;
+  164:         }
+  165: 
+  166:         const key =
+  167:             "edupath_academic_v2_" +
+  168:             encodeURIComponent(profile.studentId) +
+  169:             "_" + profile.major;
+  170: 
+  171:         try {
+  172:             localStorage.setItem(key, JSON.stringify(data));
+  173:             status.textContent =
+  174:                 "Đã lưu dữ liệu EAUT v2 trên trình duyệt.";
+  175:             console.log("[EAUT V2] Saved locally");
+  176:         } catch (error) {
+  177:             status.textContent = "Không thể lưu dữ liệu v2.";
+  178:             console.error(error);
+  179:         }
+  180:     });
+  181: 
+  182:     console.log("[EAUT V2] Storage ready");
+  183: })();
+  184: 
+  185: 
+  186:             console.log("[EP2349] Deferred initialization completed");
+  187: 
+  188:         } catch (error) {
+  189:             console.error("[EP2349] Initialization failed", error);
+  190:         }
+  191:     }
+  192: 
+  193:     function start() {
+  194:         observer = new MutationObserver(run);
+  195: 
+  196:         observer.observe(document.body, {
+  197:             childList: true,
+  198:             subtree: true
+  199:         });
+  200: 
+  201:         timer = setInterval(run, 300);
+  202: 
+  203:         window.addEventListener("hashchange", run);
+  204: 
+  205:         run();
+  206:     }
+  207: 
+  208:     if (document.readyState === "loading") {
+  209:         document.addEventListener(
+  210:             "DOMContentLoaded",
+  211:             start,
+  212:             { once: true }
+  213:         );
+  214:     } else {
+  215:         start();
+  216:     }
+  217: })();
+
+===========================================================================
+FILE: js/eaut_academic_v2_restore.js
+===========================================================================
+    1: /* EP2349_READY_WRAPPER */
+    2: (() => {
+    3:     "use strict";
+    4: 
+    5:     let initialized = false;
+    6:     let observer = null;
+    7:     let timer = null;
+    8: 
+    9:     function ready() {
+   10:         try {
+   11:             const form = document.getElementById(
+   12:                 "epStudentAcademicDataForm"
+   13:             );
+   14: 
+   15:             const profile =
+   16:                 window.EduPathStudentProfile?.load?.();
+   17: 
+   18:             const fields = [
+   19:                 "academic_year",
+   20:                 "credits_expected",
+   21:                 "failed_courses",
+   22:                 "academic_warning",
+   23:                 "study_hours_per_week",
+   24:                 "attendance_rate",
+   25:                 "data_source",
+   26:                 "consent_status"
+   27:             ];
+   28: 
+   29:             return !!(
+   30:                 form &&
+   31:                 profile?.studentId &&
+   32:                 profile?.major &&
+   33:                 document.getElementById("epAcademicV2Save") &&
+   34:                 fields.every(
+   35:                     name => form.elements.namedItem(name)
+   36:                 )
+   37:             );
+   38:         } catch {
+   39:             return false;
+   40:         }
+   41:     }
+   42: 
+   43:     function run() {
+   44:         if (initialized || !ready()) return;
+   45: 
+   46:         initialized = true;
+   47: 
+   48:         observer?.disconnect();
+   49: 
+   50:         if (timer !== null) {
+   51:             clearInterval(timer);
+   52:         }
+   53: 
+   54:         window.removeEventListener("hashchange", run);
+   55: 
+   56:         try {
+   57: 
+   58: (() => {
+   59:     "use strict";
+   60: 
+   61:     const form = document.getElementById(
+   62:         "epStudentAcademicDataForm"
+   63:     );
+   64: 
+   65:     const manager = window.EduPathStudentProfile;
+   66:     const profile = manager?.load?.();
+   67: 
+   68:     if (!form || !profile?.studentId || !profile?.major) {
+   69:         console.warn("[EAUT V2] Restore dependencies missing");
+   70:         return;
+   71:     }
+   72: 
+   73:     const key =
+   74:         "edupath_academic_v2_" +
+   75:         encodeURIComponent(profile.studentId) +
+   76:         "_" + profile.major;
+   77: 
+   78:     let data;
+   79: 
+   80:     try {
+   81:         const raw = localStorage.getItem(key);
+   82: 
+   83:         if (!raw) {
+   84:             console.log("[EAUT V2] No saved record to restore");
+   85:             return;
+   86:         }
+   87: 
+   88:         data = JSON.parse(raw);
+   89:     } catch (error) {
+   90:         console.warn("[EAUT V2] Invalid saved data", error);
+   91:         return;
+   92:     }
+   93: 
+   94:     if (
+   95:         !data ||
+   96:         data.student_id !== profile.studentId ||
+   97:         data.major !== profile.major
+   98:     ) {
+   99:         console.warn("[EAUT V2] Profile mismatch");
+  100:         return;
+  101:     }
+  102: 
+  103:     const fields = [
+  104:         "academic_year",
+  105:         "credits_expected",
+  106:         "failed_courses",
+  107:         "academic_warning",
+  108:         "study_hours_per_week",
+  109:         "attendance_rate",
+  110:         "data_source",
+  111:         "consent_status"
+  112:     ];
+  113: 
+  114:     let restored = 0;
+  115: 
+  116:     for (const name of fields) {
+  117:         const element = form.elements.namedItem(name);
+  118: 
+  119:         if (
+  120:             element &&
+  121:             Object.prototype.hasOwnProperty.call(data, name) &&
+  122:             data[name] !== null &&
+  123:             data[name] !== undefined
+  124:         ) {
+  125:             element.value = String(data[name]);
+  126:             restored++;
+  127:         }
+  128:     }
+  129: 
+  130:     console.log(
+  131:         "[EAUT V2] Restored fields:",
+  132:         restored,
+  133:         "/",
+  134:         fields.length
+  135:     );
+  136: })();
+  137: 
+  138: 
+  139:             console.log("[EP2349] Deferred initialization completed");
+  140: 
+  141:         } catch (error) {
+  142:             console.error("[EP2349] Initialization failed", error);
+  143:         }
+  144:     }
+  145: 
+  146:     function start() {
+  147:         observer = new MutationObserver(run);
+  148: 
+  149:         observer.observe(document.body, {
+  150:             childList: true,
+  151:             subtree: true
+  152:         });
+  153: 
+  154:         timer = setInterval(run, 300);
+  155: 
+  156:         window.addEventListener("hashchange", run);
+  157: 
+  158:         run();
+  159:     }
+  160: 
+  161:     if (document.readyState === "loading") {
+  162:         document.addEventListener(
+  163:             "DOMContentLoaded",
+  164:             start,
+  165:             { once: true }
+  166:         );
+  167:     } else {
+  168:         start();
+  169:     }
+  170: })();
+
+===========================================================================
+FILE: js/eaut_academic_integration.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const page = document.getElementById("epAIAnalysisPage");
+    5: 
+    6:     if (!page || document.getElementById("academicSection")) {
+    7:         console.error("[Academic Integration] Invalid page state");
+    8:         return;
+    9:     }
+   10: 
+   11:     const section = document.createElement("section");
+   12:     section.id = "academicSection";
+   13:     section.className = "ep-academic-module";
+   14: 
+   15:     section.innerHTML = `
+   16:         <h2>Đánh giá học thuật bằng AI</h2>
+   17:         <p>
+   18:             Phân tích dữ liệu học tập thực tế bằng
+   19:             Risk Prediction và K-Means.
+   20:         </p>
+   21: 
+   22:         <div class="ep-academic-panel academic-box">
+   23:             <h3>1. Dữ liệu đầu vào</h3>
+   24: 
+   25:             <label for="academicRiskInput">
+   26:                 Risk data (JSON)
+   27:             </label>
+   28:             <textarea id="academicRiskInput"
+   29:                 rows="7"
+   30:                 placeholder="Nhập JSON Risk đầy đủ"></textarea>
+   31: 
+   32:             <label for="academicClusterInput">
+   33:                 Cluster data (JSON)
+   34:             </label>
+   35:             <textarea id="academicClusterInput"
+   36:                 rows="5">null</textarea>
+   37: 
+   38:             <button id="academicAnalyzeButton"
+   39:                 type="button">
+   40:                 Phân tích học thuật
+   41:             </button>
+   42: 
+   43:             <p id="academicError" role="alert"></p>
+   44:         </div>
+   45: 
+   46:         <div class="ep-academic-panel academic-box">
+   47:             <h3>2. Risk Prediction</h3>
+   48:             <div id="academicRiskResult">
+   49:                 Chưa có kết quả phân tích.
+   50:             </div>
+   51:             <div id="academicProbabilityResult"></div>
+   52:         </div>
+   53: 
+   54:         <div class="ep-academic-panel academic-box">
+   55:             <h3>3. K-Means Clustering</h3>
+   56:             <div id="academicClusterResult">
+   57:                 Chưa có kết quả phân nhóm.
+   58:             </div>
+   59:         </div>
+   60:     `;
+   61: 
+   62:     page.appendChild(section);
+   63: 
+   64:     const style = document.createElement("style");
+   65:     style.id = "epAcademicIntegrationStyle";
+   66:     style.textContent = `
+   67:         .ep-academic-module {
+   68:             margin-top: 28px;
+   69:         }
+   70:         .ep-academic-panel {
+   71:             margin-top: 20px;
+   72:             padding: 22px;
+   73:             border: 1px solid
+   74:                 var(--ep-border, rgba(130,140,170,.25));
+   75:             border-radius: 18px;
+   76:             background: rgba(130,140,170,.05);
+   77:         }
+   78:         .ep-academic-module label {
+   79:             display: block;
+   80:             margin: 14px 0 7px;
+   81:             font-weight: 600;
+   82:         }
+   83:         .ep-academic-module textarea {
+   84:             width: 100%;
+   85:             box-sizing: border-box;
+   86:             padding: 12px;
+   87:             border: 1px solid #94a3b8;
+   88:             border-radius: 10px;
+   89:             background: var(--ep-input-bg, #fff);
+   90:             color: var(--ep-text, #111827);
+   91:         }
+   92:         #academicAnalyzeButton {
+   93:             margin-top: 15px;
+   94:             padding: 12px 20px;
+   95:             border: 0;
+   96:             border-radius: 12px;
+   97:             background: #635bdb;
+   98:             color: white;
+   99:             cursor: pointer;
+  100:         }
+  101:         #academicError {
+  102:             color: #dc2626;
+  103:         }
+  104:         #academicRiskResult,
+  105:         #academicClusterResult {
+  106:             white-space: pre-wrap;
+  107:             overflow-wrap: anywhere;
+  108:         }
+  109:     `;
+  110: 
+  111:     document.head.appendChild(style);
+  112: 
+  113:     const scripts = [
+  114:         "js/academic_form.js",
+  115:         "js/academic.js",
+  116:         "js/academic_risk_chart.js",
+  117:         "js/academic_cluster_chart.js"
+  118:     ];
+  119: 
+  120:     async function initialize() {
+  121:         for (const src of scripts) {
+  122:             await new Promise((resolve, reject) => {
+  123:                 const script = document.createElement("script");
+  124:                 script.src = src;
+  125:                 script.onload = resolve;
+  126:                 script.onerror = () => reject(
+  127:                     new Error("Cannot load " + src)
+  128:                 );
+  129:                 document.body.appendChild(script);
+  130:             });
+  131:         }
+  132: 
+  133:         window.EduPathAcademicIntegration = {
+  134:             ready: true,
+  135:             version: "21E.1M.5D.3B.5A"
+  136:         };
+  137: 
+  138:         console.log("[Academic Integration] READY");
+  139:     }
+  140: 
+  141:     initialize().catch(error => {
+  142:         console.error("[Academic Integration]", error);
+  143:         document.getElementById("academicError").textContent =
+  144:             error.message;
+  145:     });
+  146: })();
+
+===========================================================================
+FILE: js/eaut_academic_dashboard_v2349.js
+===========================================================================
+    1: (() => {
+    2:   "use strict";
+    3: 
+    4:   const FORM_ID = "epStudentAcademicDataForm";
+    5:   const PANEL_ID = "ep-academic-dashboard-v2349";
+    6:   const API = "http://127.0.0.1:8000/eaut/cluster";
+    7: 
+    8:   const groups = [
+    9:     {
+   10:       title: "01 — Thông tin học kỳ",
+   11:       fields: [
+   12:         ["semester", "Học kỳ hiện tại"],
+   13:         ["academic_year", "Năm học"]
+   14:       ]
+   15:     },
+   16:     {
+   17:       title: "02 — Kết quả học tập",
+   18:       fields: [
+   19:         ["gpa", "GPA tích lũy (hệ 4)"],
+   20:         ["credits", "Số tín chỉ tích lũy"],
+   21:         ["credits_expected", "Tín chỉ theo kế hoạch"],
+   22:         ["failed_courses", "Số học phần chưa đạt"]
+   23:       ]
+   24:     },
+   25:     {
+   26:       title: "03 — Thói quen học tập",
+   27:       fields: [
+   28:         ["study_hours_per_week", "Giờ tự học mỗi tuần"],
+   29:         ["attendance_rate", "Tỷ lệ chuyên cần (%)"],
+   30:         ["academic_warning", "Trạng thái cảnh báo học vụ"]
+   31:       ]
+   32:     },
+   33:     {
+   34:       title: "04 — Quản lý dữ liệu",
+   35:       fields: [
+   36:         ["data_source", "Nguồn dữ liệu"],
+   37:         ["consent_status", "Quyền sử dụng dữ liệu"]
+   38:       ]
+   39:     }
+   40:   ];
+   41: 
+   42:   function element(tag, cls, text) {
+   43:     const el = document.createElement(tag);
+   44:     if (cls) el.className = cls;
+   45:     if (text !== undefined) el.textContent = text;
+   46:     return el;
+   47:   }
+   48: 
+   49:   function field(form, name) {
+   50:     return form.elements.namedItem(name);
+   51:   }
+   52: 
+   53:   function number(form, name, min, max, integer = false) {
+   54:     const el = field(form, name);
+   55: 
+   56:     if (!el || el.value.trim() === "") {
+   57:       throw new Error("Vui lòng nhập: " + name);
+   58:     }
+   59: 
+   60:     const n = Number(el.value);
+   61: 
+   62:     if (!Number.isFinite(n) ||
+   63:         n < min ||
+   64:         n > max ||
+   65:         (integer && !Number.isInteger(n))) {
+   66:       throw new Error("Giá trị không hợp lệ: " + name);
+   67:     }
+   68: 
+   69:     return n;
+   70:   }
+   71: 
+   72:   function getPayload(form) {
+   73:     return {
+   74:       gpa_4: number(form, "gpa", 0, 4),
+   75:       credits_earned: number(form, "credits", 0, 300, true),
+   76:       credits_expected: number(
+   77:         form, "credits_expected", 1, 300, true
+   78:       ),
+   79:       failed_courses: number(
+   80:         form, "failed_courses", 0, 100, true
+   81:       ),
+   82:       study_hours_per_week: number(
+   83:         form, "study_hours_per_week", 0, 168
+   84:       ),
+   85:       attendance_rate: number(
+   86:         form, "attendance_rate", 0, 100
+   87:       ) / 100
+   88:     };
+   89:   }
+   90: 
+   91:   function addBar(parent, label, value, percent) {
+   92:     const row = element("div", "ep2349-bar-row");
+   93: 
+   94:     const heading = element("div", "ep2349-bar-heading");
+   95:     heading.append(
+   96:       element("span", "", label),
+   97:       element("strong", "", value)
+   98:     );
+   99: 
+  100:     const track = element("div", "ep2349-bar-track");
+  101:     const fill = element("div", "ep2349-bar-fill");
+  102: 
+  103:     fill.style.width =
+  104:       Math.max(0, Math.min(100, percent)) + "%";
+  105: 
+  106:     track.append(fill);
+  107:     row.append(heading, track);
+  108:     parent.append(row);
+  109:   }
+  110: 
+  111:   function renderResult(target, data, result) {
+  112:     target.replaceChildren();
+  113: 
+  114:     const creditPercent =
+  115:       data.credits_earned / data.credits_expected * 100;
+  116: 
+  117:     target.append(
+  118:       element("h3", "", "Kết quả phân tích học tập"),
+  119:       element(
+  120:         "p",
+  121:         "ep2349-note",
+  122:         "Các biểu đồ được tính trực tiếp từ dữ liệu bạn nhập."
+  123:       )
+  124:     );
+  125: 
+  126:     addBar(
+  127:       target,
+  128:       "GPA tích lũy",
+  129:       data.gpa_4.toFixed(2) + "/4.00",
+  130:       data.gpa_4 / 4 * 100
+  131:     );
+  132: 
+  133:     addBar(
+  134:       target,
+  135:       "Tiến độ tín chỉ",
+  136:       creditPercent.toFixed(1) + "%",
+  137:       creditPercent
+  138:     );
+  139: 
+  140:     addBar(
+  141:       target,
+  142:       "Tỷ lệ chuyên cần",
+  143:       (data.attendance_rate * 100).toFixed(1) + "%",
+  144:       data.attendance_rate * 100
+  145:     );
+  146: 
+  147:     const notes = element("div", "ep2349-insights");
+  148: 
+  149:     notes.append(
+  150:       element("h4", "", "Nhận xét dựa trên số liệu")
+  151:     );
+  152: 
+  153:     const remaining = Math.max(
+  154:       0,
+  155:       data.credits_expected - data.credits_earned
+  156:     );
+  157: 
+  158:     const messages = [
+  159:       remaining > 0
+  160:         ? `Còn ${remaining} tín chỉ so với kế hoạch đã nhập.`
+  161:         : "Đã đạt hoặc vượt số tín chỉ theo kế hoạch.",
+  162: 
+  163:       data.failed_courses > 0
+  164:         ? `Có ${data.failed_courses} học phần chưa đạt. ` +
+  165:           "Nên kiểm tra kế hoạch học lại hoặc cải thiện."
+  166:         : "Không có học phần chưa đạt theo dữ liệu đã nhập.",
+  167: 
+  168:       `Thời gian tự học: ${data.study_hours_per_week} giờ/tuần.`
+  169:     ];
+  170: 
+  171:     for (const message of messages) {
+  172:       notes.append(element("p", "", message));
+  173:     }
+  174: 
+  175:     target.append(notes);
+  176: 
+  177:     const model = element("div", "ep2349-model");
+  178: 
+  179:     model.append(
+  180:       element("h4", "", "EAUT K-Means Clustering"),
+  181:       element(
+  182:         "p",
+  183:         "",
+  184:         "Nhóm học tập: " +
+  185:         String(result.cluster_id ?? "Chưa xác định")
+  186:       ),
+  187:       element(
+  188:         "p",
+  189:         "",
+  190:         "Mô hình: " +
+  191:         String(result.model ?? "EAUT K-Means")
+  192:       ),
+  193:       element(
+  194:         "p",
+  195:         "ep2349-note",
+  196:         "Mô hình thử nghiệm trên dữ liệu tổng hợp, " +
+  197:         "chưa được xác thực cho sinh viên EAUT thực tế. " +
+  198:         "Không sử dụng kết quả này để kết luận nguy cơ " +
+  199:         "bỏ học hoặc cảnh báo học vụ."
+  200:       )
+  201:     );
+  202: 
+  203:     target.append(model);
+  204: 
+  205:     target.hidden = false;
+  206:   }
+  207: 
+  208:   function mount() {
+  209:     const form = document.getElementById(FORM_ID);
+  210: 
+  211:     if (!form || document.getElementById(PANEL_ID)) {
+  212:       return;
+  213:     }
+  214: 
+  215:     const allFields = groups.flatMap(g => g.fields);
+  216: 
+  217:     if (!allFields.every(([name]) => field(form, name))) {
+  218:       return;
+  219:     }
+  220: 
+  221:     const panel = element("section", "ep2349-panel");
+  222:     panel.id = PANEL_ID;
+  223: 
+  224:     panel.append(
+  225:       element("h2", "", "Dữ liệu học thuật EAUT"),
+  226:       element(
+  227:         "p",
+  228:         "ep2349-note",
+  229:         "Nhập thông tin học tập để phân tích kết quả và tiến độ."
+  230:       )
+  231:     );
+  232: 
+  233:     for (const group of groups) {
+  234:       const section = element("section", "ep2349-group");
+  235:       section.append(element("h3", "", group.title));
+  236: 
+  237:       const grid = element("div", "ep2349-grid");
+  238: 
+  239:       for (const [name, title] of group.fields) {
+  240:         const original = field(form, name);
+  241: 
+  242:         const wrapper = element("div", "ep2349-field");
+  243:         const label = element("label", "", title);
+  244: 
+  245:         if (!original.id) {
+  246:           original.id = "ep2349-field-" + name;
+  247:         }
+  248: 
+  249:         label.htmlFor = original.id;
+  250: 
+  251:         // Preserve original DOM control and its listeners.
+  252:         const oldParent = original.parentElement;
+  253: 
+  254:         const previousLabels = [...form.querySelectorAll("label")]
+  255:           .filter(l =>
+  256:             l.control === original ||
+  257:             l.contains(original)
+  258:           );
+  259: 
+  260:         wrapper.append(label, original);
+  261: 
+  262:         for (const oldLabel of previousLabels) {
+  263:           if (oldLabel !== label) {
+  264:             oldLabel.hidden = true;
+  265:           }
+  266:         }
+  267: 
+  268:         if (
+  269:           oldParent &&
+  270:           oldParent !== form &&
+  271:           oldParent.children.length === 0 &&
+  272:           !oldParent.textContent.trim()
+  273:         ) {
+  274:           oldParent.hidden = true;
+  275:         }
+  276: 
+  277:         grid.append(wrapper);
+  278:       }
+  279: 
+  280:       section.append(grid);
+  281:       panel.append(section);
+  282:     }
+  283: 
+  284:     const button = element(
+  285:       "button",
+  286:       "ep2349-analyze",
+  287:       "Phân tích học tập EAUT"
+  288:     );
+  289: 
+  290:     button.type = "button";
+  291: 
+  292:     const status = element("p", "ep2349-status");
+  293:     status.setAttribute("role", "status");
+  294: 
+  295:     const output = element("section", "ep2349-result");
+  296:     output.id = "ep2349-analysis-result";
+  297:     output.hidden = true;
+  298: 
+  299:     button.addEventListener("click", async () => {
+  300:       status.textContent = "";
+  301:       output.hidden = true;
+  302:       button.disabled = true;
+  303:       button.textContent = "Đang phân tích...";
+  304: 
+  305:       try {
+  306:         const payload = getPayload(form);
+  307: 
+  308:         const response = await fetch(API, {
+  309:           method: "POST",
+  310:           headers: {
+  311:             "Content-Type": "application/json"
+  312:           },
+  313:           body: JSON.stringify(payload)
+  314:         });
+  315: 
+  316:         const result = await response.json();
+  317: 
+  318:         if (!response.ok) {
+  319:           throw new Error(
+  320:             "API HTTP " + response.status
+  321:           );
+  322:         }
+  323: 
+  324:         renderResult(output, payload, result);
+  325: 
+  326:         status.textContent =
+  327:           "Hoàn thành phân tích thử nghiệm EAUT.";
+  328: 
+  329:       } catch (error) {
+  330:         status.textContent = error.message;
+  331:       } finally {
+  332:         button.disabled = false;
+  333:         button.textContent = "Phân tích học tập EAUT";
+  334:       }
+  335:     });
+  336: 
+  337:     panel.append(button, status, output);
+  338:     form.prepend(panel);
+  339: 
+  340:     console.log("PASS - Academic Dashboard V23.49.B2");
+  341:   }
+  342: 
+  343:   let scheduled = false;
+  344: 
+  345:   function schedule() {
+  346:     if (scheduled) return;
+  347:     scheduled = true;
+  348: 
+  349:     queueMicrotask(() => {
+  350:       scheduled = false;
+  351:       mount();
+  352:     });
+  353:   }
+  354: 
+  355:   function init() {
+  356:     mount();
+  357: 
+  358:     new MutationObserver(schedule).observe(document.body, {
+  359:       childList: true,
+  360:       subtree: true
+  361:     });
+  362: 
+  363:     window.addEventListener("hashchange", schedule);
+  364: 
+  365:     window.EduPathAcademicDashboardV2349 = {
+  366:       mount,
+  367:       getPayload: () => {
+  368:         const form = document.getElementById(FORM_ID);
+  369:         if (!form) throw new Error("Missing academic form");
+  370:         return getPayload(form);
+  371:       }
+  372:     };
+  373:   }
+  374: 
+  375:   if (document.readyState === "loading") {
+  376:     document.addEventListener("DOMContentLoaded", init, {
+  377:       once: true
+  378:     });
+  379:   } else {
+  380:     init();
+  381:   }
+  382: })();
+
+===========================================================================
+FILE: js/eaut_advanced_academic_v2352.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const ID = "epAdvancedAcademicV2352";
+    5: 
+    6:     const fieldLabels = {
+    7:         form_admission_grade:
+    8:             "Điểm đầu vào",
+    9: 
+   10:         form_previous_qualification_grade:
+   11:             "Điểm trình độ trước khi nhập học",
+   12: 
+   13:         form_age_at_enrollment:
+   14:             "Tuổi khi nhập học",
+   15: 
+   16:         form_sem1_enrolled:
+   17:             "Số học phần đăng ký học kỳ 1",
+   18: 
+   19:         form_sem1_evaluations:
+   20:             "Số lượt đánh giá học kỳ 1",
+   21: 
+   22:         form_sem1_approved:
+   23:             "Số học phần đạt học kỳ 1",
+   24: 
+   25:         form_sem1_grade:
+   26:             "Điểm trung bình học kỳ 1",
+   27: 
+   28:         form_sem1_without_evaluations:
+   29:             "Số học phần chưa được đánh giá"
+   30:     };
+   31: 
+   32:     function mount() {
+   33:         const root = document.getElementById(
+   34:             "epAIAnalysisPage"
+   35:         );
+   36: 
+   37:         const form = document.getElementById(
+   38:             "academicVietnameseForm"
+   39:         );
+   40: 
+   41:         const risk = document.getElementById(
+   42:             "academicRiskInput"
+   43:         );
+   44: 
+   45:         const cluster = document.getElementById(
+   46:             "academicClusterInput"
+   47:         );
+   48: 
+   49:         const analyze = document.getElementById(
+   50:             "academicAnalyzeButton"
+   51:         );
+   52: 
+   53:         if (!root || !form || !risk || !cluster || !analyze) {
+   54:             return false;
+   55:         }
+   56: 
+   57:         if (document.getElementById(ID)) return true;
+   58: 
+   59:         const targets = [form, risk, cluster, analyze];
+   60: 
+   61:         if (!targets.every(node => root.contains(node))) {
+   62:             console.warn("[EP2352C] Unexpected route ownership");
+   63:             return false;
+   64:         }
+   65: 
+   66:         function el(tag, text, cls) {
+   67:             const node = document.createElement(tag);
+   68: 
+   69:             if (text !== undefined) {
+   70:                 node.textContent = text;
+   71:             }
+   72: 
+   73:             if (cls) node.className = cls;
+   74: 
+   75:             return node;
+   76:         }
+   77: 
+   78:         const panel = el("details");
+   79:         panel.id = ID;
+   80:         panel.open = false;
+   81: 
+   82:         const summary = el(
+   83:             "summary",
+   84:             "Dữ liệu mô hình nâng cao"
+   85:         );
+   86: 
+   87:         const description = el(
+   88:             "p",
+   89:             "Khu vực dành cho nghiên cứu và kiểm thử " +
+   90:             "Logistic Regression, K-Means trên dữ liệu gốc. " +
+   91:             "Không bắt buộc đối với sinh viên sử dụng " +
+   92:             "chức năng phân tích học thuật EAUT.",
+   93:             "ep2352c-description"
+   94:         );
+   95: 
+   96:         const notice = el(
+   97:             "p",
+   98:             "Giữ nguyên thang đo và cách mã hóa của bộ dữ liệu " +
+   99:             "huấn luyện. Không tự quy đổi GPA hệ 4 hoặc điểm " +
+  100:             "EAUT sang dữ liệu mô hình gốc.",
+  101:             "ep2352c-notice"
+  102:         );
+  103: 
+  104:         panel.append(summary, description, notice);
+  105: 
+  106:         form.before(panel);
+  107: 
+  108:         // Preserve existing form ownership and event listeners.
+  109:         // Only hide technical controls while details is closed.
+  110: 
+  111:         const marked = new Set();
+  112: 
+  113:         function mark(node) {
+  114:             if (!node || !root.contains(node)) return;
+  115: 
+  116:             node.classList.add("ep2352c-technical");
+  117:             marked.add(node);
+  118:         }
+  119: 
+  120:         mark(form);
+  121:         mark(risk);
+  122:         mark(cluster);
+  123:         mark(analyze);
+  124: 
+  125:         function markLabel(control) {
+  126:             [...(control.labels || [])].forEach(mark);
+  127: 
+  128:             const parent = control.parentElement;
+  129: 
+  130:             if (parent) {
+  131:                 [...parent.children].forEach(node => {
+  132:                     if (
+  133:                         node.tagName === "LABEL" &&
+  134:                         (
+  135:                             node.htmlFor === control.id ||
+  136:                             node.contains(control)
+  137:                         )
+  138:                     ) {
+  139:                         mark(node);
+  140:                     }
+  141:                 });
+  142:             }
+  143:         }
+  144: 
+  145:         markLabel(risk);
+  146:         markLabel(cluster);
+  147: 
+  148:         Object.entries(fieldLabels).forEach(([id, text]) => {
+  149:             const control = document.getElementById(id);
+  150: 
+  151:             if (!control || !form.contains(control)) return;
+  152: 
+  153:             const label = control.labels?.[0] ||
+  154:                 control.parentElement?.querySelector("label");
+  155: 
+  156:             if (label && !label.contains(control)) {
+  157:                 if (!label.querySelector("input,select,textarea")) {
+  158:                     label.textContent = text;
+  159:                 }
+  160:             }
+  161: 
+  162:             control.setAttribute("aria-label", text);
+  163:         });
+  164: 
+  165:         risk.setAttribute(
+  166:             "aria-label",
+  167:             "Dữ liệu Risk Prediction dạng JSON"
+  168:         );
+  169: 
+  170:         cluster.setAttribute(
+  171:             "aria-label",
+  172:             "Dữ liệu K-Means dạng JSON"
+  173:         );
+  174: 
+  175:         function sync() {
+  176:             marked.forEach(node => {
+  177:                 node.classList.toggle(
+  178:                     "ep2352c-collapsed",
+  179:                     !panel.open
+  180:                 );
+  181:             });
+  182: 
+  183:             summary.setAttribute(
+  184:                 "aria-expanded",
+  185:                 String(panel.open)
+  186:             );
+  187:         }
+  188: 
+  189:         panel.addEventListener("toggle", sync);
+  190: 
+  191:         sync();
+  192: 
+  193:         const results = [
+  194:             "academicRiskResult",
+  195:             "academicProbabilityResult",
+  196:             "academicClusterResult",
+  197:             "academicError"
+  198:         ];
+  199: 
+  200:         results.forEach(id => {
+  201:             const node = document.getElementById(id);
+  202: 
+  203:             if (node && root.contains(node)) {
+  204:                 node.classList.add("ep2352c-result");
+  205:             }
+  206:         });
+  207: 
+  208:         // Open advanced input from the existing ML button
+  209:         // when neither technical JSON input has data.
+  210:         document.addEventListener("click", event => {
+  211:             const button = event.target.closest(
+  212:                 "#epMLIntegrationV2352 button"
+  213:             );
+  214: 
+  215:             if (!button) return;
+  216: 
+  217:             if (
+  218:                 button.textContent.trim() !==
+  219:                 "Chạy mô hình dữ liệu gốc"
+  220:             ) return;
+  221: 
+  222:             const empty = field => {
+  223:                 const value = field.value.trim();
+  224:                 return !value || value === "null";
+  225:             };
+  226: 
+  227:             if (empty(risk) && empty(cluster)) {
+  228:                 event.preventDefault();
+  229:                 event.stopImmediatePropagation();
+  230: 
+  231:                 panel.open = true;
+  232:                 sync();
+  233: 
+  234:                 panel.scrollIntoView({
+  235:                     behavior: "smooth",
+  236:                     block: "start"
+  237:                 });
+  238:             }
+  239:         }, true);
+  240: 
+  241:         window.EduPathAdvancedAcademicV2352 = {
+  242:             version: "23.52.C",
+  243: 
+  244:             open() {
+  245:                 panel.open = true;
+  246:                 sync();
+  247:             },
+  248: 
+  249:             close() {
+  250:                 panel.open = false;
+  251:                 sync();
+  252:             },
+  253: 
+  254:             isOpen: () => panel.open,
+  255: 
+  256:             getControls: () => [...marked],
+  257: 
+  258:             getFieldLabels: () => ({ ...fieldLabels })
+  259:         };
+  260: 
+  261:         console.log("[EP2352C] Advanced Academic Input READY");
+  262: 
+  263:         return true;
+  264:     }
+  265: 
+  266:     function start() {
+  267:         let timer;
+  268: 
+  269:         const observer = new MutationObserver(attempt);
+  270: 
+  271:         function attempt() {
+  272:             if (mount()) {
+  273:                 observer.disconnect();
+  274:                 clearInterval(timer);
+  275:             }
+  276:         }
+  277: 
+  278:         observer.observe(document.body, {
+  279:             childList: true,
+  280:             subtree: true
+  281:         });
+  282: 
+  283:         timer = setInterval(attempt, 500);
+  284:         attempt();
+  285:     }
+  286: 
+  287:     if (document.readyState === "loading") {
+  288:         document.addEventListener(
+  289:             "DOMContentLoaded", start, { once: true }
+  290:         );
+  291:     } else {
+  292:         start();
+  293:     }
+  294: })();
+
+===========================================================================
+FILE: js/eaut_assessment_bridge_v25.js
+===========================================================================
+    1: (function () {
+    2: 
+    3:     "use strict";
+    4: 
+    5:     const VERSION = "25.02.G.3.D";
+    6: 
+    7:     const api = window.EduPathUnifiedRoadmapAPIV25;
+    8: 
+    9:     if (!api) {
+   10:         throw new Error("Roadmap API Client missing");
+   11:     }
+   12: 
+   13:     const configs = {
+   14: 
+   15:         IT: {
+   16:             prefix: "it_",
+   17:             hours: "itWeeklyHours",
+   18:             duration: "itRoadmapDuration"
+   19:         },
+   20: 
+   21:         THERMAL: {
+   22:             prefix: "question_",
+   23:             hours: "weeklyHours",
+   24:             duration: "roadmapDuration"
+   25:         }
+   26:     };
+   27: 
+   28:     function require(ok, message) {
+   29: 
+   30:         if (!ok) {
+   31:             throw new Error(message);
+   32:         }
+   33:     }
+   34: 
+   35:     function findControl(scope, id) {
+   36: 
+   37:         const matches = [
+   38:             ...scope.querySelectorAll(
+   39:                 "input, select, textarea"
+   40:             )
+   41:         ].filter(el => el.id === id);
+   42: 
+   43:         require(
+   44:             matches.length === 1,
+   45:             "Expected one control: " + id
+   46:         );
+   47: 
+   48:         return matches[0];
+   49:     }
+   50: 
+   51:     function findQuestion(scope, major, id) {
+   52: 
+   53:         const config = configs[major];
+   54: 
+   55:         if (config) {
+   56: 
+   57:             return findControl(
+   58:                 scope,
+   59:                 config.prefix + id
+   60:             );
+   61:         }
+   62: 
+   63:         const control = findControl(
+   64:             scope,
+   65:             "ep-mm-" + id
+   66:         );
+   67: 
+   68:         require(
+   69:             control.dataset.questionId === id,
+   70:             "Question mapping mismatch: " + id
+   71:         );
+   72: 
+   73:         return control;
+   74:     }
+   75: 
+   76:     async function getDefinition(major) {
+   77: 
+   78:         const [contract, goals] =
+   79:             await Promise.all([
+   80: 
+   81:                 api.getContract(major),
+   82: 
+   83:                 api.getGoals(major)
+   84: 
+   85:             ]);
+   86: 
+   87:         require(
+   88:             contract.contract.major_id === major,
+   89:             "Major contract mismatch"
+   90:         );
+   91: 
+   92:         require(
+   93:             contract.contract.required_score_ids
+   94:                 .length === 9,
+   95:             "Expected nine skill questions"
+   96:         );
+   97: 
+   98:         return {
+   99:             contract: contract.contract,
+  100:             goals: goals.goal_options
+  101:         };
+  102:     }
+  103: 
+  104:     function collect(
+  105:         scope,
+  106:         major,
+  107:         definition,
+  108:         settings = {}
+  109:     ) {
+  110: 
+  111:         require(
+  112:             definition.contract.major_id === major,
+  113:             "Definition mismatch"
+  114:         );
+  115: 
+  116:         const config = configs[major];
+  117: 
+  118:         const scores = {};
+  119:         const goalChoices = {};
+  120: 
+  121:         for (
+  122:             const id of
+  123:             definition.contract.required_score_ids
+  124:         ) {
+  125: 
+  126:             const control = findQuestion(
+  127:                 scope, major, id
+  128:             );
+  129: 
+  130:             require(
+  131:                 /^[1-5]$/.test(control.value),
+  132:                 "Invalid skill score: " + id
+  133:             );
+  134: 
+  135:             scores[id] = Number(control.value);
+  136:         }
+  137: 
+  138:         for (
+  139:             const [id, options] of
+  140:             Object.entries(definition.goals)
+  141:         ) {
+  142: 
+  143:             const control = findQuestion(
+  144:                 scope, major, id
+  145:             );
+  146: 
+  147:             require(
+  148:                 options.includes(control.value),
+  149:                 "Invalid goal: " + id
+  150:             );
+  151: 
+  152:             goalChoices[id] = control.value;
+  153:         }
+  154: 
+  155:         const duration = Number(
+  156: 
+  157:             findControl(
+  158:                 scope,
+  159:                 config
+  160:                     ? config.duration
+  161:                     : "epMultiMajorDuration"
+  162:             ).value
+  163: 
+  164:         );
+  165: 
+  166:         const hours = config
+  167: 
+  168:             ? Number(
+  169:                 findControl(
+  170:                     scope,
+  171:                     config.hours
+  172:                 ).value
+  173:             )
+  174: 
+  175:             : settings.weeklyHours;
+  176: 
+  177:         require(
+  178:             [4, 8, 12].includes(duration),
+  179:             "Invalid duration"
+  180:         );
+  181: 
+  182:         require(
+  183:             typeof hours === "number" &&
+  184:             Number.isFinite(hours) &&
+  185:             hours >= 1 &&
+  186:             hours <= 40 &&
+  187:             Number.isInteger(hours * 2),
+  188:             "Invalid or missing weekly hours"
+  189:         );
+  190: 
+  191:         return {
+  192: 
+  193:             major_id: major,
+  194: 
+  195:             scores,
+  196: 
+  197:             duration_weeks: duration,
+  198: 
+  199:             weekly_hours: hours,
+  200: 
+  201:             goal_choices: goalChoices
+  202:         };
+  203:     }
+  204: 
+  205:     async function collectCurrent(settings = {}) {
+  206: 
+  207:         require(
+  208:             ["#analysis", "#ai"].includes(
+  209:                 location.hash
+  210:             ),
+  211:             "Open AI Analysis page first"
+  212:         );
+  213: 
+  214:         const root = document.getElementById(
+  215:             "epUnifiedAssessmentV2350"
+  216:         );
+  217: 
+  218:         require(root, "Assessment form missing");
+  219: 
+  220:         const selector = findControl(
+  221:             root,
+  222:             "ep2350MajorSelect"
+  223:         );
+  224: 
+  225:         const major = selector.value;
+  226: 
+  227:         const definition =
+  228:             await getDefinition(major);
+  229: 
+  230:         require(
+  231:             root.isConnected &&
+  232:             selector.isConnected &&
+  233:             selector.value === major &&
+  234:             ["#analysis", "#ai"].includes(
+  235:                 location.hash
+  236:             ),
+  237:             "Assessment changed during request"
+  238:         );
+  239: 
+  240:         if (!configs[major]) {
+  241: 
+  242:             const originalSelector = findControl(
+  243:                 root,
+  244:                 "epMultiMajorSelect"
+  245:             );
+  246: 
+  247:             require(
+  248:                 originalSelector.value === major,
+  249:                 "Major selectors not synchronized"
+  250:             );
+  251:         }
+  252: 
+  253:         return collect(
+  254:             root,
+  255:             major,
+  256:             definition,
+  257:             settings
+  258:         );
+  259:     }
+  260: 
+  261:     window.EduPathAssessmentBridgeV25 =
+  262:         Object.freeze({
+  263: 
+  264:             version: VERSION,
+  265: 
+  266:             getDefinition,
+  267: 
+  268:             collect,
+  269: 
+  270:             collectCurrent,
+  271: 
+  272:             async validateCurrent(settings = {}) {
+  273: 
+  274:                 const payload =
+  275:                     await collectCurrent(settings);
+  276: 
+  277:                 return api.validate(payload);
+  278:             },
+  279: 
+  280:             getInfo() {
+  281: 
+  282:                 return {
+  283: 
+  284:                     version: VERSION,
+  285: 
+  286:                     autoGenerate: false,
+  287: 
+  288:                     autoSave: false,
+  289: 
+  290:                     legacyHandlersReplaced: false,
+  291: 
+  292:                     progressConnected: false
+  293:                 };
+  294:             }
+  295:         });
+  296: 
+  297: })();
+
+===========================================================================
+FILE: js/eaut_profile_update_controller.js
+===========================================================================
+    1: /* EDUPATH PROFILE UPDATE CONTROLLER V1 */
+    2: (function () {
+    3:     "use strict";
+    4: 
+    5:     function initialize(options = {}) {
+    6:         const manager = window.EduPathStudentProfile;
+    7:         const updateUI = window.EduPathProfileUpdate;
+    8:         const profileUI = window.EduPathProfileUI;
+    9:         const controller = window.EduPathProfileController;
+   10: 
+   11:         const profileContainer =
+   12:             document.getElementById("studentProfileSection");
+   13: 
+   14:         const actions =
+   15:             document.getElementById("profileUpdateActions");
+   16: 
+   17:         const button =
+   18:             document.getElementById("updateProfileButton");
+   19: 
+   20:         const updateContainer =
+   21:             document.getElementById("profileUpdateSection");
+   22: 
+   23:         if (
+   24:             !manager ||
+   25:             !updateUI ||
+   26:             !profileUI ||
+   27:             !controller ||
+   28:             !profileContainer ||
+   29:             !actions ||
+   30:             !button ||
+   31:             !updateContainer
+   32:         ) {
+   33:             return {
+   34:                 success: false,
+   35:                 reason: "DEPENDENCY_MISSING"
+   36:             };
+   37:         }
+   38: 
+   39:         const majors = Array.isArray(options.majors)
+   40:             ? options.majors
+   41:             : [];
+   42: 
+   43:         let editing = false;
+   44: 
+   45:         function showView() {
+   46:             editing = false;
+   47: 
+   48:             updateContainer.hidden = true;
+   49:             updateContainer.replaceChildren();
+   50: 
+   51:             profileContainer.hidden = false;
+   52: 
+   53:             const profile = manager.load();
+   54: 
+   55:             actions.hidden = !profile;
+   56:             button.disabled = !profile;
+   57: 
+   58:             return profile;
+   59:         }
+   60: 
+   61:         function showUpdate() {
+   62:             if (!manager.load()) {
+   63:                 return {
+   64:                     success: false,
+   65:                     reason: "PROFILE_NOT_FOUND"
+   66:                 };
+   67:             }
+   68: 
+   69:             const result = updateUI.render(
+   70:                 updateContainer,
+   71:                 {
+   72:                     majors,
+   73: 
+   74:                     onCancel() {
+   75:                         showView();
+   76:                     },
+   77: 
+   78:                     onUpdated() {
+   79:                         controller.applyProfile();
+   80: 
+   81:                         profileUI.render(
+   82:                             profileContainer,
+   83:                             { majors }
+   84:                         );
+   85:                         showView();
+   86: 
+   87:                         // EDUPATH_DASHBOARD_PROFILE_SYNC_V1
+   88:                         const dashboardUI = window.EduPathDashboardUI;
+   89: 
+   90:                         if (
+   91:                             dashboardUI &&
+   92:                             typeof dashboardUI.render === "function"
+   93:                         ) {
+   94:                             try {
+   95:                                 dashboardUI.render();
+   96:                             } catch (error) {
+   97:                                 console.error(
+   98:                                     "[EduPath] Dashboard sync failed",
+   99:                                     error
+  100:                                 );
+  101:                             }
+  102:                         }
+  103: 
+  104:                         if (
+  105:                             typeof options.onUpdated === "function"
+  106:                         ) {
+  107:                             options.onUpdated(manager.load());
+  108:                         }
+  109:                     }
+  110:                 }
+  111:             );
+  112: 
+  113:             if (!result.success) {
+  114:                 return result;
+  115:             }
+  116: 
+  117:             editing = true;
+  118:             profileContainer.hidden = true;
+  119:             updateContainer.hidden = false;
+  120:             actions.hidden = true;
+  121: 
+  122:             return {
+  123:                 success: true,
+  124:                 mode: "UPDATE"
+  125:             };
+  126:         }
+  127: 
+  128:         button.addEventListener("click", showUpdate);
+  129: 
+  130:         showView();
+  131: 
+  132:         return {
+  133:             success: true,
+  134:             mode: "READY",
+  135: 
+  136:             isEditing() {
+  137:                 return editing;
+  138:             },
+  139: 
+  140:             showView,
+  141:             showUpdate
+  142:         };
+  143:     }
+  144: 
+  145:     window.EduPathProfileUpdateController =
+  146:         Object.freeze({
+  147:             initialize
+  148:         });
+  149: })();
+
+===========================================================================
+FILE: js/eaut_v2_csv_exporter.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const COLUMNS = [
+    5:         "student_id",
+    6:         "major",
+    7:         "semester",
+    8:         "academic_year",
+    9:         "assessment_date",
+   10:         "gpa_4",
+   11:         "credits_earned",
+   12:         "credits_expected",
+   13:         "failed_courses",
+   14:         "academic_warning",
+   15:         "study_hours_per_week",
+   16:         "attendance_rate",
+   17:         "data_source",
+   18:         "consent_status"
+   19:     ];
+   20: 
+   21:     function escapeCSV(value) {
+   22:         const text = String(value);
+   23: 
+   24:         if (/^[=+\-@\t\r]/.test(text)) {
+   25:             throw new Error(
+   26:                 "Potential spreadsheet formula detected"
+   27:             );
+   28:         }
+   29: 
+   30:         if (/[",\r\n]/.test(text)) {
+   31:             return '"' + text.replace(/"/g, '""') + '"';
+   32:         }
+   33: 
+   34:         return text;
+   35:     }
+   36: 
+   37:     function validateStructure(record) {
+   38:         if (!record || typeof record !== "object" ||
+   39:             Array.isArray(record)) {
+   40:             throw new Error("Invalid record object");
+   41:         }
+   42: 
+   43:         for (const column of COLUMNS) {
+   44:             if (!Object.prototype.hasOwnProperty.call(
+   45:                 record, column
+   46:             )) {
+   47:                 throw new Error("Missing field: " + column);
+   48:             }
+   49: 
+   50:             const value = record[column];
+   51: 
+   52:             if (
+   53:                 value === null ||
+   54:                 value === undefined ||
+   55:                 String(value).trim() === ""
+   56:             ) {
+   57:                 throw new Error("Empty field: " + column);
+   58:             }
+   59:         }
+   60: 
+   61:         return true;
+   62:     }
+   63: 
+   64:     function toCSV(records) {
+   65:         if (!Array.isArray(records) || records.length === 0) {
+   66:             throw new Error("No records to export");
+   67:         }
+   68: 
+   69:         const rows = [COLUMNS.join(",")];
+   70: 
+   71:         for (const record of records) {
+   72:             validateStructure(record);
+   73: 
+   74:             rows.push(
+   75:                 COLUMNS.map(column =>
+   76:                     escapeCSV(record[column])
+   77:                 ).join(",")
+   78:             );
+   79:         }
+   80: 
+   81:         return rows.join("\r\n") + "\r\n";
+   82:     }
+   83: 
+   84:     window.EduPathV2CSVExporter = Object.freeze({
+   85:         columns: Object.freeze([...COLUMNS]),
+   86:         validateStructure,
+   87:         toCSV
+   88:     });
+   89: 
+   90:     console.log("[EAUT V2] CSV exporter ready");
+   91: })();
+
+=== HTML ACADEMIC REFERENCES ===
+
+HTML LINE: 1780
+<link rel="stylesheet" href="css/eaut_advisor_dashboard_fix_1p4k107.css">
+
+
+<link rel="stylesheet" href="css/eaut_student_profile_route_1p4k115.css">
+
+
+<link rel="stylesheet" href="css/eaut_simple_portal_v1.css">
+
+HTML LINE: 1804
+<link rel="stylesheet" href="css/eaut_ai_dashboard_v2348.css?v=2348fix2">
+
+
+<link rel="stylesheet" href="css/eaut_academic_dashboard_v2349.css?v=2349b2">
+
+
+<link rel="stylesheet" href="css/eaut_unified_assessment_v2350.css?v=2350D">
+
+HTML LINE: 1819
+<link rel="stylesheet" href="css/eaut_ml_integration_v2352.css?v=2352B">
+
+
+<link rel="stylesheet" href="css/eaut_advanced_academic_v2352.css?v=2352C">
+
+
+<link rel="stylesheet" href="css/eaut_ai_sidebar_route_fix_v2352.css?v=2352FIX2">
+
+HTML LINE: 2656
+
+
+
+    <script src="js/eaut_profile_catalog_v25.js?v=2502AUDIT05B2"></script>
+    <script src="js/eaut_student_profile.js?v=2502AUDIT05B3"></script>
+
+
+
+HTML LINE: 2657
+
+
+    <script src="js/eaut_profile_catalog_v25.js?v=2502AUDIT05B2"></script>
+    <script src="js/eaut_student_profile.js?v=2502AUDIT05B3"></script>
+
+
+<script src="js/eaut_profile_ui.js?v=2502AUDIT05B4A"></script>
+
+HTML LINE: 2663
+<script src="js/eaut_profile_ui.js?v=2502AUDIT05B4A"></script>
+
+
+<script src="js/eaut_profile_update.js?v=2502AUDIT05B4A"></script>
+
+
+<script src="js/eaut_profile_update_controller.js"></script>
+
+HTML LINE: 2666
+<script src="js/eaut_profile_update.js?v=2502AUDIT05B4A"></script>
+
+
+<script src="js/eaut_profile_update_controller.js"></script>
+
+
+<script src="js/eaut_profile_controller.js"></script>
+
+HTML LINE: 2873
+<script src="js/eaut_spa_navigation.js"></script>
+
+
+<script src="js/eaut_academic_integration.js"></script>
+
+
+<script src="js/eaut_academic_student_form.js"></script>
+
+HTML LINE: 2876
+<script src="js/eaut_academic_integration.js"></script>
+
+
+<script src="js/eaut_academic_student_form.js"></script>
+
+
+<script src="js/eaut_academic_v2_extension.js"></script>
+
+HTML LINE: 2879
+<script src="js/eaut_academic_student_form.js"></script>
+
+
+<script src="js/eaut_academic_v2_extension.js"></script>
+
+
+<script src="js/eaut_academic_v2_storage.js"></script>
+
+HTML LINE: 2882
+<script src="js/eaut_academic_v2_extension.js"></script>
+
+
+<script src="js/eaut_academic_v2_storage.js"></script>
+
+
+<script src="js/eaut_academic_v2_restore.js"></script>
+
+HTML LINE: 2885
+<script src="js/eaut_academic_v2_storage.js"></script>
+
+
+<script src="js/eaut_academic_v2_restore.js"></script>
+
+
+    <script src="js/eaut_ai_reveal_v1.js"></script>
+
+HTML LINE: 2954
+    <script src="js/eaut_profile_session_1p4f.js?v=2502AUDIT05B4B2C2"></script>
+
+
+<script src="js/eaut_student_profile_route_1p4k115.js"></script>
+
+
+<script src="js/eaut_student_route_fix_1p4k13c2.js"></script>
+
+HTML LINE: 3029
+<script src="js/eaut_ai_dashboard_v2348.js?v=2348fix2"></script>
+
+
+<script src="js/eaut_academic_dashboard_v2349.js?v=2349b2"></script>
+
+
+<script src="js/eaut_unified_assessment_v2350.js?v=2350D"></script>
+
+HTML LINE: 3044
+<script src="js/eaut_ml_integration_v2352.js?v=2352B"></script>
+
+
+<script src="js/eaut_advanced_academic_v2352.js?v=2352C"></script>
+
+
+<script src="js/eaut_ai_sidebar_route_fix_v2352.js?v=2352FIX2"></script>
+
+HTML LINE: 3098
+<!-- EP_UNIFIED_ROADMAP_API_V25_END -->
+
+
+<!-- EP_ASSESSMENT_BRIDGE_V25_BEGIN -->
+
+
+<script src="js/eaut_assessment_bridge_v25.js?v=2502G3D"></script>
+
+HTML LINE: 3101
+<!-- EP_ASSESSMENT_BRIDGE_V25_BEGIN -->
+
+
+<script src="js/eaut_assessment_bridge_v25.js?v=2502G3D"></script>
+
+
+<!-- EP_ASSESSMENT_BRIDGE_V25_END -->
+
+HTML LINE: 3104
+<script src="js/eaut_assessment_bridge_v25.js?v=2502G3D"></script>
+
+
+<!-- EP_ASSESSMENT_BRIDGE_V25_END -->
+
+
+<!-- EP_DURATION_UI_V25_BEGIN -->

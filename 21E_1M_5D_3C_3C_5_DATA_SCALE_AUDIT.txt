@@ -1,0 +1,50 @@
+===== DATA SCALE AUDIT =====
+CSV rows: 4424
+
+FIELD: Admission grade
+Valid count: 4424
+Minimum: 95
+Maximum: 190
+Average: 126.978119349005
+
+FIELD: Previous qualification (grade)
+Valid count: 4424
+Minimum: 95
+Maximum: 190
+Average: 132.613313743218
+
+FIELD: Age at enrollment
+Valid count: 4424
+Minimum: 17
+Maximum: 70
+Average: 23.2651446654611
+
+FIELD: Curricular units 1st sem (enrolled)
+Valid count: 4424
+Minimum: 0
+Maximum: 26
+Average: 6.27056962025316
+
+FIELD: Curricular units 1st sem (evaluations)
+Valid count: 4424
+Minimum: 0
+Maximum: 45
+Average: 8.29905063291139
+
+FIELD: Curricular units 1st sem (approved)
+Valid count: 4424
+Minimum: 0
+Maximum: 26
+Average: 4.70660036166365
+
+FIELD: Curricular units 1st sem (grade)
+Valid count: 4424
+Minimum: 0
+Maximum: 18.875
+Average: 10.6408215751542
+
+FIELD: Curricular units 1st sem (without evaluations)
+Valid count: 4424
+Minimum: 0
+Maximum: 12
+Average: 0.137658227848101

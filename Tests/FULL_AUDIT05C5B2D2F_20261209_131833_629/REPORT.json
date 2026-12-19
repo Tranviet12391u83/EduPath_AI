@@ -1,0 +1,296 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B2D2F",
+    "Timestamp":  "2026-12-09T13:18:39.0726785+07:00",
+    "Status":  "PASS",
+    "Passed":  65,
+    "Failed":  0,
+    "Total":  65,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2F_20261209_131833_629",
+    "Sandbox":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "Snapshot":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2F_20261209_131833_629\\SANDBOX",
+    "SourceFiles":  9,
+    "SourceBytes":  88843,
+    "ManifestSHA256":  "AC76A3F2532480FE1ADBA9DB340D1A64348899686AC7FE47B8E1B97710241C95",
+    "HistoricalPassed":  1453,
+    "HistoricalTotal":  1458,
+    "PostFixRuntimePassed":  1004,
+    "PostFixRuntimeTotal":  1004,
+    "AcceptancePassed":  59,
+    "AcceptanceTotal":  59,
+    "MajorsAccepted":  20,
+    "AcademicSkills":  170,
+    "CanonicalSkills":  180,
+    "ExtendedFields":  160,
+    "StaleScenariosAccepted":  6,
+    "ExistingRecordProtectionVerified":  true,
+    "SandboxRuntimeVerified":  true,
+    "ProductionRuntimeVerified":  false,
+    "ProductionModified":  false,
+    "SQLiteModified":  false,
+    "DraftProtectionPending":  true,
+    "ProductionIntegrationPending":  true,
+    "SQLiteSHA256":  "9AEDDD920335A738C2393F488913DB3A5256BF9C149C97607A0294F7BB444566",
+    "NextStage":  "05.C.5.B.3.A",
+    "Checks":  [
+                   {
+                       "Check":  "Project root exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exact sandbox exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Downloads directory found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical evidence found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Final acceptance evidence found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical acceptance stage matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical failure preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical result 1453/1458",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical reports 7/7 available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Historical accepted modules 6/7",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original stale failure preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Final acceptance stage matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Final acceptance PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Three runtime reports accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Runtime pre-check PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Stale handler retest PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Full regression PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Six stale scenarios accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Independent V1/V2 snapshots",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Existing record protection",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Twenty majors saved and accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "170 academic skills accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "180 canonical skills accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "160 extended fields accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Twenty unique major records",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All major save and restore tests PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "LocalStorage preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SessionStorage preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Synthetic records cleaned",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No runtime exceptions",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Controller healthy",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox-only acceptance",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production frontend exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production SQLite exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: js\\eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Stale form guard installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch installation report exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch installation PASS",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patched source SHA256 matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox CSP preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox manifest generated",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: js\\sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Complete snapshot matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Evidence verified: BEFORE_FIX.json",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Evidence verified: FINAL_ACCEPTANCE.json",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Evidence verified: PATCH_INSTALLATION.json",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production frontend unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production SQLite unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox source unchanged during backup",
+                       "Status":  "PASS"
+                   }
+               ]
+}

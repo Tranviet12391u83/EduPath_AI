@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>EduPath AI - EAUT Edition</title>
+    <link rel="stylesheet" href="css/eaut.css">
+    <link rel="stylesheet" href="css/eaut_personal_dashboard.css">
+    <link rel="stylesheet" href="css/eaut_minimal_purple.css">
+<link rel="stylesheet" href="css/eaut_roadmap_timeline.css">
+<link rel="stylesheet" href="css/eaut_dark_mode_fix.css">
+<link rel="stylesheet" href="css/eaut_ui_unified_v2.css">
+<link rel="stylesheet" href="css/eaut_roadmap_visual_v3.css">
+<link rel="stylesheet" href="css/eaut_dark_refinement_v31.css">
+<link rel="stylesheet" href="css/eaut_buttons_v32.css">
+    <link rel="stylesheet" href="css/eaut_page_transitions_v1.css">
+    <link rel="stylesheet" href="css/eaut_ai_reveal_v1.css">
+<link rel="stylesheet" href="css/eaut_progress_dashboard_v1.css">
+<link rel="stylesheet" href="css/eaut_about_v1.css">
+<link rel="stylesheet" href="css/eaut_home_background_v1.css">
+<link rel="stylesheet" href="css/eaut_theme_background_v1.css">
+<link rel="stylesheet" href="css/eaut_home_polish_v1.css">
+<link rel="stylesheet" href="css/eaut_daily_tasks_v1.css">
+<link rel="stylesheet" href="css/eaut_home_hero_dark_v1b.css">
+<link rel="stylesheet" href="css/eaut_learning_analytics_v1.css">
+    <link rel="stylesheet" href="css/eaut_home_layout_v1.css">
+    <link rel="stylesheet" href="css/eaut_home_sticky_summary_v1.css">
+    <link rel="stylesheet" href="css/eaut_home_sticky_boundary_v1.css">
+    <link rel="stylesheet" href="css/eaut_skill_overview_v1.css">
+    <link rel="stylesheet" href="css/eaut_skill_gap_v1.css">
+    <link rel="stylesheet" href="css/eaut_learning_recommendations_v1.css">
+<link rel="stylesheet" href="css/eaut_profile_roles_1p2.css">
+    <link rel="stylesheet" href="css/eaut_profile_cleanup_1p2_a2.css">
+    <link rel="stylesheet" href="css/eaut_profile_isolation_1p2_a4.css">
+    <link rel="stylesheet" href="css/eaut_profile_cards_1p2_a5.css">
+    <link rel="stylesheet" href="css/eaut_profile_theme_1p2_a6.css">
+    <link rel="stylesheet" href="css/eaut_profile_role_visibility_1p4b.css">
+    <link rel="stylesheet" href="css/eaut_header_center_1p4e.css">
+    <link rel="stylesheet" href="css/eaut_profile_page_fix_1p4i2.css">
+</head>
+<body>
+    <header class="eaut-header">
+        <nav id="epMainNav" class="ep-main-nav" aria-label="EduPath AI navigation">
+    <a href="#home" data-page="home"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span class="ep-nav-label">Trang chủ</span></a>
+    <a href="#profile" data-page="profile"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span class="ep-nav-label">Hồ sơ</span></a>
+    <a href="#analysis" data-page="analysis"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 2 6-7"/><path d="M17 6h3v3"/></svg><span class="ep-nav-label">Phân tích AI</span></a>
+    <a href="#roadmap" data-page="roadmap"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><path d="m7.5 16.5 3-3m3-3 3-3"/></svg><span class="ep-nav-label">Lộ trình</span></a>
+    <a href="#progress" data-page="progress"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg><span class="ep-nav-label">Tiến độ</span></a>
+    <a href="#about" data-page="about"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg><span class="ep-nav-label">Giới thiệu</span></a>
+</nav>
+        <div class="ep-brand">
+    <span class="ep-brand-logo" aria-hidden="true">
+<svg viewBox="0 0 24 24" width="26" height="26"
+     fill="none" stroke="currentColor"
+     stroke-width="1.65"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     aria-hidden="true">
+    <path d="M12 20V5.5a3 3 0 0 0-5.7-1.3A3.7 3.7 0 0 0 4.5 9a3.5 3.5 0 0 0 .1 5.7A3.3 3.3 0 0 0 8 20a3.6 3.6 0 0 0 4-3.5"/>
+    <path d="M8 7.5c1.7 0 2.7 1.1 2.7 2.7M5.3 13.2c2.1-.3 3.5.7 3.7 2.4M8 17c1.2-.6 2.5-.4 4 .5"/>
+    <path d="M15 7.5h2.4M15 11.8h4M15 16.1h2.4"/>
+    <circle cx="18.5" cy="7.5" r="1.1"/>
+    <circle cx="20.2" cy="11.8" r="1.1"/>
+    <circle cx="18.5" cy="16.1" r="1.1"/>
+    <path d="M12 8.5h3M12 13h3M12 17.5h3"/>
+</svg>
+    </span>
+    <span class="ep-brand-text">
+        <strong>EduPath AI</strong>
+        <small>EAUT Edition</small>
+    </span>
+</div>
+    </header>
+
+    <main class="eaut-container">
+        <section id="home" class="hero">
+            <span class="eyebrow">EAUT EDITION</span>
+            <h1>Lộ trình học tập cá nhân hóa</h1>
+            <p>
+                Chọn ngành học, đánh giá kỹ năng và
+                xây dựng lộ trình phát triển.
+            </p>
+        </section>
+
+            <!-- EduPath Personal Dashboard -->
+    <section id="personalDashboardSection"
+             class="eaut-personal-dashboard"
+             aria-labelledby="personalDashboardTitle">
+
+        <div class="eaut-dashboard-heading">
+            <div>
+                <p class="eaut-dashboard-eyebrow">
+                    EDUPATH AI - EAUT EDITION
+                </p>
+                <h2 id="personalDashboardTitle">
+                    Tổng quan học tập
+                </h2>
+            </div>
+
+            <span id="dashboardMajorBadge">--</span>
+        </div>
+
+        <div class="eaut-dashboard-stats">
+            <article class="eaut-dashboard-stat">
+                <p>Tổng nhiệm vụ</p>
+                <strong id="dashboardTotalTasks">--</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Đã hoàn thành</p>
+                <strong id="dashboardCompletedTasks">--</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Tiến độ học tập</p>
+                <strong id="dashboardProgressPercent">--%</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Tuần học tiếp theo</p>
+                <strong id="dashboardNextWeek">--</strong>
+            </article>
+        </div>
+
+        <div class="eaut-dashboard-progress">
+            <div id="dashboardProgressBar"
+                 role="progressbar"
+                 aria-label="Tiến độ học tập"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+            </div>
+        </div>
+
+        <p id="dashboardStatusMessage"
+           role="status"
+           aria-live="polite">
+            Đang chờ dữ liệu Dashboard...
+        </p>
+    </section>
+<section id="studentProfileSection"
+         class="eaut-card"
+         style="margin-bottom: 24px;">
+</section>
+<div id="profileUpdateActions" style="margin-top: 16px;" hidden>
+    <button id="updateProfileButton" type="button" disabled>
+        Cập nhật hồ sơ
+    </button>
+</div>
+<div id="profileUpdateSection" hidden></div>
+
+<section class="eaut-card">
+            <h2>Chọn ngành học</h2>
+
+            <label for="majorSelect">
+                Ngành đào tạo
+            </label>
+
+            <select id="majorSelect">
+                <option value="">
+                    -- Chọn ngành --
+                </option>
+                <option value="THERMAL">
+                    Cong nghe ky thuat nhiet
+                </option>
+            </select>
+
+            <div class="eaut-action-group">
+<button id="continueButton"
+                    type="button">
+                Tiếp tục
+            </button>
+<button id="resumeRoadmapButton"
+                    type="button"
+                    class="eaut-resume-button">
+                Tiếp tục học
+            </button>
+</div>
+
+            <p id="statusMessage"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+        <section id="thermalAssessment"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top: 24px;">
+            <h2>Đánh giá năng lực chuyên ngành</h2>
+            <p>Vui lòng trả lời 12 câu hỏi để xây dựng lộ trình học tập cá nhân hóa.</p>
+
+            <form id="thermalForm">
+                <div id="thermalQuestions"></div>
+
+                <label for="weeklyHours">Số giờ tự học mỗi tuần</label>
+                <input id="weeklyHours"
+                       type="number"
+                       min="1"
+                       max="40"
+                       step="0.5"
+                       value="8"
+                       required>
+
+                <label for="roadmapDuration">Thời lượng lộ trình</label>
+                <select id="roadmapDuration" required>
+                    <option value="4">4 tuần</option>
+                    <option value="8" selected>8 tuần</option>
+                    <option value="12">12 tuần</option>
+                </select>
+
+                <button type="submit">
+                    Kiểm tra dữ liệu đánh giá
+                </button>
+            </form>
+
+            <p id="thermalFormStatus"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+
+        <section id="thermalRoadmapResult"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2 id="thermalResultTitle"></h2>
+            <div id="thermalResultSummary"></div>
+            <div id="thermalSelectedSkills"></div>
+            <div id="thermalWeeks"></div>
+        </section>
+
+    
+        <!-- IT ASSESSMENT: BEGIN -->
+        <section id="itAssessment"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2>Đánh giá năng lực ngành Công nghệ thông tin</h2>
+            <p>Trả lời 12 câu hỏi để xây dựng lộ trình học tập cá nhân hóa.</p>
+
+            <form id="itForm">
+                <div id="itQuestions"></div>
+
+                <label for="itWeeklyHours">Số giờ tự học mỗi tuần</label>
+                <input id="itWeeklyHours"
+                       type="number"
+                       min="1"
+                       max="40"
+                       step="0.5"
+                       value="8"
+                       required>
+
+                <label for="itRoadmapDuration">Thời lượng lộ trình</label>
+                <select id="itRoadmapDuration" required>
+                    <option value="4">4 tuần</option>
+                    <option value="8" selected>8 tuần</option>
+                    <option value="12">12 tuần</option>
+                </select>
+
+                <button type="submit">
+                    Tạo lộ trình CNTT
+                </button>
+            </form>
+
+            <p id="itFormStatus"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+        <section id="itRoadmapResult"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2 id="itResultTitle"></h2>
+            <div id="itResultSummary"></div>
+            <div id="itSelectedSkills"></div>
+            <div id="itWeeks"></div>
+        </section>
+        <!-- IT ASSESSMENT: END -->
+
+    </main>
+
+    <script src="js/eaut_student_profile.js"></script>
+<script src="js/eaut_profile_ui.js"></script>
+<script src="js/eaut_profile_update.js"></script>
+<script src="js/eaut_profile_update_controller.js"></script>
+<script src="js/eaut_profile_controller.js"></script>
+<script src="js/eaut.js"></script>
+    <script src="js/eaut_progress.js"></script>
+    <script src="js/eaut_progress_summary.js"></script>
+    <script src="js/eaut_roadmap_store.js"></script>
+<script src="js/eaut_form.js"></script>
+    <script src="js/eaut_it_form.js"></script>
+
+<script id="eaut-resume-button-handler">
+document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("resumeRoadmapButton");
+    const majorSelect = document.getElementById("majorSelect");
+    const status = document.getElementById("statusMessage");
+
+    if (!button || !majorSelect || !status) {
+        console.error("Resume button elements missing");
+        return;
+    }
+
+    function updateResumeButton() {
+        const major = majorSelect.value;
+        const store = window.EduPathRoadmapStore;
+
+        const supported = major === "IT" || major === "THERMAL";
+        const saved = supported && store && store.hasSaved(major);
+
+        button.disabled = !saved;
+        button.hidden = !supported;
+
+        button.title = saved
+            ? "Mở lộ trình đã lưu"
+            : "Chưa có lộ trình đã lưu";
+    }
+
+    button.addEventListener("click", () => {
+        const major = majorSelect.value;
+
+        const resume = major === "IT"
+            ? window.EduPathResumeIT
+            : major === "THERMAL"
+                ? window.EduPathResumeThermal
+                : null;
+
+        if (typeof resume !== "function") {
+            status.textContent =
+                "Chức năng tiếp tục học chưa sẵn sàng.";
+            return;
+        }
+
+        const result = resume();
+
+        status.textContent = result
+            ? "Đã mở lộ trình học tập đã lưu."
+            : "Không thể mở lộ trình đã lưu.";
+    });
+
+    majorSelect.addEventListener("change", updateResumeButton);
+
+    updateResumeButton();
+});
+</script>
+    <script src="js/eaut_dashboard_controller.js"></script>
+    <script src="js/eaut_dashboard_ui.js"></script>
+<script src="js/eaut_theme.js" defer></script>
+<script src="js/eaut_roadmap_timeline.js" defer></script>
+<script src="js/eaut_roadmap_timeline_auto.js" defer></script>
+<script src="js/eaut_roadmap_progress_sync.js" defer></script>
+<script src="js/eaut_spa_navigation.js"></script>
+<script src="js/eaut_academic_integration.js"></script>
+<script src="js/eaut_academic_student_form.js"></script>
+<script src="js/eaut_academic_v2_extension.js"></script>
+<script src="js/eaut_academic_v2_storage.js"></script>
+<script src="js/eaut_academic_v2_restore.js"></script>
+    <script src="js/eaut_ai_reveal_v1.js"></script>
+<script src="js/eaut_progress_dashboard_v1.js"></script>
+<script src="js/eaut_about_v1.js"></script>
+
+<!-- EAUT V2 CSV Export -->
+<script src="js/eaut_v2_csv_exporter.js"></script>
+<script src="js/eaut_v2_csv_export_controller.js"></script>
+<script src="js/eaut_v2_csv_export_ui.js"></script>
+<script src="js/eaut_daily_tasks_v1.js" defer></script>
+<script src="js/eaut_learning_analytics_v1.js" defer></script>
+    <script src="js/eaut_home_layout_v1.js" defer></script>
+    <script src="js/eaut_home_sticky_summary_v1.js" defer></script>
+    <script src="js/eaut_home_sticky_boundary_v1.js" defer></script>
+    <script src="js/eaut_skill_overview_v1.js" defer></script>
+    <script src="js/eaut_skill_gap_v1.js" defer></script>
+    <script src="js/eaut_learning_recommendations_v1.js" defer></script>
+<script src="js/eaut_profile_roles_1p2.js"></script>
+<script src="js/eaut_account_ui_1p3e.js"></script>
+    <script src="js/eaut_header_final_1p3h.js"></script>
+    <script src="js/eaut_profile_role_visibility_1p4b.js"></script>
+    <script src="js/eaut_profile_session_1p4f.js"></script>
+    <script src="js/eaut_advisor_demo_1p4k8.js"></script>
+</body>
+</html>
+
+
+
+
+
+

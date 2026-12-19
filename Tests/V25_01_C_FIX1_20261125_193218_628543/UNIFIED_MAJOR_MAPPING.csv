@@ -1,0 +1,16 @@
+﻿MajorId,ProgramCode,Name,SQLiteName,Group,ProgramType,AIModule,AISupported,SourceYear,MatchMethod
+IT,EAUT001,Công nghệ thông tin,Công nghệ thông tin,IT,major,IT,1,2024-2025,EXACT_NORMALIZED_NAME
+MECH,EAUT002,Công nghệ Chế tạo máy,Công nghệ Chế tạo máy,ENGINEERING,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+AUTO,EAUT003,Công nghệ Kỹ thuật Ô tô,Công nghệ Kỹ thuật Ô tô,ENGINEERING,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+CONTROL,EAUT005,Công nghệ Kỹ thuật Điều khiển - Tự động hóa,Công nghệ Kỹ thuật Điều khiển - Tự động hóa,ENGINEERING,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+ELECTRIC,EAUT006,Công nghệ Kỹ thuật Điện - Điện tử,Công nghệ Kỹ thuật Điện - Điện tử,ENGINEERING,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+CIVIL,EAUT007,Kỹ thuật Xây dựng,Kỹ thuật Xây dựng,ENGINEERING,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+FOOD,EAUT008,Công nghệ Thực phẩm,Công nghệ Thực phẩm,FOOD,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+BUSINESS,EAUT011,Quản trị Kinh doanh,Quản trị Kinh doanh,BUSINESS,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+BANKING,EAUT013,Tài chính Ngân hàng,Tài chính Ngân hàng,BUSINESS,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+ACCOUNTING,EAUT014,Kế toán,Kế toán,BUSINESS,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+LAW,EAUT015,Luật,Luật,LAW,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+ENGLISH,EAUT016,Ngôn ngữ Anh,Ngôn ngữ Anh,LANGUAGE,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+HOTEL,EAUT017,Quản trị Khách sạn,Quản trị Khách sạn,TOURISM,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+PHARMACY,EAUT019,Dược học,Dược học,HEALTH,major,,0,2024-2025,EXACT_NORMALIZED_NAME
+NURSING,EAUT020,Điều dưỡng,Điều dưỡng,HEALTH,major,,0,2024-2025,EXACT_NORMALIZED_NAME

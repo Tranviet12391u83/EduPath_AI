@@ -1,0 +1,31 @@
+{
+  "Version": "25.01.H",
+  "ProductionInstalled": false,
+  "Files": [
+    {
+      "File": "UNIFIED_CAREER_REGISTRY_V25.json",
+      "SHA256": "17f1b25aa95f1021149c1288ea03b9d3c36e6b51ab8fbf67d95601b5113b9201",
+      "Bytes": 19795
+    },
+    {
+      "File": "UNIFIED_MAJOR_DATA_MATRIX.json",
+      "SHA256": "378cb9a4004a9a3c218be00ae62100c07085d0eb984a2673b00d747585f6824a",
+      "Bytes": 4200
+    },
+    {
+      "File": "UNIFIED_MAJOR_REGISTRY_V25.json",
+      "SHA256": "913ec9d06b6c386b9682da1ebaee22d3b0232da476233a58f3e60ea8aa96b770",
+      "Bytes": 10215
+    },
+    {
+      "File": "UNIFIED_ROADMAP_SCHEMA_V25.json",
+      "SHA256": "f5b79865f4656443d1e285e5a86407d41e7042a51592300bc7003fffe3d8d796",
+      "Bytes": 12154070
+    },
+    {
+      "File": "UNIFIED_SKILL_RULES_V25.json",
+      "SHA256": "d86fe33b8dd2e947997821d282bb827b4fd0a8834564c555b5dda5976647120e",
+      "Bytes": 222964
+    }
+  ]
+}

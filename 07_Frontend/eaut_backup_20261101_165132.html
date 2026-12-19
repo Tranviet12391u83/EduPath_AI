@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>EduPath AI - EAUT Edition</title>
+    <link rel="stylesheet" href="css/eaut.css">
+</head>
+<body>
+    <header class="eaut-header">
+        <a href="index.html" class="back-link">
+            Trang chu
+        </a>
+        <span>EduPath AI | EAUT Edition</span>
+    </header>
+
+    <main class="eaut-container">
+        <section class="hero">
+            <span class="eyebrow">EAUT EDITION</span>
+            <h1>Lo trinh hoc tap ca nhan hoa</h1>
+            <p>
+                Chon nganh hoc, danh gia ky nang va
+                xay dung lo trinh phat trien.
+            </p>
+        </section>
+
+        <section class="eaut-card">
+            <h2>Chon nganh hoc</h2>
+
+            <label for="majorSelect">
+                Nganh dao tao
+            </label>
+
+            <select id="majorSelect">
+                <option value="">
+                    -- Chon nganh --
+                </option>
+                <option value="THERMAL">
+                    Cong nghe ky thuat nhiet
+                </option>
+            </select>
+
+            <button id="continueButton"
+                    type="button">
+                Tiep tuc
+            </button>
+
+            <p id="statusMessage"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="js/eaut.js"></script>
+</body>
+</html>

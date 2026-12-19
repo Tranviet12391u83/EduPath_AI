@@ -1,0 +1,131 @@
+{
+  "Version": "25.02.G.5.E4",
+  "Status": "PASS",
+  "Pass": 28,
+  "Warn": 1,
+  "Fail": 0,
+  "Backup": "D:\\EduPath_AI\\99_Backups\\V25_02_G5E4_20261130_012452_097",
+  "Output": "D:\\EduPath_AI\\Tests\\V25_02_G5E4_20261130_012452_097",
+  "Rollback": false,
+  "Error": null,
+  "BrowserVerified": false,
+  "DatabaseWriteRequested": false,
+  "Tests": [
+    {
+      "Test": "Frontend HTML exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Controller exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_unified_roadmap_api_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_assessment_bridge_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_roadmap_duration_ui_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_roadmap_renderer_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_roadmap_workspace_v24.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Expected Controller version",
+      "Status": "PASS"
+    },
+    {
+      "Test": "API ready - 20 majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected inventory",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup verified: eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup verified: eaut_roadmap_controller_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Single Controller event",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Controller cache version updated",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Single page JS reference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Single page CSS reference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Correct script order",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No direct storage writes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No direct API requests",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Node syntax check unavailable",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Installed: eaut_roadmap_controller_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed: eaut_roadmap_page_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed: eaut_roadmap_page_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed: eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP asset verified: eaut_roadmap_page_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP asset verified: eaut_roadmap_page_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP asset verified: eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP asset verified: eaut_roadmap_controller_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected source and database unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

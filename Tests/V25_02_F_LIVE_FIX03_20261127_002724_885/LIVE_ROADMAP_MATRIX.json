@@ -1,0 +1,182 @@
+[
+  {
+    "Major": "IT",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "bc16c02136bfc0d9e5ef419203399f3a44d62c1fa906934b249726e19acb431e"
+  },
+  {
+    "Major": "MECH",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "cc5edb031d9c2bb8ceb7b39bc1b0afce331db1a58b93676a0746b373328eb35d"
+  },
+  {
+    "Major": "AUTO",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "5b60a95ad22eb58e7d62a9b4f3681f107cac0f5d43d6b8e836743321ee770fc8"
+  },
+  {
+    "Major": "THERMAL",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "faef1ce4478a5de7358617bd0caf875027035a7f6f42a47912e461123a950edf"
+  },
+  {
+    "Major": "CONTROL",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "c41c9c6f1ac7cae912900c811f3fbd89fecb6778d6f1281aa0b22577ba8af5e0"
+  },
+  {
+    "Major": "ELECTRIC",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "7f4460ad74ad10f9dc6baaad5f83353cf7914b6074c6522c2af0ed46bb4b59f1"
+  },
+  {
+    "Major": "CIVIL",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "164d16a23b0201146499a2da81d034210a01b252abdeb35ac46fcec4e4735e3a"
+  },
+  {
+    "Major": "FOOD",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "d2ae32637afd857d2d19636cea140f49bb05958a7448a5014f2ab44a913ded36"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "572e0aeecff080bdcf42c69a08b9a857c5ca141adec4b6114c96531c09959f4a"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "929b88f9bcc8cded104660c24196eb97b8607c2676671278ae1494ac13fdc72f"
+  },
+  {
+    "Major": "BUSINESS",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "c92268664e4fd2d2ca44b442388f1088eb058ac4bcb1623f42c0a9302fd05d00"
+  },
+  {
+    "Major": "MARKETING",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "faf810288738a16ef7a2488236743fb9d9e567d23459f2c52022a975956f390e"
+  },
+  {
+    "Major": "BANKING",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "ecba0c91f6076d2345fa8752ddfdc329a13b70ddda640086fcf6cb0b70e935a0"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "9c3e3c5d5080a6182bf532983e17a81bc8f9a72f7280934fd32cce836576ab23"
+  },
+  {
+    "Major": "LAW",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "046aca85fb45bb3849eba430d19ba76d9fc84167c46e91ca226219ff3d8f8e65"
+  },
+  {
+    "Major": "ENGLISH",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "d193b48666da508ef90d0f106afe9534dbbd61e2df1e290b38d53c7a6f7203eb"
+  },
+  {
+    "Major": "HOTEL",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "e8f43bb673ffd10416051f4c4496ff8296a74aef5ebdbfed4cfeb8c6c47c1c11"
+  },
+  {
+    "Major": "TOURISM",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "5ac367483de6288bcc5d2677330e0f52d1d2ff6a6795fb44ca2b81efc63043c7"
+  },
+  {
+    "Major": "PHARMACY",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "0a19c34d54d1838f4d504d46e200c0d2812ceb52b0197161e76e04e3d4913abd"
+  },
+  {
+    "Major": "NURSING",
+    "BackendHTTP": 200,
+    "ProxyHTTP": 200,
+    "Weeks": 8,
+    "Hours": 40.0,
+    "Tasks": 24,
+    "Fingerprint": "f2955b667b99ddc8391df45c2962a136eb0754904354e931c51471fe04b0c117"
+  }
+]

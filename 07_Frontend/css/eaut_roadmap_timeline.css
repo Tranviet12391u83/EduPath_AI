@@ -1,0 +1,294 @@
+/* ===== EDUPATH_ROADMAP_TIMELINE_CSS_V1 ===== */
+
+.ep-roadmap-timeline {
+    --tl-primary: #6D28D9;
+    --tl-accent: #8B5CF6;
+    --tl-surface: #FFFFFF;
+    --tl-bg: #F8F7FC;
+    --tl-text: #1F2937;
+    --tl-muted: #64748B;
+    --tl-border: #E9E5F2;
+
+    padding: 28px;
+    margin: 24px 0;
+    border: 1px solid var(--tl-border);
+    border-radius: 24px;
+    background: var(--tl-surface);
+    color: var(--tl-text);
+    box-shadow: 0 12px 32px rgba(39, 20, 74, .06);
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+}
+
+.ep-timeline-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.ep-timeline-header h2 {
+    margin: 0 0 6px;
+    color: var(--tl-text);
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.ep-timeline-header p,
+.ep-timeline-overall-count {
+    margin: 0;
+    color: var(--tl-muted);
+    font-size: 13px;
+}
+
+.ep-timeline-overall-percent {
+    color: var(--tl-primary);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.ep-timeline-overall-progress,
+.ep-timeline-progress {
+    overflow: hidden;
+    height: 9px;
+    border-radius: 999px;
+    background: #EDE9FE;
+}
+
+.ep-timeline-overall-progress > span,
+.ep-timeline-progress > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #6D28D9, #8B5CF6);
+    transition: width .25s ease;
+}
+
+.ep-timeline-overall-count {
+    margin: 10px 0 22px;
+}
+
+.ep-timeline-weeks {
+    display: grid;
+    gap: 14px;
+}
+
+.ep-timeline-week {
+    overflow: hidden;
+    border: 1px solid var(--tl-border);
+    border-radius: 18px;
+    background: var(--tl-surface);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.ep-timeline-week[open] {
+    border-color: #C4B5FD;
+    box-shadow: 0 6px 20px rgba(109, 40, 217, .07);
+}
+
+.ep-timeline-week-summary {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.ep-timeline-week-summary::-webkit-details-marker {
+    display: none;
+}
+
+.ep-timeline-week-summary:focus-visible {
+    outline: 3px solid var(--tl-accent);
+    outline-offset: -3px;
+}
+
+.ep-timeline-week-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #EDE9FE;
+    color: var(--tl-primary);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.ep-timeline-week-info {
+    display: grid;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ep-timeline-week-info strong {
+    color: var(--tl-text);
+    font-size: 16px;
+}
+
+.ep-timeline-week-info small {
+    color: var(--tl-muted);
+    font-size: 12px;
+}
+
+.ep-timeline-week-percent {
+    color: var(--tl-primary);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.ep-timeline-week-content {
+    display: grid;
+    gap: 12px;
+    padding: 0 18px 18px;
+}
+
+.ep-timeline-task {
+    padding: 16px;
+    border: 1px solid var(--tl-border);
+    border-radius: 14px;
+    background: var(--tl-bg);
+}
+
+.ep-timeline-task.is-done {
+    border-color: #A7F3D0;
+    background: #F0FDF4;
+}
+
+.ep-timeline-task-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.ep-timeline-check {
+    flex: 0 0 22px;
+    color: var(--tl-primary);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ep-timeline-task.is-done .ep-timeline-check {
+    color: #059669;
+}
+
+.ep-timeline-task-header > div {
+    display: grid;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ep-timeline-task-header strong {
+    color: var(--tl-text);
+    font-size: 14px;
+}
+
+.ep-timeline-task-header small {
+    color: var(--tl-muted);
+    font-size: 12px;
+}
+
+.ep-timeline-hours {
+    flex-shrink: 0;
+    color: var(--tl-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ep-timeline-task-details {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--tl-border);
+}
+
+.ep-timeline-task-details p {
+    margin: 7px 0;
+    color: var(--tl-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ep-timeline-task-details b {
+    color: var(--tl-text);
+}
+
+/* Dark Mode */
+
+html[data-ep-theme="dark"] .ep-roadmap-timeline {
+    --tl-primary: #C4B5FD;
+    --tl-accent: #A78BFA;
+    --tl-surface: #252B3B;
+    --tl-bg: #1E2533;
+    --tl-text: #E2E8F0;
+    --tl-muted: #A8B3C7;
+    --tl-border: #41485B;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-week[open] {
+    border-color: #7562A6;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-week-icon {
+    background: #38304F;
+    color: #C4B5FD;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-task.is-done {
+    background: #203B36;
+    border-color: #3F7968;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-task.is-done
+.ep-timeline-check {
+    color: #5EEAD4;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-overall-progress,
+html[data-ep-theme="dark"] .ep-timeline-progress {
+    background: #41485B;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .ep-roadmap-timeline {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .ep-timeline-header h2 {
+        font-size: 18px;
+    }
+
+    .ep-timeline-overall-percent {
+        font-size: 23px;
+    }
+
+    .ep-timeline-week-summary {
+        padding: 14px;
+    }
+
+    .ep-timeline-week-content {
+        padding: 0 14px 14px;
+    }
+
+    .ep-timeline-task-header {
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ep-timeline-week,
+    .ep-timeline-overall-progress > span,
+    .ep-timeline-progress > span {
+        transition: none;
+    }
+}
+
+/* ===== END EDUPATH_ROADMAP_TIMELINE_CSS_V1 ===== */

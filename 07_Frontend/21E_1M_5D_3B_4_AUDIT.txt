@@ -1,0 +1,1127 @@
+===== 21E.1M.5D.3B.4 =====
+
+===== FILE: academic.js =====
+   1: (() => {
+   2:     "use strict";
+   3: 
+   4:     const API = "http://127.0.0.1:8000/academic/analyze";
+   5: 
+   6:     const button = document.getElementById("academicAnalyzeButton");
+   7:     const errorBox = document.getElementById("academicError");
+   8:     const riskBox = document.getElementById("academicRiskResult");
+   9:     const probabilityBox = document.getElementById("academicProbabilityResult");
+  10:     const clusterBox = document.getElementById("academicClusterResult");
+  11: 
+  12:     if (!button) return;
+  13: 
+  14:     function showText(element, value) {
+  15:         element.textContent = value == null
+  16:             ? "Không có dữ liệu"
+  17:             : String(value);
+  18:     }
+  19: 
+  20:     function parseInput(id, optional = false) {
+  21:         const raw = document.getElementById(id).value.trim();
+  22: 
+  23:         if (optional && (!raw || raw === "null")) {
+  24:             return null;
+  25:         }
+  26: 
+  27:         if (!raw) {
+  28:             throw new Error("Vui lòng nhập dữ liệu JSON.");
+  29:         }
+  30: 
+  31:         const value = JSON.parse(raw);
+  32: 
+  33:         if (
+  34:             value === null ||
+  35:             typeof value !== "object" ||
+  36:             Array.isArray(value)
+  37:         ) {
+  38:             throw new Error("Dữ liệu phải là một JSON object.");
+  39:         }
+  40: 
+  41:         return value;
+  42:     }
+  43: 
+  44:     button.addEventListener("click", async () => {
+  45:         errorBox.textContent = "";
+  46:         button.disabled = true;
+  47:         button.textContent = "Đang phân tích...";
+  48: 
+  49:         try {
+  50:             const riskData = parseInput("academicRiskInput", true);
+  51:             const clusterData = parseInput("academicClusterInput", true);
+  52: 
+  53:             if (riskData === null && clusterData === null) {
+  54:                 throw new Error(
+  55:                     "Cần cung cấp risk_data hoặc cluster_data."
+  56:                 );
+  57:             }
+  58: 
+  59:             const response = await fetch(API, {
+  60:                 method: "POST",
+  61:                 headers: {
+  62:                     "Content-Type": "application/json"
+  63:                 },
+  64:                 body: JSON.stringify({
+  65:                     risk_data: riskData,
+  66:                     cluster_data: clusterData
+  67:                 })
+  68:             });
+  69: 
+  70:             const result = await response.json();
+  71: 
+  72:             if (!response.ok) {
+  73:                 throw new Error(
+  74:                     "API HTTP " + response.status + ": " +
+  75:                     JSON.stringify(result.detail ?? result)
+  76:                 );
+  77:             }
+  78: 
+  79:             const risk = result.risk_prediction;
+  80:             const cluster = result.student_cluster;
+  81: 
+  82:             riskBox.textContent = risk
+  83:                 ? JSON.stringify(risk, null, 2)
+  84:                 : "Chưa thực hiện dự đoán Risk.";
+  85: 
+  86:             probabilityBox.textContent = "";
+  87: 
+  88:             if (risk && risk.probabilities) {
+  89:                 const heading = document.createElement("h4");
+  90:                 heading.textContent = "Xác suất dự đoán";
+  91:                 probabilityBox.appendChild(heading);
+  92: 
+  93:                 for (const [name, value] of Object.entries(risk.probabilities)) {
+  94:                     const p = document.createElement("p");
+  95:                     p.textContent = `${name}: ${(Number(value) * 100).toFixed(2)}%`;
+  96:                     probabilityBox.appendChild(p);
+  97:                 }
+  98:             }
+  99: 
+ 100:             showText(
+ 101:                 clusterBox,
+ 102:                 cluster
+ 103:                     ? JSON.stringify(cluster, null, 2)
+ 104:                     : "Chưa thực hiện phân nhóm K-Means."
+ 105:             );
+ 106: 
+ 107:         } catch (error) {
+ 108:             errorBox.textContent = error.message;
+ 109:         } finally {
+ 110:             button.disabled = false;
+ 111:             button.textContent = "Phân tích học thuật";
+ 112:         }
+ 113:     });
+ 114: })();
+
+===== FILE: academic_form.js =====
+   1: (() => {
+   2:     "use strict";
+   3: 
+   4:     const fields = [
+   5:         ["admission_grade", "Điểm đầu vào"],
+   6:         ["previous_qualification_grade", "Điểm trình độ trước đó"],
+   7:         ["age_at_enrollment", "Tuổi khi nhập học"],
+   8:         ["sem1_enrolled", "Số học phần đăng ký kỳ 1"],
+   9:         ["sem1_evaluations", "Số lần đánh giá kỳ 1"],
+  10:         ["sem1_approved", "Số học phần đạt kỳ 1"],
+  11:         ["sem1_grade", "Điểm trung bình kỳ 1"],
+  12:         ["sem1_without_evaluations", "Số học phần không được đánh giá"]
+  13:     ];
+  14: 
+  15:     const riskNames = {
+  16:         admission_grade: "Admission grade",
+  17:         previous_qualification_grade: "Previous qualification (grade)",
+  18:         age_at_enrollment: "Age at enrollment",
+  19:         sem1_enrolled: "Curricular units 1st sem (enrolled)",
+  20:         sem1_evaluations: "Curricular units 1st sem (evaluations)",
+  21:         sem1_approved: "Curricular units 1st sem (approved)",
+  22:         sem1_grade: "Curricular units 1st sem (grade)",
+  23:         sem1_without_evaluations:
+  24:             "Curricular units 1st sem (without evaluations)"
+  25:     };
+  26: 
+  27:     const clusterInput =
+  28:         document.getElementById("academicClusterInput");
+  29:     const riskInput =
+  30:         document.getElementById("academicRiskInput");
+  31: 
+  32:     if (!clusterInput || !riskInput ||
+  33:         document.getElementById("academicVietnameseForm")) {
+  34:         return;
+  35:     }
+  36: 
+  37:     const panel = document.createElement("div");
+  38:     panel.id = "academicVietnameseForm";
+  39: 
+  40:     panel.style.cssText = [
+  41:         "padding:20px",
+  42:         "margin:18px 0",
+  43:         "border:1px solid #dbe3ef",
+  44:         "border-radius:12px",
+  45:         "background:#fff"
+  46:     ].join(";");
+  47: 
+  48:     const heading = document.createElement("h3");
+  49:     heading.textContent = "Biểu mẫu thông tin học thuật";
+  50:     panel.appendChild(heading);
+  51: 
+  52:     const description = document.createElement("p");
+  53:     description.textContent =
+  54:         "Nhập 8 chỉ số để tạo dữ liệu K-Means. " +
+  55:         "Có thể cập nhật các chỉ số tương ứng trong JSON Risk " +
+  56:         "nếu đã có hồ sơ Risk đầy đủ.";
+  57:     panel.appendChild(description);
+  58: 
+  59:     const grid = document.createElement("div");
+  60:     grid.style.cssText =
+  61:         "display:grid;" +
+  62:         "grid-template-columns:repeat(auto-fit,minmax(220px,1fr));" +
+  63:         "gap:14px;margin:16px 0;";
+  64: 
+  65:     fields.forEach(([key, label]) => {
+  66:         const wrapper = document.createElement("div");
+  67: 
+  68:         const text = document.createElement("label");
+  69:         text.textContent = label;
+  70:         text.htmlFor = "form_" + key;
+  71:         text.style.cssText =
+  72:             "display:block;font-weight:600;margin-bottom:6px;";
+  73: 
+  74:         const input = document.createElement("input");
+  75:         input.type = "number";
+  76:         input.step = "any";
+  77:         input.id = "form_" + key;
+  78:         input.placeholder = "Nhập giá trị";
+  79:         input.style.cssText =
+  80:             "width:100%;box-sizing:border-box;" +
+  81:             "padding:10px;border:1px solid #cbd5e1;" +
+  82:             "border-radius:8px;";
+  83: 
+  84:         wrapper.append(text, input);
+  85:         grid.appendChild(wrapper);
+  86:     });
+  87: 
+  88:     panel.appendChild(grid);
+  89: 
+  90:     const status = document.createElement("p");
+  91:     status.setAttribute("role", "status");
+  92: 
+  93:     function makeButton(label, action) {
+  94:         const button = document.createElement("button");
+  95:         button.type = "button";
+  96:         button.textContent = label;
+  97:         button.style.cssText =
+  98:             "margin:5px;padding:10px 15px;" +
+  99:             "background:#315efb;color:white;" +
+ 100:             "border:0;border-radius:8px;cursor:pointer;";
+ 101: 
+ 102:         button.addEventListener("click", () => {
+ 103:             status.textContent = "";
+ 104:             try {
+ 105:                 action();
+ 106:             } catch (error) {
+ 107:                 status.textContent = error.message;
+ 108:             }
+ 109:         });
+ 110: 
+ 111:         panel.appendChild(button);
+ 112:     }
+ 113: 
+ 114:     function getValues() {
+ 115:         const result = {};
+ 116: 
+ 117:         fields.forEach(([key, label]) => {
+ 118:             const raw = document
+ 119:                 .getElementById("form_" + key).value.trim();
+ 120: 
+ 121:             if (raw === "") {
+ 122:                 throw new Error("Chưa nhập: " + label);
+ 123:             }
+ 124: 
+ 125:             const value = Number(raw);
+ 126: 
+ 127:             if (!Number.isFinite(value)) {
+ 128:                 throw new Error("Giá trị không hợp lệ: " + label);
+ 129:             }
+ 130: 
+ 131:             if (value < 0) {
+ 132:                 throw new Error("Giá trị phải không âm: " + label);
+ 133:             }
+ 134: 
+ 135:             result[key] = value;
+ 136:         });
+ 137: 
+ 138:         const integerFields = [
+ 139:             "age_at_enrollment",
+ 140:             "sem1_enrolled",
+ 141:             "sem1_evaluations",
+ 142:             "sem1_approved",
+ 143:             "sem1_without_evaluations"
+ 144:         ];
+ 145: 
+ 146:         integerFields.forEach(key => {
+ 147:             if (!Number.isInteger(result[key])) {
+ 148:                 throw new Error(
+ 149:                     "Trường " + key + " phải là số nguyên."
+ 150:                 );
+ 151:             }
+ 152:         });
+ 153: 
+ 154:         return result;
+ 155:     }
+ 156: 
+ 157:     makeButton("Tạo JSON K-Means", () => {
+ 158:         const values = getValues();
+ 159:         clusterInput.value = JSON.stringify(values, null, 2);
+ 160:         status.textContent =
+ 161:             "Đã tạo JSON K-Means. Nhấn Phân tích học thuật để chạy.";
+ 162:     });
+ 163: 
+ 164:     makeButton("Cập nhật JSON Risk hiện có", () => {
+ 165:         const values = getValues();
+ 166:         const raw = riskInput.value.trim();
+ 167: 
+ 168:         if (!raw || raw === "null") {
+ 169:             throw new Error(
+ 170:                 "Hãy dán JSON Risk đầy đủ 30 đặc trưng trước."
+ 171:             );
+ 172:         }
+ 173: 
+ 174:         const risk = JSON.parse(raw);
+ 175: 
+ 176:         if (!risk || typeof risk !== "object" ||
+ 177:             Array.isArray(risk)) {
+ 178:             throw new Error("Risk phải là JSON object.");
+ 179:         }
+ 180: 
+ 181:         const requiredNames = Object.values(riskNames);
+ 182: 
+ 183:         if (!requiredNames.every(name =>
+ 184:             Object.prototype.hasOwnProperty.call(risk, name)
+ 185:         )) {
+ 186:             throw new Error(
+ 187:                 "JSON Risk thiếu một hoặc nhiều đặc trưng cần cập nhật."
+ 188:             );
+ 189:         }
+ 190: 
+ 191:         Object.entries(values).forEach(([key, value]) => {
+ 192:             risk[riskNames[key]] = value;
+ 193:         });
+ 194: 
+ 195:         riskInput.value = JSON.stringify(risk, null, 2);
+ 196: 
+ 197:         status.textContent =
+ 198:             "Đã cập nhật 8 chỉ số trong JSON Risk hiện có. " +
+ 199:             "Các đặc trưng khác được giữ nguyên.";
+ 200:     });
+ 201: 
+ 202:     panel.appendChild(status);
+ 203: 
+ 204:     const parent = clusterInput.closest(".academic-box");
+ 205: 
+ 206:     if (parent) {
+ 207:         const firstLabel = parent.querySelector(
+ 208:             'label[for="academicRiskInput"]'
+ 209:         );
+ 210: 
+ 211:         if (firstLabel) {
+ 212:             parent.insertBefore(panel, firstLabel);
+ 213:         } else {
+ 214:             parent.prepend(panel);
+ 215:         }
+ 216:     }
+ 217: })();
+
+===== FILE: academic_risk_chart.js =====
+   1: (() => {
+   2:     "use strict";
+   3: 
+   4:     const resultElement = document.getElementById("academicRiskResult");
+   5:     const probabilityElement = document.getElementById(
+   6:         "academicProbabilityResult"
+   7:     );
+   8: 
+   9:     if (!resultElement || !probabilityElement) {
+  10:         console.warn("EduPath Risk Chart: Missing result elements.");
+  11:         return;
+  12:     }
+  13: 
+  14:     if (document.getElementById("edupathRiskChart")) {
+  15:         return;
+  16:     }
+  17: 
+  18:     const wrapper = document.createElement("section");
+  19:     wrapper.id = "edupathRiskChart";
+  20:     wrapper.style.cssText = [
+  21:         "margin-top:18px",
+  22:         "padding:20px",
+  23:         "background:#fff",
+  24:         "border:1px solid #dbe3ef",
+  25:         "border-radius:12px"
+  26:     ].join(";");
+  27: 
+  28:     wrapper.innerHTML = `
+  29:         <h3 style="margin:0 0 8px">
+  30:             Biểu đồ xác suất học thuật
+  31:         </h3>
+  32:         <p id="riskChartMessage" style="color:#64748b">
+  33:             Chưa có kết quả dự đoán Risk.
+  34:         </p>
+  35:         <div id="riskChartBars"></div>
+  36:         <p id="riskChartExplanation"
+  37:            style="line-height:1.7;margin-top:14px"></p>
+  38:         <details style="margin-top:14px">
+  39:             <summary style="cursor:pointer">
+  40:                 Xem dữ liệu xác suất gốc
+  41:             </summary>
+  42:             <pre id="riskChartRaw"
+  43:                  style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+  44:         </details>
+  45:     `;
+  46: 
+  47:     probabilityElement.insertAdjacentElement("afterend", wrapper);
+  48: 
+  49:     const labels = {
+  50:         Dropout: "Nguy cơ bỏ học",
+  51:         Enrolled: "Đang theo học",
+  52:         Graduate: "Hoàn thành chương trình"
+  53:     };
+  54: 
+  55:     const colors = {
+  56:         Dropout: "#e16b69",
+  57:         Enrolled: "#e3a340",
+  58:         Graduate: "#24967b"
+  59:     };
+  60: 
+  61:     function parseJson(value) {
+  62:         if (!value) return null;
+  63: 
+  64:         try {
+  65:             return JSON.parse(value);
+  66:         } catch {
+  67:             return null;
+  68:         }
+  69:     }
+  70: 
+  71:     function extractProbabilities() {
+  72:         const candidates = [
+  73:             parseJson(probabilityElement.textContent.trim()),
+  74:             parseJson(resultElement.textContent.trim())
+  75:         ];
+  76: 
+  77:         for (const candidate of candidates) {
+  78:             if (!candidate || typeof candidate !== "object") {
+  79:                 continue;
+  80:             }
+  81: 
+  82:             const probabilities =
+  83:                 candidate.probabilities ||
+  84:                 candidate.class_probabilities ||
+  85:                 candidate.prediction_probabilities ||
+  86:                 candidate;
+  87: 
+  88:             if (!probabilities ||
+  89:                 typeof probabilities !== "object") {
+  90:                 continue;
+  91:             }
+  92: 
+  93:             const keys = ["Dropout", "Enrolled", "Graduate"];
+  94: 
+  95:             if (!keys.every(key =>
+  96:                 Object.prototype.hasOwnProperty.call(
+  97:                     probabilities, key
+  98:                 )
+  99:             )) {
+ 100:                 continue;
+ 101:             }
+ 102: 
+ 103:             const values = keys.map(key => probabilities[key]);
+ 104: 
+ 105:             if (!values.every(value =>
+ 106:                 typeof value === "number" &&
+ 107:                 Number.isFinite(value) &&
+ 108:                 value >= 0 &&
+ 109:                 value <= 1
+ 110:             )) {
+ 111:                 continue;
+ 112:             }
+ 113: 
+ 114:             const sum = values.reduce((a, b) => a + b, 0);
+ 115: 
+ 116:             if (Math.abs(sum - 1) > 0.02) {
+ 117:                 continue;
+ 118:             }
+ 119: 
+ 120:             return probabilities;
+ 121:         }
+ 122: 
+ 123:         return null;
+ 124:     }
+ 125: 
+ 126:     function render() {
+ 127:         const probabilities = extractProbabilities();
+ 128: 
+ 129:         if (!probabilities) {
+ 130:             document.getElementById("riskChartMessage").textContent =
+ 131:                 "Chưa có dữ liệu xác suất hợp lệ để hiển thị.";
+ 132: 
+ 133:             document.getElementById("riskChartBars").replaceChildren();
+ 134:             document.getElementById("riskChartExplanation").textContent = "";
+ 135:             document.getElementById("riskChartRaw").textContent = "";
+ 136:             return;
+ 137:         }
+ 138: 
+ 139:         const keys = ["Dropout", "Enrolled", "Graduate"];
+ 140: 
+ 141:         const predicted = keys.reduce((best, key) =>
+ 142:             probabilities[key] > probabilities[best] ? key : best
+ 143:         );
+ 144: 
+ 145:         const bars = document.getElementById("riskChartBars");
+ 146:         bars.replaceChildren();
+ 147: 
+ 148:         keys.forEach(key => {
+ 149:             const percent = probabilities[key] * 100;
+ 150: 
+ 151:             const item = document.createElement("div");
+ 152:             item.style.marginBottom = "18px";
+ 153: 
+ 154:             const header = document.createElement("div");
+ 155:             header.style.cssText =
+ 156:                 "display:flex;justify-content:space-between;" +
+ 157:                 "gap:12px;margin-bottom:8px;font-weight:600;";
+ 158: 
+ 159:             const label = document.createElement("span");
+ 160:             label.textContent = labels[key];
+ 161: 
+ 162:             const value = document.createElement("span");
+ 163:             value.textContent = percent.toFixed(2) + "%";
+ 164: 
+ 165:             header.append(label, value);
+ 166: 
+ 167:             const track = document.createElement("div");
+ 168:             track.style.cssText =
+ 169:                 "height:14px;background:#e8edf5;" +
+ 170:                 "border-radius:99px;overflow:hidden;";
+ 171: 
+ 172:             const fill = document.createElement("div");
+ 173:             fill.style.width = percent + "%";
+ 174:             fill.style.height = "100%";
+ 175:             fill.style.background = colors[key];
+ 176:             fill.style.borderRadius = "99px";
+ 177: 
+ 178:             track.appendChild(fill);
+ 179:             item.append(header, track);
+ 180: 
+ 181:             bars.appendChild(item);
+ 182:         });
+ 183: 
+ 184:         document.getElementById("riskChartMessage").textContent =
+ 185:             "Nhóm có xác suất cao nhất: " + labels[predicted];
+ 186: 
+ 187:         document.getElementById("riskChartExplanation").textContent =
+ 188:             "Đây là xác suất do mô hình Logistic Regression ước lượng " +
+ 189:             "dựa trên dữ liệu đầu vào. Kết quả chỉ hỗ trợ nhận diện " +
+ 190:             "xu hướng học tập, không phải kết luận chắc chắn về sinh viên.";
+ 191: 
+ 192:         document.getElementById("riskChartRaw").textContent =
+ 193:             JSON.stringify(probabilities, null, 2);
+ 194:     }
+ 195: 
+ 196:     let scheduled = false;
+ 197: 
+ 198:     const observer = new MutationObserver(() => {
+ 199:         if (scheduled) return;
+ 200: 
+ 201:         scheduled = true;
+ 202: 
+ 203:         queueMicrotask(() => {
+ 204:             scheduled = false;
+ 205:             render();
+ 206:         });
+ 207:     });
+ 208: 
+ 209:     observer.observe(probabilityElement, {
+ 210:         childList: true,
+ 211:         characterData: true,
+ 212:         subtree: true
+ 213:     });
+ 214: 
+ 215:     observer.observe(resultElement, {
+ 216:         childList: true,
+ 217:         characterData: true,
+ 218:         subtree: true
+ 219:     });
+ 220: 
+ 221:     render();
+ 222: })();
+
+===== FILE: academic_cluster_chart.js =====
+   1: (() => {
+   2:     "use strict";
+   3: 
+   4:     const source = document.getElementById(
+   5:         "academicClusterResult"
+   6:     );
+   7: 
+   8:     if (!source) {
+   9:         console.warn(
+  10:             "EduPath Clustering: Result element not found."
+  11:         );
+  12:         return;
+  13:     }
+  14: 
+  15:     if (document.getElementById("edupathClusterCard")) {
+  16:         return;
+  17:     }
+  18: 
+  19:     const profiles = {
+  20:         0: {
+  21:             title: "Nhóm cần hỗ trợ học tập chuyên sâu",
+  22:             english: "Academic Disengagement / High Risk",
+  23:             description:
+  24:                 "Cụm có đặc điểm học tập gắn với mức độ tham gia " +
+  25:                 "hoặc kết quả học tập thấp hơn trong dữ liệu phân cụm.",
+  26:             recommendations: [
+  27:                 "Rà soát các học phần chưa đạt.",
+  28:                 "Xây dựng kế hoạch học tập theo tuần.",
+  29:                 "Tăng cường hỗ trợ từ cố vấn học tập.",
+  30:                 "Theo dõi tiến độ và đánh giá lại định kỳ."
+  31:             ]
+  32:         },
+  33:         1: {
+  34:             title: "Nhóm tiến trình học tập ổn định",
+  35:             english: "Regular Academic Progress",
+  36:             description:
+  37:                 "Cụm thể hiện tiến trình học tập tương đối ổn định " +
+  38:                 "theo đặc điểm của mô hình K-Means.",
+  39:             recommendations: [
+  40:                 "Duy trì lịch học tập đều đặn.",
+  41:                 "Theo dõi kết quả sau mỗi học kỳ.",
+  42:                 "Phát triển kỹ năng chuyên môn.",
+  43:                 "Xây dựng mục tiêu học tập dài hạn."
+  44:             ]
+  45:         },
+  46:         2: {
+  47:             title: "Nhóm học tập khối lượng cao và đạt kết quả tốt",
+  48:             english: "High-Load Successful Progress",
+  49:             description:
+  50:                 "Cụm có đặc điểm gắn với khối lượng học tập cao " +
+  51:                 "và tiến trình hoàn thành học phần thuận lợi.",
+  52:             recommendations: [
+  53:                 "Duy trì hiệu quả học tập hiện tại.",
+  54:                 "Cân đối khối lượng học và thời gian nghỉ ngơi.",
+  55:                 "Tham gia dự án nghiên cứu hoặc thực hành.",
+  56:                 "Phát triển năng lực chuyên sâu."
+  57:             ]
+  58:         }
+  59:     };
+  60: 
+  61:     const supportNames = {
+  62:         "Intensive Support": "Hỗ trợ chuyên sâu",
+  63:         "Standard Support": "Hỗ trợ tiêu chuẩn",
+  64:         "Light Support": "Hỗ trợ nhẹ",
+  65:         "Advanced Support": "Hỗ trợ nâng cao",
+  66:         "Self-Directed Support": "Hỗ trợ tự định hướng"
+  67:     };
+  68: 
+  69:     const card = document.createElement("section");
+  70:     card.id = "edupathClusterCard";
+  71:     card.style.cssText = [
+  72:         "margin-top:18px",
+  73:         "padding:22px",
+  74:         "border:1px solid #dbe3ef",
+  75:         "border-radius:12px",
+  76:         "background:#ffffff"
+  77:     ].join(";");
+  78: 
+  79:     source.insertAdjacentElement("afterend", card);
+  80: 
+  81:     function element(tag, content, css) {
+  82:         const node = document.createElement(tag);
+  83: 
+  84:         if (content !== undefined) {
+  85:             node.textContent = String(content);
+  86:         }
+  87: 
+  88:         if (css) {
+  89:             node.style.cssText = css;
+  90:         }
+  91: 
+  92:         return node;
+  93:     }
+  94: 
+  95:     function parseClusterResult() {
+  96:         const raw = source.textContent.trim();
+  97: 
+  98:         if (!raw || !raw.startsWith("{")) {
+  99:             return null;
+ 100:         }
+ 101: 
+ 102:         try {
+ 103:             const data = JSON.parse(raw);
+ 104: 
+ 105:             if (
+ 106:                 !data ||
+ 107:                 typeof data !== "object" ||
+ 108:                 Array.isArray(data)
+ 109:             ) {
+ 110:                 return null;
+ 111:             }
+ 112: 
+ 113:             if (
+ 114:                 !Number.isInteger(data.cluster_id) ||
+ 115:                 !Object.prototype.hasOwnProperty.call(
+ 116:                     profiles,
+ 117:                     data.cluster_id
+ 118:                 )
+ 119:             ) {
+ 120:                 return null;
+ 121:             }
+ 122: 
+ 123:             return data;
+ 124:         } catch {
+ 125:             return null;
+ 126:         }
+ 127:     }
+ 128: 
+ 129:     function render() {
+ 130:         const data = parseClusterResult();
+ 131: 
+ 132:         card.replaceChildren();
+ 133: 
+ 134:         if (!data) {
+ 135:             card.appendChild(
+ 136:                 element(
+ 137:                     "p",
+ 138:                     "Chưa có kết quả phân nhóm hợp lệ.",
+ 139:                     "color:#64748b;margin:0;"
+ 140:                 )
+ 141:             );
+ 142:             return;
+ 143:         }
+ 144: 
+ 145:         const profile = profiles[data.cluster_id];
+ 146: 
+ 147:         const header = element(
+ 148:             "div",
+ 149:             undefined,
+ 150:             "display:flex;justify-content:space-between;" +
+ 151:             "align-items:center;gap:12px;flex-wrap:wrap;"
+ 152:         );
+ 153: 
+ 154:         const title = element(
+ 155:             "h3",
+ 156:             "Kết quả phân nhóm sinh viên",
+ 157:             "margin:0;font-size:19px;"
+ 158:         );
+ 159: 
+ 160:         const badge = element(
+ 161:             "span",
+ 162:             "CỤM " + data.cluster_id,
+ 163:             "padding:7px 13px;background:#e8efff;" +
+ 164:             "color:#315efb;border-radius:99px;font-weight:700;"
+ 165:         );
+ 166: 
+ 167:         header.append(title, badge);
+ 168:         card.appendChild(header);
+ 169: 
+ 170:         card.appendChild(
+ 171:             element(
+ 172:                 "h3",
+ 173:                 profile.title,
+ 174:                 "margin:20px 0 6px;font-size:21px;"
+ 175:             )
+ 176:         );
+ 177: 
+ 178:         card.appendChild(
+ 179:             element(
+ 180:                 "p",
+ 181:                 typeof data.cluster_name === "string"
+ 182:                     ? data.cluster_name
+ 183:                     : profile.english,
+ 184:                 "color:#64748b;margin:0 0 18px;"
+ 185:             )
+ 186:         );
+ 187: 
+ 188:         const support = typeof data.support_level === "string"
+ 189:             ? data.support_level
+ 190:             : "Chưa xác định";
+ 191: 
+ 192:         const supportVietnamese =
+ 193:             supportNames[support] || support;
+ 194: 
+ 195:         const supportBox = element(
+ 196:             "div",
+ 197:             undefined,
+ 198:             "background:#f1f5ff;padding:15px;" +
+ 199:             "border-radius:10px;margin-bottom:18px;"
+ 200:         );
+ 201: 
+ 202:         supportBox.appendChild(
+ 203:             element(
+ 204:                 "strong",
+ 205:                 "Mức hỗ trợ: " + supportVietnamese
+ 206:             )
+ 207:         );
+ 208: 
+ 209:         supportBox.appendChild(
+ 210:             element(
+ 211:                 "p",
+ 212:                 support,
+ 213:                 "margin:5px 0 0;color:#64748b;"
+ 214:             )
+ 215:         );
+ 216: 
+ 217:         card.appendChild(supportBox);
+ 218: 
+ 219:         card.appendChild(
+ 220:             element(
+ 221:                 "p",
+ 222:                 profile.description,
+ 223:                 "line-height:1.7;"
+ 224:             )
+ 225:         );
+ 226: 
+ 227:         card.appendChild(
+ 228:             element(
+ 229:                 "h4",
+ 230:                 "Đề xuất hỗ trợ học tập",
+ 231:                 "margin:20px 0 10px;"
+ 232:             )
+ 233:         );
+ 234: 
+ 235:         const list = document.createElement("ul");
+ 236:         list.style.cssText =
+ 237:             "padding-left:22px;line-height:1.9;";
+ 238: 
+ 239:         profile.recommendations.forEach(text => {
+ 240:             list.appendChild(element("li", text));
+ 241:         });
+ 242: 
+ 243:         card.appendChild(list);
+ 244: 
+ 245:         card.appendChild(
+ 246:             element(
+ 247:                 "p",
+ 248:                 "Lưu ý: Đây là diễn giải và đề xuất dựa trên " +
+ 249:                 "nhóm phân cụm, không phải dự đoán chắc chắn " +
+ 250:                 "về kết quả học tập của một sinh viên.",
+ 251:                 "color:#64748b;font-size:13px;" +
+ 252:                 "line-height:1.6;margin-top:18px;"
+ 253:             )
+ 254:         );
+ 255:     }
+ 256: 
+ 257:     let scheduled = false;
+ 258: 
+ 259:     const observer = new MutationObserver(() => {
+ 260:         if (scheduled) return;
+ 261: 
+ 262:         scheduled = true;
+ 263: 
+ 264:         queueMicrotask(() => {
+ 265:             scheduled = false;
+ 266:             render();
+ 267:         });
+ 268:     });
+ 269: 
+ 270:     observer.observe(source, {
+ 271:         childList: true,
+ 272:         characterData: true,
+ 273:         subtree: true
+ 274:     });
+ 275: 
+ 276:     render();
+ 277: })();
+
+===== FILE: eaut_spa_navigation.js =====
+   1: (() => {
+   2:     "use strict";
+   3: 
+   4:     if (window.EduPathSPA) return;
+   5: 
+   6:     const main = document.querySelector("main.eaut-container");
+   7:     const nav = document.getElementById("epMainNav");
+   8: 
+   9:     if (!main || !nav) {
+  10:         console.error("[EduPath SPA] Main or nav missing");
+  11:         return;
+  12:     }
+  13: 
+  14:     const pages = [
+  15:         "home", "profile", "analysis",
+  16:         "roadmap", "progress", "about"
+  17:     ];
+  18: 
+  19:     const byId = id => document.getElementById(id);
+  20:     const children = [...main.children];
+  21: 
+  22:     // Keep existing DOM positions and hidden states.
+  23:     const groups = {
+  24:         home: [
+  25:             byId("home"),
+  26:             byId("personalDashboardSection")
+  27:         ],
+  28:         profile: [
+  29:             byId("studentProfileSection"),
+  30:             byId("profileUpdateActions"),
+  31:             byId("profileUpdateSection")
+  32:         ],
+  33:         analysis: [
+  34:             children.find(el =>
+  35:                 !el.id &&
+  36:                 el.tagName === "SECTION" &&
+  37:                 el.querySelector("h1,h2,h3")?.textContent
+  38:                     .includes("Chọn ngành học")
+  39:             ),
+  40:             byId("thermalAssessment"),
+  41:             byId("itAssessment")
+  42:         ],
+  43:         roadmap: [
+  44:             byId("thermalRoadmapResult"),
+  45:             byId("itRoadmapResult")
+  46:         ]
+  47:     };
+  48: 
+  49:     // 21E.1M.5D.2: Move existing assessments to Roadmap.
+  50:     // Analysis AI becomes a separate page for future AI modules.
+  51:     groups.roadmap = [
+  52:         ...groups.analysis,
+  53:         ...groups.roadmap
+  54:     ];
+  55:     groups.analysis = [];
+  56: 
+  57:     // 21E.1M.5D.3A - New AI Analysis page
+  58:     const aiSection = document.createElement("section");
+  59:     aiSection.id = "epAIAnalysisPage";
+  60:     aiSection.className = "eaut-card";
+  61:     aiSection.dataset.epPage = "analysis";
+  62: 
+  63:     aiSection.innerHTML = `
+  64:         <div style="margin-bottom:24px">
+  65:             <h2>Phân tích năng lực học tập</h2>
+  66:             <p>
+  67:                 Đánh giá học thuật, dự báo AI,
+  68:                 phân tích kỹ năng và đề xuất cải thiện.
+  69:             </p>
+  70:         </div>
+  71: 
+  72:         <div class="ep-ai-feature-grid">
+  73:             <article class="ep-ai-feature-card">
+  74:                 <h3>Đánh giá sinh viên</h3>
+  75:                 <p>
+  76:                     Phân tích thông tin học tập,
+  77:                     điểm số và kết quả học thuật.
+  78:                 </p>
+  79:             </article>
+  80: 
+  81:             <article class="ep-ai-feature-card">
+  82:                 <h3>Dự báo khả năng học tập</h3>
+  83:                 <p>
+  84:                     Risk Prediction và
+  85:                     K-Means Student Clustering.
+  86:                 </p>
+  87:             </article>
+  88: 
+  89:             <article class="ep-ai-feature-card">
+  90:                 <h3>Skill Gap Analysis</h3>
+  91:                 <p>
+  92:                     Xác định kiến thức và kỹ năng
+  93:                     cần cải thiện.
+  94:                 </p>
+  95:             </article>
+  96: 
+  97:             <article class="ep-ai-feature-card">
+  98:                 <h3>Đề xuất cá nhân hóa</h3>
+  99:                 <p>
+ 100:                     Decision Engine hỗ trợ
+ 101:                     xây dựng kế hoạch cải thiện.
+ 102:                 </p>
+ 103:             </article>
+ 104:         </div>
+ 105:     `;
+ 106: 
+ 107:     const aiStyle = document.createElement("style");
+ 108:     aiStyle.id = "epAIAnalysisStyle";
+ 109:     aiStyle.textContent = `
+ 110:         .ep-ai-feature-grid {
+ 111:             display: grid;
+ 112:             grid-template-columns:
+ 113:                 repeat(2, minmax(0, 1fr));
+ 114:             gap: 16px;
+ 115:         }
+ 116: 
+ 117:         .ep-ai-feature-card {
+ 118:             border: 1px solid
+ 119:                 var(--ep-border, rgba(130,140,170,.25));
+ 120:             border-radius: 18px;
+ 121:             padding: 22px;
+ 122:             background: rgba(130,140,170,.06);
+ 123:         }
+ 124: 
+ 125:         .ep-ai-feature-card h3 {
+ 126:             margin: 0 0 12px;
+ 127:             font-size: 17px;
+ 128:         }
+ 129: 
+ 130:         .ep-ai-feature-card p {
+ 131:             margin: 0;
+ 132:             line-height: 1.65;
+ 133:         }
+ 134: 
+ 135:         @media (max-width: 700px) {
+ 136:             .ep-ai-feature-grid {
+ 137:                 grid-template-columns: 1fr;
+ 138:             }
+ 139:         }
+ 140:     `;
+ 141: 
+ 142:     document.head.appendChild(aiStyle);
+ 143:     main.appendChild(aiSection);
+ 144:     const owned = new Map();
+ 145: 
+ 146:     for (const [page, elements] of Object.entries(groups)) {
+ 147:         for (const el of elements) {
+ 148:             if (el) owned.set(el, page);
+ 149:         }
+ 150:     }
+ 151: 
+ 152:     if (owned.size !== 10) {
+ 153:         console.error(
+ 154:             "[EduPath SPA] Unexpected section mapping:",
+ 155:             owned.size
+ 156:         );
+ 157:         return;
+ 158:     }
+ 159: 
+ 160:     // CSS hides pages without touching HTML hidden attributes.
+ 161:     for (const [el, page] of owned) {
+ 162:         el.dataset.epPage = page;
+ 163:     }
+ 164: 
+ 165:     // Placeholder pages; can be replaced with real content later.
+ 166:     const placeholders = {
+ 167:         progress: {
+ 168:             title: "Tiến độ học tập",
+ 169:             description: "Trang Tiến độ đang được hoàn thiện."
+ 170:         },
+ 171:         about: {
+ 172:             title: "Giới thiệu EduPath AI",
+ 173:             description: "Trang Giới thiệu đang được hoàn thiện."
+ 174:         }
+ 175:     };
+ 176: 
+ 177:     for (const [page, content] of Object.entries(placeholders)) {
+ 178:         const section = document.createElement("section");
+ 179:         section.className = "eaut-card ep-spa-placeholder";
+ 180:         section.dataset.epPage = page;
+ 181: 
+ 182:         const heading = document.createElement("h2");
+ 183:         heading.textContent = content.title;
+ 184: 
+ 185:         const description = document.createElement("p");
+ 186:         description.textContent = content.description;
+ 187: 
+ 188:         section.append(heading, description);
+ 189:         main.appendChild(section);
+ 190:     }
+ 191: 
+ 192:     function navigate(page, updateHistory = true) {
+ 193:         if (!pages.includes(page)) page = "home";
+ 194: 
+ 195:         main.dataset.epActivePage = page;
+ 196: 
+ 197:         nav.querySelectorAll("a[data-page]").forEach(link => {
+ 198:             if (link.dataset.page === page) {
+ 199:                 link.setAttribute("aria-current", "page");
+ 200:             } else {
+ 201:                 link.removeAttribute("aria-current");
+ 202:             }
+ 203:         });
+ 204: 
+ 205:         if (updateHistory && location.hash !== "#" + page) {
+ 206:             history.pushState(null, "", "#" + page);
+ 207:         }
+ 208: 
+ 209:         window.scrollTo(0, 0);
+ 210:         return page;
+ 211:     }
+ 212: 
+ 213:     nav.addEventListener("click", event => {
+ 214:         const link = event.target.closest("a[data-page]");
+ 215: 
+ 216:         if (!link || !nav.contains(link)) return;
+ 217: 
+ 218:         event.preventDefault();
+ 219:         navigate(link.dataset.page);
+ 220:     });
+ 221: 
+ 222:     window.addEventListener("popstate", () => {
+ 223:         navigate(location.hash.slice(1), false);
+ 224:     });
+ 225: 
+ 226:     window.addEventListener("hashchange", () => {
+ 227:         navigate(location.hash.slice(1), false);
+ 228:     });
+ 229: 
+ 230:     window.EduPathSPA = {
+ 231:         navigate,
+ 232:         getCurrentPage: () => main.dataset.epActivePage,
+ 233:         pages: [...pages]
+ 234:     };
+ 235: 
+ 236:     navigate(location.hash.slice(1), false);
+ 237: 
+ 238:     console.log("[EduPath SPA] READY: 6 pages");
+ 239: })();
+
+===== DASHBOARD ACADEMIC HTML =====
+<section id="academicSection" class="academic-panel">
+    <p class="eyebrow">ACADEMIC INTELLIGENCE</p>
+    <h2>Phân tích học thuật</h2>
+    <p>
+        Phân tích rủi ro học tập bằng Logistic Regression
+        và phân nhóm sinh viên bằng K-Means.
+    </p>
+
+    <div class="academic-box">
+        <h3>1. Dữ liệu đầu vào học thuật</h3>
+        <p>
+            Nhập dữ liệu JSON theo hợp đồng đầu vào của mô hình.
+            Có thể để cluster_data là null nếu chỉ kiểm tra Risk Prediction.
+        </p>
+
+        <label for="academicRiskInput">Risk data (JSON)</label>
+        <textarea id="academicRiskInput" rows="9"
+            placeholder='{"feature_name": 1}'></textarea>
+
+        <label for="academicClusterInput">Cluster data (JSON, tùy chọn)</label>
+        <textarea id="academicClusterInput" rows="5"
+            placeholder="null">null</textarea>
+
+        <button id="academicAnalyzeButton" type="button">
+            Phân tích học thuật
+        </button>
+
+        <p id="academicError" role="alert"></p>
+    </div>
+
+    <div class="academic-box">
+        <h3>2. Kết quả Risk Prediction</h3>
+        <div id="academicRiskResult">
+            Chưa có kết quả phân tích.
+        </div>
+        <div id="academicProbabilityResult"></div>
+    </div>
+
+    <div class="academic-box">
+        <h3>3. Kết quả Student Clustering</h3>
+        <div id="academicClusterResult">
+            Chưa có kết quả phân nhóm.
+        </div>
+    </div>
+</section>

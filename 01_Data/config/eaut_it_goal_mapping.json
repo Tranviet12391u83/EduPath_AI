@@ -1,0 +1,87 @@
+{
+  "major_id": "IT",
+  "version": "1.0",
+  "status": "draft",
+  "description": "Goal mapping for IT personalized learning paths",
+  "IT10": {
+    "Ph\u00e1t tri\u1ec3n ph\u1ea7n m\u1ec1m v\u00e0 Web": [
+      "IT01",
+      "IT02",
+      "IT05",
+      "IT08"
+    ],
+    "Tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o v\u00e0 Khoa h\u1ecdc d\u1eef li\u1ec7u": [
+      "IT01",
+      "IT03",
+      "IT04",
+      "IT09"
+    ],
+    "M\u1ea1ng m\u00e1y t\u00ednh v\u00e0 An to\u00e0n th\u00f4ng tin": [
+      "IT06",
+      "IT07",
+      "IT01"
+    ],
+    "C\u01a1 s\u1edf d\u1eef li\u1ec7u v\u00e0 H\u1ec7 th\u1ed1ng th\u00f4ng tin": [
+      "IT04",
+      "IT01",
+      "IT08"
+    ],
+    "Ki\u1ec3m th\u1eed v\u00e0 C\u00f4ng ngh\u1ec7 ph\u1ea7n m\u1ec1m": [
+      "IT08",
+      "IT01",
+      "IT02"
+    ],
+    "Ch\u01b0a x\u00e1c \u0111\u1ecbnh": []
+  },
+  "IT11": {
+    "C\u1ee7ng c\u1ed1 ki\u1ebfn th\u1ee9c n\u1ec1n t\u1ea3ng": [
+      "IT01",
+      "IT03",
+      "IT04"
+    ],
+    "X\u00e2y d\u1ef1ng d\u1ef1 \u00e1n th\u1ef1c h\u00e0nh": [
+      "IT02",
+      "IT05",
+      "IT08"
+    ],
+    "N\u00e2ng cao k\u1ef9 n\u0103ng l\u1eadp tr\u00ecnh": [
+      "IT01",
+      "IT02",
+      "IT03"
+    ],
+    "Chu\u1ea9n b\u1ecb th\u1ef1c t\u1eadp": [
+      "IT05",
+      "IT04",
+      "IT08"
+    ],
+    "Chu\u1ea9n b\u1ecb vi\u1ec7c l\u00e0m": [
+      "IT02",
+      "IT05",
+      "IT08"
+    ]
+  },
+  "IT12": {
+    "L\u1eadp tr\u00ecnh": [
+      "IT01",
+      "IT02"
+    ],
+    "C\u01a1 s\u1edf d\u1eef li\u1ec7u": [
+      "IT04"
+    ],
+    "Ph\u00e1t tri\u1ec3n Web": [
+      "IT05"
+    ],
+    "M\u1ea1ng m\u00e1y t\u00ednh": [
+      "IT06"
+    ],
+    "Tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o": [
+      "IT09"
+    ],
+    "C\u00f4ng ngh\u1ec7 ph\u1ea7n m\u1ec1m": [
+      "IT08"
+    ]
+  },
+  "unmapped_goals": {
+    "Ch\u01b0a x\u00e1c \u0111\u1ecbnh": "No career bonus applied"
+  }
+}

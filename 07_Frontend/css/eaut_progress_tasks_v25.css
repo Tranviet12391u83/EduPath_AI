@@ -1,0 +1,194 @@
+html[data-ep-theme="light"] {
+    --ep25p-bg:#ffffff;
+    --ep25p-card:#f8fafc;
+    --ep25p-text:#1e293b;
+    --ep25p-muted:#64748b;
+    --ep25p-border:#dbe3ee;
+    --ep25p-track:#e2e8f0;
+    --ep25p-success:#15803d;
+}
+
+html[data-ep-theme="dark"] {
+    --ep25p-bg:#111827;
+    --ep25p-card:#1e293b;
+    --ep25p-text:#e2e8f0;
+    --ep25p-muted:#94a3b8;
+    --ep25p-border:#334155;
+    --ep25p-track:#334155;
+    --ep25p-success:#4ade80;
+}
+
+#epProgressTasksV25 {
+    box-sizing:border-box;
+    width:100%;
+    min-width:0;
+    margin:0 0 20px;
+    padding:20px;
+    border-radius:16px;
+    border:1px solid var(--ep25p-border,#dbe3ee);
+    background:var(--ep25p-bg,#fff);
+    color:var(--ep25p-text,#1e293b);
+}
+
+#epProgressTasksV25 h2 {
+    margin:0 0 8px;
+    color:inherit;
+}
+
+#epProgressTasksV25 .ep25p-subtitle,
+#epProgressTasksV25 .ep25p-message {
+    font-size:13px;
+    color:var(--ep25p-muted,#64748b);
+}
+
+#epProgressTasksV25 .ep25p-grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+    margin:18px 0;
+}
+
+#epProgressTasksV25 .ep25p-metric {
+    min-width:0;
+    padding:16px;
+    border-radius:12px;
+    border:1px solid var(--ep25p-border,#dbe3ee);
+    background:var(--ep25p-card,#f8fafc);
+}
+
+#epProgressTasksV25 .ep25p-metric small {
+    display:block;
+    color:var(--ep25p-muted,#64748b);
+    font-size:12px;
+}
+
+#epProgressTasksV25 .ep25p-metric strong {
+    display:block;
+    margin-top:8px;
+    font-size:24px;
+    color:inherit;
+}
+
+#epProgressTasksV25 .ep25p-track {
+    height:10px;
+    overflow:hidden;
+    border-radius:20px;
+    background:var(--ep25p-track,#e2e8f0);
+}
+
+#epProgressTasksV25 .ep25p-fill {
+    height:100%;
+    width:0;
+    background:#22c55e;
+    border-radius:20px;
+    transition:width .25s ease;
+}
+
+#epProgressTasksV25 .ep25p-next {
+    margin-top:16px;
+    overflow-wrap:anywhere;
+    font-weight:600;
+}
+
+#epProgressTasksV25 .ep25p-week {
+    margin-top:14px;
+    padding:12px;
+    border:1px solid var(--ep25p-border,#dbe3ee);
+    border-radius:12px;
+    background:var(--ep25p-card,#f8fafc);
+}
+
+#epProgressTasksV25 .ep25p-week-head {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:38px;
+    cursor:pointer;
+    gap:12px;
+}
+
+#epProgressTasksV25 .ep25p-week-count {
+    color:var(--ep25p-muted,#64748b);
+    font-size:13px;
+}
+
+#epProgressTasksV25 .ep25p-task {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    min-height:52px;
+    padding:12px;
+    margin-top:8px;
+    border-radius:10px;
+    border:1px solid var(--ep25p-border,#dbe3ee);
+    background:var(--ep25p-bg,#fff);
+    cursor:pointer;
+}
+
+#epProgressTasksV25 .ep25p-checkbox {
+    width:20px;
+    height:20px;
+    flex-shrink:0;
+    accent-color:#16a34a;
+}
+
+#epProgressTasksV25 .ep25p-checkbox:focus-visible {
+    outline:2px solid #3b82f6;
+    outline-offset:3px;
+}
+
+#epProgressTasksV25 .ep25p-task-content {
+    flex:1;
+    min-width:0;
+    overflow-wrap:anywhere;
+}
+
+#epProgressTasksV25 .ep25p-task-content small {
+    display:block;
+    margin-top:5px;
+    color:var(--ep25p-muted,#64748b);
+}
+
+#epProgressTasksV25 .ep25p-state {
+    font-size:12px;
+    color:var(--ep25p-muted,#64748b);
+}
+
+#epProgressTasksV25 .ep25p-done {
+    border-color:var(--ep25p-success,#15803d);
+}
+
+#epProgressTasksV25 .ep25p-done .ep25p-state {
+    color:var(--ep25p-success,#15803d);
+    font-weight:600;
+}
+
+@media(max-width:900px) {
+    #epProgressTasksV25 .ep25p-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:600px) {
+    #epProgressTasksV25 {
+        padding:12px;
+    }
+
+    #epProgressTasksV25 .ep25p-metric {
+        padding:12px;
+    }
+
+    #epProgressTasksV25 .ep25p-metric strong {
+        font-size:20px;
+    }
+
+    #epProgressTasksV25 .ep25p-task {
+        flex-wrap:wrap;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    #epProgressTasksV25 .ep25p-fill {
+        transition:none;
+    }
+}

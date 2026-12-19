@@ -1,0 +1,83 @@
+[
+  {
+    "id": "PHARMACY01",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hóa dược ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY02",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dược lý học ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY03",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dược liệu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY04",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Bào chế ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY05",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kiểm nghiệm thuốc ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY06",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dược lâm sàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY07",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý dược ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY08",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thông tin thuốc ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "PHARMACY09",
+    "group": "PHARMACY_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đạo đức và an toàn nghề dược ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

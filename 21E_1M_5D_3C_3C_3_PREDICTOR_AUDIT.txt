@@ -1,0 +1,290 @@
+===== PREDICTOR SOURCE AUDIT =====
+
+===== FILE: D:\EduPath_AI\03_Machine_Learning\academic_service.py =====
+   1: 
+   2: from risk_inference import predict_academic_risk
+   3: from cluster_inference import predict_student_cluster
+   4: 
+   5: 
+   6: def analyze_academic_profile(
+   7:     risk_data=None,
+   8:     cluster_data=None
+   9: ):
+  10:     if risk_data is None and cluster_data is None:
+  11:         raise ValueError(
+  12:             "At least one academic input is required."
+  13:         )
+  14: 
+  15:     result = {
+  16:         "risk_prediction": None,
+  17:         "student_cluster": None,
+  18:         "analysis_status": "partial"
+  19:     }
+  20: 
+  21:     if risk_data is not None:
+  22:         result["risk_prediction"] = (
+  23:             predict_academic_risk(risk_data)
+  24:         )
+  25: 
+  26:     if cluster_data is not None:
+  27:         result["student_cluster"] = (
+  28:             predict_student_cluster(cluster_data)
+  29:         )
+  30: 
+  31:     if (
+  32:         result["risk_prediction"] is not None
+  33:         and result["student_cluster"] is not None
+  34:     ):
+  35:         result["analysis_status"] = "complete"
+  36: 
+  37:     return result
+
+===== FILE: D:\EduPath_AI\03_Machine_Learning\cluster_inference.py =====
+   1: 
+   2: import json
+   3: import math
+   4: from pathlib import Path
+   5: 
+   6: import joblib
+   7: import pandas as pd
+   8: 
+   9: 
+  10: PROJECT_ROOT = Path(__file__).resolve().parents[1]
+  11: MODELS_DIR = PROJECT_ROOT / "04_Models"
+  12: 
+  13: KMEANS = joblib.load(
+  14:     MODELS_DIR / "student_kmeans_k3.joblib"
+  15: )
+  16: 
+  17: SCALER = joblib.load(
+  18:     MODELS_DIR / "student_cluster_scaler.joblib"
+  19: )
+  20: 
+  21: with open(
+  22:     MODELS_DIR / "ml_feature_schema.json",
+  23:     encoding="utf-8"
+  24: ) as f:
+  25:     SCHEMA = json.load(f)
+  26: 
+  27: with open(
+  28:     MODELS_DIR / "cluster_input_mapping.json",
+  29:     encoding="utf-8"
+  30: ) as f:
+  31:     INPUT_MAPPING = json.load(f)
+  32: 
+  33: with open(
+  34:     MODELS_DIR / "cluster_metadata.json",
+  35:     encoding="utf-8"
+  36: ) as f:
+  37:     METADATA = json.load(f)
+  38: 
+  39: FEATURES = SCHEMA["clustering"]["features"]
+  40: 
+  41: 
+  42: def predict_student_cluster(academic_data):
+  43:     if not isinstance(academic_data, dict):
+  44:         raise ValueError("Academic data must be a dictionary.")
+  45: 
+  46:     missing = [
+  47:         field for field in INPUT_MAPPING
+  48:         if field not in academic_data
+  49:     ]
+  50: 
+  51:     extra = [
+  52:         field for field in academic_data
+  53:         if field not in INPUT_MAPPING
+  54:     ]
+  55: 
+  56:     if missing:
+  57:         raise ValueError(
+  58:             "Missing clustering fields: " + ", ".join(missing)
+  59:         )
+  60: 
+  61:     if extra:
+  62:         raise ValueError(
+  63:             "Unexpected clustering fields: " + ", ".join(extra)
+  64:         )
+  65: 
+  66:     row = {}
+  67: 
+  68:     for web_field, model_feature in INPUT_MAPPING.items():
+  69:         value = academic_data[web_field]
+  70: 
+  71:         if value is None or isinstance(value, bool):
+  72:             raise ValueError(f"Invalid value: {web_field}")
+  73: 
+  74:         try:
+  75:             numeric_value = float(value)
+  76:         except (TypeError, ValueError):
+  77:             raise ValueError(
+  78:                 f"{web_field} must be numeric."
+  79:             )
+  80: 
+  81:         if not math.isfinite(numeric_value):
+  82:             raise ValueError(
+  83:                 f"{web_field} must be finite."
+  84:             )
+  85: 
+  86:         row[model_feature] = numeric_value
+  87: 
+  88:     model_input = pd.DataFrame(
+  89:         [row],
+  90:         columns=FEATURES
+  91:     )
+  92: 
+  93:     scaled = SCALER.transform(model_input)
+  94:     cluster_id = int(KMEANS.predict(scaled)[0])
+  95: 
+  96:     metadata = METADATA[str(cluster_id)]
+  97: 
+  98:     return {
+  99:         "cluster_id": cluster_id,
+ 100:         "cluster_name": metadata["name"],
+ 101:         "support_level": metadata["support"]
+ 102:     }
+
+===== FILE: D:\EduPath_AI\03_Machine_Learning\risk_inference.py =====
+   1: import math
+   2: import json
+   3: from pathlib import Path
+   4: 
+   5: import joblib
+   6: import pandas as pd
+   7: 
+   8: 
+   9: PROJECT_ROOT = (
+  10:     Path(__file__)
+  11:     .resolve()
+  12:     .parents[1]
+  13: )
+  14: 
+  15: MODELS_DIR = (
+  16:     PROJECT_ROOT
+  17:     / "04_Models"
+  18: )
+  19: 
+  20: 
+  21: RISK_MODEL = joblib.load(
+  22:     MODELS_DIR
+  23:     / "risk_model_B_logistic.joblib"
+  24: )
+  25: 
+  26: 
+  27: with open(
+  28:     MODELS_DIR
+  29:     / "risk_input_contract.json",
+  30:     "r",
+  31:     encoding="utf-8"
+  32: ) as file:
+  33:     RISK_CONTRACT = json.load(file)
+  34: 
+  35: 
+  36: RISK_FEATURES = (
+  37:     RISK_CONTRACT["features"]
+  38: )
+  39: 
+  40: 
+  41: def validate_risk_input(academic_data):
+  42:     if not isinstance(academic_data, dict):
+  43:         raise ValueError("Risk input must be a JSON object")
+  44: 
+  45:     missing = [
+  46:         feature
+  47:         for feature in RISK_FEATURES
+  48:         if feature not in academic_data
+  49:     ]
+  50: 
+  51:     extra = [
+  52:         feature
+  53:         for feature in academic_data
+  54:         if feature not in RISK_FEATURES
+  55:     ]
+  56: 
+  57:     if missing:
+  58:         raise ValueError(
+  59:             "Missing risk features: " + ", ".join(missing)
+  60:         )
+  61: 
+  62:     if extra:
+  63:         raise ValueError(
+  64:             "Unexpected risk features: " + ", ".join(extra)
+  65:         )
+  66: 
+  67:     for feature in RISK_FEATURES:
+  68:         value = academic_data[feature]
+  69: 
+  70:         if value is None:
+  71:             raise ValueError(f"{feature} cannot be None")
+  72: 
+  73:         if isinstance(value, bool):
+  74:             raise ValueError(
+  75:                 f"{feature} must not be Boolean"
+  76:             )
+  77: 
+  78:         if not isinstance(value, (int, float)):
+  79:             raise ValueError(
+  80:                 f"{feature} must be a numeric value"
+  81:             )
+  82: 
+  83:         if not math.isfinite(value):
+  84:             raise ValueError(
+  85:                 f"{feature} must be finite"
+  86:             )
+  87: 
+  88:         # Giới hạn phòng vệ tạm thời, không phải
+  89:         # miền giá trị chuẩn của từng đặc trưng UCI.
+  90:         if abs(value) > 1_000_000:
+  91:             raise ValueError(
+  92:                 f"{feature} exceeds the safety limit"
+  93:             )
+  94: 
+  95:     return True
+  96: 
+  97: 
+  98: def predict_academic_risk(
+  99:     academic_data
+ 100: ):
+ 101:     validate_risk_input(
+ 102:         academic_data
+ 103:     )
+ 104: 
+ 105:     model_input = pd.DataFrame(
+ 106:         [academic_data],
+ 107:         columns=RISK_FEATURES
+ 108:     )
+ 109: 
+ 110:     prediction = (
+ 111:         RISK_MODEL
+ 112:         .predict(
+ 113:             model_input
+ 114:         )[0]
+ 115:     )
+ 116: 
+ 117:     probabilities = (
+ 118:         RISK_MODEL
+ 119:         .predict_proba(
+ 120:             model_input
+ 121:         )[0]
+ 122:     )
+ 123: 
+ 124:     probability_map = {
+ 125:         str(label):
+ 126:             round(
+ 127:                 float(probability),
+ 128:                 6
+ 129:             )
+ 130: 
+ 131:         for label, probability
+ 132:         in zip(
+ 133:             RISK_MODEL.classes_,
+ 134:             probabilities
+ 135:         )
+ 136:     }
+ 137: 
+ 138:     return {
+ 139:         "predicted_status":
+ 140:             str(prediction),
+ 141: 
+ 142:         "probabilities":
+ 143:             probability_map
+ 144:     }

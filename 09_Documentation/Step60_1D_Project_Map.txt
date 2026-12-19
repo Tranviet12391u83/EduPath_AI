@@ -1,0 +1,67 @@
+EDUPATH AI - STEP 60.1D
+PROJECT STRUCTURE AND SOURCE MAP
+ROOT: D:\EduPath_AI
+
+=== TOP LEVEL ===
+DIR  | .venv
+DIR  | 00_project-definition
+DIR  | 01_Data
+DIR  | 02_Data_Analysis
+DIR  | 03_Machine_Learning
+DIR  | 03_Src
+DIR  | 04_Models
+DIR  | 04_Skill_Gap
+DIR  | 05_Recommendation
+DIR  | 06_Backend
+DIR  | 06_Demo
+DIR  | 07_Frontend
+DIR  | 07_Frontend_V1_Backup
+DIR  | 08_Database
+DIR  | 09_Documentation
+DIR  | 10_Presentation
+FILE | Start_EduPath_AI_58_4_FIXED.bat
+
+=== FRONTEND AND BACKEND FILES ===
+06_Backend\__init__.py
+06_Backend\academic_router.py
+06_Backend\main.py
+06_Backend\schemas.py
+07_Frontend\css\home.css
+07_Frontend\css\ios_navigation.css
+07_Frontend\css\ios_theme.css
+07_Frontend\css\risk.css
+07_Frontend\css\risk_form.css
+07_Frontend\css\style.css
+07_Frontend\dashboard.html
+07_Frontend\home.html
+07_Frontend\index.html
+07_Frontend\js\academic.js
+07_Frontend\js\academic_cluster_chart.js
+07_Frontend\js\academic_cluster_explanation.js
+07_Frontend\js\academic_form.js
+07_Frontend\js\academic_risk_chart.js
+07_Frontend\js\academic_risk_explanation.js
+07_Frontend\js\app.js
+07_Frontend\js\risk_form.js
+07_Frontend\js\risk_labels_vi.js
+07_Frontend\js\risk_page.js
+07_Frontend\js\skill_explanation.js
+07_Frontend\risk.html
+07_Frontend_V1_Backup\css\style.css
+07_Frontend_V1_Backup\index.html
+07_Frontend_V1_Backup\js\app.js
+
+=== EXISTING FORM ELEMENTS ===
+07_Frontend\dashboard.html | Line 51: <button class="nav-item" data-target="academicSection">
+07_Frontend\dashboard.html | Line 56: <button
+07_Frontend\dashboard.html | Line 64: <button
+07_Frontend\dashboard.html | Line 72: <button
+07_Frontend\dashboard.html | Line 80: <button
+07_Frontend\dashboard.html | Line 169: <input
+07_Frontend\dashboard.html | Line 183: <select id="careerGoal">
+07_Frontend\dashboard.html | Line 231: <button
+07_Frontend\dashboard.html | Line 473: <textarea id="academicRiskInput" rows="9"
+07_Frontend\dashboard.html | Line 477: <textarea id="academicClusterInput" rows="5"
+07_Frontend\dashboard.html | Line 480: <button id="academicAnalyzeButton" type="button">
+07_Frontend\risk.html | Line 43: <textarea id="academicRiskInput" rows="15"
+07_Frontend\risk.html | Line 46: <button id="riskPredictButton" type="button">

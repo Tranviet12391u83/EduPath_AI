@@ -1,0 +1,83 @@
+[
+  {
+    "id": "MARKETING01",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiên cứu thị trường ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING02",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hành vi khách hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING03",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Marketing số ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING04",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực SEO ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING05",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quảng cáo trực tuyến ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING06",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Xây dựng thương hiệu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING07",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Content Marketing ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING08",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phân tích dữ liệu Marketing ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MARKETING09",
+    "group": "MARKETING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý chiến dịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

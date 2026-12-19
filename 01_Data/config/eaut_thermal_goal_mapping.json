@@ -1,0 +1,80 @@
+{
+  "major_id": "THERMAL",
+  "version": "1.0",
+  "status": "prototype",
+  "description": "Goal-to-skill mapping for roadmap priority",
+  "T10": {
+    "Điều hòa không khí và thông gió": [
+      "T05",
+      "T07"
+    ],
+    "Hệ thống lạnh công nghiệp": [
+      "T04",
+      "T08"
+    ],
+    "Thiết kế hệ thống HVAC": [
+      "T05",
+      "T07"
+    ],
+    "Bảo trì và vận hành thiết bị": [
+      "T08",
+      "T09"
+    ],
+    "Năng lượng và tiết kiệm năng lượng": [
+      "T01",
+      "T02",
+      "T06"
+    ],
+    "Chưa xác định": []
+  },
+  "T11": {
+    "Củng cố kiến thức cơ sở": [
+      "T01",
+      "T02",
+      "T03"
+    ],
+    "Nâng cao kỹ năng thực hành": [
+      "T07",
+      "T08",
+      "T09"
+    ],
+    "Học thiết kế và tính toán": [
+      "T02",
+      "T05",
+      "T07"
+    ],
+    "Chuẩn bị thực tập": [
+      "T07",
+      "T08",
+      "T09"
+    ],
+    "Chuẩn bị việc làm": [
+      "T05",
+      "T08",
+      "T09"
+    ]
+  },
+  "T12": {
+    "Tính toán nhiệt": [
+      "T01",
+      "T02"
+    ],
+    "Đọc bản vẽ kỹ thuật": [
+      "T07"
+    ],
+    "Thiết kế HVAC": [
+      "T05",
+      "T07"
+    ],
+    "Vận hành và bảo trì": [
+      "T08"
+    ],
+    "An toàn kỹ thuật": [
+      "T09"
+    ],
+    "Tiếng Anh chuyên ngành": []
+  },
+  "unmapped_goals": {
+    "Tiếng Anh chuyên ngành": "Chưa có kỹ năng tiếng Anh chuyên ngành trong bộ T01-T09"
+  }
+}

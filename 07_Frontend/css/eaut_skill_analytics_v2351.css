@@ -1,0 +1,137 @@
+/* EDUPATH SKILL ANALYTICS V2351B */
+
+#epSkillAnalyticsV2351 {
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 18px;
+    scroll-margin-top: 125px;
+    box-sizing: border-box;
+}
+
+html[data-ep-theme="dark"] #epSkillAnalyticsV2351 {
+    background: #252b3b;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"] #epSkillAnalyticsV2351 {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+#epSkillAnalyticsV2351 .ep2351-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#epSkillAnalyticsV2351 .ep2351-card {
+    padding: 16px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 12px;
+    background: rgba(128,128,128,.06);
+    overflow-wrap: anywhere;
+}
+
+#epSkillAnalyticsV2351 .ep2351-caption {
+    font-size: 13px;
+    opacity: .8;
+}
+
+#epSkillAnalyticsV2351 .ep2351-value {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+#epSkillAnalyticsV2351 .ep2351-radar {
+    width: 100%;
+    max-width: 520px;
+    display: block;
+    margin: 20px auto;
+}
+
+#epSkillAnalyticsV2351 .ep2351-row {
+    margin: 15px 0;
+}
+
+#epSkillAnalyticsV2351 .ep2351-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+#epSkillAnalyticsV2351 .ep2351-track {
+    height: 9px;
+    border-radius: 999px;
+    background: rgba(128,128,128,.18);
+    overflow: hidden;
+}
+
+#epSkillAnalyticsV2351 .ep2351-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+#epSkillAnalyticsV2351 [data-level="strong"] {
+    background: #22a06b;
+}
+
+#epSkillAnalyticsV2351 [data-level="moderate"] {
+    background: #d4a72c;
+}
+
+#epSkillAnalyticsV2351 [data-level="gap"] {
+    background: #dc7650;
+}
+
+#epSkillAnalyticsV2351 .ep2351-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+#epSkillAnalyticsV2351 .ep2351-button {
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 10px;
+    background: #6258d9;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#epSkillAnalyticsV2351 .ep2351-status {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: .85;
+}
+
+#epSkillAnalyticsV2351 li {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+@media(max-width: 900px) {
+    #epSkillAnalyticsV2351 .ep2351-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    #epSkillAnalyticsV2351 .ep2351-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 480px) {
+    #epSkillAnalyticsV2351 {
+        padding: 16px;
+    }
+
+    #epSkillAnalyticsV2351 .ep2351-value {
+        font-size: 21px;
+    }
+}

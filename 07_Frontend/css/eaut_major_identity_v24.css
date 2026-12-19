@@ -1,0 +1,89 @@
+.ep24-major-identity {
+    --mi-bg:#f5f3ff;
+    --mi-border:#ddd6fe;
+    --mi-accent:#6d50bd;
+    --mi-text:#31245b;
+    --mi-icon:#e9e3ff;
+
+    position:relative;
+    display:block!important;
+    box-sizing:border-box;
+    padding:17px 46px 17px 80px!important;
+    margin:0 0 16px!important;
+    min-height:84px;
+    border:1px solid var(--mi-border);
+    border-radius:16px;
+    background:var(--mi-bg);
+    color:var(--mi-text)!important;
+    opacity:1!important;
+    font-size:19px!important;
+    font-weight:700!important;
+    line-height:1.45!important;
+    animation:none!important;
+    transition:none!important;
+}
+
+html[data-ep-theme="dark"] .ep24-major-identity {
+    --mi-bg:#2d2c43;
+    --mi-border:#51476f;
+    --mi-accent:#b9a8ff;
+    --mi-text:#f1efff;
+    --mi-icon:#40365e;
+}
+
+.ep24-major-identity::before {
+    content:"CHUYÊN NGÀNH CHÍNH";
+    display:block;
+    margin-bottom:4px;
+    color:var(--mi-accent);
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.2px;
+}
+
+.ep24-major-icon {
+    position:absolute;
+    top:50%;
+    left:16px;
+    transform:translateY(-50%);
+    width:48px;
+    height:48px;
+    display:grid;
+    place-items:center;
+    background:var(--mi-icon);
+    color:var(--mi-accent);
+    border-radius:13px;
+    pointer-events:none;
+}
+
+.ep24-major-check {
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+    color:var(--mi-accent);
+    pointer-events:none;
+}
+
+.ep24-major-original {
+    position:absolute!important;
+    width:1px!important;
+    height:1px!important;
+    overflow:hidden!important;
+    clip-path:inset(50%)!important;
+    margin:0!important;
+    padding:0!important;
+}
+
+@media(max-width:480px) {
+    .ep24-major-identity {
+        font-size:16px!important;
+        padding-left:68px!important;
+    }
+
+    .ep24-major-icon {
+        width:40px;
+        height:40px;
+        left:14px;
+    }
+}

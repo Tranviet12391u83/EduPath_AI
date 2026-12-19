@@ -1,0 +1,110 @@
+[
+  {
+    "Table": "accounts",
+    "Columns": [
+      "user_id",
+      "role",
+      "password_hash",
+      "is_active",
+      "created_at"
+    ]
+  },
+  {
+    "Table": "advisor_student_assignments",
+    "Columns": [
+      "advisor_id",
+      "student_id",
+      "is_active",
+      "assigned_at"
+    ]
+  },
+  {
+    "Table": "advisors",
+    "Columns": [
+      "advisor_id",
+      "full_name",
+      "created_at"
+    ]
+  },
+  {
+    "Table": "auth_login_limits",
+    "Columns": [
+      "key_hash",
+      "window_start",
+      "attempts"
+    ]
+  },
+  {
+    "Table": "auth_sessions",
+    "Columns": [
+      "token_hash",
+      "user_id",
+      "created_at",
+      "expires_at",
+      "revoked_at"
+    ]
+  },
+  {
+    "Table": "consultation_history",
+    "Columns": [
+      "note_id",
+      "advisor_id",
+      "student_id",
+      "note",
+      "created_at"
+    ]
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Columns": [
+      "code",
+      "name_vi",
+      "program_type",
+      "ai_module",
+      "ai_supported",
+      "source_year",
+      "active"
+    ]
+  },
+  {
+    "Table": "simple_student_progress",
+    "Columns": [
+      "student_id",
+      "plan_id",
+      "total_tasks",
+      "completed_tasks",
+      "progress_percent",
+      "updated_at"
+    ]
+  },
+  {
+    "Table": "simple_student_registry",
+    "Columns": [
+      "student_id",
+      "full_name",
+      "major",
+      "cohort",
+      "device_token_hash",
+      "created_at",
+      "updated_at"
+    ]
+  },
+  {
+    "Table": "student_progress",
+    "Columns": [
+      "student_id",
+      "progress_percent",
+      "updated_at"
+    ]
+  },
+  {
+    "Table": "students",
+    "Columns": [
+      "student_id",
+      "full_name",
+      "major",
+      "cohort",
+      "created_at"
+    ]
+  }
+]

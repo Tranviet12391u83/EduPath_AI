@@ -1,0 +1,163 @@
+﻿{
+    "Stage":  "05.C.5.B.2.D.1.FIX03",
+    "Status":  "PASS",
+    "Passed":  29,
+    "Failed":  0,
+    "RootCause":  "PowerShell variable interpolation",
+    "RestoredReferences":  4,
+    "ModifiedFiles":  1,
+    "JavaScriptUnchanged":  true,
+    "SQLiteUnchanged":  true,
+    "RuntimeVerified":  false,
+    "SyntaxVerified":  false,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D1_FIX03_20261209_123032_852",
+    "Report":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D1_FIX03_20261209_123032_852",
+    "Mapping":  [
+                    {
+                        "Module":  "eaut_academic_student_form.js",
+                        "ScriptIndex":  23,
+                        "CharacterIndex":  35623,
+                        "OldTag":  "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e",
+                        "NewTag":  "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_extension.js",
+                        "ScriptIndex":  24,
+                        "CharacterIndex":  35673,
+                        "OldTag":  "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e",
+                        "NewTag":  "\u003cscript src=\"js/eaut_academic_v2_extension.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_storage.js",
+                        "ScriptIndex":  25,
+                        "CharacterIndex":  35723,
+                        "OldTag":  "\u003cscript src=\"js/=2502AUDIT05C5B2C\"\u003e",
+                        "NewTag":  "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_restore.js",
+                        "ScriptIndex":  26,
+                        "CharacterIndex":  35773,
+                        "OldTag":  "\u003cscript src=\"js/=2502AUDIT05C5B2C\"\u003e",
+                        "NewTag":  "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                    }
+                ],
+    "Checks":  [
+                   {
+                       "Check":  "Required files available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "JavaScript exists: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "JavaScript exists: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "JavaScript exists: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "JavaScript exists: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exactly four broken script references",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Two B2B references identified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Two B2C references identified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Script tag count preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique backup reference: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup position matched: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique backup reference: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup position matched: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique backup reference: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup position matched: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique backup reference: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup position matched: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All malformed references removed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Total script count unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Restored reference: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Restored reference: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Restored reference: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Restored reference: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Only four script tags changed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All unrelated HTML content preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTML backup verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Corrected HTML installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All JavaScript files unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   }
+               ]
+}

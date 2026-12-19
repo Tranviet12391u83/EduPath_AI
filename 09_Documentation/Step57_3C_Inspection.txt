@@ -1,0 +1,96 @@
+﻿===== EDUPATH AI STEP 57.3C INSPECTION =====
+Date: 2026-10-09 00:08:48
+
+===== HTML ELEMENT IDS =====
+careerGoal
+skillsContainer
+resultsSection
+resultStudentId
+resultCareer
+resultUrgency
+resultPrioritySkill
+resultLargestGap
+skillSection
+gapChart
+skillGapBody
+roadmapSection
+learningPath
+academicRiskResult
+academicProbabilityResult
+academicClusterResult
+
+===== APP.JS RELEVANT LINES =====
+Line 6: const skills = [
+Line 19: const skillNameMap =
+Line 20: Object.fromEntries(skills);
+Line 28: "No Gap": "Đã đạt yêu cầu",
+Line 41: let gapChart = null;
+Line 44: function createSkillInputs() {
+Line 48: "skillsContainer"
+Line 53: skills.forEach(([key, label]) => {
+Line 59: "skill-item";
+Line 80: function getCurrentSkills() {
+Line 84: for (const [key, label] of skills) {
+Line 125: "resultCareer"
+Line 128: data.career_goal_vi;
+Line 133: .skill_urgency;
+Line 145: const prioritySkill =
+Line 147: .first_priority_skill;
+Line 152: "resultPrioritySkill"
+Line 155: prioritySkill
+Line 158: skillNameMap[
+Line 159: prioritySkill
+Line 161: ?? prioritySkill
+Line 167: const largestGap =
+Line 169: ...data.skill_gaps.map(
+Line 171: Number(item.gap)
+Line 178: "resultLargestGap"
+Line 181: largestGap.toFixed(1);
+Line 185: function renderSkillTable(
+Line 186: skillGaps
+Line 191: "skillGapBody"
+Line 196: skillGaps.forEach(
+Line 209: skillNameMap[
+Line 210: item.skill
+Line 212: ?? item.skill
+Line 230: item.gap
+Line 292: skillNameMap[
+Line 293: item.skill
+Line 295: ?? item.skill
+Line 333: ${item.recommendation_vi}
+Line 343: skillGaps
+Line 347: skillGaps.map(
+Line 349: skillNameMap[
+Line 350: item.skill
+Line 352: ?? item.skill
+Line 357: skillGaps.map(
+Line 366: skillGaps.map(
+Line 374: const gaps =
+Line 375: skillGaps.map(
+Line 378: item.gap
+Line 387: if (gapChart) {
+Line 388: gapChart.destroy();
+Line 454: gapChart =
+Line 457: "gapChart"
+Line 470: "Skill Gap",
+Line 473: gaps,
+Line 546: career_goal:
+Line 549: "careerGoal"
+Line 553: current_skills:
+Line 554: getCurrentSkills()
+Line 594: renderSkillTable(
+Line 595: data.skill_gaps
+Line 599: data.learning_path
+Line 603: data.skill_gaps
+Line 700: createSkillInputs();
+
+===== JAVASCRIPT FILES =====
+academic.js
+academic_cluster_chart.js
+academic_cluster_explanation.js
+academic_form.js
+academic_risk_chart.js
+academic_risk_explanation.js
+app.js
+
+===== INSPECTION COMPLETE =====

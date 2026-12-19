@@ -1,0 +1,1674 @@
+[
+  {
+    "Path": "00_project-definition\\.vscode\\settings.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 1,
+    "TopLevelKeys": [
+      "liveServer.settings.port"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_141009\\data\\eaut_majors.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 20,
+    "TopLevelKeys": [
+      "id",
+      "name",
+      "group",
+      "active"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_141009\\data\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_142405\\eaut_it_questions_previous.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_142405\\data\\eaut_majors.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 20,
+    "TopLevelKeys": [
+      "id",
+      "name",
+      "group",
+      "active"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_142405\\data\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_stable_12I78_20261102_011356\\manifest.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "version",
+      "created_at",
+      "scope",
+      "files"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_216_roadmap_20261102_150917_261965\\eaut_it_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_36_topics_20261102_150318_665824\\eaut_it_learning_assessments.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_rules_20261102_151108_428152\\eaut_it_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_learning_assessments.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_roadmap_before_deliverable_20261102_014041\\eaut_it_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_fix_20261102_134732\\eaut_it_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "IT10",
+      "IT11",
+      "IT12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_fix_20261102_134732\\eaut_it_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_learning_assessments.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_unicode_repair_20261102_140608\\eaut_it_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "IT10",
+      "IT11",
+      "IT12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\it_unicode_repair_20261102_140608\\eaut_it_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_all_skill_roadmaps.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "T10",
+      "T11",
+      "T12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmap_templates.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 7,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skill_id",
+      "skill_name",
+      "assessment_type",
+      "durations"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_all_skill_roadmaps.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "T10",
+      "T11",
+      "T12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmap_templates.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 7,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skill_id",
+      "skill_name",
+      "assessment_type",
+      "durations"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_accounting_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_accounting_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_auto_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_auto_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_banking_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_banking_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_business_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_business_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_civil_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_civil_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_common_questions.backup_20261029_001515_833917.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 23,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "required",
+      "source"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_common_questions.backup_20261029_001639_297874.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 23,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "required",
+      "source"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_common_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 23,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "required",
+      "source"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_control_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_control_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_electric_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_electric_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_english_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_english_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_business_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_business_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_nutrition_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_nutrition_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_hotel_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_hotel_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "IT10",
+      "IT11",
+      "IT12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_learning_assessments.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_law_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_law_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_majors.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 20,
+    "TopLevelKeys": [
+      "id",
+      "name",
+      "group",
+      "active"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_marketing_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_marketing_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_mech_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_mech_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_nursing_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_nursing_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_pharmacy_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_pharmacy_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_all_skill_roadmaps.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_goal_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "description",
+      "T10",
+      "T11",
+      "T12",
+      "unmapped_goals"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.backup_20261101_192046.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T02_20261101_194919.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T03_20261101_222713.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T04_20261101_222847.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T05_20261101_223435.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T06_20261101_224146.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T07_20261101_224408.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T08_20261101_224640.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T09_20261101_224938.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_unicode_fix_20261101_193059.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skills"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_roadmap_templates.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 7,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "skill_id",
+      "skill_name",
+      "assessment_type",
+      "durations"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_roadmaps_4_8_12.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 5,
+    "TopLevelKeys": [
+      "major_id",
+      "version",
+      "status",
+      "assessment_type",
+      "roadmaps"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_tourism_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "01_Data\\config\\eaut_tourism_skill_rules.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "question_id",
+      "skill",
+      "score_range",
+      "priority_rule",
+      "suggested_activity"
+    ]
+  },
+  {
+    "Path": "01_Data\\eaut\\eaut_student_schema_v1.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 9,
+    "TopLevelKeys": [
+      "schema_name",
+      "version",
+      "description",
+      "columns",
+      "allowed_majors",
+      "allowed_sources",
+      "allowed_consent",
+      "numeric_ranges",
+      "training_policy"
+    ]
+  },
+  {
+    "Path": "01_Data\\eaut\\eaut_student_schema_v2.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 13,
+    "TopLevelKeys": [
+      "schema_name",
+      "version",
+      "description",
+      "columns",
+      "allowed_majors",
+      "allowed_sources",
+      "allowed_consent",
+      "numeric_ranges",
+      "training_policy",
+      "allowed_academic_warning",
+      "credit_definition",
+      "date_format",
+      "risk_training_status"
+    ]
+  },
+  {
+    "Path": "04_Models\\cluster_input_mapping.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "admission_grade",
+      "previous_qualification_grade",
+      "age_at_enrollment",
+      "sem1_enrolled",
+      "sem1_evaluations",
+      "sem1_approved",
+      "sem1_grade",
+      "sem1_without_evaluations"
+    ]
+  },
+  {
+    "Path": "04_Models\\cluster_metadata.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 3,
+    "TopLevelKeys": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "Path": "04_Models\\ml_feature_schema.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 2,
+    "TopLevelKeys": [
+      "risk_model",
+      "clustering"
+    ]
+  },
+  {
+    "Path": "04_Models\\risk_code_labels_vi.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "source_url",
+      "language",
+      "status",
+      "labels"
+    ]
+  },
+  {
+    "Path": "04_Models\\risk_codebook.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 6,
+    "TopLevelKeys": [
+      "source",
+      "source_rows",
+      "feature_count",
+      "description",
+      "categorical_features",
+      "numeric_features"
+    ]
+  },
+  {
+    "Path": "04_Models\\risk_input_contract.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 6,
+    "TopLevelKeys": [
+      "model",
+      "scenario",
+      "input_type",
+      "features",
+      "output_classes",
+      "notes"
+    ]
+  },
+  {
+    "Path": "04_Models\\risk_test_input.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 30,
+    "TopLevelKeys": [
+      "Marital status",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance\t",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Nacionality",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Admission grade",
+      "Displaced",
+      "Educational special needs",
+      "Debtor",
+      "Tuition fees up to date",
+      "Gender",
+      "Scholarship holder",
+      "Age at enrollment",
+      "International",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)",
+      "Unemployment rate",
+      "Inflation rate",
+      "GDP"
+    ]
+  },
+  {
+    "Path": "06_Demo\\Clustering\\cluster_demo_01.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "admission_grade",
+      "previous_qualification_grade",
+      "age_at_enrollment",
+      "sem1_enrolled",
+      "sem1_evaluations",
+      "sem1_approved",
+      "sem1_grade",
+      "sem1_without_evaluations"
+    ]
+  },
+  {
+    "Path": "06_Demo\\Clustering\\cluster_demo_01_result.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 3,
+    "TopLevelKeys": [
+      "risk_prediction",
+      "student_cluster",
+      "analysis_status"
+    ]
+  },
+  {
+    "Path": "06_Demo\\Risk\\risk_demo_01.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 30,
+    "TopLevelKeys": [
+      "Marital status",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance\t",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Nacionality",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Admission grade",
+      "Displaced",
+      "Educational special needs",
+      "Debtor",
+      "Tuition fees up to date",
+      "Gender",
+      "Scholarship holder",
+      "Age at enrollment",
+      "International",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)",
+      "Unemployment rate",
+      "Inflation rate",
+      "GDP"
+    ]
+  },
+  {
+    "Path": "06_Demo\\Risk\\risk_demo_01_result.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 3,
+    "TopLevelKeys": [
+      "risk_prediction",
+      "student_cluster",
+      "analysis_status"
+    ]
+  },
+  {
+    "Path": "06_Demo\\SkillGap\\skillgap_demo_01.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 3,
+    "TopLevelKeys": [
+      "student_id",
+      "career_goal",
+      "current_skills"
+    ]
+  },
+  {
+    "Path": "06_Demo\\SkillGap\\skillgap_demo_01_result.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 7,
+    "TopLevelKeys": [
+      "success",
+      "student_id",
+      "career_goal",
+      "career_goal_vi",
+      "skill_gaps",
+      "learning_path",
+      "decision"
+    ]
+  },
+  {
+    "Path": "07_Frontend\\data\\eaut_it_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "07_Frontend\\data\\eaut_majors.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 20,
+    "TopLevelKeys": [
+      "id",
+      "name",
+      "group",
+      "active"
+    ]
+  },
+  {
+    "Path": "07_Frontend\\data\\eaut_thermal_questions.json",
+    "Status": "VALID",
+    "RootType": "list",
+    "RootItems": 12,
+    "TopLevelKeys": [
+      "id",
+      "group",
+      "label",
+      "type",
+      "min",
+      "max",
+      "required"
+    ]
+  },
+  {
+    "Path": "09_Documentation\\Risk_Demo_Input.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 30,
+    "TopLevelKeys": [
+      "Marital status",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance\t",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Nacionality",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Admission grade",
+      "Displaced",
+      "Educational special needs",
+      "Debtor",
+      "Tuition fees up to date",
+      "Gender",
+      "Scholarship holder",
+      "Age at enrollment",
+      "International",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)",
+      "Unemployment rate",
+      "Inflation rate",
+      "GDP"
+    ]
+  },
+  {
+    "Path": "09_Documentation\\Step55_4_Cluster_API_Input.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "admission_grade",
+      "previous_qualification_grade",
+      "age_at_enrollment",
+      "sem1_enrolled",
+      "sem1_evaluations",
+      "sem1_approved",
+      "sem1_grade",
+      "sem1_without_evaluations"
+    ]
+  },
+  {
+    "Path": "09_Documentation\\Step55_4_Cluster_Test_Input.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 8,
+    "TopLevelKeys": [
+      "Admission grade",
+      "Previous qualification (grade)",
+      "Age at enrollment",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)"
+    ]
+  },
+  {
+    "Path": "09_Documentation\\edupath_core_schema_v1.json",
+    "Status": "VALID",
+    "RootType": "dict",
+    "RootItems": 4,
+    "TopLevelKeys": [
+      "student_input",
+      "skill_gap_output",
+      "learning_path_output",
+      "decision_output"
+    ]
+  }
+]

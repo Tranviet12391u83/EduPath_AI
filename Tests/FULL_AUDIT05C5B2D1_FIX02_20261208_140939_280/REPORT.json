@@ -1,0 +1,210 @@
+﻿{
+    "Stage":  "05.C.5.B.2.D.1.FIX02",
+    "Status":  "DIAGNOSTIC_COMPLETED",
+    "References":  [
+                       {
+                           "Source":  "CURRENT",
+                           "Module":  "eaut_academic_student_form.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "CURRENT",
+                           "Module":  "eaut_academic_v2_extension.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "CURRENT",
+                           "Module":  "eaut_academic_v2_storage.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "CURRENT",
+                           "Module":  "eaut_academic_v2_restore.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2B",
+                           "Module":  "eaut_academic_student_form.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C3B\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C3B\"\u003e\u003c/script\u003e"
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2B",
+                           "Module":  "eaut_academic_v2_extension.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_v2_extension.js\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_v2_extension.js\"\u003e\u003c/script\u003e"
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2B",
+                           "Module":  "eaut_academic_v2_storage.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e\u003c/script\u003e"
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2B",
+                           "Module":  "eaut_academic_v2_restore.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e\u003c/script\u003e"
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2C",
+                           "Module":  "eaut_academic_student_form.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2C",
+                           "Module":  "eaut_academic_v2_extension.js",
+                           "ScriptReferences":  0,
+                           "TextOccurrences":  0,
+                           "Tags":  [
+
+                                    ],
+                           "Lines":  [
+
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2C",
+                           "Module":  "eaut_academic_v2_storage.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e\u003c/script\u003e"
+                                     ]
+                       },
+                       {
+                           "Source":  "BEFORE_B2C",
+                           "Module":  "eaut_academic_v2_restore.js",
+                           "ScriptReferences":  1,
+                           "TextOccurrences":  1,
+                           "Tags":  [
+                                        "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e"
+                                    ],
+                           "Lines":  [
+                                         "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e\u003c/script\u003e"
+                                     ]
+                       }
+                   ],
+    "HTMLDetails":  [
+                        {
+                            "Source":  "CURRENT",
+                            "TotalScriptTags":  101,
+                            "CacheReferences":  [
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2C\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2C\"\u003e\u003c/script\u003e"
+                                                ]
+                        },
+                        {
+                            "Source":  "BEFORE_B2B",
+                            "TotalScriptTags":  101,
+                            "CacheReferences":  [
+                                                    "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C3B\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e\u003c/script\u003e"
+                                                ]
+                        },
+                        {
+                            "Source":  "BEFORE_B2C",
+                            "TotalScriptTags":  101,
+                            "CacheReferences":  [
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/=2502AUDIT05C5B2B\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C4A\"\u003e\u003c/script\u003e",
+                                                    "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C4B\"\u003e\u003c/script\u003e"
+                                                ]
+                        }
+                    ],
+    "LocalFiles":  [
+                       {
+                           "Module":  "eaut_academic_student_form.js",
+                           "Exists":  true,
+                           "Size":  14937,
+                           "SHA256":  "AA10791262A8256232859D3C4978E7A3CB33CD14D03D24BBCD2A549D0FE253E0"
+                       },
+                       {
+                           "Module":  "eaut_academic_v2_extension.js",
+                           "Exists":  true,
+                           "Size":  3548,
+                           "SHA256":  "58E80854933EAE66A8449D7099A5D77BDD8C4FC4F5C29FD719C1018A57F80D99"
+                       },
+                       {
+                           "Module":  "eaut_academic_v2_storage.js",
+                           "Exists":  true,
+                           "Size":  11319,
+                           "SHA256":  "33917A2BA36688E08849ABDF4B06BF297AE556C2E2031720B4E9F258360D2835"
+                       },
+                       {
+                           "Module":  "eaut_academic_v2_restore.js",
+                           "Exists":  true,
+                           "Size":  7624,
+                           "SHA256":  "138678F7E9DEB756F23241B67286AC79088BCBF664F635BB92FCAD768249EACD"
+                       }
+                   ],
+    "HTMLUnchanged":  true,
+    "SQLiteUnchanged":  true,
+    "SourceModified":  false
+}

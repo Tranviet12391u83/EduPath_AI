@@ -1,0 +1,11 @@
+EDUPATH AI — BƯỚC 54
+
+1. Sao lưu thư mục D:\EduPath_AI\07_Frontend trước khi thay.
+2. Giải nén, sao chép index.html, css/style.css, js/app.js vào D:\EduPath_AI\07_Frontend, giữ đúng thư mục.
+3. Giữ Backend đang chạy tại 127.0.0.1:8000; Frontend tại 127.0.0.1:5501.
+4. Ctrl+F5; kiểm tra Phân tích kỹ năng cũ.
+5. Mở Phân tích học thuật, chọn K-Means, nhập đủ 8 trường theo UCI, nhấn phân tích.
+6. Với Risk, cần đủ 30 trường và mã hóa UCI. Nút mẫu chỉ tạo khung trống.
+7. Nếu lỗi, khôi phục thư mục sao lưu và gửi thông báo lỗi.
+
+LƯU Ý: Chưa có kiểm thử trực tiếp với backend của máy bạn.

@@ -1,0 +1,182 @@
+[
+  {
+    "Path": "$.Mapping[0]",
+    "MajorCandidates": [
+      "IT"
+    ],
+    "CodeCandidates": [
+      "EAUT001"
+    ]
+  },
+  {
+    "Path": "$.Mapping[1]",
+    "MajorCandidates": [
+      "MECH"
+    ],
+    "CodeCandidates": [
+      "EAUT002"
+    ]
+  },
+  {
+    "Path": "$.Mapping[2]",
+    "MajorCandidates": [
+      "AUTO"
+    ],
+    "CodeCandidates": [
+      "EAUT003"
+    ]
+  },
+  {
+    "Path": "$.Mapping[3]",
+    "MajorCandidates": [
+      "THERMAL"
+    ],
+    "CodeCandidates": [
+      "EAUT004"
+    ]
+  },
+  {
+    "Path": "$.Mapping[4]",
+    "MajorCandidates": [
+      "CONTROL"
+    ],
+    "CodeCandidates": [
+      "EAUT005"
+    ]
+  },
+  {
+    "Path": "$.Mapping[5]",
+    "MajorCandidates": [
+      "ELECTRIC"
+    ],
+    "CodeCandidates": [
+      "EAUT006"
+    ]
+  },
+  {
+    "Path": "$.Mapping[6]",
+    "MajorCandidates": [
+      "CIVIL"
+    ],
+    "CodeCandidates": [
+      "EAUT007"
+    ]
+  },
+  {
+    "Path": "$.Mapping[7]",
+    "MajorCandidates": [
+      "FOOD"
+    ],
+    "CodeCandidates": [
+      "EAUT008"
+    ]
+  },
+  {
+    "Path": "$.Mapping[8]",
+    "MajorCandidates": [
+      "FOOD_BUSINESS"
+    ],
+    "CodeCandidates": [
+      "EAUT009"
+    ]
+  },
+  {
+    "Path": "$.Mapping[9]",
+    "MajorCandidates": [
+      "FOOD_NUTRITION"
+    ],
+    "CodeCandidates": [
+      "EAUT010"
+    ]
+  },
+  {
+    "Path": "$.Mapping[10]",
+    "MajorCandidates": [
+      "BUSINESS"
+    ],
+    "CodeCandidates": [
+      "EAUT011"
+    ]
+  },
+  {
+    "Path": "$.Mapping[11]",
+    "MajorCandidates": [
+      "MARKETING"
+    ],
+    "CodeCandidates": [
+      "EAUT012"
+    ]
+  },
+  {
+    "Path": "$.Mapping[12]",
+    "MajorCandidates": [
+      "BANKING"
+    ],
+    "CodeCandidates": [
+      "EAUT013"
+    ]
+  },
+  {
+    "Path": "$.Mapping[13]",
+    "MajorCandidates": [
+      "ACCOUNTING"
+    ],
+    "CodeCandidates": [
+      "EAUT014"
+    ]
+  },
+  {
+    "Path": "$.Mapping[14]",
+    "MajorCandidates": [
+      "LAW"
+    ],
+    "CodeCandidates": [
+      "EAUT015"
+    ]
+  },
+  {
+    "Path": "$.Mapping[15]",
+    "MajorCandidates": [
+      "ENGLISH"
+    ],
+    "CodeCandidates": [
+      "EAUT016"
+    ]
+  },
+  {
+    "Path": "$.Mapping[16]",
+    "MajorCandidates": [
+      "HOTEL"
+    ],
+    "CodeCandidates": [
+      "EAUT017"
+    ]
+  },
+  {
+    "Path": "$.Mapping[17]",
+    "MajorCandidates": [
+      "TOURISM"
+    ],
+    "CodeCandidates": [
+      "EAUT018"
+    ]
+  },
+  {
+    "Path": "$.Mapping[18]",
+    "MajorCandidates": [
+      "PHARMACY"
+    ],
+    "CodeCandidates": [
+      "EAUT019"
+    ]
+  },
+  {
+    "Path": "$.Mapping[19]",
+    "MajorCandidates": [
+      "NURSING"
+    ],
+    "CodeCandidates": [
+      "EAUT020"
+    ]
+  }
+]

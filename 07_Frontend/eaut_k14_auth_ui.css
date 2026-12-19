@@ -1,0 +1,180 @@
+﻿#k14-auth-root,
+#k14-auth-root * {
+  box-sizing: border-box;
+}
+
+#k14-auth-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483000;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+#k14-auth-root [hidden] {
+  display: none !important;
+}
+
+#k14-auth-root button {
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 9px 12px;
+  background: #f8fafc;
+  color: #0f172a;
+  font: inherit;
+}
+
+#k14-auth-open {
+  background: #1d4ed8 !important;
+  color: white !important;
+  border-color: #1d4ed8 !important;
+  box-shadow: 0 5px 18px #0002;
+}
+
+#k14-auth-panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: min(360px, calc(100vw - 32px));
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  background: white;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px #0003;
+}
+
+#k14-auth-panel header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+#k14-auth-panel header button {
+  padding: 3px 9px;
+  font-size: 20px;
+}
+
+#k14-auth-form {
+  display: grid;
+  gap: 8px;
+}
+
+#k14-auth-form label {
+  font-weight: 600;
+}
+
+#k14-auth-form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background: white;
+  color: #0f172a;
+  font: inherit;
+}
+
+#k14-auth-login {
+  background: #1d4ed8 !important;
+  color: white !important;
+  border-color: #1d4ed8 !important;
+  margin-top: 5px;
+}
+
+#k14-auth-message {
+  line-height: 1.5;
+}
+
+#k14-auth-root .k14-auth-error {
+  color: #b91c1c;
+}
+
+#k14-auth-root .k14-auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+#k14-auth-data {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+#k14-auth-data h3 {
+  font-size: 15px;
+  margin: 6px 0 12px;
+}
+
+#k14-auth-data p {
+  margin: 7px 0;
+}
+
+#k14-auth-root .k14-auth-student {
+  padding: 8px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#k14-auth-root button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* K14.6.6.B.F1 HEADER FIX */
+
+#k14-auth-panel > header {
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 0 12px !important;
+    margin: 0 0 14px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    background: transparent !important;
+    color: #0f172a !important;
+    border: 0 !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+#k14-auth-panel > header strong {
+    color: #0f172a !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+}
+
+#k14-auth-panel #k14-auth-close {
+    position: static !important;
+    flex: 0 0 auto !important;
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    display: grid !important;
+    place-items: center !important;
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+#k14-auth-panel input:focus {
+    outline: 2px solid #2563eb !important;
+    outline-offset: 1px !important;
+}
+

@@ -1,0 +1,52 @@
+﻿[
+    {
+        "File":  "07_Frontend\\js\\eaut_account_ui_1p3e.js",
+        "Line":  139,
+        "Matches":  "chưa được kích hoạt"
+    },
+    {
+        "File":  "07_Frontend\\js\\eaut_simple_portal_v1.js",
+        "Line":  609,
+        "Matches":  "Đăng nhập cố vấn"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  22,
+        "Matches":  "PASSWORD_HASH"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  56,
+        "Matches":  "PASSWORD_HASH"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  59,
+        "Matches":  "verify_password"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  78,
+        "Matches":  "PASSWORD_HASH"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  137,
+        "Matches":  "password_hash"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  157,
+        "Matches":  "verify_password"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_auth_core.py",
+        "Line":  159,
+        "Matches":  "password_hash"
+    },
+    {
+        "File":  "06_Backend\\eaut_k14_database.py",
+        "Line":  26,
+        "Matches":  "password_hash, password_hash"
+    }
+]

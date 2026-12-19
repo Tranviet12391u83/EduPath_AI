@@ -1,0 +1,223 @@
+/* ===== EDUPATH_DAILY_TASKS_CSS_V1 ===== */
+#epDailyTasks {
+    --daily-text: #172554;
+    --daily-muted: #64748b;
+    --daily-bg: #f8faff;
+    --daily-border: #e6e9f5;
+    --daily-accent: #6d28d9;
+    margin-top: 24px;
+    padding-top: 22px;
+    border-top: 1px solid var(--daily-border);
+    color: var(--daily-text);
+}
+
+#epDailyTasks .ep-daily-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+#epDailyTasks .ep-daily-title {
+    margin: 0 0 5px;
+    color: var(--daily-text);
+    font-size: 20px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+#epDailyTasks .ep-daily-subtitle,
+#epDailyTasks .ep-daily-meta,
+#epDailyTasks .ep-daily-note {
+    color: var(--daily-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#epDailyTasks .ep-daily-subtitle { margin: 0; }
+#epDailyTasks .ep-daily-meta { margin: 0 0 14px; }
+#epDailyTasks .ep-daily-note { margin: 12px 0 0; }
+
+#epDailyTasks .ep-daily-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 13px;
+    border: 1px solid #c4b5fd;
+    border-radius: 999px;
+    color: var(--daily-accent);
+    background: rgba(139, 92, 246, .08);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#epDailyTasks .ep-daily-link:hover,
+#epDailyTasks .ep-daily-link:focus-visible {
+    background: rgba(139, 92, 246, .17);
+}
+
+#epDailyTasks .ep-daily-link:focus-visible {
+    outline: 2px solid var(--daily-accent);
+    outline-offset: 2px;
+}
+
+#epDailyTasks .ep-daily-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#epDailyTasks .ep-daily-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid var(--daily-border);
+    border-left: 3px solid #8b5cf6;
+    border-radius: 14px;
+    background: var(--daily-bg);
+}
+
+#epDailyTasks .ep-daily-item-main {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+}
+
+#epDailyTasks .ep-daily-week {
+    color: var(--daily-accent);
+    font-size: 11px;
+    font-weight: 750;
+}
+
+#epDailyTasks .ep-daily-topic {
+    color: var(--daily-text);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+#epDailyTasks .ep-daily-skill {
+    color: var(--daily-muted);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+#epDailyTasks .ep-daily-hours {
+    color: var(--daily-accent);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#epDailyTasks .ep-daily-empty {
+    margin: 12px 0 0;
+    padding: 16px;
+    border: 1px dashed var(--daily-border);
+    border-radius: 14px;
+    color: var(--daily-muted);
+    background: var(--daily-bg);
+    line-height: 1.6;
+}
+
+html[data-ep-theme="dark"] #epDailyTasks {
+    --daily-text: #e2e8f0;
+    --daily-muted: #a8b3c7;
+    --daily-bg: #252b3b;
+    --daily-border: #41485b;
+    --daily-accent: #c4b5fd;
+}
+
+html[data-ep-theme="dark"] #epDailyTasks .ep-daily-link {
+    border-color: #7562a6;
+    background: rgba(139, 92, 246, .13);
+}
+
+@media (max-width: 520px) {
+    #epDailyTasks .ep-daily-title { font-size: 18px; }
+    #epDailyTasks .ep-daily-item { align-items: flex-start; }
+}
+/* ===== END EDUPATH_DAILY_TASKS_CSS_V1 ===== */
+
+/* EDUPATH_DAILY_TASKS_UNIFIED_V1 — adopts Home visual tokens in both themes */
+html[data-ep-theme] #personalDashboardSection #epDailyTasks {
+    --daily-text: var(--eh-text);
+    --daily-muted: var(--eh-muted);
+    --daily-bg: var(--eh-card);
+    --daily-border: var(--eh-border);
+    --daily-accent: var(--eh-accent);
+    border-top: 1px solid var(--eh-border);
+    padding-top: 24px;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-header {
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-title {
+    color: var(--eh-text) !important;
+    font-weight: 760;
+    letter-spacing: -.02em;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-subtitle,
+html[data-ep-theme] #epDailyTasks .ep-daily-meta,
+html[data-ep-theme] #epDailyTasks .ep-daily-note {
+    color: var(--eh-muted) !important;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-link {
+    background: var(--eh-accent-soft);
+    border: 1px solid var(--eh-border);
+    color: var(--eh-accent);
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-link:hover {
+    filter: brightness(.96);
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-item {
+    background: var(--eh-card) !important;
+    border: 1px solid var(--eh-border) !important;
+    border-radius: 16px;
+    border-left: 3px solid var(--eh-accent) !important;
+    min-height: 94px;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-item:nth-child(2n) {
+    border-left-color: #5895df !important;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-topic {
+    color: var(--eh-text) !important;
+    line-height: 1.5;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-week,
+html[data-ep-theme] #epDailyTasks .ep-daily-hours {
+    color: var(--eh-accent) !important;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-skill,
+html[data-ep-theme] #epDailyTasks .ep-daily-empty {
+    color: var(--eh-muted) !important;
+}
+html[data-ep-theme] #epDailyTasks .ep-daily-empty {
+    background: var(--eh-card);
+    border-color: var(--eh-border);
+}
+@media (max-width: 730px) {
+    html[data-ep-theme] #epDailyTasks .ep-daily-list {
+        grid-template-columns: 1fr;
+    }
+    html[data-ep-theme] #epDailyTasks .ep-daily-item:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
+}

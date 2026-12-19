@@ -1,0 +1,44 @@
+/* SIMPLIFY A4.5 - Student tools */
+
+.ep-a45-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(149,129,255,.3);
+}
+
+.ep-a45-tools button {
+  min-height: 44px;
+  padding: 10px;
+  border: 1px solid #9581ff;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ep-a45-tools button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.ep-a45-tools button:focus-visible {
+  outline: 3px solid #b5a8ff;
+  outline-offset: 3px;
+}
+
+.ep-a45-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .ep-a45-tools {
+    grid-template-columns: 1fr;
+  }
+}

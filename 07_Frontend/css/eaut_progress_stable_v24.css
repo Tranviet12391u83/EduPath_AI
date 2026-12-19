@@ -1,0 +1,1281 @@
+
+$ErrorActionPreference = "Stop"
+
+$Root = "D:\EduPath_AI"
+$Front = Join-Path $Root "07_Frontend"
+$Html = Join-Path $Front "eaut.html"
+
+$Js = Join-Path $Front "js\eaut_progress_stable_v24.js"
+$Css = Join-Path $Front "css\eaut_progress_stable_v24.css"
+
+$Stamp = Get-Date -Format "yyyyMMdd_HHmmss_ffffff"
+
+$Backup = Join-Path $Root `
+    "99_Backups\PROGRESS_STABLE_2407_FIX8_$Stamp"
+
+$Utf8 = New-Object System.Text.UTF8Encoding($false)
+
+$Version = "24.07.D.FIX8"
+
+if (!(Test-Path -LiteralPath $Html)) {
+    throw "FAIL - eaut.html unavailable"
+}
+
+$CssText = Get-Clipboard -Raw
+
+if (
+    !$CssText -or
+    !$CssText.Contains("EDUPATH_PROGRESS_STABLE_2407_FIX8") -or
+    !$CssText.Contains("#epProgressTasksV24") -or
+    !$CssText.Contains("#epProgressDashboard")
+) {
+    throw "FAIL - Run F12 CSS export first"
+}
+
+$OriginalHtml = [IO.File]::ReadAllText($Html)
+
+if (
+    $OriginalHtml -notmatch "</head>" -or
+    $OriginalHtml -notmatch "</body>"
+) {
+    throw "FAIL - HTML structure unavailable"
+}
+
+New-Item -ItemType Directory -Path $Backup -Force |
+    Out-Null
+
+Copy-Item -LiteralPath $Html `
+    -Destination (Join-Path $Backup "eaut.html")
+
+$HadJs = Test-Path -LiteralPath $Js
+$HadCss = Test-Path -LiteralPath $Css
+
+if ($HadJs) {
+    Copy-Item -LiteralPath $Js -Destination $Backup
+}
+
+if ($HadCss) {
+    Copy-Item -LiteralPath $Css -Destination $Backup
+}
+
+Write-Host "PASS - Backup created" -ForegroundColor Green
+
+$JsText = @'
+(() => {
+    "use strict";
+
+    const W = window;
+    const D = document;
+
+    const VERSION = "24.07.D.FIX8";
+    const ID = "epProgressTasksV24";
+    const ATTR = "data-ep-progress-stable";
+
+    W.EduPathProgressTasksV24?.destroy?.();
+    W.EduPathLegacyDashboardFixV24?.destroy?.();
+
+    let panel = null;
+    let contextKey = "";
+    let running = false;
+    let destroyed = false;
+    let updates = 0;
+    let errors = 0;
+    let mounts = 0;
+
+    const events = [];
+    const expanded = new Set([1]);
+
+    function el(tag, cls, text) {
+
+        const node = D.createElement(tag);
+
+        if (cls) node.className = cls;
+
+        if (text !== undefined) {
+            node.textContent = String(text);
+        }
+
+        return node;
+    }
+
+    function collect() {
+
+        if (
+            destroyed ||
+            location.hash !== "#progress"
+        ) return null;
+
+        const S = W.EduPathUnifiedMajorSelectorV2;
+        const C = W.EduPathProgressControllerV2;
+        const E = W.EduPathProgress;
+
+        if (!S || !C || !E) return null;
+
+        const owner = S.studentId?.();
+
+        if (!owner) return null;
+
+        const selected = C.selected();
+
+        // Only IT has completed runtime verification.
+        if (
+            selected?.type !== "LEGACY" ||
+            selected.major !== "IT" ||
+            !selected.planId
+        ) return null;
+
+        const record = C.legacyRecord(selected);
+
+        const host = D.getElementById(
+            "epUnifiedLegacyProgressV2"
+        );
+
+        if (
+            record?.planId !== selected.planId ||
+            host?.dataset.planId !== selected.planId ||
+            host?.dataset.major !== selected.major ||
+            !host.getClientRects().length
+        ) return null;
+
+        const weeks = record.roadmap?.weeks;
+
+        if (!Array.isArray(weeks)) return null;
+
+        const tasks = [];
+
+        for (const week of weeks) {
+
+            const number = Number(week.week);
+
+            if (
+                !Number.isInteger(number) ||
+                number < 1 ||
+                !Array.isArray(week.activities)
+            ) return null;
+
+            week.activities.forEach((a,i) => {
+
+                tasks.push({
+                    id:`W${number}_A${i+1}`,
+                    week:number,
+                    skill:a.skill_name || "",
+                    title:a.activity || "",
+                    objective:a.learning_objective || ""
+                });
+            });
+        }
+
+        if (
+            !tasks.length ||
+            new Set(tasks.map(t=>t.id)).size !==
+                tasks.length ||
+            tasks.some(t=>!t.title) ||
+            Number(host.dataset.total) !== tasks.length
+        ) return null;
+
+        const progress = E.load(selected.planId);
+        const controller = C.progressMap(selected.planId);
+
+        if (!tasks.every(t =>
+            (progress[t.id]===true) ===
+            (controller[t.id]===true)
+        )) return null;
+
+        const key = JSON.stringify([
+            owner,
+            selected.major,
+            selected.planId,
+            tasks
+        ]);
+
+        return {
+            owner,
+            major:selected.major,
+            planId:selected.planId,
+            host,
+            tasks,
+            progress,
+            key
+        };
+    }
+
+    function setText(node,value) {
+
+        if (
+            node &&
+            node.textContent !== String(value)
+        ) {
+            node.textContent = String(value);
+        }
+    }
+
+    function hideLegacy(active) {
+
+        const root = D.documentElement;
+
+        if (active) {
+
+            if (root.getAttribute(ATTR)!=="true") {
+                root.setAttribute(ATTR,"true");
+            }
+
+        } else if (root.hasAttribute(ATTR)) {
+
+            root.removeAttribute(ATTR);
+        }
+    }
+
+    function build(data) {
+
+        const root = el("section");
+
+        root.id = ID;
+        root.dataset.major = data.major;
+        root.dataset.planId = data.planId;
+
+        root.append(
+            el("h3","","Quản lý nhiệm vụ học tập"),
+            el(
+                "p",
+                "pt-subtitle",
+                "Theo dõi và cập nhật tiến độ lộ trình cá nhân"
+            )
+        );
+
+        const metrics = el("div","pt-metrics");
+
+        for (const title of [
+            "Hoàn thành",
+            "Còn lại",
+            "Tiến độ"
+        ]) {
+
+            const metric = el("div","pt-metric");
+
+            metric.append(
+                el("span","",title),
+                el("strong","","0")
+            );
+
+            metrics.appendChild(metric);
+        }
+
+        root.appendChild(metrics);
+
+        const weeks = [
+            ...new Set(data.tasks.map(t=>t.week))
+        ].sort((a,b)=>a-b);
+
+        for (const week of weeks) {
+
+            const details = el("details");
+
+            details.dataset.week = String(week);
+            details.open = expanded.has(week);
+
+            details.addEventListener("toggle",()=>{
+
+                if (
+                    !details.isConnected ||
+                    !panel?.contains(details)
+                ) return;
+
+                if (details.open) expanded.add(week);
+                else expanded.delete(week);
+            });
+
+            const summary = el(
+                "summary","",`Tuần ${week}`
+            );
+
+            summary.appendChild(
+                el("span","pt-week-count","")
+            );
+
+            const track = el("div","pt-track");
+
+            track.appendChild(
+                el("div","pt-fill")
+            );
+
+            details.append(summary,track);
+
+            for (const task of data.tasks.filter(
+                t=>t.week===week
+            )) {
+
+                const label = el("label","pt-task");
+                const input = el("input");
+
+                input.type = "checkbox";
+                input.dataset.pt24Id = task.id;
+
+                const content = el("div");
+
+                content.append(
+                    el("div","pt-skill",task.skill),
+                    el("div","pt-title",task.title)
+                );
+
+                if (task.objective) {
+
+                    content.appendChild(
+                        el(
+                            "div",
+                            "pt-objective",
+                            task.objective
+                        )
+                    );
+                }
+
+                content.appendChild(
+                    el("div","pt-status","")
+                );
+
+                label.append(input,content);
+                details.appendChild(label);
+            }
+
+            root.appendChild(details);
+        }
+
+        root.addEventListener("change",onChange);
+
+        return root;
+    }
+
+    function update(data) {
+
+        const total = data.tasks.length;
+
+        const completed = data.tasks.filter(
+            t=>data.progress[t.id]===true
+        ).length;
+
+        const metrics = panel.querySelectorAll(
+            ".pt-metric strong"
+        );
+
+        setText(metrics[0],`${completed}/${total}`);
+        setText(metrics[1],total-completed);
+
+        setText(
+            metrics[2],
+            (completed/total*100).toFixed(1)+"%"
+        );
+
+        for (const input of panel.querySelectorAll(
+            "input[data-pt24-id]"
+        )) {
+
+            const checked =
+                data.progress[input.dataset.pt24Id]===true;
+
+            if (input.checked!==checked) {
+                input.checked = checked;
+            }
+
+            input.disabled = false;
+
+            const label = input.closest(".pt-task");
+
+            if (
+                label.dataset.completed!==String(checked)
+            ) {
+                label.dataset.completed = String(checked);
+            }
+
+            setText(
+                label.querySelector(".pt-status"),
+                checked
+                    ?"Đã hoàn thành"
+                    :"Chưa hoàn thành"
+            );
+        }
+
+        for (const details of panel.querySelectorAll(
+            "details"
+        )) {
+
+            const inputs = [
+                ...details.querySelectorAll(
+                    "input[data-pt24-id]"
+                )
+            ];
+
+            const done = inputs.filter(
+                n=>n.checked
+            ).length;
+
+            setText(
+                details.querySelector(".pt-week-count"),
+                `${done}/${inputs.length} hoàn thành`
+            );
+
+            const fill = details.querySelector(".pt-fill");
+
+            const width =
+                `${inputs.length
+                    ?done/inputs.length*100
+                    :0}%`;
+
+            if (fill.style.width!==width) {
+                fill.style.width = width;
+            }
+        }
+    }
+
+    function sync() {
+
+        if (running || destroyed) return false;
+
+        running = true;
+
+        try {
+
+            const data = collect();
+
+            if (!data) {
+
+                panel?.remove();
+
+                hideLegacy(false);
+
+                const S = W.EduPathUnifiedMajorSelectorV2;
+                const selected = S?.selected?.();
+
+                // Discard cached DOM when the owner or
+                // selected plan is no longer verified.
+                if (
+                    !S?.studentId?.() ||
+                    !selected ||
+                    selected.major!=="IT" ||
+                    (
+                        contextKey &&
+                        !contextKey.startsWith(
+                            JSON.stringify([
+                                S.studentId(),
+                                selected.major,
+                                selected.planId
+                            ]).slice(0,-1)+","
+                        )
+                    )
+                ) {
+                    panel = null;
+                    contextKey = "";
+                    expanded.clear();
+                    expanded.add(1);
+                }
+
+                return false;
+            }
+
+            if (!panel || contextKey!==data.key) {
+
+                panel?.remove();
+
+                if (
+                    contextKey &&
+                    contextKey!==data.key
+                ) {
+                    expanded.clear();
+                    expanded.add(1);
+                }
+
+                contextKey = data.key;
+                panel = build(data);
+            }
+
+            if (
+                !panel.isConnected ||
+                panel.parentElement!==
+                    data.host.parentElement ||
+                data.host.nextElementSibling!==panel
+            ) {
+
+                data.host.insertAdjacentElement(
+                    "afterend",panel
+                );
+
+                mounts++;
+            }
+
+            update(data);
+
+            hideLegacy(true);
+
+            return true;
+
+        } catch(error) {
+
+            errors++;
+
+            panel?.remove();
+
+            hideLegacy(false);
+
+            console.error(
+                "[EduPath] Stable Progress failed",
+                error
+            );
+
+            return false;
+
+        } finally {
+
+            running = false;
+        }
+    }
+
+    function onChange(event) {
+
+        const input = event.target;
+
+        if (!input?.matches?.(
+            "input[data-pt24-id]"
+        )) return;
+
+        const data = collect();
+
+        const E = W.EduPathProgress;
+        const C = W.EduPathProgressControllerV2;
+
+        const id = input.dataset.pt24Id;
+
+        if (
+            !event.isTrusted ||
+            !data ||
+            !panel?.contains(input) ||
+            data.key!==contextKey ||
+            !data.tasks.some(t=>t.id===id)
+        ) {
+
+            errors++;
+            sync();
+
+            return;
+        }
+
+        const requested = input.checked;
+
+        if (
+            E.setCompleted(
+                data.planId,id,requested
+            )!==true ||
+            E.isCompleted(
+                data.planId,id
+            )!==requested
+        ) {
+
+            errors++;
+            sync();
+
+            console.error(
+                "FAIL - Progress save"
+            );
+
+            return;
+        }
+
+        updates++;
+
+        C.apply();
+
+        sync();
+
+        console.log(
+            "PASS - Stable progress saved",
+            {activityId:id,completed:requested}
+        );
+    }
+
+    function onProgress(event) {
+
+        const data = collect();
+
+        if (
+            data &&
+            event.detail?.planId===data.planId
+        ) {
+
+            events.push({
+                activityId:event.detail.activityId,
+                completed:event.detail.completed
+            });
+
+            if (events.length>100) events.shift();
+        }
+
+        queueMicrotask(sync);
+    }
+
+    W.addEventListener("hashchange",sync,true);
+    W.addEventListener("pageshow",sync);
+
+    W.addEventListener(
+        "edupath:progress-updated",
+        onProgress
+    );
+
+    const timer = setInterval(sync,400);
+
+    W.EduPathProgressTasksV24 = {
+
+        version:VERSION,
+        preview:false,
+        collect,
+        sync,
+        events,
+
+        getStatus() {
+
+            const data = collect();
+
+            const legacy = D.getElementById(
+                "epProgressDashboard"
+            );
+
+            return {
+                version:VERSION,
+                preview:false,
+                mounted:!!panel?.isConnected,
+                major:data?.major || null,
+                planId:data?.planId || null,
+                ownerValid:!!data?.owner,
+                total:data?.tasks.length || 0,
+                completed:data
+                    ?data.tasks.filter(
+                        t=>data.progress[t.id]===true
+                    ).length
+                    :0,
+                renderedTasks:panel?.isConnected
+                    ?panel.querySelectorAll(
+                        "input[data-pt24-id]"
+                    ).length
+                    :0,
+                independentPanel:Boolean(
+                    panel?.isConnected &&
+                    data &&
+                    panel.parentElement===
+                        data.host.parentElement
+                ),
+                legacyHidden:!!legacy &&
+                    getComputedStyle(legacy).display==="none",
+                mounts,
+                updates,
+                errors
+            };
+        },
+
+        destroy() {
+
+            destroyed = true;
+
+            clearInterval(timer);
+
+            W.removeEventListener(
+                "hashchange",sync,true
+            );
+
+            W.removeEventListener(
+                "pageshow",sync
+            );
+
+            W.removeEventListener(
+                "edupath:progress-updated",
+                onProgress
+            );
+
+            panel?.remove();
+
+            hideLegacy(false);
+
+            delete W.EduPathProgressTasksV24;
+        }
+    };
+
+    sync();
+
+})();
+'@
+
+try {
+
+    [IO.File]::WriteAllText($Js,$JsText,$Utf8)
+    [IO.File]::WriteAllText($Css,$CssText,$Utf8)
+
+    $NewHtml = $OriginalHtml
+
+    $NewHtml = [regex]::Replace(
+        $NewHtml,
+        '(?is)<link\b[^>]*href=["''][^"'']*eaut_progress_stable_v24\.css[^"'']*["''][^>]*>',
+        ''
+    )
+
+    $NewHtml = [regex]::Replace(
+        $NewHtml,
+        '(?is)<script\b[^>]*src=["''][^"'']*eaut_progress_stable_v24\.js[^"'']*["''][^>]*>\s*</script>',
+        ''
+    )
+
+    $CssRef = '<link rel="stylesheet" href="css/eaut_progress_stable_v24.css?v=2407FIX8">'
+
+    $JsRef = '<script src="js/eaut_progress_stable_v24.js?v=2407FIX8"></script>'
+
+    $NewHtml = $NewHtml.Replace(
+        "</head>",
+        "$CssRef`r`n</head>"
+    )
+
+    $NewHtml = $NewHtml.Replace(
+        "</body>",
+        "$JsRef`r`n</body>"
+    )
+
+    [IO.File]::WriteAllText(
+        $Html,$NewHtml,$Utf8
+    )
+
+    $Checks = [ordered]@{
+        Backup_Created = Test-Path (
+            Join-Path $Backup "eaut.html"
+        )
+
+        JS_Created = Test-Path $Js
+
+        CSS_Created = Test-Path $Css
+
+        Official_Version = $JsText.Contains(
+            "24.07.D.FIX8"
+        )
+
+        Preview_Disabled = $JsText.Contains(
+            "preview:false"
+        )
+
+        Unique_JS_Reference = (
+            [regex]::Matches(
+                $NewHtml,
+                'eaut_progress_stable_v24\.js'
+            ).Count -eq 1
+        )
+
+        Unique_CSS_Reference = (
+            [regex]::Matches(
+                $NewHtml,
+                'eaut_progress_stable_v24\.css'
+            ).Count -eq 1
+        )
+
+        Owner_Guard = $JsText.Contains(
+            "S.studentId"
+        )
+
+        Stable_Mount = $JsText.Contains(
+            "afterend"
+        )
+
+        Progress_API = $JsText.Contains(
+            "E.setCompleted"
+        )
+
+        Legacy_Hide_Rule = $CssText.Contains(
+            "data-ep-progress-stable"
+        )
+
+        No_Fixed_Plan = (
+            $JsText -notmatch 'plan_7f0472ac'
+        )
+
+        No_Preview_Dependency = (
+            $JsText -notmatch 'EduPathVerifiedTasksV24'
+        )
+
+        No_Forced_Scroll = (
+            $JsText -notmatch 'scrollTo\(|scrollIntoView\('
+        )
+    }
+
+    $Results = foreach ($Item in $Checks.GetEnumerator()) {
+
+        [PSCustomObject]@{
+            Test = $Item.Key
+            Status = if ($Item.Value) {
+                "PASS"
+            } else {
+                "FAIL"
+            }
+        }
+    }
+
+    $Results | Format-Table -AutoSize
+
+    $Failed = @(
+        $Results | Where-Object Status -eq "FAIL"
+    ).Count
+
+    if ($Failed -gt 0) {
+        throw "Static verification failed"
+    }
+
+    $Node = Get-Command node -ErrorAction SilentlyContinue
+
+    if ($Node) {
+
+        & $Node.Source --check $Js
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "JavaScript syntax check failed"
+        }
+
+        Write-Host "PASS - JS syntax" `
+            -ForegroundColor Green
+
+    } else {
+
+        Write-Host "WARN - Node.js unavailable; runtime verification required" `
+            -ForegroundColor Yellow
+    }
+
+    $Audit = [ordered]@{
+        Version = $Version
+        Timestamp = $Stamp
+        Backup = $Backup
+        Files = @($Html,$Js,$Css)
+        Checks = $Results
+        RuntimeVerified = $false
+        SQLiteModified = $false
+    }
+
+    $AuditPath = Join-Path $Backup "audit.json"
+
+    $Audit | ConvertTo-Json -Depth 6 |
+        Set-Content -LiteralPath $AuditPath -Encoding UTF8
+
+    Write-Host ""
+    Write-Host "RESULT: PASS 14/14 STATIC CHECKS" `
+        -ForegroundColor Green
+
+    Write-Host "VERSION: $Version"
+    Write-Host "BACKUP: $Backup"
+    Write-Host "AUDIT: $AuditPath"
+
+    Write-Host "WARN - Runtime verification pending" `
+        -ForegroundColor Yellow
+
+} catch {
+
+    Copy-Item -LiteralPath (
+        Join-Path $Backup "eaut.html"
+    ) -Destination $Html -Force
+
+    if ($HadJs) {
+
+        Copy-Item -LiteralPath (
+            Join-Path $Backup "eaut_progress_stable_v24.js"
+        ) -Destination $Js -Force
+
+    } else {
+
+        Remove-Item -LiteralPath $Js `
+            -Force -ErrorAction SilentlyContinue
+    }
+
+    if ($HadCss) {
+
+        Copy-Item -LiteralPath (
+            Join-Path $Backup "eaut_progress_stable_v24.css"
+        ) -Destination $Css -Force
+
+    } else {
+
+        Remove-Item -LiteralPath $Css `
+            -Force -ErrorAction SilentlyContinue
+    }
+
+    Write-Host "FAIL - Installation rolled back" `
+        -ForegroundColor Red
+
+    throw
+}
+
+/* EP_PROGRESS_VISUAL_BEGIN */
+
+/* Independent Anti-Flicker */
+
+html[data-ep-progress-guard-v24="true"]
+#epProgressDashboard {
+    display: none !important;
+}
+
+/* Progress Panel */
+
+#epProgressTasksV24 {
+    --pt-surface: #ffffff;
+    --pt-inner: #f8fafc;
+    --pt-border: #e2e8f0;
+    --pt-text: #1e293b;
+    --pt-muted: #64748b;
+    --pt-accent: #7164dc;
+    --pt-success: #15803d;
+
+    margin-top: 24px;
+    padding: 22px;
+    background: var(--pt-surface);
+    color: var(--pt-text);
+    border: 1px solid var(--pt-border);
+    border-radius: 16px;
+    box-sizing: border-box;
+    overflow-anchor: none;
+}
+
+html[data-ep-theme="dark"]
+#epProgressTasksV24 {
+    --pt-surface: #202534;
+    --pt-inner: #292f40;
+    --pt-border: #3b4356;
+    --pt-text: #edf0f7;
+    --pt-muted: #aab5c9;
+    --pt-accent: #b4a7ff;
+    --pt-success: #81c99c;
+}
+
+#epProgressTasksV24 * {
+    box-sizing: border-box;
+}
+
+#epProgressTasksV24 > h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--pt-text);
+}
+
+#epProgressTasksV24 .pt-subtitle {
+    margin: 0 0 20px;
+    color: var(--pt-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#epProgressTasksV24 .pt-metrics {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+#epProgressTasksV24 .pt-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px;
+    border: 1px solid var(--pt-border);
+    border-radius: 12px;
+    background: var(--pt-inner);
+}
+
+#epProgressTasksV24 .pt-metric span {
+    font-size: 12px;
+    color: var(--pt-muted);
+}
+
+#epProgressTasksV24 .pt-metric strong {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--pt-accent);
+    font-variant-numeric: tabular-nums;
+}
+
+#epProgressTasksV24 > details {
+    display: block;
+    margin: 0 0 12px;
+    padding: 0;
+    border: 1px solid var(--pt-border);
+    border-radius: 12px;
+    background: var(--pt-inner);
+    overflow: hidden;
+}
+
+#epProgressTasksV24 summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 54px;
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--pt-text);
+}
+
+#epProgressTasksV24 summary::-webkit-details-marker {
+    display: none;
+}
+
+#epProgressTasksV24 summary::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid var(--pt-accent);
+    border-bottom: 2px solid var(--pt-accent);
+    transform: rotate(-45deg);
+    flex-shrink: 0;
+}
+
+#epProgressTasksV24 details[open]
+> summary::before {
+    transform: rotate(45deg);
+}
+
+#epProgressTasksV24 .pt-week-count {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--pt-muted);
+}
+
+#epProgressTasksV24 .pt-track {
+    height: 6px;
+    margin: 0 16px 14px;
+    background: var(--pt-border);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#epProgressTasksV24 .pt-fill {
+    height: 100%;
+    background: var(--pt-accent);
+    border-radius: inherit;
+}
+
+#epProgressTasksV24 .pt-task {
+    display: grid;
+    grid-template-columns: 20px minmax(0,1fr);
+    align-items: start;
+    gap: 12px;
+    margin: 0 14px 12px;
+    padding: 16px;
+    border: 1px solid var(--pt-border);
+    border-radius: 10px;
+    background: var(--pt-surface);
+    cursor: pointer;
+}
+
+#epProgressTasksV24 .pt-task input {
+    width: 17px;
+    height: 17px;
+    margin: 2px 0 0;
+    accent-color: var(--pt-accent);
+    cursor: pointer;
+}
+
+#epProgressTasksV24 .pt-skill {
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--pt-accent);
+}
+
+#epProgressTasksV24 .pt-title {
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--pt-text);
+}
+
+#epProgressTasksV24 .pt-objective {
+    margin-top: 7px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--pt-muted);
+}
+
+#epProgressTasksV24 .pt-status {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--pt-muted);
+}
+
+#epProgressTasksV24
+.pt-task[data-completed="true"] {
+    border-color: var(--pt-success);
+}
+
+#epProgressTasksV24
+.pt-task[data-completed="true"]
+.pt-status {
+    color: var(--pt-success);
+}
+
+@media(max-width:600px) {
+
+    #epProgressTasksV24 {
+        padding: 14px;
+    }
+
+    #epProgressTasksV24 .pt-metrics {
+        grid-template-columns: 1fr;
+    }
+
+    #epProgressTasksV24 .pt-task {
+        padding: 12px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+
+/* EP_PROGRESS_VISUAL_END */
+
+/* EP_UNIFIED_PROGRESS_THEME_BEGIN */
+/* EduPath AI - Version 24.08.D */
+
+#epUnifiedLegacyProgressV2 {
+    --up-surface: #ffffff;
+    --up-inner: #f8fafc;
+    --up-border: #e2e8f0;
+    --up-text: #1e293b;
+    --up-muted: #64748b;
+    --up-accent: #7164dc;
+
+    padding: 22px;
+    border: 1px solid var(--up-border);
+    border-radius: 16px;
+    background: var(--up-surface);
+    color: var(--up-text);
+    box-sizing: border-box;
+    overflow-anchor: none;
+}
+
+html[data-ep-theme="dark"]
+#epUnifiedLegacyProgressV2 {
+    --up-surface: #202534;
+    --up-inner: #292f40;
+    --up-border: #3b4356;
+    --up-text: #edf0f7;
+    --up-muted: #aab5c9;
+    --up-accent: #b4a7ff;
+}
+
+#epUnifiedLegacyProgressV2 > h2 {
+    color: var(--up-text) !important;
+    margin: 0 0 8px;
+}
+
+#epUnifiedLegacyProgressV2 > p {
+    color: var(--up-muted) !important;
+    margin: 0 0 20px;
+    font-size: 13px;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-stats {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px;
+    border: 1px solid var(--up-border) !important;
+    border-radius: 12px;
+    background: var(--up-inner) !important;
+    box-shadow: none !important;
+    min-width: 0;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-stat span {
+    color: var(--up-muted) !important;
+    font-size: 12px;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-stat strong {
+    color: var(--up-accent) !important;
+    font-size: 24px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-panel {
+    background: var(--up-inner) !important;
+    border: 1px solid var(--up-border) !important;
+    border-radius: 12px;
+    padding: 18px;
+    color: var(--up-text) !important;
+    box-shadow: none !important;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-panel h3 {
+    color: var(--up-text) !important;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 16px;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-panel h3:not(:first-child) {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--up-border);
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-week {
+    margin: 0 0 16px;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-week span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: var(--up-text) !important;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-track {
+    height: 8px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--up-border) !important;
+}
+
+#epUnifiedLegacyProgressV2
+.ep-progress-fill {
+    height: 100%;
+    border-radius: inherit;
+    background: var(--up-accent) !important;
+    background-image: none !important;
+    transition: none !important;
+}
+
+@media(max-width:900px) {
+    #epUnifiedLegacyProgressV2
+    .ep-progress-stats {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:600px) {
+    #epUnifiedLegacyProgressV2 {
+        padding: 14px;
+    }
+
+    #epUnifiedLegacyProgressV2
+    .ep-progress-stat {
+        padding: 12px;
+    }
+}
+
+/* EP_UNIFIED_PROGRESS_THEME_END */

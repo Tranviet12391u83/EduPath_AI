@@ -1,0 +1,478 @@
+﻿EDUPATH AI - PROGRESS INTEGRATION SOURCE AUDIT
+
+===== js\eaut_progress.js : 1 - 120 =====
+   1: (function () {
+   2:     "use strict";
+   3: 
+   4:     const PREFIX = "edupath_eaut_progress_v1:";
+   5: 
+   6:     function createPlanId(payload, roadmap) {
+   7:         const identity = {
+   8:             payload: payload,
+   9:             duration_weeks: roadmap.duration_weeks,
+  10:             weekly_hours: roadmap.weekly_hours,
+  11:             weeks: (roadmap.weeks || []).map(week => ({
+  12:                 week: week.week,
+  13:                 activities: (week.activities || []).map(activity => ({
+  14:                     skill_id: activity.skill_id,
+  15:                     skill_name: activity.skill_name,
+  16:                     topic: activity.topic,
+  17:                     activity: activity.activity,
+  18:                     hours: activity.hours
+  19:                 }))
+  20:             }))
+  21:         };
+  22: 
+  23:         const json = JSON.stringify(identity);
+  24:         const bytes = new TextEncoder().encode(json);
+  25: 
+  26:         let hash = 2166136261;
+  27: 
+  28:         for (const byte of bytes) {
+  29:             hash ^= byte;
+  30:             hash = Math.imul(hash, 16777619);
+  31:         }
+  32: 
+  33:         return "plan_" + (hash >>> 0).toString(16).padStart(8, "0");
+  34:     }
+  35: 
+  36:     function storageKey(planId) {
+  37:         return PREFIX + planId;
+  38:     }
+  39: 
+  40:     function load(planId) {
+  41:         try {
+  42:             const raw = localStorage.getItem(storageKey(planId));
+  43: 
+  44:             if (!raw) {
+  45:                 return {};
+  46:             }
+  47: 
+  48:             const value = JSON.parse(raw);
+  49: 
+  50:             if (!value || typeof value !== "object" ||
+  51:                 Array.isArray(value)) {
+  52:                 return {};
+  53:             }
+  54: 
+  55:             const result = {};
+  56: 
+  57:             for (const [key, completed] of Object.entries(value)) {
+  58:                 if (completed === true) {
+  59:                     result[key] = true;
+  60:                 }
+  61:             }
+  62: 
+  63:             return result;
+  64:         } catch (error) {
+  65:             console.warn("Progress load failed:", error);
+  66:             return {};
+  67:         }
+  68:     }
+  69: 
+  70:     function save(planId, progress) {
+  71:         try {
+  72:             localStorage.setItem(
+  73:                 storageKey(planId),
+  74:                 JSON.stringify(progress)
+  75:             );
+  76:             return true;
+  77:         } catch (error) {
+  78:             console.warn("Progress save failed:", error);
+  79:             return false;
+  80:         }
+  81:     }
+  82: 
+  83:     function setCompleted(planId, activityId, completed) {
+  84:         const progress = load(planId);
+  85: 
+  86:         if (completed === true) {
+  87:             progress[activityId] = true;
+  88:         } else {
+  89:             delete progress[activityId];
+  90:         }
+  91: 
+  92:         return save(planId, progress);
+  93:     }
+  94: 
+  95:     function isCompleted(planId, activityId) {
+  96:         return load(planId)[activityId] === true;
+  97:     }
+  98: 
+  99:     function calculate(completedCount, totalCount) {
+ 100:         if (!Number.isFinite(totalCount) || totalCount <= 0) {
+ 101:             return 0;
+ 102:         }
+ 103: 
+ 104:         const completed = Math.max(
+ 105:             0,
+ 106:             Math.min(completedCount, totalCount)
+ 107:         );
+ 108: 
+ 109:         return Math.round((completed / totalCount) * 100);
+ 110:     }
+ 111: 
+ 112:     window.EduPathProgress = Object.freeze({
+ 113:         createPlanId,
+ 114:         load,
+ 115:         save,
+ 116:         setCompleted,
+ 117:         isCompleted,
+ 118:         calculate
+ 119:     });
+ 120: })();
+
+===== js\eaut_it_form.js : 190 - 301 =====
+ 190:                 throw new Error("API HTTP " + response.status);
+ 191:             }
+ 192: 
+ 193:             const roadmap = await response.json();
+ 194: 
+ 195:             if (
+ 196:                 roadmap.major_id !== "IT" ||
+ 197:                 !Array.isArray(roadmap.weeks)
+ 198:             ) {
+ 199:                 throw new Error("Invalid IT roadmap response");
+ 200:             }
+ 201: 
+ 202:             get("itResultTitle").textContent =
+ 203:                 "Lộ trình CNTT cá nhân hóa";
+ 204: 
+ 205:             const summary = get("itResultSummary");
+ 206:             const skills = get("itSelectedSkills");
+ 207:             const weeks = get("itWeeks");
+ 208: 
+ 209:             summary.replaceChildren();
+ 210:             skills.replaceChildren();
+ 211:             weeks.replaceChildren();
+ 212: 
+ 213:             addText(
+ 214:                 summary, "p",
+ 215:                 "Thời lượng: " +
+ 216:                 roadmap.duration_weeks +
+ 217:                 " tuần | " +
+ 218:                 roadmap.weekly_hours +
+ 219:                 " giờ/tuần"
+ 220:             );
+ 221: 
+ 222:             addText(
+ 223:                 skills, "h3",
+ 224:                 "Kỹ năng ưu tiên"
+ 225:             );
+ 226: 
+ 227:             const selectedSkills = Array.isArray(
+ 228:                 roadmap.selected_skills
+ 229:             ) ? roadmap.selected_skills : [];
+ 230: 
+ 231:             const skillList = document.createElement("ul");
+ 232: 
+ 233:             for (const skill of selectedSkills) {
+ 234:                 const name = typeof skill === "string"
+ 235:                     ? skill
+ 236:                     : skill.skill_name || skill.skill_id || "";
+ 237: 
+ 238:                 addText(skillList, "li", name);
+ 239:             }
+ 240: 
+ 241:             skills.appendChild(skillList);
+ 242: 
+ 243:             for (const week of roadmap.weeks) {
+ 244:                 const card = document.createElement("div");
+ 245:                 card.className = "eaut-week-card";
+ 246: 
+ 247:                 addText(
+ 248:                     card, "h3",
+ 249:                     "Tuần " +
+ 250:                     (week.week ?? week.week_number ?? "")
+ 251:                 );
+ 252: 
+ 253:                 const activities = Array.isArray(
+ 254:                     week.activities
+ 255:                 ) ? week.activities : [];
+ 256: 
+ 257:                 for (const activity of activities) {
+ 258:                     const item = document.createElement("div");
+ 259:                     item.className = "eaut-activity";
+ 260: 
+ 261:                     addText(
+ 262:                         item, "h4",
+ 263:                         activity.skill_name ||
+ 264:                         activity.skill_id ||
+ 265:                         "Hoạt động học tập"
+ 266:                     );
+ 267: 
+ 268:                     for (const [title, field] of [
+ 269:                         ["Chủ đề", "topic"],
+ 270:                         ["Hoạt động", "activity"],
+ 271:                         ["Mục tiêu", "learning_objective"],
+ 272:                         ["Thực hành", "learning_activity"],
+ 273:                         ["Sản phẩm", "deliverable"],
+ 274:                         ["Đánh giá", "assessment_criteria"]
+ 275:                     ]) {
+ 276:                         if (activity[field]) {
+ 277:                             addText(
+ 278:                                 item, "p",
+ 279:                                 title + ": " + activity[field]
+ 280:                             );
+ 281:                         }
+ 282:                     }
+ 283: 
+ 284:                     card.appendChild(item);
+ 285:                 }
+ 286: 
+ 287:                 weeks.appendChild(card);
+ 288:             }
+ 289: 
+ 290:             resultSection.hidden = false;
+ 291:             status.textContent =
+ 292:                 "Đã tạo lộ trình CNTT thành công.";
+ 293: 
+ 294:         } catch (error) {
+ 295:             status.textContent =
+ 296:                 "Lỗi tạo lộ trình: " +
+ 297:                 error.message;
+ 298:             console.error(error);
+ 299:         }
+ 300:     });
+ 301: });
+
+===== js\eaut_form.js : 245 - 330 =====
+ 245:             }
+ 246: 
+ 247:             addText(weeks, "h3", "Kế hoạch từng tuần");
+ 248: 
+ 249:             
+ 250:             const progressManager = window.EduPathProgress;
+ 251: 
+ 252:             if (!progressManager) {
+ 253:                 throw new Error("Progress manager unavailable");
+ 254:             }
+ 255: 
+ 256:             const progressPlanId = progressManager.createPlanId(
+ 257:                 payload,
+ 258:                 data
+ 259:             );
+ 260: 
+ 261:             
+ 262:             const overallContainer = document.createElement("div");
+ 263:             overallContainer.className = "thermal-overall-progress";
+ 264:             overallContainer.style.padding = "20px";
+ 265:             overallContainer.style.margin = "20px 0";
+ 266:             overallContainer.style.border = "1px solid #dbeafe";
+ 267:             overallContainer.style.borderRadius = "18px";
+ 268:             overallContainer.style.backgroundColor = "#f8fbff";
+ 269: 
+ 270:             const overallHeading = document.createElement("h3");
+ 271:             overallHeading.textContent =
+ 272:                 "Tiến độ toàn bộ lộ trình";
+ 273: 
+ 274:             const overallInfo = document.createElement("div");
+ 275:             overallInfo.style.display = "flex";
+ 276:             overallInfo.style.justifyContent = "space-between";
+ 277:             overallInfo.style.marginBottom = "10px";
+ 278: 
+ 279:             const overallCount = document.createElement("span");
+ 280:             const overallPercent = document.createElement("strong");
+ 281: 
+ 282:             overallInfo.appendChild(overallCount);
+ 283:             overallInfo.appendChild(overallPercent);
+ 284: 
+ 285:             const overallTrack = document.createElement("div");
+ 286:             overallTrack.style.height = "12px";
+ 287:             overallTrack.style.borderRadius = "999px";
+ 288:             overallTrack.style.backgroundColor = "#dbeafe";
+ 289:             overallTrack.style.overflow = "hidden";
+ 290: 
+ 291:             const overallFill = document.createElement("div");
+ 292:             overallFill.style.height = "100%";
+ 293:             overallFill.style.width = "0%";
+ 294:             overallFill.style.backgroundColor = "#2563eb";
+ 295:             overallFill.style.borderRadius = "999px";
+ 296:             overallFill.style.transition = "width 0.2s ease";
+ 297: 
+ 298:             overallTrack.appendChild(overallFill);
+ 299:             overallContainer.appendChild(overallHeading);
+ 300:             overallContainer.appendChild(overallInfo);
+ 301:             overallContainer.appendChild(overallTrack);
+ 302: 
+ 303:             weeks.appendChild(overallContainer);
+ 304: 
+ 305:             const allActivityIds = [];
+ 306: 
+ 307:             function updateOverallProgress() {
+ 308:                 const total = allActivityIds.length;
+ 309: 
+ 310:                 const completed = allActivityIds.filter(
+ 311:                     id => progressManager.isCompleted(
+ 312:                         progressPlanId,
+ 313:                         id
+ 314:                     )
+ 315:                 ).length;
+ 316: 
+ 317:                 const percent = progressManager.calculate(
+ 318:                     completed,
+ 319:                     total
+ 320:                 );
+ 321: 
+ 322:                 overallCount.textContent =
+ 323:                     completed + "/" + total +
+ 324:                     " hoạt động hoàn thành";
+ 325: 
+ 326:                 overallPercent.textContent = percent + "%";
+ 327:                 overallFill.style.width = percent + "%";
+ 328:             }
+ 329: 
+ 330:             for (const week of data.weeks) {
+
+===== js\eaut_form.js : 380 - 505 =====
+ 380: 
+ 381:                 card.appendChild(progressContainer);
+ 382: 
+ 383:                 const weekActivityIds = [];
+ 384: 
+ 385:                 function updateWeekProgress() {
+ 386:                     const total = weekActivityIds.length;
+ 387:                     const completed = weekActivityIds.filter(
+ 388:                         id => progressManager.isCompleted(
+ 389:                             progressPlanId,
+ 390:                             id
+ 391:                         )
+ 392:                     ).length;
+ 393: 
+ 394:                     const percent = progressManager.calculate(
+ 395:                         completed,
+ 396:                         total
+ 397:                     );
+ 398: 
+ 399:                     progressCount.textContent =
+ 400:                         completed + "/" + total +
+ 401:                         " ho\u1ea1t \u0111\u1ed9ng ho\u00e0n th\u00e0nh";
+ 402: 
+ 403:                     progressPercent.textContent = percent + "%";
+ 404:                     progressFill.style.width = percent + "%";
+ 405:                 }
+ 406: 
+ 407:                 for (const [activityIndex, activity] of
+ 408:                     week.activities.entries()) {
+ 409:                     const item = document.createElement("div");
+ 410:                     item.style.marginTop = "16px";
+ 411: 
+ 412:                     addText(
+ 413:                         item,
+ 414:                         "h4",
+ 415:                         activity.skill_name +
+ 416:                         " (" + activity.hours + " giờ)"
+ 417:                     );
+ 418: 
+ 419:                     addText(
+ 420:                         item,
+ 421:                         "p",
+ 422:                         "Chủ đề: " + activity.topic
+ 423:                     );
+ 424: 
+ 425:                     addText(
+ 426:                         item,
+ 427:                         "p",
+ 428:                         "Hoạt động: " + activity.activity
+ 429:                     );
+ 430: 
+ 431:                     addText(
+ 432:                         item,
+ 433:                         "p",
+ 434:                         "Sản phẩm: " + activity.deliverable
+ 435:                     );
+ 436: 
+ 437:                     // Assessment details from the roadmap API.
+ 438:                     const assessmentFields = [
+ 439:                         ["Mục tiêu học tập", "learning_objective"],
+ 440:                         ["Hoạt động học tập chi tiết", "learning_activity"],
+ 441:                         ["Sản phẩm đánh giá", "assessment_deliverable"],
+ 442:                         ["Tiêu chí đánh giá", "assessment_criteria"]
+ 443:                     ];
+ 444: 
+ 445:                     const assessmentBox = document.createElement("div");
+ 446:                     assessmentBox.className = "thermal-assessment-box";
+ 447:                     assessmentBox.style.marginTop = "12px";
+ 448:                     assessmentBox.style.padding = "16px";
+ 449:                     assessmentBox.style.borderRadius = "14px";
+ 450:                     assessmentBox.style.backgroundColor = "#f8fafc";
+ 451:                     assessmentBox.style.border = "1px solid #e7eaf0";
+ 452: 
+ 453:                     for (const [label, key] of assessmentFields) {
+ 454:                         const value = activity[key];
+ 455: 
+ 456:                         if (typeof value !== "string" || !value.trim()) {
+ 457:                             continue;
+ 458:                         }
+ 459: 
+ 460:                         const detail = document.createElement("div");
+ 461:                         detail.className = "thermal-assessment-detail";
+ 462:                         detail.style.marginBottom = "12px";
+ 463: 
+ 464:                         const heading = document.createElement("strong");
+ 465:                         heading.textContent = label;
+ 466:                         heading.style.display = "block";
+ 467:                         heading.style.marginBottom = "5px";
+ 468: 
+ 469:                         const content = document.createElement("p");
+ 470:                         content.textContent = value;
+ 471:                         content.style.margin = "0";
+ 472:                         content.style.lineHeight = "1.6";
+ 473:                         content.style.overflowWrap = "anywhere";
+ 474: 
+ 475:                         detail.appendChild(heading);
+ 476:                         detail.appendChild(content);
+ 477:                         assessmentBox.appendChild(detail);
+ 478:                     }
+ 479: 
+ 480:                     if (assessmentBox.childElementCount > 0) {
+ 481:                         item.appendChild(assessmentBox);
+ 482:                     }
+ 483: 
+ 484:                     
+ 485:                     const activityId =
+ 486:                         "W" + week.week + "_A" + (activityIndex + 1);
+ 487: 
+ 488:                     weekActivityIds.push(activityId);
+ 489:                     allActivityIds.push(activityId);
+ 490: 
+ 491:                     const progressLabel = document.createElement("label");
+ 492:                     progressLabel.className = "thermal-progress-label";
+ 493:                     progressLabel.style.display = "flex";
+ 494:                     progressLabel.style.alignItems = "center";
+ 495:                     progressLabel.style.gap = "10px";
+ 496:                     progressLabel.style.marginTop = "14px";
+ 497:                     progressLabel.style.cursor = "pointer";
+ 498: 
+ 499:                     const progressCheckbox = document.createElement("input");
+ 500:                     progressCheckbox.type = "checkbox";
+ 501:                     progressCheckbox.className = "thermal-progress-checkbox";
+ 502: 
+ 503:                     progressCheckbox.checked =
+ 504:                         progressManager.isCompleted(
+ 505:                             progressPlanId,
+
+===== eaut.html : 135 - 157 =====
+ 135:                role="status"
+ 136:                aria-live="polite"></p>
+ 137:         </section>
+ 138: 
+ 139:         <section id="itRoadmapResult"
+ 140:                  class="eaut-card"
+ 141:                  hidden
+ 142:                  style="margin-top:24px;">
+ 143:             <h2 id="itResultTitle"></h2>
+ 144:             <div id="itResultSummary"></div>
+ 145:             <div id="itSelectedSkills"></div>
+ 146:             <div id="itWeeks"></div>
+ 147:         </section>
+ 148:         <!-- IT ASSESSMENT: END -->
+ 149: 
+ 150:     </main>
+ 151: 
+ 152:     <script src="js/eaut.js"></script>
+ 153:     <script src="js/eaut_progress.js"></script>
+ 154: <script src="js/eaut_form.js"></script>
+ 155:     <script src="js/eaut_it_form.js"></script>
+ 156: </body>
+ 157: </html>

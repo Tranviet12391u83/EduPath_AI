@@ -1,0 +1,410 @@
+{
+  "Version": "25.01.C.FIX3",
+  "Status": "PASS",
+  "Pass": 96,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 96,
+  "VerifiedMappings": 20,
+  "ExactMappings": 15,
+  "ExplicitAliases": 5,
+  "UnresolvedMappings": 0,
+  "DuplicateMappings": 0,
+  "BidirectionalMappingVerified": true,
+  "MappingComplete": true,
+  "AIFlagSupported": 2,
+  "AIFlagNotSupported": 18,
+  "AIFlagUnknown": 0,
+  "ProductionMappingInstalled": false,
+  "RuntimeAllMajorsVerified": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_C_FIX3_20261125_193446_327853",
+  "Tests": [
+    {
+      "Test": "Data_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FIX1_Version_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FIX1_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FIX1_15_Exact_Mappings",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FIX1_5_Unresolved_Mappings",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_IDs_Match_FIX1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_Codes_Match_FIX1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalogs_Identical",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_All_Active",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Query_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Snapshot_Current",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_20_Active_Programs",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_IT",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_IT",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_MECH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_MECH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_AUTO",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_AUTO",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_CONTROL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_CONTROL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ELECTRIC",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_ELECTRIC",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_CIVIL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_CIVIL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_FOOD",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_FOOD",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_BANKING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_BANKING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ACCOUNTING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_ACCOUNTING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_LAW",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_LAW",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ENGLISH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_ENGLISH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_HOTEL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_HOTEL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_PHARMACY",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_PHARMACY",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_NURSING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_NURSING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_15_Preserved",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_THERMAL_Source_Name",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_THERMAL_SQLite_Record",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_THERMAL_ProgramType",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_THERMAL_Evidence",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_THERMAL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_BUSINESS_Source_Name",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_BUSINESS_SQLite_Record",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_BUSINESS_ProgramType",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_BUSINESS_Evidence",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_FOOD_BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_NUTRITION_Source_Name",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_NUTRITION_SQLite_Record",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_NUTRITION_ProgramType",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_FOOD_NUTRITION_Evidence",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_FOOD_NUTRITION",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_MARKETING_Source_Name",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_MARKETING_SQLite_Record",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_MARKETING_ProgramType",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_MARKETING_Evidence",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_MARKETING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_TOURISM_Source_Name",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_TOURISM_SQLite_Record",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_TOURISM_ProgramType",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_TOURISM_Evidence",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Collision_TOURISM",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Mapped",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_JSON_IDs_Covered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_SQLite_Codes_Covered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Forward_Mapping_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reverse_Mapping_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Bidirectional_Roundtrip_20_Of_20",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_Match_Count_15",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Explicit_Alias_Count_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_AI_Flags_Known",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Supported_AI_Modules_Declared",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_AI_Flag_Baseline_2_18",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_JSON_Roundtrip",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_CSV_20_Rows",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_Report_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AI_Baseline_Report_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+/* EDUPATH UNIFIED ASSESSMENT V2350 */
+
+#epUnifiedAssessmentV2350 {
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 18px;
+    scroll-margin-top: 125px;
+    box-sizing: border-box;
+}
+
+html[data-ep-theme="dark"] #epUnifiedAssessmentV2350 {
+    background: #252b3b;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"] #epUnifiedAssessmentV2350 {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+#epUnifiedAssessmentV2350 h2 {
+    margin: 0 0 12px;
+    font-size: 22px;
+}
+
+#epUnifiedAssessmentV2350 .ep2350-selector {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid rgba(128,128,128,.35);
+    box-sizing: border-box;
+}
+
+html[data-ep-theme="dark"] .ep2350-selector {
+    background: #1b2230;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"] .ep2350-selector {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+#epUnifiedAssessmentV2350 [data-ep2350-inactive],
+#epUnifiedAssessmentV2350 .ep2350-original-selector {
+    display: none !important;
+}
+
+#epUnifiedAssessmentV2350 .ep2350-body > * {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 16px 0;
+}
+
+#epUnifiedAssessmentV2350 .ep2350-status {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgba(99,102,241,.12);
+    font-size: 13px;
+}
+
+#epUnifiedAssessmentV2350[data-ep2350-preview]
+.ep2350-status {
+    background: rgba(245,158,11,.14);
+}
+
+@media (max-width: 768px) {
+    #epUnifiedAssessmentV2350 {
+        padding: 16px;
+    }
+}

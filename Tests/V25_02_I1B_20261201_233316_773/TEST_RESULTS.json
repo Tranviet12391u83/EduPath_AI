@@ -1,0 +1,332 @@
+[
+  {
+    "No": 1,
+    "Test": "01 Project root",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 2,
+    "Test": "02 Python environment",
+    "Status": "PASS",
+    "Detail": "3.11.7"
+  },
+  {
+    "No": 3,
+    "Test": "03 SQLite database exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 4,
+    "Test": "04 Expected major catalog",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 5,
+    "Test": "05 Expected program codes",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 6,
+    "Test": "06 SQLite read-only connection",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 7,
+    "Test": "07 SQLite integrity",
+    "Status": "PASS",
+    "Detail": "['ok']"
+  },
+  {
+    "No": 8,
+    "Test": "08 SQLite quick check",
+    "Status": "PASS",
+    "Detail": "['ok']"
+  },
+  {
+    "No": 9,
+    "Test": "09 Database schema discovered",
+    "Status": "PASS",
+    "Detail": "Tables=11"
+  },
+  {
+    "No": 10,
+    "Test": "10 Database catalog mapping found",
+    "Status": "FAIL",
+    "Detail": "UNRESOLVED"
+  },
+  {
+    "No": 11,
+    "Test": "Database IT",
+    "Status": "FAIL",
+    "Detail": "None / EAUT001"
+  },
+  {
+    "No": 12,
+    "Test": "Database MECH",
+    "Status": "FAIL",
+    "Detail": "None / EAUT002"
+  },
+  {
+    "No": 13,
+    "Test": "Database AUTO",
+    "Status": "FAIL",
+    "Detail": "None / EAUT003"
+  },
+  {
+    "No": 14,
+    "Test": "Database THERMAL",
+    "Status": "FAIL",
+    "Detail": "None / EAUT004"
+  },
+  {
+    "No": 15,
+    "Test": "Database CONTROL",
+    "Status": "FAIL",
+    "Detail": "None / EAUT005"
+  },
+  {
+    "No": 16,
+    "Test": "Database ELECTRIC",
+    "Status": "FAIL",
+    "Detail": "None / EAUT006"
+  },
+  {
+    "No": 17,
+    "Test": "Database CIVIL",
+    "Status": "FAIL",
+    "Detail": "None / EAUT007"
+  },
+  {
+    "No": 18,
+    "Test": "Database FOOD",
+    "Status": "FAIL",
+    "Detail": "None / EAUT008"
+  },
+  {
+    "No": 19,
+    "Test": "Database FOOD_BUSINESS",
+    "Status": "FAIL",
+    "Detail": "None / EAUT009"
+  },
+  {
+    "No": 20,
+    "Test": "Database FOOD_NUTRITION",
+    "Status": "FAIL",
+    "Detail": "None / EAUT010"
+  },
+  {
+    "No": 21,
+    "Test": "Database BUSINESS",
+    "Status": "FAIL",
+    "Detail": "None / EAUT011"
+  },
+  {
+    "No": 22,
+    "Test": "Database MARKETING",
+    "Status": "FAIL",
+    "Detail": "None / EAUT012"
+  },
+  {
+    "No": 23,
+    "Test": "Database BANKING",
+    "Status": "FAIL",
+    "Detail": "None / EAUT013"
+  },
+  {
+    "No": 24,
+    "Test": "Database ACCOUNTING",
+    "Status": "FAIL",
+    "Detail": "None / EAUT014"
+  },
+  {
+    "No": 25,
+    "Test": "Database LAW",
+    "Status": "FAIL",
+    "Detail": "None / EAUT015"
+  },
+  {
+    "No": 26,
+    "Test": "Database ENGLISH",
+    "Status": "FAIL",
+    "Detail": "None / EAUT016"
+  },
+  {
+    "No": 27,
+    "Test": "Database HOTEL",
+    "Status": "FAIL",
+    "Detail": "None / EAUT017"
+  },
+  {
+    "No": 28,
+    "Test": "Database TOURISM",
+    "Status": "FAIL",
+    "Detail": "None / EAUT018"
+  },
+  {
+    "No": 29,
+    "Test": "Database PHARMACY",
+    "Status": "FAIL",
+    "Detail": "None / EAUT019"
+  },
+  {
+    "No": 30,
+    "Test": "Database NURSING",
+    "Status": "FAIL",
+    "Detail": "None / EAUT020"
+  },
+  {
+    "No": 31,
+    "Test": "Backend IT",
+    "Status": "PASS",
+    "Detail": "EAUT001 / EAUT001"
+  },
+  {
+    "No": 32,
+    "Test": "Backend MECH",
+    "Status": "PASS",
+    "Detail": "EAUT002 / EAUT002"
+  },
+  {
+    "No": 33,
+    "Test": "Backend AUTO",
+    "Status": "PASS",
+    "Detail": "EAUT003 / EAUT003"
+  },
+  {
+    "No": 34,
+    "Test": "Backend THERMAL",
+    "Status": "PASS",
+    "Detail": "EAUT004 / EAUT004"
+  },
+  {
+    "No": 35,
+    "Test": "Backend CONTROL",
+    "Status": "PASS",
+    "Detail": "EAUT005 / EAUT005"
+  },
+  {
+    "No": 36,
+    "Test": "Backend ELECTRIC",
+    "Status": "PASS",
+    "Detail": "EAUT006 / EAUT006"
+  },
+  {
+    "No": 37,
+    "Test": "Backend CIVIL",
+    "Status": "PASS",
+    "Detail": "EAUT007 / EAUT007"
+  },
+  {
+    "No": 38,
+    "Test": "Backend FOOD",
+    "Status": "PASS",
+    "Detail": "EAUT008 / EAUT008"
+  },
+  {
+    "No": 39,
+    "Test": "Backend FOOD_BUSINESS",
+    "Status": "PASS",
+    "Detail": "EAUT009 / EAUT009"
+  },
+  {
+    "No": 40,
+    "Test": "Backend FOOD_NUTRITION",
+    "Status": "PASS",
+    "Detail": "EAUT010 / EAUT010"
+  },
+  {
+    "No": 41,
+    "Test": "Backend BUSINESS",
+    "Status": "PASS",
+    "Detail": "EAUT011 / EAUT011"
+  },
+  {
+    "No": 42,
+    "Test": "Backend MARKETING",
+    "Status": "PASS",
+    "Detail": "EAUT012 / EAUT012"
+  },
+  {
+    "No": 43,
+    "Test": "Backend BANKING",
+    "Status": "PASS",
+    "Detail": "EAUT013 / EAUT013"
+  },
+  {
+    "No": 44,
+    "Test": "Backend ACCOUNTING",
+    "Status": "PASS",
+    "Detail": "EAUT014 / EAUT014"
+  },
+  {
+    "No": 45,
+    "Test": "Backend LAW",
+    "Status": "PASS",
+    "Detail": "EAUT015 / EAUT015"
+  },
+  {
+    "No": 46,
+    "Test": "Backend ENGLISH",
+    "Status": "PASS",
+    "Detail": "EAUT016 / EAUT016"
+  },
+  {
+    "No": 47,
+    "Test": "Backend HOTEL",
+    "Status": "PASS",
+    "Detail": "EAUT017 / EAUT017"
+  },
+  {
+    "No": 48,
+    "Test": "Backend TOURISM",
+    "Status": "PASS",
+    "Detail": "EAUT018 / EAUT018"
+  },
+  {
+    "No": 49,
+    "Test": "Backend PHARMACY",
+    "Status": "PASS",
+    "Detail": "EAUT019 / EAUT019"
+  },
+  {
+    "No": 50,
+    "Test": "Backend NURSING",
+    "Status": "PASS",
+    "Detail": "EAUT020 / EAUT020"
+  },
+  {
+    "No": 51,
+    "Test": "51 Database SHA256 unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 52,
+    "Test": "52 SQLite WAL and journal unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 53,
+    "Test": "53 Backend source unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 54,
+    "Test": "54 Frontend source unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 55,
+    "Test": "55 Launcher unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  }
+]

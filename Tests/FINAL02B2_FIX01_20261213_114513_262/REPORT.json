@@ -1,0 +1,64 @@
+{
+  "AccountExists": true,
+  "Role": "advisor",
+  "Active": true,
+  "PasswordConfigured": true,
+  "AdvisorProfileExists": true,
+  "LoginLimitTables": [
+    "auth_login_limits"
+  ],
+  "Stage": "FINAL02B2_FIX01",
+  "Diagnosis": "REQUIRE_HTTP_ERROR_DIAGNOSTIC",
+  "Passed": 11,
+  "Failed": 0,
+  "Checks": [
+    {
+      "Check": "SQLite integrity",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Account schema valid",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Advisor account exists",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Correct advisor role",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Account active",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Password hash configured",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Argon2id password format",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Advisor profile exists",
+      "Status": "PASS"
+    },
+    {
+      "Check": "API available: /api/k14/auth/login",
+      "Status": "PASS"
+    },
+    {
+      "Check": "API available: /api/k14/auth/me",
+      "Status": "PASS"
+    },
+    {
+      "Check": "API available: /api/k14/auth/logout",
+      "Status": "PASS"
+    }
+  ],
+  "PasswordExported": false,
+  "PasswordHashExported": false,
+  "LoginAttempted": false,
+  "DatabaseWriteAttempted": false
+}

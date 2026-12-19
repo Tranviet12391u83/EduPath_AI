@@ -1,0 +1,2752 @@
+[
+  {
+    "major": "IT",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "IT",
+        "program_code": "EAUT001",
+        "engine": "LEGACY",
+        "scores": {
+          "IT01": 3,
+          "IT02": 3,
+          "IT03": 3,
+          "IT04": 3,
+          "IT05": 3,
+          "IT06": 3,
+          "IT07": 3,
+          "IT08": 3,
+          "IT09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "IT10": "Phát triển phần mềm và Web",
+          "IT11": "Củng cố kiến thức nền tảng",
+          "IT12": "Lập trình"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "IT",
+    "case": "MISSING_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "IT",
+    "case": "NULL_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "IT",
+    "case": "EMPTY_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "IT",
+    "case": "PARTIAL_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "IT",
+    "case": "INVALID_GOAL_VALUE",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Invalid goal choice: IT10"
+    }
+  },
+  {
+    "major": "IT",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MECH",
+        "program_code": "EAUT002",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MECH01": 3,
+          "MECH02": 3,
+          "MECH03": 3,
+          "MECH04": 3,
+          "MECH05": 3,
+          "MECH06": 3,
+          "MECH07": 3,
+          "MECH08": 3,
+          "MECH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "AUTO",
+        "program_code": "EAUT003",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "AUTO01": 3,
+          "AUTO02": 3,
+          "AUTO03": 3,
+          "AUTO04": 3,
+          "AUTO05": 3,
+          "AUTO06": 3,
+          "AUTO07": 3,
+          "AUTO08": 3,
+          "AUTO09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "THERMAL",
+        "program_code": "EAUT004",
+        "engine": "LEGACY",
+        "scores": {
+          "T01": 3,
+          "T02": 3,
+          "T03": 3,
+          "T04": 3,
+          "T05": 3,
+          "T06": 3,
+          "T07": 3,
+          "T08": 3,
+          "T09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {
+          "T10": "Điều hòa không khí và thông gió",
+          "T11": "Củng cố kiến thức cơ sở",
+          "T12": "Tính toán nhiệt"
+        },
+        "legacy_goal_values_verified": true,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "MISSING_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "NULL_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "EMPTY_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "PARTIAL_GOALS",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "INVALID_GOAL_VALUE",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Invalid goal choice: T10"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "Legacy goal choices are required"
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CONTROL",
+        "program_code": "EAUT005",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CONTROL01": 3,
+          "CONTROL02": 3,
+          "CONTROL03": 3,
+          "CONTROL04": 3,
+          "CONTROL05": 3,
+          "CONTROL06": 3,
+          "CONTROL07": 3,
+          "CONTROL08": 3,
+          "CONTROL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ELECTRIC",
+        "program_code": "EAUT006",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ELECTRIC01": 3,
+          "ELECTRIC02": 3,
+          "ELECTRIC03": 3,
+          "ELECTRIC04": 3,
+          "ELECTRIC05": 3,
+          "ELECTRIC06": 3,
+          "ELECTRIC07": 3,
+          "ELECTRIC08": 3,
+          "ELECTRIC09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "CIVIL",
+        "program_code": "EAUT007",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "CIVIL01": 3,
+          "CIVIL02": 3,
+          "CIVIL03": 3,
+          "CIVIL04": 3,
+          "CIVIL05": 3,
+          "CIVIL06": 3,
+          "CIVIL07": 3,
+          "CIVIL08": 3,
+          "CIVIL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD",
+        "program_code": "EAUT008",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD01": 3,
+          "FOOD02": 3,
+          "FOOD03": 3,
+          "FOOD04": 3,
+          "FOOD05": 3,
+          "FOOD06": 3,
+          "FOOD07": 3,
+          "FOOD08": 3,
+          "FOOD09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_BUSINESS",
+        "program_code": "EAUT009",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_BUSINESS01": 3,
+          "FOOD_BUSINESS02": 3,
+          "FOOD_BUSINESS03": 3,
+          "FOOD_BUSINESS04": 3,
+          "FOOD_BUSINESS05": 3,
+          "FOOD_BUSINESS06": 3,
+          "FOOD_BUSINESS07": 3,
+          "FOOD_BUSINESS08": 3,
+          "FOOD_BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "FOOD_NUTRITION",
+        "program_code": "EAUT010",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "FOOD_NUTRITION01": 3,
+          "FOOD_NUTRITION02": 3,
+          "FOOD_NUTRITION03": 3,
+          "FOOD_NUTRITION04": 3,
+          "FOOD_NUTRITION05": 3,
+          "FOOD_NUTRITION06": 3,
+          "FOOD_NUTRITION07": 3,
+          "FOOD_NUTRITION08": 3,
+          "FOOD_NUTRITION09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BUSINESS",
+        "program_code": "EAUT011",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BUSINESS01": 3,
+          "BUSINESS02": 3,
+          "BUSINESS03": 3,
+          "BUSINESS04": 3,
+          "BUSINESS05": 3,
+          "BUSINESS06": 3,
+          "BUSINESS07": 3,
+          "BUSINESS08": 3,
+          "BUSINESS09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "MARKETING",
+        "program_code": "EAUT012",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "MARKETING01": 3,
+          "MARKETING02": 3,
+          "MARKETING03": 3,
+          "MARKETING04": 3,
+          "MARKETING05": 3,
+          "MARKETING06": 3,
+          "MARKETING07": 3,
+          "MARKETING08": 3,
+          "MARKETING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "BANKING",
+        "program_code": "EAUT013",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "BANKING01": 3,
+          "BANKING02": 3,
+          "BANKING03": 3,
+          "BANKING04": 3,
+          "BANKING05": 3,
+          "BANKING06": 3,
+          "BANKING07": 3,
+          "BANKING08": 3,
+          "BANKING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ACCOUNTING",
+        "program_code": "EAUT014",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ACCOUNTING01": 3,
+          "ACCOUNTING02": 3,
+          "ACCOUNTING03": 3,
+          "ACCOUNTING04": 3,
+          "ACCOUNTING05": 3,
+          "ACCOUNTING06": 3,
+          "ACCOUNTING07": 3,
+          "ACCOUNTING08": 3,
+          "ACCOUNTING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "LAW",
+        "program_code": "EAUT015",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "LAW01": 3,
+          "LAW02": 3,
+          "LAW03": 3,
+          "LAW04": 3,
+          "LAW05": 3,
+          "LAW06": 3,
+          "LAW07": 3,
+          "LAW08": 3,
+          "LAW09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "ENGLISH",
+        "program_code": "EAUT016",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "ENGLISH01": 3,
+          "ENGLISH02": 3,
+          "ENGLISH03": 3,
+          "ENGLISH04": 3,
+          "ENGLISH05": 3,
+          "ENGLISH06": 3,
+          "ENGLISH07": 3,
+          "ENGLISH08": 3,
+          "ENGLISH09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "HOTEL",
+        "program_code": "EAUT017",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "HOTEL01": 3,
+          "HOTEL02": 3,
+          "HOTEL03": 3,
+          "HOTEL04": 3,
+          "HOTEL05": 3,
+          "HOTEL06": 3,
+          "HOTEL07": 3,
+          "HOTEL08": 3,
+          "HOTEL09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "TOURISM",
+        "program_code": "EAUT018",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "TOURISM01": 3,
+          "TOURISM02": 3,
+          "TOURISM03": 3,
+          "TOURISM04": 3,
+          "TOURISM05": 3,
+          "TOURISM06": 3,
+          "TOURISM07": 3,
+          "TOURISM08": 3,
+          "TOURISM09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "PHARMACY",
+        "program_code": "EAUT019",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "PHARMACY01": 3,
+          "PHARMACY02": 3,
+          "PHARMACY03": 3,
+          "PHARMACY04": 3,
+          "PHARMACY05": 3,
+          "PHARMACY06": 3,
+          "PHARMACY07": 3,
+          "PHARMACY08": 3,
+          "PHARMACY09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "VALID_BASELINE",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "MISSING_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "NULL_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "EMPTY_GOALS",
+    "expected": 200,
+    "actual": 200,
+    "status": "PASS",
+    "response": {
+      "status": "valid",
+      "input": {
+        "schema_version": "1.0",
+        "major_id": "NURSING",
+        "program_code": "EAUT020",
+        "engine": "MULTI_MAJOR",
+        "scores": {
+          "NURSING01": 3,
+          "NURSING02": 3,
+          "NURSING03": 3,
+          "NURSING04": 3,
+          "NURSING05": 3,
+          "NURSING06": 3,
+          "NURSING07": 3,
+          "NURSING08": 3,
+          "NURSING09": 3
+        },
+        "duration_weeks": 8,
+        "weekly_hours": 5.0,
+        "goal_choices": {},
+        "legacy_goal_values_verified": false,
+        "roadmap_generated": false
+      },
+      "student_data_saved": false
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "UNKNOWN_GOAL_GROUP",
+    "expected": 422,
+    "actual": 422,
+    "status": "PASS",
+    "response": {
+      "detail": "No verified goal choices for this major"
+    }
+  }
+]

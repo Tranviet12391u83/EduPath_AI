@@ -1,0 +1,170 @@
+===== PROFILE AND MAJOR AUDIT =====
+
+===== FILE: eaut_student_profile.js =====
+Total lines: 115
+   6:     const MAJORS = ["IT", "THERMAL"];
+   8:     function validMajor(major) {
+   9:         return MAJORS.includes(major);
+  25:             validMajor(profile.major)
+  31:             const raw = localStorage.getItem(KEY);
+  50:     function create(studentId, major) {
+  54:             !validMajor(major)) {
+  61:             major: major,
+  67:             localStorage.setItem(
+  87:             major: newMajor,
+  92:             localStorage.setItem(
+ 105:         return profile ? profile.major : null;
+
+===== FILE: eaut_profile_ui.js =====
+Total lines: 133
+  15:         const majors = Array.isArray(options.majors)
+  16:             ? options.majors
+  31:                 " | Chuyên ngành chính: " + profile.major;
+  38:                 major: profile.major
+  56:         const majorLabel = document.createElement("label");
+  57:         majorLabel.textContent = "Chuyên ngành chính";
+  59:         const majorInput = document.createElement("select");
+  60:         majorInput.required = true;
+  65:         majorInput.appendChild(placeholder);
+  67:         for (const major of majors) {
+  69:                 !major ||
+  70:                 !["IT", "THERMAL"].includes(major.id)
+  76:             option.value = major.id;
+  77:             option.textContent = major.name || major.id;
+  78:             majorInput.appendChild(option);
+  81:         majorLabel.appendChild(majorInput);
+  92:             majorLabel,
+ 101:             const major = majorInput.value;
+ 103:             if (!studentId || !major) {
+ 109:             if (!manager.create(studentId, major)) {
+
+===== FILE: eaut_profile_update.js =====
+Total lines: 148
+  29:         const majors = Array.isArray(options.majors)
+  30:             ? options.majors.filter(
+  33:                     ["IT", "THERMAL"].includes(item.id)
+  44:             "Chuyên ngành hiện tại: " + profile.major;
+  60:         for (const major of majors) {
+  61:             if (major.id === profile.major) continue;
+  64:             option.value = major.id;
+  65:             option.textContent = major.name || major.id;
+  96:             if (!newMajor || newMajor === profile.major) {
+ 102:             if (!majors.some(item => item.id === newMajor)) {
+ 111:                 profile.major + " sang " + newMajor + "?\n\n" +
+ 141:             currentMajor: profile.major
+
+===== FILE: eaut_profile_update_controller.js =====
+Total lines: 149
+  12:             document.getElementById("studentProfileSection");
+  39:         const majors = Array.isArray(options.majors)
+  40:             ? options.majors
+  72:                     majors,
+  83:                             { majors }
+
+===== FILE: eaut_profile_controller.js =====
+Total lines: 60
+   7:         const select = document.getElementById("majorSelect");
+  23:                 major: null
+  28:             item => item.value === profile.major
+  38:         select.value = profile.major;
+  53:             major: profile.major
+
+===== FILE: eaut.js =====
+Total lines: 145
+   3:     const select = document.getElementById("majorSelect");
+  15:     let majors = [];
+  19:             "data/eaut_majors.json",
+  30:             throw new Error("Invalid majors data");
+  33:         majors = data.filter(
+  44:         for (const major of majors) {
+  46:             option.value = major.id;
+  47:             option.textContent = major.name;
+  53:             "Đã tải " + majors.length + " ngành đang hoạt động.";
+  55:         // Apply the student's primary major.
+  75:         // Render the student profile after loading majors.
+  77:             document.getElementById("studentProfileSection");
+  83:                 majors: majors,
+  94:             // EDUPATH_PROFILE_UPDATE_INIT_V1
+ 103:                     majors: majors
+ 123:         const major = majors.find(
+ 127:         if (!major) {
+ 133:         if (major.id === "THERMAL") {
+ 135:                 "Đã chọn " + major.name +
+ 140:                 "Đã chọn " + major.name +
+
+===== FILE: eaut_form.js =====
+Total lines: 652
+  15:     const majorSelect = document.getElementById(
+  16:         "majorSelect"
+  24:         !status || !majorSelect || !continueButton
+ 118:         const isThermal = majorSelect.value === "THERMAL";
+ 130:     majorSelect.addEventListener("change", () => {
+ 489:     // THERMAL_RESUME_FUNCTION_V1
+ 498:         const saved = store.load("THERMAL");
+ 614:             // THERMAL_ROADMAP_AUTOSAVE_V1
+ 621:                     "THERMAL",
+
+===== FILE: eaut_it_form.js =====
+Total lines: 805
+  19:     const majorSelect = get("majorSelect");
+  31:         majorSelect, continueButton, resultSection,
+  45:         console.error("IT form: required elements missing");
+ 103:             throw new Error("Invalid IT questions");
+ 147:             if (/^IT0[1-9]$/.test(question.id)) {
+ 203:     const hideIT = () => {
+ 215:         const isIT = majorSelect.value === "IT";
+ 217:         section.hidden = !isIT;
+ 223:         if (isIT) {
+ 235:     majorSelect.addEventListener("change", hideIT);
+ 239:         function renderITRoadmap(payload, roadmap, options = {}) {
+ 338:             // IT_PROGRESS_INTEGRATION_V1
+ 549:     // IT_RESUME_FUNCTION_V1
+ 550:     function resumeITRoadmap() {
+ 558:         const saved = store.load("IT");
+ 567:             const renderedPlanId = renderITRoadmap(
+ 589:             console.error("IT resume failed:", error);
+ 597:     window.EduPathResumeIT = resumeITRoadmap;
+ 604:         if (majorSelect.value !== "IT") {
+ 622:             const id = "IT" + String(i).padStart(2, "0");
+ 690:             it10: get("it_IT10").value,
+ 692:             it11: get("it_IT11").value,
+ 694:             it12: get("it_IT12").value,
+ 750:                 roadmap.major_id !== "IT" ||
+ 756:                 throw new Error("Invalid IT roadmap response");
+ 762:             const progressPlanId = renderITRoadmap(payload, roadmap);
+ 764:             // IT_ROADMAP_AUTOSAVE_V1
+ 771:                     "IT",
+ 778:                     console.warn("IT roadmap autosave failed");
+
+===== FILE: eaut_academic_integration.js =====
+Total lines: 146
+
+===== PROFILE HTML ELEMENTS =====
+  22:     <a href="#profile" data-page="profile"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span class="ep-nav-label">Hồ sơ</span></a>
+  57:                 Chọn ngành học, đánh giá kỹ năng và
+  77:             <span id="dashboardMajorBadge">--</span>
+ 118: <section id="studentProfileSection"
+ 122: <div id="profileUpdateActions" style="margin-top: 16px;" hidden>
+ 123:     <button id="updateProfileButton" type="button" disabled>
+ 127: <div id="profileUpdateSection" hidden></div>
+ 130:             <h2>Chọn ngành học</h2>
+ 132:             <label for="majorSelect">
+ 133:                 Ngành đào tạo
+ 136:             <select id="majorSelect">
+ 138:                     -- Chọn ngành --
+ 166:             <h2>Đánh giá năng lực chuyên ngành</h2>
+ 215:             <h2>Đánh giá năng lực ngành Công nghệ thông tin</h2>
+ 260:     <script src="js/eaut_student_profile.js"></script>
+ 261: <script src="js/eaut_profile_ui.js"></script>
+ 262: <script src="js/eaut_profile_update.js"></script>
+ 263: <script src="js/eaut_profile_update_controller.js"></script>
+ 264: <script src="js/eaut_profile_controller.js"></script>
+ 275:     const majorSelect = document.getElementById("majorSelect");
+ 278:     if (!button || !majorSelect || !status) {
+ 284:         const major = majorSelect.value;
+ 287:         const supported = major === "IT" || major === "THERMAL";
+ 288:         const saved = supported && store && store.hasSaved(major);
+ 299:         const major = majorSelect.value;
+ 301:         const resume = major === "IT"
+ 303:             : major === "THERMAL"
+ 320:     majorSelect.addEventListener("change", updateResumeButton);

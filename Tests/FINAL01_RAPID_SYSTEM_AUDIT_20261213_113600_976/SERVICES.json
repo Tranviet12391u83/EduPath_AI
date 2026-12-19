@@ -1,0 +1,37 @@
+﻿[
+    {
+        "Port":  5500,
+        "PID":  "6652",
+        "State":  "LISTENING"
+    },
+    {
+        "Port":  5501,
+        "PID":  "16400",
+        "State":  "LISTENING"
+    },
+    {
+        "Port":  5519,
+        "PID":  "",
+        "State":  "STOPPED"
+    },
+    {
+        "Port":  5520,
+        "PID":  "",
+        "State":  "STOPPED"
+    },
+    {
+        "Port":  8000,
+        "PID":  "18268",
+        "State":  "LISTENING"
+    },
+    {
+        "Port":  8001,
+        "PID":  "",
+        "State":  "STOPPED"
+    },
+    {
+        "Port":  8080,
+        "PID":  "",
+        "State":  "STOPPED"
+    }
+]

@@ -1,0 +1,71 @@
+#epMultiMajorTimeV25 {
+    margin: 14px 0;
+    padding: 16px;
+    border: 1px solid;
+    border-radius: 12px;
+    font: inherit;
+}
+
+html[data-ep-theme="dark"]
+#epMultiMajorTimeV25 {
+    background: rgba(148,163,184,.06);
+    border-color: rgba(148,163,184,.22);
+    color: #e2e8f0;
+}
+
+html[data-ep-theme="light"]
+#epMultiMajorTimeV25 {
+    background: #f8fafc;
+    border-color: #dbe3ed;
+    color: #1e293b;
+}
+
+#epMultiMajorTimeV25 label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#epMultiMajorTimeV25 input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+}
+
+#epMultiMajorTimeV25 .ep25-time-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(110px,1fr));
+    gap: 10px;
+    margin-top: 14px;
+}
+
+#epMultiMajorTimeV25 .ep25-time-stat {
+    padding: 12px;
+    border: 1px solid rgba(148,163,184,.25);
+    border-radius: 8px;
+}
+
+#epMultiMajorTimeV25 .ep25-time-value {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+#epMultiMajorTimeV25 small {
+    opacity: .8;
+}
+
+#epMultiMajorTimeV25 [data-time="message"] {
+    margin-bottom: 0;
+}
+
+#epMultiMajorTimeV25
+[data-time="message"]:empty {
+    display: none;
+}

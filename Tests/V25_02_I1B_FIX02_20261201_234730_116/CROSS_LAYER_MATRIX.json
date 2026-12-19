@@ -1,0 +1,222 @@
+[
+  {
+    "MajorId": "IT",
+    "ExpectedCode": "EAUT001",
+    "RegistryCode": "EAUT001",
+    "BackendCode": "EAUT001",
+    "DatabaseCode": "EAUT001",
+    "DatabaseName": "Công nghệ thông tin",
+    "Active": 1,
+    "LegacyAISupported": 1,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MECH",
+    "ExpectedCode": "EAUT002",
+    "RegistryCode": "EAUT002",
+    "BackendCode": "EAUT002",
+    "DatabaseCode": "EAUT002",
+    "DatabaseName": "Công nghệ Chế tạo máy",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ExpectedCode": "EAUT003",
+    "RegistryCode": "EAUT003",
+    "BackendCode": "EAUT003",
+    "DatabaseCode": "EAUT003",
+    "DatabaseName": "Công nghệ Kỹ thuật Ô tô",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ExpectedCode": "EAUT004",
+    "RegistryCode": "EAUT004",
+    "BackendCode": "EAUT004",
+    "DatabaseCode": "EAUT004",
+    "DatabaseName": "Công nghệ Kỹ thuật Nhiệt",
+    "Active": 1,
+    "LegacyAISupported": 1,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ExpectedCode": "EAUT005",
+    "RegistryCode": "EAUT005",
+    "BackendCode": "EAUT005",
+    "DatabaseCode": "EAUT005",
+    "DatabaseName": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ExpectedCode": "EAUT006",
+    "RegistryCode": "EAUT006",
+    "BackendCode": "EAUT006",
+    "DatabaseCode": "EAUT006",
+    "DatabaseName": "Công nghệ Kỹ thuật Điện - Điện tử",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ExpectedCode": "EAUT007",
+    "RegistryCode": "EAUT007",
+    "BackendCode": "EAUT007",
+    "DatabaseCode": "EAUT007",
+    "DatabaseName": "Kỹ thuật Xây dựng",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ExpectedCode": "EAUT008",
+    "RegistryCode": "EAUT008",
+    "BackendCode": "EAUT008",
+    "DatabaseCode": "EAUT008",
+    "DatabaseName": "Công nghệ Thực phẩm",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ExpectedCode": "EAUT009",
+    "RegistryCode": "EAUT009",
+    "BackendCode": "EAUT009",
+    "DatabaseCode": "EAUT009",
+    "DatabaseName": "Công nghệ và Kinh doanh Thực phẩm",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ExpectedCode": "EAUT010",
+    "RegistryCode": "EAUT010",
+    "BackendCode": "EAUT010",
+    "DatabaseCode": "EAUT010",
+    "DatabaseName": "Khoa học Thực phẩm và Dinh dưỡng",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ExpectedCode": "EAUT011",
+    "RegistryCode": "EAUT011",
+    "BackendCode": "EAUT011",
+    "DatabaseCode": "EAUT011",
+    "DatabaseName": "Quản trị Kinh doanh",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ExpectedCode": "EAUT012",
+    "RegistryCode": "EAUT012",
+    "BackendCode": "EAUT012",
+    "DatabaseCode": "EAUT012",
+    "DatabaseName": "Marketing",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ExpectedCode": "EAUT013",
+    "RegistryCode": "EAUT013",
+    "BackendCode": "EAUT013",
+    "DatabaseCode": "EAUT013",
+    "DatabaseName": "Tài chính Ngân hàng",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ExpectedCode": "EAUT014",
+    "RegistryCode": "EAUT014",
+    "BackendCode": "EAUT014",
+    "DatabaseCode": "EAUT014",
+    "DatabaseName": "Kế toán",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ExpectedCode": "EAUT015",
+    "RegistryCode": "EAUT015",
+    "BackendCode": "EAUT015",
+    "DatabaseCode": "EAUT015",
+    "DatabaseName": "Luật",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ExpectedCode": "EAUT016",
+    "RegistryCode": "EAUT016",
+    "BackendCode": "EAUT016",
+    "DatabaseCode": "EAUT016",
+    "DatabaseName": "Ngôn ngữ Anh",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ExpectedCode": "EAUT017",
+    "RegistryCode": "EAUT017",
+    "BackendCode": "EAUT017",
+    "DatabaseCode": "EAUT017",
+    "DatabaseName": "Quản trị Khách sạn",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ExpectedCode": "EAUT018",
+    "RegistryCode": "EAUT018",
+    "BackendCode": "EAUT018",
+    "DatabaseCode": "EAUT018",
+    "DatabaseName": "Quản trị Dịch vụ Du lịch và Lữ hành",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ExpectedCode": "EAUT019",
+    "RegistryCode": "EAUT019",
+    "BackendCode": "EAUT019",
+    "DatabaseCode": "EAUT019",
+    "DatabaseName": "Dược học",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ExpectedCode": "EAUT020",
+    "RegistryCode": "EAUT020",
+    "BackendCode": "EAUT020",
+    "DatabaseCode": "EAUT020",
+    "DatabaseName": "Điều dưỡng",
+    "Active": 1,
+    "LegacyAISupported": 0,
+    "Status": "PASS"
+  }
+]

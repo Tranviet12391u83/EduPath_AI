@@ -1,0 +1,58 @@
+{
+  "Version": "25.02.I.1.D.2",
+  "Status": "FAIL",
+  "Pass": 136,
+  "Warn": 0,
+  "Fail": 4,
+  "Skipped": 0,
+  "Total": 140,
+  "MajorsTested": 20,
+  "ValidationPOSTRequests": 122,
+  "BasicInputsPassed": 36,
+  "ValidLegacyOptionsPassed": 34,
+  "InvalidLegacyOptionsRejected": 12,
+  "UnverifiedGoalInputsRejected": 36,
+  "HTTPStatusCounts": {
+    "200": 70,
+    "400": 0,
+    "422": 52,
+    "500": 0
+  },
+  "DatabaseUnchanged": true,
+  "SourceUnchanged": true,
+  "DatabaseWriteRequested": false,
+  "ProductionSourceWriteRequested": false,
+  "BrowserStorageAccessed": false,
+  "RoadmapGenerationRequested": false,
+  "SyntheticAssessmentOnly": true,
+  "FrontendGoalUITested": false,
+  "Errors": [],
+  "FailedTests": [
+    {
+      "No": 11,
+      "Test": "B IT Goals omitted",
+      "Status": "FAIL",
+      "Detail": "HTTP=422 Response={\"detail\": \"Legacy goal choices are required\"}"
+    },
+    {
+      "No": 12,
+      "Test": "B IT Empty goals",
+      "Status": "FAIL",
+      "Detail": "HTTP=422 Response={\"detail\": \"Legacy goal choices are required\"}"
+    },
+    {
+      "No": 17,
+      "Test": "B THERMAL Goals omitted",
+      "Status": "FAIL",
+      "Detail": "HTTP=422 Response={\"detail\": \"Legacy goal choices are required\"}"
+    },
+    {
+      "No": 18,
+      "Test": "B THERMAL Empty goals",
+      "Status": "FAIL",
+      "Detail": "HTTP=422 Response={\"detail\": \"Legacy goal choices are required\"}"
+    }
+  ],
+  "Output": "D:\\EduPath_AI\\Tests\\V25_02_I1D2_20261202_001007_340",
+  "ReadyForI1E": false
+}

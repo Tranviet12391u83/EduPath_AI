@@ -1,0 +1,190 @@
+{
+  "Version": "25.01.I.1",
+  "Status": "PASS",
+  "Pass": 41,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 41,
+  "RepositoryInstalled": true,
+  "UnifiedMajors": 20,
+  "UnifiedSkillRules": 180,
+  "UnifiedCareerOptions": 34,
+  "CareerCoverageMajors": 2,
+  "CareerPendingMajors": 18,
+  "SyntheticRoadmapsInstalled": false,
+  "RuntimeConnected": false,
+  "ProductionInstalled": false,
+  "BackendMainUnchanged": true,
+  "FrontendHTMLUnchanged": true,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "RepositoryPath": "D:\\EduPath_AI\\01_Data\\unified_v25",
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_01_I1_20261126_005725_167155",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_I1_20261126_005725_167155",
+  "Tests": [
+    {
+      "Test": "Verified_H_Package_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "H_Acceptance_Confirmed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected_Files_Exist",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Manifest_Expected_Files",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SHA256_UNIFIED_CAREER_REGISTRY_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SHA256_UNIFIED_MAJOR_DATA_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SHA256_UNIFIED_MAJOR_REGISTRY_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SHA256_UNIFIED_ROADMAP_SCHEMA_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SHA256_UNIFIED_SKILL_RULES_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique_Major_Registry",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique_Skill_Registry",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Major_Foreign_Keys",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Nine_Skills_Per_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Registry_34",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Skill_Foreign_Keys",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Coverage_Preserved",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Target_Is_Directory_Or_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup_State_Created",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Staging_Copy_UNIFIED_MAJOR_REGISTRY_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Staging_Copy_UNIFIED_SKILL_RULES_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Staging_Copy_UNIFIED_CAREER_REGISTRY_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_Index_Roundtrip",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Synthetic_Roadmaps_Excluded",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Original_Sources_Unchanged_Before_Install",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed_Repository_Manifest",
+      "Status": "PASS"
+    },
+    {
+      "Test": "edupath_k14.sqlite3_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_STABLE.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "main.py_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut.html_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_01_H_AUDIT.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_DATA_MANIFEST.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_CAREER_REGISTRY_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_MAJOR_DATA_MATRIX.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_MAJOR_REGISTRY_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_ROADMAP_SCHEMA_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_SKILL_RULES_V25.json_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Main_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_HTML_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

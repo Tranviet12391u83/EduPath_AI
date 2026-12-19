@@ -1,0 +1,7 @@
+﻿Test,Status,Details
+Backend Health,PASS,HTTP 200
+Careers API,PASS,HTTP 200
+Skill Analysis API,PASS,HTTP 200
+Skill Gap Formula,PASS,6/6
+Academic Risk Integration,PASS,HTTP 200
+Academic Invalid Request,PASS,HTTP 422

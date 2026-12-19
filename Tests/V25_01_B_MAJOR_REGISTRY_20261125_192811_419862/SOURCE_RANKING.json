@@ -1,0 +1,1801 @@
+[
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_141009\\data\\eaut_majors.json",
+    "Type": "REGISTRY_CANDIDATE",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_142405\\data\\eaut_majors.json",
+    "Type": "REGISTRY_CANDIDATE",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_majors.json",
+    "Type": "REGISTRY_CANDIDATE",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "06_Backend\\eaut_program_catalog_router.py",
+    "Type": "REGISTRY_CANDIDATE",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\data\\eaut_majors.json",
+    "Type": "REGISTRY_CANDIDATE",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_216_roadmap_20261102_150917_261965\\eaut_it_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_36_topics_20261102_150318_665824\\eaut_it_learning_assessments.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_learning_assessments.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_roadmap_before_deliverable_20261102_014041\\eaut_it_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_fix_20261102_134732\\eaut_it_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_learning_assessments.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_unicode_repair_20261102_140608\\eaut_it_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_all_skill_roadmaps.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmap_templates.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_all_skill_roadmaps.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmap_templates.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_learning_assessments.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_all_skill_roadmaps.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_goal_mapping.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.backup_20261101_192046.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T02_20261101_194919.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T03_20261101_222713.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T04_20261101_222847.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T05_20261101_223435.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T06_20261101_224146.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T07_20261101_224408.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T08_20261101_224640.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_T09_20261101_224938.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.before_unicode_fix_20261101_193059.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_learning_assessments.json",
+    "Type": "OTHER",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_roadmap_templates.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_roadmaps_4_8_12.json",
+    "Type": "ROADMAP",
+    "Extension": ".json",
+    "Records": 1,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_141009\\js\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_before_it_frontend_20261102_142405\\js\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\eaut_stable_12I78_20261102_011356\\07_Frontend\\js\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_autosave_fix_20261102_172823_831340\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_rules_20261102_151108_428152\\eaut_it_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_before_skill_names_20261102_145703\\eaut_it_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\it_card_fix_20261102_170150_278363\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_frontend_unicode_20261102_144647\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_progress_20261102_164952_226491\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_reason_fix_20261102_152502_900419\\it_plan_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\it_text_rebuild_20261102_145543\\eaut_it_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\create_thermal_all_skill_roadmaps.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\eaut_thermal_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\expand_thermal_roadmaps.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191556\\thermal_plan_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\create_thermal_all_skill_roadmaps.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\eaut_thermal_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\expand_thermal_roadmaps.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\backups\\thermal_roadmap_before_upgrade_20261101_191936\\thermal_plan_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\create_thermal_all_skill_roadmaps.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\create_thermal_goal_mapping.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\create_thermal_roadmap_templates.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\create_thermal_skill_rules.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\eaut_accounting_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_auto_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_banking_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_business_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_civil_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_control_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_electric_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_english_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_business_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_nutrition_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_food_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_hotel_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_it_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_law_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_marketing_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_mech_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_nursing_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_pharmacy_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_thermal_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\eaut_tourism_skill_rules.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "01_Data\\config\\expand_thermal_roadmaps.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\it_plan_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_api.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_generator_stability.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_integrated_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_main_integration.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_personalized_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_skill_rules.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\test_thermal_weekly_roadmap.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\thermal_plan_generator.before_assessment_20261101_225335.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\thermal_plan_generator.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\config\\validate_thermal_roadmaps.py",
+    "Type": "ROADMAP",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "01_Data\\processed\\real_student_skill_gaps.csv",
+    "Type": "SKILL",
+    "Extension": ".csv",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "03_Machine_Learning\\academic_service.py",
+    "Type": "ACADEMIC",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "03_Src\\skill_gap.py",
+    "Type": "SKILL",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "06_Backend\\academic_router.py",
+    "Type": "ACADEMIC",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "06_Backend\\eaut_multimajor_engine.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "06_Backend\\eaut_multimajor_router.py",
+    "Type": "OTHER",
+    "Extension": ".py",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "06_Demo\\SkillGap\\skillgap_demo_01.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "06_Demo\\SkillGap\\skillgap_demo_01_result.json",
+    "Type": "SKILL",
+    "Extension": ".json",
+    "Records": 0,
+    "ContentParsed": true
+  },
+  {
+    "Path": "07_Frontend\\backups\\21E_1K_13A\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\backups\\profile_20261104_000723_631\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\backups\\profile_connection_v3_20261104_001657_538\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\backups\\profile_update_activation_20261104_003748_128\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_dashboard_v2349.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_integration.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_student_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_v2_extension.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_v2_restore.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_academic_v2_storage.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_account_ui_1p3e.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_advanced_academic_v2352.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_learning_analytics_v1.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_major_identity_v24.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_mm_roadmap_autorestore_v1.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_multimajor_results_v1.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_multimajor_ui_v1.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_profile_session_1p4f.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_profile_ui.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_profile_update.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_profile_update_controller.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_cleanup_v24.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_progress_sync.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_progress_sync_v21.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_store.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_timeline.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_timeline_auto.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_simple_portal_v1.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_skill_analytics_v2351.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_skill_gap_v1.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_skill_overview_v1.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_student_profile.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_unified_assessment_v2350.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\eaut_unified_major_selector_v2.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "07_Frontend\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "08_Deployment\\backups\\resume_20261103_004528\\js\\eaut.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "08_Deployment\\backups\\resume_20261103_004528\\js\\eaut_it_form.js",
+    "Type": "OTHER",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "08_Deployment\\backups\\resume_20261103_004528\\js\\eaut_roadmap_store.js",
+    "Type": "ROADMAP",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_2_20261008_231638\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_3_20261008_232236\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_3_20261008_232236\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_3_20261008_232418\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_3_20261008_232418\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_3_20261008_232418\\07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_4_20261008_233017\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_4_20261008_233017\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_56_4_20261008_233017\\07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3A_20261009_000228\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3A_20261009_000228\\07_Frontend\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3A_20261009_000228\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3A_20261009_000228\\07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3B_20261009_000604\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3B_20261009_000604\\07_Frontend\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3B_20261009_000604\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3B_20261009_000604\\07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3B_20261009_000604\\07_Frontend\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_57_3C2_20261009_001925\\07_Frontend\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step56_20261008_230828\\07_Frontend\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_20261012_004249\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2A_20261012_231727\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B2_20261015_224511\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_2B_20261015_223952\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3A_20261015_234129\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3B_20261016_000839\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_3C_20261016_001551\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4A_20261016_002456\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_20261016_002729\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_2B_20261018_155157\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic_cluster_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic_cluster_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic_form.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic_risk_chart.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\academic_risk_explanation.js",
+    "Type": "ACADEMIC",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  },
+  {
+    "Path": "09_Documentation\\Frontend_Backup_Step58_4B_3B_20261018_155721\\js\\skill_explanation.js",
+    "Type": "SKILL",
+    "Extension": ".js",
+    "Records": 0,
+    "ContentParsed": false
+  }
+]

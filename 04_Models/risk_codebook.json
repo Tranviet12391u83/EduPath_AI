@@ -1,0 +1,446 @@
+{
+    "source":  "01_Data/raw/data.csv",
+    "source_rows":  4424,
+    "feature_count":  30,
+    "description":  "Observed dataset codes; labels not yet verified",
+    "categorical_features":  {
+                                 "Marital status":  {
+                                                        "type":  "categorical",
+                                                        "observed_codes":  [
+                                                                               1,
+                                                                               2,
+                                                                               3,
+                                                                               4,
+                                                                               5,
+                                                                               6
+                                                                           ],
+                                                        "labels_verified":  false
+                                                    },
+                                 "Application mode":  {
+                                                          "type":  "categorical",
+                                                          "observed_codes":  [
+                                                                                 1,
+                                                                                 2,
+                                                                                 5,
+                                                                                 7,
+                                                                                 10,
+                                                                                 15,
+                                                                                 16,
+                                                                                 17,
+                                                                                 18,
+                                                                                 26,
+                                                                                 27,
+                                                                                 39,
+                                                                                 42,
+                                                                                 43,
+                                                                                 44,
+                                                                                 51,
+                                                                                 53,
+                                                                                 57
+                                                                             ],
+                                                          "labels_verified":  false
+                                                      },
+                                 "Application order":  {
+                                                           "type":  "categorical",
+                                                           "observed_codes":  [
+                                                                                  0,
+                                                                                  1,
+                                                                                  2,
+                                                                                  3,
+                                                                                  4,
+                                                                                  5,
+                                                                                  6,
+                                                                                  9
+                                                                              ],
+                                                           "labels_verified":  false
+                                                       },
+                                 "Course":  {
+                                                "type":  "categorical",
+                                                "observed_codes":  [
+                                                                       33,
+                                                                       171,
+                                                                       8014,
+                                                                       9003,
+                                                                       9070,
+                                                                       9085,
+                                                                       9119,
+                                                                       9130,
+                                                                       9147,
+                                                                       9238,
+                                                                       9254,
+                                                                       9500,
+                                                                       9556,
+                                                                       9670,
+                                                                       9773,
+                                                                       9853,
+                                                                       9991
+                                                                   ],
+                                                "labels_verified":  false
+                                            },
+                                 "Daytime/evening attendance\t":  {
+                                                                      "type":  "categorical",
+                                                                      "observed_codes":  [
+                                                                                             0,
+                                                                                             1
+                                                                                         ],
+                                                                      "labels_verified":  false
+                                                                  },
+                                 "Previous qualification":  {
+                                                                "type":  "categorical",
+                                                                "observed_codes":  [
+                                                                                       1,
+                                                                                       2,
+                                                                                       3,
+                                                                                       4,
+                                                                                       5,
+                                                                                       6,
+                                                                                       9,
+                                                                                       10,
+                                                                                       12,
+                                                                                       14,
+                                                                                       15,
+                                                                                       19,
+                                                                                       38,
+                                                                                       39,
+                                                                                       40,
+                                                                                       42,
+                                                                                       43
+                                                                                   ],
+                                                                "labels_verified":  false
+                                                            },
+                                 "Nacionality":  {
+                                                     "type":  "categorical",
+                                                     "observed_codes":  [
+                                                                            1,
+                                                                            2,
+                                                                            6,
+                                                                            11,
+                                                                            13,
+                                                                            14,
+                                                                            17,
+                                                                            21,
+                                                                            22,
+                                                                            24,
+                                                                            25,
+                                                                            26,
+                                                                            32,
+                                                                            41,
+                                                                            62,
+                                                                            100,
+                                                                            101,
+                                                                            103,
+                                                                            105,
+                                                                            108,
+                                                                            109
+                                                                        ],
+                                                     "labels_verified":  false
+                                                 },
+                                 "Mother\u0027s qualification":  {
+                                                                     "type":  "categorical",
+                                                                     "observed_codes":  [
+                                                                                            1,
+                                                                                            2,
+                                                                                            3,
+                                                                                            4,
+                                                                                            5,
+                                                                                            6,
+                                                                                            9,
+                                                                                            10,
+                                                                                            11,
+                                                                                            12,
+                                                                                            14,
+                                                                                            18,
+                                                                                            19,
+                                                                                            22,
+                                                                                            26,
+                                                                                            27,
+                                                                                            29,
+                                                                                            30,
+                                                                                            34,
+                                                                                            35,
+                                                                                            36,
+                                                                                            37,
+                                                                                            38,
+                                                                                            39,
+                                                                                            40,
+                                                                                            41,
+                                                                                            42,
+                                                                                            43,
+                                                                                            44
+                                                                                        ],
+                                                                     "labels_verified":  false
+                                                                 },
+                                 "Father\u0027s qualification":  {
+                                                                     "type":  "categorical",
+                                                                     "observed_codes":  [
+                                                                                            1,
+                                                                                            2,
+                                                                                            3,
+                                                                                            4,
+                                                                                            5,
+                                                                                            6,
+                                                                                            9,
+                                                                                            10,
+                                                                                            11,
+                                                                                            12,
+                                                                                            13,
+                                                                                            14,
+                                                                                            18,
+                                                                                            19,
+                                                                                            20,
+                                                                                            22,
+                                                                                            25,
+                                                                                            26,
+                                                                                            27,
+                                                                                            29,
+                                                                                            30,
+                                                                                            31,
+                                                                                            33,
+                                                                                            34,
+                                                                                            35,
+                                                                                            36,
+                                                                                            37,
+                                                                                            38,
+                                                                                            39,
+                                                                                            40,
+                                                                                            41,
+                                                                                            42,
+                                                                                            43,
+                                                                                            44
+                                                                                        ],
+                                                                     "labels_verified":  false
+                                                                 },
+                                 "Mother\u0027s occupation":  {
+                                                                  "type":  "categorical",
+                                                                  "observed_codes":  [
+                                                                                         0,
+                                                                                         1,
+                                                                                         2,
+                                                                                         3,
+                                                                                         4,
+                                                                                         5,
+                                                                                         6,
+                                                                                         7,
+                                                                                         8,
+                                                                                         9,
+                                                                                         10,
+                                                                                         90,
+                                                                                         99,
+                                                                                         122,
+                                                                                         123,
+                                                                                         125,
+                                                                                         131,
+                                                                                         132,
+                                                                                         134,
+                                                                                         141,
+                                                                                         143,
+                                                                                         144,
+                                                                                         151,
+                                                                                         152,
+                                                                                         153,
+                                                                                         171,
+                                                                                         173,
+                                                                                         175,
+                                                                                         191,
+                                                                                         192,
+                                                                                         193,
+                                                                                         194
+                                                                                     ],
+                                                                  "labels_verified":  false
+                                                              },
+                                 "Father\u0027s occupation":  {
+                                                                  "type":  "categorical",
+                                                                  "observed_codes":  [
+                                                                                         0,
+                                                                                         1,
+                                                                                         2,
+                                                                                         3,
+                                                                                         4,
+                                                                                         5,
+                                                                                         6,
+                                                                                         7,
+                                                                                         8,
+                                                                                         9,
+                                                                                         10,
+                                                                                         90,
+                                                                                         99,
+                                                                                         101,
+                                                                                         102,
+                                                                                         103,
+                                                                                         112,
+                                                                                         114,
+                                                                                         121,
+                                                                                         122,
+                                                                                         123,
+                                                                                         124,
+                                                                                         131,
+                                                                                         132,
+                                                                                         134,
+                                                                                         135,
+                                                                                         141,
+                                                                                         143,
+                                                                                         144,
+                                                                                         151,
+                                                                                         152,
+                                                                                         153,
+                                                                                         154,
+                                                                                         161,
+                                                                                         163,
+                                                                                         171,
+                                                                                         172,
+                                                                                         174,
+                                                                                         175,
+                                                                                         181,
+                                                                                         182,
+                                                                                         183,
+                                                                                         192,
+                                                                                         193,
+                                                                                         194,
+                                                                                         195
+                                                                                     ],
+                                                                  "labels_verified":  false
+                                                              },
+                                 "Displaced":  {
+                                                   "type":  "categorical",
+                                                   "observed_codes":  [
+                                                                          0,
+                                                                          1
+                                                                      ],
+                                                   "labels_verified":  false
+                                               },
+                                 "Educational special needs":  {
+                                                                   "type":  "categorical",
+                                                                   "observed_codes":  [
+                                                                                          0,
+                                                                                          1
+                                                                                      ],
+                                                                   "labels_verified":  false
+                                                               },
+                                 "Debtor":  {
+                                                "type":  "categorical",
+                                                "observed_codes":  [
+                                                                       0,
+                                                                       1
+                                                                   ],
+                                                "labels_verified":  false
+                                            },
+                                 "Tuition fees up to date":  {
+                                                                 "type":  "categorical",
+                                                                 "observed_codes":  [
+                                                                                        0,
+                                                                                        1
+                                                                                    ],
+                                                                 "labels_verified":  false
+                                                             },
+                                 "Gender":  {
+                                                "type":  "categorical",
+                                                "observed_codes":  [
+                                                                       0,
+                                                                       1
+                                                                   ],
+                                                "labels_verified":  false
+                                            },
+                                 "Scholarship holder":  {
+                                                            "type":  "categorical",
+                                                            "observed_codes":  [
+                                                                                   0,
+                                                                                   1
+                                                                               ],
+                                                            "labels_verified":  false
+                                                        },
+                                 "International":  {
+                                                       "type":  "categorical",
+                                                       "observed_codes":  [
+                                                                              0,
+                                                                              1
+                                                                          ],
+                                                       "labels_verified":  false
+                                                   }
+                             },
+    "numeric_features":  {
+                             "Previous qualification (grade)":  {
+                                                                    "type":  "numeric",
+                                                                    "observed_min":  95,
+                                                                    "observed_max":  190,
+                                                                    "observed_distinct_count":  101,
+                                                                    "limits_verified":  false
+                                                                },
+                             "Admission grade":  {
+                                                     "type":  "numeric",
+                                                     "observed_min":  95,
+                                                     "observed_max":  190,
+                                                     "observed_distinct_count":  620,
+                                                     "limits_verified":  false
+                                                 },
+                             "Age at enrollment":  {
+                                                       "type":  "numeric",
+                                                       "observed_min":  17,
+                                                       "observed_max":  70,
+                                                       "observed_distinct_count":  46,
+                                                       "limits_verified":  false
+                                                   },
+                             "Curricular units 1st sem (credited)":  {
+                                                                         "type":  "numeric",
+                                                                         "observed_min":  0,
+                                                                         "observed_max":  20,
+                                                                         "observed_distinct_count":  21,
+                                                                         "limits_verified":  false
+                                                                     },
+                             "Curricular units 1st sem (enrolled)":  {
+                                                                         "type":  "numeric",
+                                                                         "observed_min":  0,
+                                                                         "observed_max":  26,
+                                                                         "observed_distinct_count":  23,
+                                                                         "limits_verified":  false
+                                                                     },
+                             "Curricular units 1st sem (evaluations)":  {
+                                                                            "type":  "numeric",
+                                                                            "observed_min":  0,
+                                                                            "observed_max":  45,
+                                                                            "observed_distinct_count":  35,
+                                                                            "limits_verified":  false
+                                                                        },
+                             "Curricular units 1st sem (approved)":  {
+                                                                         "type":  "numeric",
+                                                                         "observed_min":  0,
+                                                                         "observed_max":  26,
+                                                                         "observed_distinct_count":  23,
+                                                                         "limits_verified":  false
+                                                                     },
+                             "Curricular units 1st sem (grade)":  {
+                                                                      "type":  "numeric",
+                                                                      "observed_min":  0,
+                                                                      "observed_max":  18.875,
+                                                                      "observed_distinct_count":  805,
+                                                                      "limits_verified":  false
+                                                                  },
+                             "Curricular units 1st sem (without evaluations)":  {
+                                                                                    "type":  "numeric",
+                                                                                    "observed_min":  0,
+                                                                                    "observed_max":  12,
+                                                                                    "observed_distinct_count":  11,
+                                                                                    "limits_verified":  false
+                                                                                },
+                             "Unemployment rate":  {
+                                                       "type":  "numeric",
+                                                       "observed_min":  7.6,
+                                                       "observed_max":  16.2,
+                                                       "observed_distinct_count":  10,
+                                                       "limits_verified":  false
+                                                   },
+                             "Inflation rate":  {
+                                                    "type":  "numeric",
+                                                    "observed_min":  -0.8,
+                                                    "observed_max":  3.7,
+                                                    "observed_distinct_count":  9,
+                                                    "limits_verified":  false
+                                                },
+                             "GDP":  {
+                                         "type":  "numeric",
+                                         "observed_min":  -4.06,
+                                         "observed_max":  3.51,
+                                         "observed_distinct_count":  10,
+                                         "limits_verified":  false
+                                     }
+                         }
+}

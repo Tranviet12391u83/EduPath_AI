@@ -1,0 +1,22 @@
+{
+  "stage": "V25.02.I.2.B.2.FIX02",
+  "status": "PASS",
+  "previous_pass_preserved": 135,
+  "retests_expected": 23,
+  "retests_pass": 23,
+  "retests_fail": 0,
+  "expected_checks": 158,
+  "cumulative_pass": 158,
+  "validated": 20,
+  "goal_groups": 6,
+  "goal_options": 34,
+  "previous_generated": 60,
+  "generate_retests": 0,
+  "integrity_pass": 5,
+  "integrity_total": 5,
+  "semantic_validation_verified": true,
+  "browser_runtime_verified": true,
+  "api_calls": 62,
+  "evidence_type": "USER_REPORTED_BROWSER_SUMMARY",
+  "full_runtime_log_available": false
+}

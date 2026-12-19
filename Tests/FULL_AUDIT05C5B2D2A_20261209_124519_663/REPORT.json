@@ -1,0 +1,329 @@
+﻿{
+    "Stage":  "05.C.5.B.2.D.2.A.FIX01",
+    "Status":  "PASS",
+    "Passed":  62,
+    "Failed":  0,
+    "Total":  62,
+    "PreviousRuntimeReported":  "69/69",
+    "BackupFiles":  7,
+    "SandboxModules":  6,
+    "SandboxURL":  "http://127.0.0.1:5520/index.html?major=MECH",
+    "SandboxPID":  12812,
+    "SandboxParentPID":  31688,
+    "SandboxPath":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "ListenerVerified":  true,
+    "HTTPByteVerification":  true,
+    "HTTPFilesVerified":  8,
+    "SyntheticOnly":  true,
+    "ProductionBackendConnected":  false,
+    "ProductionSourceMatchesBackup":  true,
+    "ProductionSourceModified":  false,
+    "SQLiteUnchangedDuringFIX01":  true,
+    "LauncherModified":  false,
+    "ServerRestarted":  false,
+    "CentralControllerInstalled":  false,
+    "SandboxRuntimeVerified":  false,
+    "SourceExport":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\LIFECYCLE_CURRENT_SOURCE.txt",
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2A_20261209_124519_663",
+    "Report":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663",
+    "HTTPMatrix":  [
+                       {
+                           "File":  "index.html",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "9454B8E45DA655B3968E68F216C3A7EED98E443FAE030A58637973DF107795FA"
+                       },
+                       {
+                           "File":  "js/sandbox_bootstrap.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "965EE7497D093F6C8AD91A657EA5AFF442568536518F795F62AD9E33ED8582AF"
+                       },
+                       {
+                           "File":  "js/eaut_profile_catalog_v25.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "40D9F9932F6252CFD339C5F6D34F08BF8DC410A284075FD26867D191C951598B"
+                       },
+                       {
+                           "File":  "js/eaut_student_profile.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "40DCE5EEEC95C7B5CEA0B6F6F549DDFFD5300E9556CD38089764DD91547CACBE"
+                       },
+                       {
+                           "File":  "js/eaut_academic_student_form.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "AA10791262A8256232859D3C4978E7A3CB33CD14D03D24BBCD2A549D0FE253E0"
+                       },
+                       {
+                           "File":  "js/eaut_academic_v2_extension.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "58E80854933EAE66A8449D7099A5D77BDD8C4FC4F5C29FD719C1018A57F80D99"
+                       },
+                       {
+                           "File":  "js/eaut_academic_v2_storage.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "33917A2BA36688E08849ABDF4B06BF297AE556C2E2031720B4E9F258360D2835"
+                       },
+                       {
+                           "File":  "js/eaut_academic_v2_restore.js",
+                           "HTTP":  200,
+                           "SHA256Matched":  true,
+                           "SHA256":  "138678F7E9DEB756F23241B67286AC79088BCBF664F635BB92FCAD768249EACD"
+                       }
+                   ],
+    "Checks":  [
+                   {
+                       "Check":  "Existing D2A report found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Existing sandbox available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Existing backup available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Current source export available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Port 5520 listening",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique sandbox listener PID",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener process available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener is Python",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener bound to loopback",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener uses HTTP server",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener command contains port 5520",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Listener command contains sandbox directory",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup exists: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production matches backup: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox module matches: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP 200: js/eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTTP SHA256 matched: js/eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox API connections blocked",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox form navigation blocked",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Synthetic account restriction present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production backend disabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox origin restriction present",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Real profile manager not loaded",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production unchanged: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged during FIX01",
+                       "Status":  "PASS"
+                   }
+               ]
+}

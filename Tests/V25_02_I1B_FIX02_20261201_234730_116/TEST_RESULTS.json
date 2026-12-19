@@ -1,0 +1,362 @@
+[
+  {
+    "No": 1,
+    "Test": "01 Database exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 2,
+    "Test": "02 Unified Registry exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 3,
+    "Test": "03 Repository Index exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 4,
+    "Test": "04 Skill Rules exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 5,
+    "Test": "05 Backend Router exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 6,
+    "Test": "06 SQLite query-only",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 7,
+    "Test": "07 SQLite integrity",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 8,
+    "Test": "08 SQLite quick check",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 9,
+    "Test": "09 Catalog schema valid",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 10,
+    "Test": "10 SQLite catalog row count",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 11,
+    "Test": "11 Program codes unique",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 12,
+    "Test": "12 Exact program code set",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 13,
+    "Test": "13 All program names present",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 14,
+    "Test": "14 Active flags valid",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 15,
+    "Test": "15 AI metadata flags valid",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 16,
+    "Test": "16 Registry JSON parsed",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 17,
+    "Test": "17 Registry mapping discovered",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 18,
+    "Test": "18 Registry major count",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 19,
+    "Test": "19 Registry mapping conflict-free",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 20,
+    "Test": "20 Registry exact mapping",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 21,
+    "Test": "21 Backend catalog response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 22,
+    "Test": "22 Backend mapping discovered",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 23,
+    "Test": "23 Backend major count",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 24,
+    "Test": "24 Backend mapping conflict-free",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 25,
+    "Test": "25 Backend exact mapping",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 26,
+    "Test": "Cross-layer IT",
+    "Status": "PASS",
+    "Detail": "DB=EAUT001 Registry=EAUT001 API=EAUT001"
+  },
+  {
+    "No": 27,
+    "Test": "Cross-layer MECH",
+    "Status": "PASS",
+    "Detail": "DB=EAUT002 Registry=EAUT002 API=EAUT002"
+  },
+  {
+    "No": 28,
+    "Test": "Cross-layer AUTO",
+    "Status": "PASS",
+    "Detail": "DB=EAUT003 Registry=EAUT003 API=EAUT003"
+  },
+  {
+    "No": 29,
+    "Test": "Cross-layer THERMAL",
+    "Status": "PASS",
+    "Detail": "DB=EAUT004 Registry=EAUT004 API=EAUT004"
+  },
+  {
+    "No": 30,
+    "Test": "Cross-layer CONTROL",
+    "Status": "PASS",
+    "Detail": "DB=EAUT005 Registry=EAUT005 API=EAUT005"
+  },
+  {
+    "No": 31,
+    "Test": "Cross-layer ELECTRIC",
+    "Status": "PASS",
+    "Detail": "DB=EAUT006 Registry=EAUT006 API=EAUT006"
+  },
+  {
+    "No": 32,
+    "Test": "Cross-layer CIVIL",
+    "Status": "PASS",
+    "Detail": "DB=EAUT007 Registry=EAUT007 API=EAUT007"
+  },
+  {
+    "No": 33,
+    "Test": "Cross-layer FOOD",
+    "Status": "PASS",
+    "Detail": "DB=EAUT008 Registry=EAUT008 API=EAUT008"
+  },
+  {
+    "No": 34,
+    "Test": "Cross-layer FOOD_BUSINESS",
+    "Status": "PASS",
+    "Detail": "DB=EAUT009 Registry=EAUT009 API=EAUT009"
+  },
+  {
+    "No": 35,
+    "Test": "Cross-layer FOOD_NUTRITION",
+    "Status": "PASS",
+    "Detail": "DB=EAUT010 Registry=EAUT010 API=EAUT010"
+  },
+  {
+    "No": 36,
+    "Test": "Cross-layer BUSINESS",
+    "Status": "PASS",
+    "Detail": "DB=EAUT011 Registry=EAUT011 API=EAUT011"
+  },
+  {
+    "No": 37,
+    "Test": "Cross-layer MARKETING",
+    "Status": "PASS",
+    "Detail": "DB=EAUT012 Registry=EAUT012 API=EAUT012"
+  },
+  {
+    "No": 38,
+    "Test": "Cross-layer BANKING",
+    "Status": "PASS",
+    "Detail": "DB=EAUT013 Registry=EAUT013 API=EAUT013"
+  },
+  {
+    "No": 39,
+    "Test": "Cross-layer ACCOUNTING",
+    "Status": "PASS",
+    "Detail": "DB=EAUT014 Registry=EAUT014 API=EAUT014"
+  },
+  {
+    "No": 40,
+    "Test": "Cross-layer LAW",
+    "Status": "PASS",
+    "Detail": "DB=EAUT015 Registry=EAUT015 API=EAUT015"
+  },
+  {
+    "No": 41,
+    "Test": "Cross-layer ENGLISH",
+    "Status": "PASS",
+    "Detail": "DB=EAUT016 Registry=EAUT016 API=EAUT016"
+  },
+  {
+    "No": 42,
+    "Test": "Cross-layer HOTEL",
+    "Status": "PASS",
+    "Detail": "DB=EAUT017 Registry=EAUT017 API=EAUT017"
+  },
+  {
+    "No": 43,
+    "Test": "Cross-layer TOURISM",
+    "Status": "PASS",
+    "Detail": "DB=EAUT018 Registry=EAUT018 API=EAUT018"
+  },
+  {
+    "No": 44,
+    "Test": "Cross-layer PHARMACY",
+    "Status": "PASS",
+    "Detail": "DB=EAUT019 Registry=EAUT019 API=EAUT019"
+  },
+  {
+    "No": 45,
+    "Test": "Cross-layer NURSING",
+    "Status": "PASS",
+    "Detail": "DB=EAUT020 Registry=EAUT020 API=EAUT020"
+  },
+  {
+    "No": 46,
+    "Test": "46 Registry and Backend synchronized",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 47,
+    "Test": "47 SQLite and Registry code set",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 48,
+    "Test": "48 SQLite and Backend code set",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 49,
+    "Test": "49 All catalog programs active",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 50,
+    "Test": "50 All cross-layer mappings valid",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 51,
+    "Test": "51 Database SHA256 unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 52,
+    "Test": "52 WAL unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 53,
+    "Test": "53 Journal unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 54,
+    "Test": "54 Unified Registry unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 55,
+    "Test": "55 Repository Index unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 56,
+    "Test": "56 Skill Rules unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 57,
+    "Test": "57 Backend Router unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 58,
+    "Test": "58 Launcher unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 59,
+    "Test": "59 Backend source unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 60,
+    "Test": "60 Frontend source unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  }
+]

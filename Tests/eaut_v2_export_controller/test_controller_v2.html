@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>EAUT V2 Export Controller Test</title>
+</head>
+<body>
+<h2>EAUT V2 — Export Controller Test</h2>
+<pre id="results">Running tests...</pre>
+
+<script>
+const testProfile = {
+    studentId: "TEST_CTRL_001",
+    major: "IT"
+};
+
+window.EduPathStudentProfile = {
+    load: () => testProfile
+};
+
+const fakeStorage = new Map();
+
+const storageKey =
+    "edupath_academic_v2_" +
+    encodeURIComponent(testProfile.studentId) +
+    "_" + testProfile.major;
+
+const record = {
+    student_id: "TEST_CTRL_001",
+    major: "IT",
+    semester: 5,
+    academic_year: "2026-2027",
+    assessment_date: "2026-11-12",
+    gpa_4: 3.2,
+    credits_earned: 85,
+    credits_expected: 80,
+    failed_courses: 1,
+    academic_warning: "none",
+    study_hours_per_week: 15,
+    attendance_rate: 90,
+    data_source: "synthetic",
+    consent_status: "unknown"
+};
+
+fakeStorage.set(storageKey, JSON.stringify({
+    data: record
+}));
+
+const fakeLocalStorage = {
+    getItem: key => fakeStorage.get(key) ?? null,
+    setItem: (key, value) => fakeStorage.set(key, value),
+    removeItem: key => fakeStorage.delete(key)
+};
+
+Object.defineProperty(window, "localStorage", {
+    value: fakeLocalStorage,
+    configurable: true
+});
+
+window.confirm = () => false;
+</script>
+
+<script src="../../07_Frontend/js/eaut_v2_csv_exporter.js"></script>
+<script src="../../07_Frontend/js/eaut_v2_csv_export_controller.js"></script>
+
+<script>
+(() => {
+    const results = [];
+
+    function test(name, condition) {
+        results.push({
+            name,
+            passed: Boolean(condition)
+        });
+    }
+
+    function rejects(fn) {
+        try {
+            fn();
+            return false;
+        } catch {
+            return true;
+        }
+    }
+
+    const controller =
+        window.EduPathV2CSVExportController;
+
+    test("T1 Controller loaded", !!controller);
+
+    if (!controller) {
+        document.getElementById("results").textContent =
+            "FAIL: Controller unavailable";
+        return;
+    }
+
+    const before = fakeStorage.get(storageKey);
+
+    test(
+        "T2 Correct profile record",
+        controller.getCurrentRecord().student_id ===
+            "TEST_CTRL_001"
+    );
+
+    const csv = controller.prepareCSV();
+
+    test(
+        "T3 CSV has 14 columns",
+        csv.split(/\r?\n/)[0].split(",").length === 14
+    );
+
+    fakeStorage.set(storageKey, JSON.stringify({
+        data: { ...record, student_id: "OTHER_001" }
+    }));
+
+    test(
+        "T4 Wrong student rejected",
+        rejects(() => controller.getCurrentRecord())
+    );
+
+    fakeStorage.set(storageKey, JSON.stringify({
+        data: { ...record, major: "THERMAL" }
+    }));
+
+    test(
+        "T5 Wrong major rejected",
+        rejects(() => controller.getCurrentRecord())
+    );
+
+    fakeStorage.delete(storageKey);
+
+    test(
+        "T6 Missing record rejected",
+        rejects(() => controller.getCurrentRecord())
+    );
+
+    fakeStorage.set(storageKey, before);
+
+    let downloadCount = 0;
+    const originalClick = HTMLAnchorElement.prototype.click;
+
+    HTMLAnchorElement.prototype.click = function() {
+        downloadCount++;
+    };
+
+    let cancelled = false;
+
+    try {
+        cancelled = controller.downloadCSV() === false;
+    } finally {
+        HTMLAnchorElement.prototype.click = originalClick;
+    }
+
+    test(
+        "T7 Cancel prevents download",
+        cancelled && downloadCount === 0
+    );
+
+    test(
+        "T8 Storage unchanged",
+        fakeStorage.get(storageKey) === before
+    );
+
+    const passed = results.filter(r => r.passed).length;
+
+    console.table(results);
+    console.log("TOTAL:", passed + "/" + results.length);
+
+    document.getElementById("results").textContent =
+        results.map(r =>
+            (r.passed ? "PASS: " : "FAIL: ") + r.name
+        ).join("\n") +
+        "\n\nTOTAL: " + passed + "/" + results.length;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "FOOD_NUTRITION01",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hóa sinh dinh dưỡng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION02",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Sinh lý dinh dưỡng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION03",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thành phần thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION04",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đánh giá khẩu phần ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION05",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vi sinh thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION06",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dinh dưỡng cộng đồng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION07",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kiểm nghiệm thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION08",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_NUTRITION09",
+    "group": "FOOD_NUTRITION_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiên cứu khoa học dinh dưỡng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

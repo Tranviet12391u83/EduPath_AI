@@ -1,0 +1,280 @@
+﻿===== EDUPATH AI STEP 58.1 =====
+Date: 2026-10-12 00:42:49
+Frontend: D:\EduPath_AI\07_Frontend
+Backup: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249
+Files: 11
+Backup verification: PASS
+
+===== FRONTEND FILE TREE =====
+css\style.css | 9989 bytes
+HUONG_DAN.txt | 708 bytes
+index.html | 13370 bytes
+js\academic.js | 3605 bytes
+js\academic_cluster_chart.js | 7793 bytes
+js\academic_cluster_explanation.js | 6884 bytes
+js\academic_form.js | 6787 bytes
+js\academic_risk_chart.js | 6533 bytes
+js\academic_risk_explanation.js | 6863 bytes
+js\app.js | 14236 bytes
+js\skill_explanation.js | 6623 bytes
+
+===== HTML PAGES =====
+D:\EduPath_AI\07_Frontend\index.html
+
+===== INDEX.HTML: SCRIPTS =====
+<script src="https://cdn.jsdelivr.net/npm/chart.js">
+<script src="js/app.js">
+<script src="js/academic.js">
+<script src="js/academic_form.js">
+<script src="js/academic_risk_chart.js">
+<script src="js/academic_cluster_chart.js">
+<script src="js/academic_risk_explanation.js">
+<script src="js/academic_cluster_explanation.js">
+<script src="js/skill_explanation.js">
+
+===== INDEX.HTML: IDS =====
+analysisSection
+studentId
+careerGoal
+skillsContainer
+analyzeButton
+errorMessage
+resultsSection
+resultStudentId
+resultCareer
+resultUrgency
+resultPrioritySkill
+resultLargestGap
+skillSection
+radarChart
+gapChart
+skillGapBody
+roadmapSection
+learningPath
+aboutSection
+academicSection
+academicRiskInput
+academicClusterInput
+academicAnalyzeButton
+academicError
+academicRiskResult
+academicProbabilityResult
+academicClusterResult
+
+===== INDEX.HTML: NAVIGATION =====
+17: href="css/style.css"
+38: <nav class="nav-menu">
+76: </nav>
+86: <main class="main-content">
+88: <header class="topbar">
+105: </header>
+108: <section
+142: <section class="panel">
+192: <section class="panel">
+237: <section
+242: <section class="result-header">
+320: <section
+359: <section class="table-card">
+395: <section
+421: <section
+445: <section id="academicSection" class="academic-panel">
+
+===== JAVASCRIPT DOM DEPENDENCIES =====
+
+FILE: academic.js
+ID: academicAnalyzeButton
+ID: academicError
+ID: academicRiskResult
+ID: academicProbabilityResult
+ID: academicClusterResult
+
+FILE: academic_cluster_chart.js
+ID: academicClusterResult
+ID: edupathClusterCard
+
+FILE: academic_cluster_explanation.js
+ID: academicClusterResult
+ID: edupathClusterExplanation
+ID: edupathClusterCard
+
+FILE: academic_form.js
+ID: academicClusterInput
+ID: academicRiskInput
+ID: academicVietnameseForm
+
+FILE: academic_risk_chart.js
+ID: academicRiskResult
+ID: academicProbabilityResult
+ID: edupathRiskChart
+ID: riskChartMessage
+ID: riskChartBars
+ID: riskChartExplanation
+ID: riskChartRaw
+ID: riskChartBars
+ID: riskChartMessage
+ID: riskChartExplanation
+ID: riskChartRaw
+
+FILE: academic_risk_explanation.js
+ID: academicRiskResult
+ID: academicProbabilityResult
+ID: edupathRiskExplanation
+
+FILE: app.js
+ID: skillsContainer
+ID: resultStudentId
+ID: resultCareer
+ID: resultUrgency
+ID: resultPrioritySkill
+ID: resultLargestGap
+ID: skillGapBody
+ID: learningPath
+ID: radarChart
+ID: gapChart
+ID: analyzeButton
+ID: errorMessage
+ID: studentId
+ID: careerGoal
+ID: resultsSection
+ID: resultsSection
+ID: analyzeButton
+SELECTOR: .nav-item
+SELECTOR: .nav-item
+
+FILE: skill_explanation.js
+ID: resultsSection
+ID: skillGapBody
+ID: learningPath
+ID: resultPrioritySkill
+ID: resultLargestGap
+ID: edupathSkillExplanation
+ID: roadmapSection
+SELECTOR: tr
+
+===== CSS OVERVIEW =====
+Total lines: 609
+1: 
+2: :root {
+3:     --bg: #f4f7fb;
+4:     --surface: #ffffff;
+5:     --surface-soft: #f8fafc;
+6:     --text: #172033;
+7:     --muted: #697386;
+8:     --line: #e5eaf1;
+9:     --primary: #315efb;
+10:     --primary-dark: #2347cc;
+11:     --sidebar: #111827;
+12:     --success: #13a673;
+13:     --danger: #dc3545;
+14: }
+15: 
+16: * {
+17:     box-sizing: border-box;
+18: }
+19: 
+20: html {
+21:     scroll-behavior: smooth;
+22: }
+23: 
+24: body {
+25:     margin: 0;
+26:     font-family:
+27:         Inter,
+28:         "Segoe UI",
+29:         Arial,
+30:         sans-serif;
+31:     background: var(--bg);
+32:     color: var(--text);
+33: }
+34: 
+35: button,
+36: input,
+37: select {
+38:     font: inherit;
+39: }
+40: 
+41: .app-layout {
+42:     min-height: 100vh;
+43: }
+44: 
+45: .sidebar {
+46:     position: fixed;
+47:     inset: 0 auto 0 0;
+48:     width: 245px;
+49:     background: var(--sidebar);
+50:     color: white;
+51:     padding: 28px 18px;
+52:     display: flex;
+53:     flex-direction: column;
+54:     z-index: 10;
+55: }
+56: 
+57: .brand {
+58:     display: flex;
+59:     align-items: center;
+60:     gap: 12px;
+61:     padding: 0 8px 30px;
+62: }
+63: 
+64: .brand-icon {
+65:     width: 42px;
+66:     height: 42px;
+67:     display: grid;
+68:     place-items: center;
+69:     border-radius: 12px;
+70:     background: var(--primary);
+71:     font-weight: 800;
+72:     font-size: 22px;
+73: }
+74: 
+75: .brand h1 {
+76:     margin: 0;
+77:     font-size: 22px;
+78: }
+79: 
+80: .brand span {
+81:     font-size: 11px;
+82:     color: #9ca3af;
+83: }
+84: 
+85: .nav-menu {
+86:     display: flex;
+87:     flex-direction: column;
+88:     gap: 8px;
+89: }
+90: 
+91: .nav-item {
+92:     border: 0;
+93:     background: transparent;
+94:     color: #aeb6c4;
+95:     text-align: left;
+96:     padding: 13px 14px;
+97:     border-radius: 9px;
+98:     cursor: pointer;
+99:     display: flex;
+100:     gap: 12px;
+101: }
+102: 
+103: .nav-item:hover,
+104: .nav-item.active {
+105:     background: #1f2937;
+106:     color: white;
+107: }
+108: 
+109: .sidebar-footer {
+110:     margin-top: auto;
+111:     padding: 16px 10px;
+112:     border-top: 1px solid #293244;
+113: }
+114: 
+115: .sidebar-footer span,
+116: .sidebar-footer small {
+117:     display: block;
+118: }
+119: 
+120: .sidebar-footer small {
+
+===== FINAL STATUS =====
+Source frontend modified: NO
+Backup: PASS
+Inspection report: GENERATED

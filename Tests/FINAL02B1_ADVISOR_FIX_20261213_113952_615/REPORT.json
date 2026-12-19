@@ -1,0 +1,100 @@
+﻿{
+    "Stage":  "FINAL02B1_ADVISOR_FIX",
+    "Status":  "PASS",
+    "Passed":  22,
+    "Failed":  0,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FINAL02B1_ADVISOR_FIX_20261213_113952_615",
+    "Report":  "D:\\EduPath_AI\\Tests\\FINAL02B1_ADVISOR_FIX_20261213_113952_615",
+    "SQLiteUnchanged":  true,
+    "RealLoginVerified":  false,
+    "Checks":  [
+                   {
+                       "Check":  "Exists: eaut_account_ui_1p3e.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exists: eaut_simple_portal_v1.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exists: eaut.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exists: edupath_k14.sqlite3",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Exists: python.exe",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Modern portal exports verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Modern advisor login exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Server authentication exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Server session verification exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Server logout exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique legacy submit handler",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Patch not previously installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Legacy backup verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTML backup verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Unique HTML script reference",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Delegation marker inserted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Cache version updated",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Legacy patch installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Modern portal unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Automated browser acceptance",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Modern portal preserved",
+                       "Status":  "PASS"
+                   }
+               ]
+}

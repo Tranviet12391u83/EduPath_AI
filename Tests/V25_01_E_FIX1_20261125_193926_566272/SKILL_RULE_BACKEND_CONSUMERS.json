@@ -1,0 +1,213 @@
+[
+  {
+    "File": "06_Backend/eaut_multimajor_engine.py",
+    "SHA256": "dee41524fb3ee6427ee5e1438bc5336c290139799ef0389619a8345941e9ca9a",
+    "SyntaxValid": true,
+    "Functions": [
+      "load_json",
+      "get_supported_majors",
+      "get_major_data",
+      "analyze_skills",
+      "recommend",
+      "generate_roadmap"
+    ],
+    "References": [
+      {
+        "Line": 36,
+        "Text": "CONFIG / f\"{prefix}_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/create_thermal_all_skill_roadmaps.py",
+    "SHA256": "203762fb5a62ccbb8d8a60d278d6447d5befba378abfc49d0a55d05b1be7fd20",
+    "SyntaxValid": true,
+    "Functions": [],
+    "References": [
+      {
+        "Line": 6,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/create_thermal_goal_mapping.py",
+    "SHA256": "ebc8e12bbe56fbaea13f1ac81bf0171a0d312e8da5965762545a7492edee0313",
+    "SyntaxValid": true,
+    "Functions": [],
+    "References": [
+      {
+        "Line": 8,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/create_thermal_roadmap_templates.py",
+    "SHA256": "0bc49596dafb793fe3f2d0a7d852629e042a6cbb19742a4a693cc89f33f59417",
+    "SyntaxValid": true,
+    "Functions": [],
+    "References": [
+      {
+        "Line": 6,
+        "Text": "source = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/create_thermal_skill_rules.py",
+    "SHA256": "33d4f9e7e7eb9097cd09ab1be86821b96ba3d473e6cf6be0c14348620902aa51",
+    "SyntaxValid": true,
+    "Functions": [],
+    "References": [
+      {
+        "Line": 8,
+        "Text": "output = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/it_plan_generator.py",
+    "SHA256": "734a1f2b45c6df14dfcc2f929aa3e8be6e091347d638994f4e5c4889d25ea054",
+    "SyntaxValid": true,
+    "Functions": [
+      "load_json",
+      "generate_it_plan"
+    ],
+    "References": [
+      {
+        "Line": 16,
+        "Text": "rules = load_json(\"eaut_it_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_goal_priority.py",
+    "SHA256": "3b475d66d3c801fdeac615b850c69e5ca1e6002886e0bd1f4ef6e9df63fc14a1",
+    "SyntaxValid": true,
+    "Functions": [
+      "rank_skills"
+    ],
+    "References": [
+      {
+        "Line": 13,
+        "Text": "(folder / \"eaut_thermal_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_integrated_generator.py",
+    "SHA256": "4798c96a80247b95aaac996a2f54f1eda55cb014adf9058da97ad75786a80cbb",
+    "SyntaxValid": true,
+    "Functions": [
+      "load",
+      "generate_plan"
+    ],
+    "References": [
+      {
+        "Line": 14,
+        "Text": "rules = load(\"eaut_thermal_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_personalized_generator.py",
+    "SHA256": "e55a5f99c874abf1e2ec974cfa5c173f08263bc339f95ceda58d3007bf7cbd77",
+    "SyntaxValid": true,
+    "Functions": [
+      "generate_plan"
+    ],
+    "References": [
+      {
+        "Line": 9,
+        "Text": "(folder / \"eaut_thermal_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_skill_rules.py",
+    "SHA256": "50bcc3118ecf30c7fba2ac30495772a517dc4c5da64c6e9331f1795f8b3279d2",
+    "SyntaxValid": true,
+    "Functions": [
+      "analyze_student"
+    ],
+    "References": [
+      {
+        "Line": 6,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_time_allocator.py",
+    "SHA256": "28d8fae07e71511197ca1b403433834e1d65d09495559347329f7f73d76c6d82",
+    "SyntaxValid": true,
+    "Functions": [
+      "allocate_time"
+    ],
+    "References": [
+      {
+        "Line": 6,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/test_thermal_weekly_roadmap.py",
+    "SHA256": "fada87f3c07cfb34e8a014bcfd3b7179ee256cd5aad71feccd4599c70d5c9a7f",
+    "SyntaxValid": true,
+    "Functions": [
+      "create_weekly_plan"
+    ],
+    "References": [
+      {
+        "Line": 8,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/thermal_plan_generator.before_assessment_20261101_225335.py",
+    "SHA256": "9ee40bcddf18acfa109f1f3c5bd5f58f349084df2008ba7d03c4f2e238f6b904",
+    "SyntaxValid": true,
+    "Functions": [
+      "load_json",
+      "generate_thermal_plan"
+    ],
+    "References": [
+      {
+        "Line": 17,
+        "Text": "rules = load_json(\"eaut_thermal_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/thermal_plan_generator.py",
+    "SHA256": "41900aaa7873b398aed6d7fb0d0e3d14616c7fc19ed5f2ddcb31353c77124463",
+    "SyntaxValid": true,
+    "Functions": [
+      "load_json",
+      "generate_thermal_plan"
+    ],
+    "References": [
+      {
+        "Line": 17,
+        "Text": "rules = load_json(\"eaut_thermal_skill_rules.json\")"
+      }
+    ]
+  },
+  {
+    "File": "01_Data/config/validate_thermal_roadmaps.py",
+    "SHA256": "2be496e0e250922cab4b9096daaa64a3636968b278e933370e04e7d499df7f3a",
+    "SyntaxValid": true,
+    "Functions": [
+      "load_json"
+    ],
+    "References": [
+      {
+        "Line": 9,
+        "Text": "rules_file = folder / \"eaut_thermal_skill_rules.json\""
+      }
+    ]
+  }
+]

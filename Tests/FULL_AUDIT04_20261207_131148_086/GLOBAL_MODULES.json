@@ -1,0 +1,245 @@
+{
+  "EduPathStudentProfile": [
+    "js/eaut_student_profile.js"
+  ],
+  "EduPathProfileUI": [
+    "js/eaut_profile_ui.js"
+  ],
+  "EduPathProfileUpdate": [
+    "js/eaut_profile_update.js"
+  ],
+  "EduPathProfileUpdateController": [
+    "js/eaut_profile_update_controller.js"
+  ],
+  "EduPathProfileController": [
+    "js/eaut_profile_controller.js"
+  ],
+  "EduPathProgress": [
+    "js/eaut_progress.js"
+  ],
+  "EduPathProgressSummary": [
+    "js/eaut_progress_summary.js"
+  ],
+  "EduPathRoadmapStore": [
+    "js/eaut_roadmap_store.js"
+  ],
+  "EduPathResumeThermal": [
+    "js/eaut_form.js"
+  ],
+  "EduPathResumeIT": [
+    "js/eaut_it_form.js"
+  ],
+  "EduPathDashboardController": [
+    "js/eaut_dashboard_controller.js"
+  ],
+  "EduPathDashboardUI": [
+    "js/eaut_dashboard_ui.js"
+  ],
+  "EduPathTheme": [
+    "js/eaut_theme.js"
+  ],
+  "EduPathRoadmapTimeline": [
+    "js/eaut_roadmap_timeline.js"
+  ],
+  "EduPathRoadmapTimelineAuto": [
+    "js/eaut_roadmap_timeline_auto.js"
+  ],
+  "EduPathTimelineProgressSync": [
+    "js/eaut_roadmap_progress_sync.js"
+  ],
+  "EduPathSPA": [
+    "js/eaut_spa_navigation.js"
+  ],
+  "EduPathAcademicIntegration": [
+    "js/eaut_academic_integration.js"
+  ],
+  "EduPathStudentAcademicForm": [
+    "js/eaut_academic_student_form.js"
+  ],
+  "EduPathAIReveal": [
+    "js/eaut_ai_reveal_v1.js"
+  ],
+  "EduPathProgressDashboard": [
+    "js/eaut_progress_dashboard_v1.js"
+  ],
+  "EduPathAboutDashboard": [
+    "js/eaut_about_v1.js"
+  ],
+  "EduPathV2CSVExporter": [
+    "js/eaut_v2_csv_exporter.js"
+  ],
+  "EduPathV2CSVExportController": [
+    "js/eaut_v2_csv_export_controller.js"
+  ],
+  "EduPathV2CSVExportUI": [
+    "js/eaut_v2_csv_export_ui.js"
+  ],
+  "EduPathDailyTasks": [
+    "js/eaut_daily_tasks_v1.js"
+  ],
+  "EduPathLearningAnalytics": [
+    "js/eaut_learning_analytics_v1.js"
+  ],
+  "EduPathHomeLayout": [
+    "js/eaut_home_layout_v1.js"
+  ],
+  "EduPathHomeStickySummary": [
+    "js/eaut_home_sticky_summary_v1.js"
+  ],
+  "EduPathHomeStickyBoundary": [
+    "js/eaut_home_sticky_boundary_v1.js"
+  ],
+  "EduPathSkillOverview": [
+    "js/eaut_skill_overview_v1.js"
+  ],
+  "EduPathSkillGap": [
+    "js/eaut_skill_gap_v1.js"
+  ],
+  "EduPathLearningRecommendations": [
+    "js/eaut_learning_recommendations_v1.js"
+  ],
+  "EduPathEAUTPrograms": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "EduPathSimplePortalV1": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "EduPathRoleVisibility1P4B": [
+    "js/eaut_profile_role_visibility_1p4b.js"
+  ],
+  "EduPathProfileSession1P4F": [
+    "js/eaut_profile_session_1p4f.js"
+  ],
+  "EduPathStudentProfileRoute1P4K115": [
+    "js/eaut_student_profile_route_1p4k115.js"
+  ],
+  "EduPathStudentRouteFix1P4K13C2": [
+    "js/eaut_student_route_fix_1p4k13c2.js"
+  ],
+  "EduPathA45StudentTools": [
+    "js/eaut_a45_student_tools.js"
+  ],
+  "EduPathMultiMajorUI": [
+    "js/eaut_multimajor_ui_v1.js"
+  ],
+  "EduPathMultiMajorResultsV1": [
+    "js/eaut_multimajor_results_v1.js"
+  ],
+  "EduPathMultiMajorRoadmapBridge": [
+    "js/eaut_multimajor_roadmap_bridge_v1.js"
+  ],
+  "EduPathMMAutoRestoreV1": [
+    "js/eaut_mm_roadmap_autorestore_v1.js"
+  ],
+  "EduPathMMProgressV1": [
+    "js/eaut_mm_progress_v1.js"
+  ],
+  "EduPathProgressUnifiedV1": [
+    "js/eaut_progress_unified_v1.js"
+  ],
+  "EduPathUnifiedMajorSelectorV2": [
+    "js/eaut_unified_major_selector_v2.js"
+  ],
+  "EduPathProgressControllerV2": [
+    "js/eaut_progress_multimajor_controller_v2.js"
+  ],
+  "EduPathRoadmapProgressSyncV21": [
+    "js/eaut_roadmap_progress_sync_v21.js"
+  ],
+  "EduPathLegacyRoadmapRendererV1": [
+    "js/eaut_legacy_roadmap_renderer_v1.js"
+  ],
+  "EduPathLegacyRoadmapStatsV14": [
+    "js/eaut_legacy_roadmap_stats_v14.js"
+  ],
+  "EduPathThermalLiveSyncV16": [
+    "js/eaut_thermal_live_sync_v16.js"
+  ],
+  "EduPathAIDashboardV2348": [
+    "js/eaut_ai_dashboard_v2348.js"
+  ],
+  "EduPathAcademicDashboardV2349": [
+    "js/eaut_academic_dashboard_v2349.js"
+  ],
+  "EduPathUnifiedAssessmentV2350": [
+    "js/eaut_unified_assessment_v2350.js"
+  ],
+  "EduPathSkillAnalyticsV2351": [
+    "js/eaut_skill_analytics_v2351.js"
+  ],
+  "EduPathIntelligentAnalysisV2352": [
+    "js/eaut_intelligent_analysis_v2352.js"
+  ],
+  "EduPathMLIntegrationV2352": [
+    "js/eaut_ml_integration_v2352.js"
+  ],
+  "EduPathAdvancedAcademicV2352": [
+    "js/eaut_advanced_academic_v2352.js"
+  ],
+  "EduPathAISidebarFix": [
+    "js/eaut_ai_sidebar_route_fix_v2352.js"
+  ],
+  "EduPathPersonalizedRecommendationsV2353": [
+    "js/eaut_personalized_recommendations_v2353.js"
+  ],
+  "EduPathAutoAnalysisV2353": [
+    "js/eaut_auto_analysis_v2353.js"
+  ],
+  "EduPathSmartTasksV2353": [
+    "js/eaut_smart_tasks_v2353.js"
+  ],
+  "EduPathAIWorkspaceV2353": [
+    "js/eaut_ai_workspace_v2353.js"
+  ],
+  "EduPathUnifiedRoadmapAPIV25": [
+    "js/eaut_unified_roadmap_api_v25.js"
+  ],
+  "EduPathAssessmentBridgeV25": [
+    "js/eaut_assessment_bridge_v25.js"
+  ],
+  "EduPathRoadmapDurationV25": [
+    "js/eaut_roadmap_duration_ui_v25.js"
+  ],
+  "EduPathRoadmapRendererV25": [
+    "js/eaut_roadmap_renderer_v25.js"
+  ],
+  "EduPathRoadmapControllerV25": [
+    "js/eaut_roadmap_controller_v25.js"
+  ],
+  "EduPathRoadmapPageV25": [
+    "js/eaut_roadmap_page_v25.js"
+  ],
+  "EduPathAccountIsolationV25": [
+    "js/eaut_account_isolation_v25.js"
+  ],
+  "EduPathRoadmapStoreV25": [
+    "js/eaut_roadmap_store_v25.js"
+  ],
+  "EduPathProgressContractV25": [
+    "js/eaut_progress_contract_v25.js"
+  ],
+  "EduPathProgressStoreV25": [
+    "js/eaut_progress_store_v25.js"
+  ],
+  "EduPathTaskCompletionV25": [
+    "js/eaut_task_completion_v25.js"
+  ],
+  "EduPathProgressAnalyticsV25": [
+    "js/eaut_progress_analytics_v25.js"
+  ],
+  "EduPathProgressScopeGuardV25": [
+    "js/eaut_progress_scope_guard_v25.js"
+  ],
+  "EduPathProgressWriterV25": [
+    "js/eaut_progress_writer_v25.js"
+  ],
+  "EduPathRoadmapTasksV25": [
+    "js/eaut_roadmap_tasks_v25.js"
+  ],
+  "EduPathProgressTasksV25": [
+    "js/eaut_progress_tasks_v25.js"
+  ],
+  "EduPathRoadmapRestoreV25": [
+    "js/eaut_roadmap_restore_v25.js"
+  ]
+}

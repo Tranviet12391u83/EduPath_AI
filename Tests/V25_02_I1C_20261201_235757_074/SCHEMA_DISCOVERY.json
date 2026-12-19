@@ -1,0 +1,482 @@
+{
+  "IT": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "IT"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT001"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "MECH": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "MECH"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT002"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "AUTO": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "AUTO"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT003"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "THERMAL": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "THERMAL"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT004"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "CONTROL": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "CONTROL"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT005"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "ELECTRIC": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "ELECTRIC"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT006"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "CIVIL": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "CIVIL"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT007"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "FOOD": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "FOOD"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT008"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "FOOD_BUSINESS": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "FOOD_BUSINESS"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT009"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "FOOD_NUTRITION": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "FOOD_NUTRITION"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT010"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "BUSINESS": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "BUSINESS"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT011"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "MARKETING": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "MARKETING"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT012"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "BANKING": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "BANKING"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT013"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "ACCOUNTING": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "ACCOUNTING"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT014"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "LAW": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "LAW"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT015"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "ENGLISH": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "ENGLISH"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT016"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "HOTEL": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "HOTEL"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT017"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "TOURISM": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "TOURISM"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT018"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "PHARMACY": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "PHARMACY"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT019"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  },
+  "NURSING": {
+    "SelectedPath": null,
+    "Candidates": [],
+    "MajorIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "NURSING"
+      }
+    ],
+    "ProgramCodeIdentity": [
+      {
+        "Path": "$.contract",
+        "Value": "EAUT020"
+      }
+    ],
+    "ScaleCandidates": [
+      {
+        "Path": "$.contract",
+        "Min": 1,
+        "Max": 5
+      }
+    ],
+    "Error": null
+  }
+}

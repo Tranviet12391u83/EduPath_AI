@@ -1,0 +1,45 @@
+/* EDUPATH_DARK_MODE_FIX_V1 */
+
+/* Dark Mode: Card backgrounds */
+html[data-ep-theme="dark"] .eaut-card,
+body.dark .eaut-card {
+    background: #252b3b !important;
+    color: #e2e8f0 !important;
+    border-color: #3e465a !important;
+}
+
+/* Dark Mode: Card headings and labels */
+html[data-ep-theme="dark"] .eaut-card h1,
+html[data-ep-theme="dark"] .eaut-card h2,
+html[data-ep-theme="dark"] .eaut-card h3,
+html[data-ep-theme="dark"] .eaut-card label,
+body.dark .eaut-card label {
+    color: #f1f5f9 !important;
+}
+
+/* Dark Mode: Form fields */
+html[data-ep-theme="dark"] .eaut-card select,
+html[data-ep-theme="dark"] .eaut-card input,
+body.dark .eaut-card input {
+    background-color: #1e2533 !important;
+    color: #f1f5f9 !important;
+    border-color: #41485b !important;
+    color-scheme: dark;
+}
+
+/* Dark Mode: Dropdown options */
+html[data-ep-theme="dark"] .eaut-card option,
+body.dark .eaut-card option {
+    background: #1e2533;
+    color: #f1f5f9;
+}
+
+/* Dark Mode: Form focus */
+html[data-ep-theme="dark"] .eaut-card select:focus,
+body.dark .eaut-card select:focus {
+    border-color: #8b5cf6 !important;
+    outline: 2px solid rgba(139, 92, 246, 0.3);
+    outline-offset: 2px;
+}
+
+/* END EDUPATH_DARK_MODE_FIX_V1 */

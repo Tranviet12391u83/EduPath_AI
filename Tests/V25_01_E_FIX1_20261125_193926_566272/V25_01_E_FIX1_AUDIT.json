@@ -1,0 +1,360 @@
+{
+  "Version": "25.01.E.FIX1",
+  "Status": "PASS",
+  "Pass": 84,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 84,
+  "SkillRuleFiles": 20,
+  "SchemaGroups": 1,
+  "TotalRootItems": 180,
+  "PythonSourcesInspected": 64,
+  "BackendConsumerCandidates": 15,
+  "SchemaDiscoveryCompleted": true,
+  "CanonicalSkillSourcesConfirmed": false,
+  "SkillSemanticValidationCompleted": false,
+  "RuntimeAllMajorsVerified": false,
+  "ProductionSchemaInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_E_FIX1_20261125_193926_566272",
+  "Tests": [
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Version_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_20_Unclassified_Sources",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Unique_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Skill_Rules_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Nonempty_Container",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Skill_Rule_Files_Inspected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Schema_Groups_Cover_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Python_Sources_Inspected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Rule_Consumers_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_RULE_PROFILES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_RULE_SCHEMA_GROUPS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_RULE_BACKEND_CONSUMERS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_55_JSON_Source_Hashes_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inspected_Python_Sources_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

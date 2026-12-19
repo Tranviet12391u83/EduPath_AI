@@ -1,0 +1,24 @@
+{
+  "SKILLS": {
+    "CANDIDATE_ONLY": 19,
+    "EXPLICIT_EVIDENCE": 1
+  },
+  "CAREERS": {
+    "NOT_DISCOVERED": 20
+  },
+  "ASSESSMENT": {
+    "EXPLICIT_EVIDENCE": 2,
+    "CANDIDATE_ONLY": 18
+  },
+  "ROADMAP": {
+    "EXPLICIT_EVIDENCE": 2,
+    "NOT_DISCOVERED": 18
+  },
+  "GOAL_MAPPING": {
+    "EXPLICIT_EVIDENCE": 2,
+    "NOT_DISCOVERED": 18
+  },
+  "CATALOG": {
+    "NOT_DISCOVERED": 20
+  }
+}

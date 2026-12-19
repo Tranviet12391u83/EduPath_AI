@@ -1,0 +1,182 @@
+[
+  {
+    "File": "01_Data/config/eaut_accounting_skill_rules.json",
+    "MajorCandidates": [
+      "ACCOUNTING"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_auto_skill_rules.json",
+    "MajorCandidates": [
+      "AUTO"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_banking_skill_rules.json",
+    "MajorCandidates": [
+      "BANKING"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_business_skill_rules.json",
+    "MajorCandidates": [
+      "BUSINESS"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_civil_skill_rules.json",
+    "MajorCandidates": [
+      "CIVIL"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_control_skill_rules.json",
+    "MajorCandidates": [
+      "CONTROL"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_electric_skill_rules.json",
+    "MajorCandidates": [
+      "ELECTRIC"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_english_skill_rules.json",
+    "MajorCandidates": [
+      "ENGLISH"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_food_business_skill_rules.json",
+    "MajorCandidates": [
+      "FOOD_BUSINESS"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_food_nutrition_skill_rules.json",
+    "MajorCandidates": [
+      "FOOD_NUTRITION"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_food_skill_rules.json",
+    "MajorCandidates": [
+      "FOOD"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_hotel_skill_rules.json",
+    "MajorCandidates": [
+      "HOTEL"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_it_skill_rules.json",
+    "MajorCandidates": [
+      "IT"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_law_skill_rules.json",
+    "MajorCandidates": [
+      "LAW"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_marketing_skill_rules.json",
+    "MajorCandidates": [
+      "MARKETING"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_mech_skill_rules.json",
+    "MajorCandidates": [
+      "MECH"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_nursing_skill_rules.json",
+    "MajorCandidates": [
+      "NURSING"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_pharmacy_skill_rules.json",
+    "MajorCandidates": [
+      "PHARMACY"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_skill_rules.json",
+    "MajorCandidates": [
+      "THERMAL"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  },
+  {
+    "File": "01_Data/config/eaut_tourism_skill_rules.json",
+    "MajorCandidates": [
+      "TOURISM"
+    ],
+    "RootType": "list",
+    "TopLevelKeys": [],
+    "Status": "SCHEMA_REVIEW_REQUIRED"
+  }
+]

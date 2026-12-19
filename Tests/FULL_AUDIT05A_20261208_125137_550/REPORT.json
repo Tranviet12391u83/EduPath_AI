@@ -1,0 +1,37 @@
+{
+  "stage": "FULL_AUDIT05A",
+  "status": "PASS",
+  "passed": 8,
+  "total": 8,
+  "captured_modules": [
+    "eaut_student_profile.js",
+    "eaut_profile_ui.js",
+    "eaut_profile_update.js",
+    "eaut_profile_update_controller.js",
+    "eaut_profile_controller.js",
+    "eaut_academic_student_form.js",
+    "eaut_academic_v2_extension.js",
+    "eaut_academic_v2_storage.js",
+    "eaut_academic_v2_restore.js",
+    "eaut_simple_portal_v1.js",
+    "eaut_multimajor_ui_v1.js",
+    "eaut_unified_major_selector_v2.js",
+    "eaut_major_identity_v24.js",
+    "eaut_assessment_bridge_v25.js",
+    "eaut_account_isolation_v25.js"
+  ],
+  "major_references": 245,
+  "checks": {
+    "Active scripts 97/97": true,
+    "Profile source captured": true,
+    "Portal source captured": true,
+    "Major selector captured": true,
+    "Assessment bridge captured": true,
+    "Major references captured": true,
+    "Source report created": true,
+    "Source and SQLite unchanged": true
+  },
+  "source_modified": false,
+  "database_written": false,
+  "profile_sync_fixed": false
+}

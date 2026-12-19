@@ -1,0 +1,63 @@
+{
+    "schema_name":  "EduPath EAUT Student Dataset",
+    "version":  "1.0",
+    "description":  "Academic dataset for EAUT KMeans research",
+    "columns":  [
+                    "student_id",
+                    "major",
+                    "semester",
+                    "gpa_4",
+                    "credits_earned",
+                    "credits_expected",
+                    "study_hours_per_week",
+                    "attendance_rate",
+                    "data_source",
+                    "consent_status"
+                ],
+    "allowed_majors":  [
+                           "IT",
+                           "THERMAL"
+                       ],
+    "allowed_sources":  [
+                            "real",
+                            "synthetic",
+                            "unknown"
+                        ],
+    "allowed_consent":  [
+                            "yes",
+                            "no",
+                            "unknown"
+                        ],
+    "numeric_ranges":  {
+                           "semester":  [
+                                            1,
+                                            20
+                                        ],
+                           "gpa_4":  [
+                                         0,
+                                         4
+                                     ],
+                           "credits_earned":  [
+                                                  0,
+                                                  300
+                                              ],
+                           "credits_expected":  [
+                                                    1,
+                                                    300
+                                                ],
+                           "study_hours_per_week":  [
+                                                        0,
+                                                        168
+                                                    ],
+                           "attendance_rate":  [
+                                                   0,
+                                                   100
+                                               ]
+                       },
+    "training_policy":  {
+                            "require_real_data":  true,
+                            "require_consent":  true,
+                            "exclude_synthetic":  true,
+                            "exclude_unknown":  true
+                        }
+}

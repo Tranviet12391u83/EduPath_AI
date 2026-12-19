@@ -1,0 +1,255 @@
+{
+  "schema_objects": [
+    {
+      "type": "index",
+      "name": "idx_assignments_student",
+      "tbl_name": "advisor_student_assignments",
+      "sql": "CREATE INDEX idx_assignments_student\n    ON advisor_student_assignments(student_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_auth_login_limits_window",
+      "tbl_name": "auth_login_limits",
+      "sql": "CREATE INDEX idx_auth_login_limits_window\n            ON auth_login_limits(window_start)\n            "
+    },
+    {
+      "type": "index",
+      "name": "idx_auth_sessions_expiry",
+      "tbl_name": "auth_sessions",
+      "sql": "CREATE INDEX idx_auth_sessions_expiry\n            ON auth_sessions(expires_at)\n            "
+    },
+    {
+      "type": "index",
+      "name": "idx_auth_sessions_user",
+      "tbl_name": "auth_sessions",
+      "sql": "CREATE INDEX idx_auth_sessions_user\n            ON auth_sessions(user_id)\n            "
+    },
+    {
+      "type": "index",
+      "name": "idx_consultation_student_date",
+      "tbl_name": "consultation_history",
+      "sql": "CREATE INDEX idx_consultation_student_date\n    ON consultation_history(student_id, created_at)"
+    },
+    {
+      "type": "index",
+      "name": "idx_students_cohort",
+      "tbl_name": "students",
+      "sql": "CREATE INDEX idx_students_cohort ON students(cohort)"
+    },
+    {
+      "type": "table",
+      "name": "accounts",
+      "tbl_name": "accounts",
+      "sql": "CREATE TABLE accounts (\n    user_id TEXT PRIMARY KEY,\n    role TEXT NOT NULL CHECK (role IN ('student', 'advisor')),\n    password_hash TEXT NOT NULL CHECK (length(password_hash) >= 20),\n    is_active INTEGER NOT NULL DEFAULT 1 CHECK (is_active IN (0, 1)),\n    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n    CHECK (\n        (role = 'student' AND length(user_id) = 8\n         AND user_id NOT GLOB '*[^0-9]*')\n        OR\n        (role = 'advisor' AND length(user_id) = 10\n         AND substr(user_id, 1, 2) = 'gv'\n         AND substr(user_id, 3) NOT GLOB '*[^0-9]*')\n    )\n)"
+    },
+    {
+      "type": "table",
+      "name": "advisor_student_assignments",
+      "tbl_name": "advisor_student_assignments",
+      "sql": "CREATE TABLE advisor_student_assignments (\n    advisor_id TEXT NOT NULL REFERENCES advisors(advisor_id),\n    student_id TEXT NOT NULL REFERENCES students(student_id),\n    is_active INTEGER NOT NULL DEFAULT 1 CHECK (is_active IN (0, 1)),\n    assigned_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n    PRIMARY KEY (advisor_id, student_id)\n)"
+    },
+    {
+      "type": "table",
+      "name": "advisors",
+      "tbl_name": "advisors",
+      "sql": "CREATE TABLE advisors (\n    advisor_id TEXT PRIMARY KEY REFERENCES accounts(user_id),\n    full_name TEXT NOT NULL CHECK (length(trim(full_name)) > 0),\n    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP\n)"
+    },
+    {
+      "type": "table",
+      "name": "auth_login_limits",
+      "tbl_name": "auth_login_limits",
+      "sql": "CREATE TABLE auth_login_limits (\n                    key_hash TEXT PRIMARY KEY,\n                    window_start INTEGER NOT NULL,\n                    attempts INTEGER NOT NULL\n                        CHECK (attempts >= 0)\n                )"
+    },
+    {
+      "type": "table",
+      "name": "auth_sessions",
+      "tbl_name": "auth_sessions",
+      "sql": "CREATE TABLE auth_sessions (\n                token_hash TEXT PRIMARY KEY,\n                user_id TEXT NOT NULL,\n                created_at INTEGER NOT NULL,\n                expires_at INTEGER NOT NULL,\n                revoked_at INTEGER,\n\n                FOREIGN KEY (user_id)\n                    REFERENCES accounts(user_id)\n                    ON DELETE CASCADE,\n\n                CHECK (expires_at > created_at)\n            )"
+    },
+    {
+      "type": "table",
+      "name": "consultation_history",
+      "tbl_name": "consultation_history",
+      "sql": "CREATE TABLE consultation_history (\n    note_id INTEGER PRIMARY KEY AUTOINCREMENT,\n    advisor_id TEXT NOT NULL,\n    student_id TEXT NOT NULL,\n    note TEXT NOT NULL CHECK (length(trim(note)) > 0),\n    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n    FOREIGN KEY (advisor_id, student_id)\n        REFERENCES advisor_student_assignments(\n            advisor_id, student_id\n        )\n)"
+    },
+    {
+      "type": "table",
+      "name": "eaut_program_catalog",
+      "tbl_name": "eaut_program_catalog",
+      "sql": "CREATE TABLE eaut_program_catalog (\n            code TEXT PRIMARY KEY,\n            name_vi TEXT NOT NULL,\n            program_type TEXT NOT NULL,\n            ai_module TEXT,\n            ai_supported INTEGER NOT NULL DEFAULT 0,\n            source_year TEXT NOT NULL DEFAULT '2024-2025',\n            active INTEGER NOT NULL DEFAULT 1\n        )"
+    },
+    {
+      "type": "table",
+      "name": "simple_student_progress",
+      "tbl_name": "simple_student_progress",
+      "sql": "CREATE TABLE simple_student_progress (\n            student_id TEXT PRIMARY KEY REFERENCES\n                simple_student_registry(student_id) ON DELETE CASCADE,\n            plan_id TEXT NOT NULL,\n            total_tasks INTEGER NOT NULL CHECK(total_tasks > 0),\n            completed_tasks INTEGER NOT NULL CHECK(\n                completed_tasks >= 0 AND completed_tasks <= total_tasks\n            ),\n            progress_percent REAL NOT NULL CHECK(\n                progress_percent >= 0 AND progress_percent <= 100\n            ),\n            updated_at TEXT NOT NULL\n        )"
+    },
+    {
+      "type": "table",
+      "name": "simple_student_registry",
+      "tbl_name": "simple_student_registry",
+      "sql": "CREATE TABLE simple_student_registry (\n            student_id TEXT PRIMARY KEY CHECK(length(student_id) = 8),\n            full_name TEXT NOT NULL,\n            major TEXT NOT NULL CHECK(major IN ('IT', 'THERMAL')),\n            cohort INTEGER NOT NULL CHECK(cohort BETWEEN 13 AND 50),\n            device_token_hash TEXT NOT NULL,\n            created_at TEXT NOT NULL,\n            updated_at TEXT NOT NULL\n        )"
+    },
+    {
+      "type": "table",
+      "name": "student_progress",
+      "tbl_name": "student_progress",
+      "sql": "CREATE TABLE student_progress (\n    student_id TEXT PRIMARY KEY REFERENCES students(student_id),\n    progress_percent REAL NOT NULL DEFAULT 0\n        CHECK (\n            typeof(progress_percent) IN ('integer', 'real')\n            AND progress_percent >= 0\n            AND progress_percent <= 100\n        ),\n    updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP\n)"
+    },
+    {
+      "type": "table",
+      "name": "students",
+      "tbl_name": "students",
+      "sql": "CREATE TABLE students (\n    student_id TEXT PRIMARY KEY REFERENCES accounts(user_id),\n    full_name TEXT NOT NULL CHECK (length(trim(full_name)) > 0),\n    major TEXT NOT NULL CHECK (length(trim(major)) > 0),\n    cohort INTEGER NOT NULL\n        CHECK (typeof(cohort) = 'integer' AND cohort >= 13),\n    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP\n)"
+    },
+    {
+      "type": "trigger",
+      "name": "consultation_requires_active_assignment",
+      "tbl_name": "consultation_history",
+      "sql": "CREATE TRIGGER consultation_requires_active_assignment\nBEFORE INSERT ON consultation_history\nFOR EACH ROW\nWHEN NOT EXISTS (\n    SELECT 1 FROM advisor_student_assignments\n    WHERE advisor_id = NEW.advisor_id\n      AND student_id = NEW.student_id\n      AND is_active = 1\n)\nBEGIN\n    SELECT RAISE(\n        ABORT,\n        'active advisor assignment required'\n    );\nEND"
+    }
+  ],
+  "foreign_keys": 0,
+  "row_counts": {
+    "accounts": 2,
+    "advisor_student_assignments": 1,
+    "advisors": 1,
+    "auth_login_limits": 1,
+    "auth_sessions": 27,
+    "consultation_history": 0,
+    "eaut_program_catalog": 20,
+    "simple_student_progress": 1,
+    "simple_student_registry": 2,
+    "student_progress": 0,
+    "students": 1
+  },
+  "major_distribution": [
+    {
+      "major": "IT",
+      "total": 1
+    },
+    {
+      "major": "THERMAL",
+      "total": 1
+    }
+  ],
+  "catalog": [
+    {
+      "code": "EAUT001",
+      "active": 1,
+      "ai_supported": 1
+    },
+    {
+      "code": "EAUT002",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT003",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT004",
+      "active": 1,
+      "ai_supported": 1
+    },
+    {
+      "code": "EAUT005",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT006",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT007",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT008",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT009",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT010",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT011",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT012",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT013",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT014",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT015",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT016",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT017",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT018",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT019",
+      "active": 1,
+      "ai_supported": 0
+    },
+    {
+      "code": "EAUT020",
+      "active": 1,
+      "ai_supported": 0
+    }
+  ],
+  "journal_mode": "delete",
+  "user_version": 1,
+  "schema_version": 18,
+  "page_count": 31,
+  "checks": {
+    "SQLite integrity": true,
+    "Foreign key integrity": true,
+    "Required tables found": true,
+    "Existing major identifiers valid": true,
+    "Catalog 20/20": true,
+    "All catalog programs active": true,
+    "SQLite unchanged": true
+  },
+  "database_written": false,
+  "sha256_before": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "sha256_after": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "status": "PASS"
+}

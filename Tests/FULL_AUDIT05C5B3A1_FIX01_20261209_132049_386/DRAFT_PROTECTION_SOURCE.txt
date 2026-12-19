@@ -1,0 +1,5967 @@
+﻿================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\eaut_academic_lifecycle_controller_v25.js
+SCOPE: SANDBOX
+LINES: 330
+================================================================================
+    1: /* EDUPATH_ACADEMIC_CENTRAL_LIFECYCLE_V25 */
+    2: /* SANDBOX ONLY - 05.C.5.B.2.D.2.B.2 */
+    3: 
+    4: (() => {
+    5:     "use strict";
+    6: 
+    7:     if (location.origin !== "http://127.0.0.1:5520") {
+    8:         return;
+    9:     }
+   10: 
+   11:     if (window.EduPathAcademicLifecycleControllerV25) {
+   12:         return;
+   13:     }
+   14: 
+   15:     const manager = window.EduPathStudentProfile;
+   16:     const catalog = window.EduPathProfileCatalogV25;
+   17: 
+   18:     const formAPI =
+   19:         window.EduPathAcademicFormLifecycleV25;
+   20: 
+   21:     const extensionAPI =
+   22:         window.EduPathAcademicExtensionLifecycleV25;
+   23: 
+   24:     const storageAPI =
+   25:         window.EduPathAcademicStorageLifecycleV25;
+   26: 
+   27:     const restoreAPI =
+   28:         window.EduPathAcademicRestoreLifecycleV25;
+   29: 
+   30:     if (
+   31:         !manager || !catalog ||
+   32:         !formAPI || !extensionAPI ||
+   33:         !storageAPI || !restoreAPI
+   34:     ) {
+   35:         throw new Error("Lifecycle dependencies missing");
+   36:     }
+   37: 
+   38:     const VERSION = "25.02.AUDIT05C5B2D2B2";
+   39: 
+   40:     let currentScope = null;
+   41:     let currentForm = null;
+   42:     let running = false;
+   43:     let scheduled = false;
+   44:     let started = false;
+   45: 
+   46:     let reconcileCount = 0;
+   47:     let remountCount = 0;
+   48:     let skippedCount = 0;
+   49:     let errorCount = 0;
+   50:     let discardedDraftCount = 0;
+   51: 
+   52:     let baselineValues = null;
+   53:     let lastReason = "NOT_STARTED";
+   54: 
+   55:     function readScope() {
+   56:         const profile = manager.load();
+   57: 
+   58:         if (!profile) return null;
+   59: 
+   60:         const active = sessionStorage.getItem(
+   61:             "edupath_active_student_v1"
+   62:         );
+   63: 
+   64:         const major = catalog.getMajor(profile.major);
+   65: 
+   66:         if (
+   67:             !/^980000\d{2}$/.test(profile.studentId) ||
+   68:             profile.studentId !== active ||
+   69:             !major ||
+   70:             major.id !== profile.major ||
+   71:             major.active !== true ||
+   72:             major.profileSupported !== true
+   73:         ) {
+   74:             return null;
+   75:         }
+   76: 
+   77:         return {
+   78:             studentId: profile.studentId,
+   79:             major: profile.major,
+   80:             key: JSON.stringify([
+   81:                 profile.studentId,
+   82:                 profile.major
+   83:             ])
+   84:         };
+   85:     }
+   86: 
+   87:     function values(form) {
+   88:         if (!form) return null;
+   89: 
+   90:         return JSON.stringify(
+   91:             Array.from(form.elements)
+   92:                 .filter(el => el.name)
+   93:                 .map(el => [el.name, el.value])
+   94:         );
+   95:     }
+   96: 
+   97:     function healthy(scope) {
+   98:         if (!scope || !currentForm) return false;
+   99: 
+  100:         const storage = storageAPI.getStatus();
+  101:         const restore = restoreAPI.getStatus();
+  102: 
+  103:         return (
+  104:             currentForm.isConnected &&
+  105:             document.getElementById(
+  106:                 "epStudentAcademicDataForm"
+  107:             ) === currentForm &&
+  108: 
+  109:             document.querySelectorAll(
+  110:                 "#epStudentAcademicForm"
+  111:             ).length === 1 &&
+  112: 
+  113:             document.querySelectorAll(
+  114:                 "#epStudentAcademicDataForm"
+  115:             ).length === 1 &&
+  116: 
+  117:             document.querySelectorAll(
+  118:                 "#epAcademicV2Fields"
+  119:             ).length === 1 &&
+  120: 
+  121:             document.querySelectorAll(
+  122:                 "#epAcademicV2Save"
+  123:             ).length === 1 &&
+  124: 
+  125:             window.EduPathStudentAcademicForm?.major
+  126:                 === scope.major &&
+  127: 
+  128:             storage.initialized &&
+  129:             storage.currentFormMatched &&
+  130:             !storage.observerActive &&
+  131:             !storage.timerActive &&
+  132: 
+  133:             restore.initialized &&
+  134:             restore.currentFormMatched &&
+  135:             !restore.observerActive &&
+  136:             !restore.timerActive
+  137:         );
+  138:     }
+  139: 
+  140:     function clearAcademicPanel() {
+  141:         restoreAPI.unmount();
+  142:         storageAPI.unmount();
+  143: 
+  144:         document.querySelectorAll(
+  145:             "#epStudentAcademicForm"
+  146:         ).forEach(panel => panel.remove());
+  147: 
+  148:         currentForm = null;
+  149:         currentScope = null;
+  150:         baselineValues = null;
+  151:     }
+  152: 
+  153:     function reconcile(reason = "MANUAL") {
+  154:         if (running) return false;
+  155: 
+  156:         running = true;
+  157:         reconcileCount++;
+  158: 
+  159:         try {
+  160:             const next = readScope();
+  161: 
+  162:             if (
+  163:                 next &&
+  164:                 currentScope?.key === next.key &&
+  165:                 healthy(next)
+  166:             ) {
+  167:                 skippedCount++;
+  168:                 lastReason = "SAME_SCOPE";
+  169:                 return true;
+  170:             }
+  171: 
+  172:             // Never silently replace a damaged form
+  173:             // within the same account and major.
+  174:             if (
+  175:                 next &&
+  176:                 currentScope?.key === next.key &&
+  177:                 currentForm?.isConnected
+  178:             ) {
+  179:                 lastReason = "SAME_SCOPE_REPAIR_REQUIRED";
+  180:                 return false;
+  181:             }
+  182: 
+  183:             // Drafts are never transferred between scopes.
+  184:             if (
+  185:                 currentForm &&
+  186:                 baselineValues !== null &&
+  187:                 values(currentForm) !== baselineValues
+  188:             ) {
+  189:                 discardedDraftCount++;
+  190:             }
+  191: 
+  192:             clearAcademicPanel();
+  193: 
+  194:             formAPI.mount();
+  195: 
+  196:             if (!next) {
+  197:                 lastReason = "NO_ACTIVE_PROFILE";
+  198: 
+  199:                 return !document.getElementById(
+  200:                     "epStudentAcademicDataForm"
+  201:                 );
+  202:             }
+  203: 
+  204:             extensionAPI.mount();
+  205: 
+  206:             if (!storageAPI.mount()) {
+  207:                 throw new Error("Storage mount failed");
+  208:             }
+  209: 
+  210:             if (!restoreAPI.mount()) {
+  211:                 throw new Error("Restore mount failed");
+  212:             }
+  213: 
+  214:             currentForm = document.getElementById(
+  215:                 "epStudentAcademicDataForm"
+  216:             );
+  217: 
+  218:             if (!healthy(next)) {
+  219:                 throw new Error("Academic health check failed");
+  220:             }
+  221: 
+  222:             if (readScope()?.key !== next.key) {
+  223:                 throw new Error("Scope changed during mount");
+  224:             }
+  225: 
+  226:             currentScope = next;
+  227:             baselineValues = values(currentForm);
+  228: 
+  229:             remountCount++;
+  230:             lastReason = reason;
+  231: 
+  232:             return true;
+  233: 
+  234:         } catch (error) {
+  235:             errorCount++;
+  236: 
+  237:             lastReason = "ERROR";
+  238: 
+  239:             clearAcademicPanel();
+  240: 
+  241:             console.error(
+  242:                 "[Academic Lifecycle]",
+  243:                 error
+  244:             );
+  245: 
+  246:             return false;
+  247: 
+  248:         } finally {
+  249:             running = false;
+  250:         }
+  251:     }
+  252: 
+  253:     function schedule() {
+  254:         if (scheduled) return;
+  255: 
+  256:         scheduled = true;
+  257: 
+  258:         queueMicrotask(() => {
+  259:             scheduled = false;
+  260:             reconcile("PROFILE_EVENT");
+  261:         });
+  262:     }
+  263: 
+  264:     function start() {
+  265:         if (started) return true;
+  266: 
+  267:         started = true;
+  268: 
+  269:         currentScope = readScope();
+  270: 
+  271:         currentForm = document.getElementById(
+  272:             "epStudentAcademicDataForm"
+  273:         );
+  274: 
+  275:         window.addEventListener(
+  276:             "edupath:v25:profile-changed",
+  277:             schedule
+  278:         );
+  279: 
+  280:         window.addEventListener(
+  281:             "hashchange",
+  282:             schedule
+  283:         );
+  284: 
+  285:         window.addEventListener(
+  286:             "pageshow",
+  287:             schedule
+  288:         );
+  289: 
+  290:         if (healthy(currentScope)) {
+  291:             baselineValues = values(currentForm);
+  292:             lastReason = "INITIAL_FORM_ADOPTED";
+  293:             return true;
+  294:         }
+  295: 
+  296:         currentScope = null;
+  297: 
+  298:         return reconcile("INITIAL_MOUNT");
+  299:     }
+  300: 
+  301:     window.EduPathAcademicLifecycleControllerV25 =
+  302:         Object.freeze({
+  303: 
+  304:             version: VERSION,
+  305: 
+  306:             start,
+  307:             reconcile,
+  308: 
+  309:             getStatus() {
+  310:                 return {
+  311:                     version: VERSION,
+  312:                     started,
+  313:                     sandboxOnly: true,
+  314:                     major: currentScope?.major || null,
+  315:                     scopeAvailable: !!currentScope,
+  316:                     healthy: healthy(currentScope),
+  317:                     reconcileCount,
+  318:                     remountCount,
+  319:                     skippedCount,
+  320:                     errorCount,
+  321:                     discardedDraftCount,
+  322:                     lastReason,
+  323:                     automaticStorageWrites: false
+  324:                 };
+  325:             }
+  326:         });
+  327: 
+  328:     // Explicit activation after original modules finish.
+  329:     // No automatic startup during installation.
+  330: })();
+================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\eaut_academic_student_form.js
+SCOPE: SANDBOX
+LINES: 548
+================================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     // EDUPATH_ACADEMIC_FORM_LIFECYCLE
+    5: 
+    6:     function mount() {
+    7: 
+    8:     "use strict";
+    9: 
+   10:     const manager = window.EduPathStudentProfile;
+   11:     const section = document.getElementById("academicSection");
+   12: 
+   13:     if (!manager || !section) {
+   14:         console.error("[Student Academic Form] Dependencies missing");
+   15:         return;
+   16:     }
+   17: 
+   18:     const profile = manager.load();
+   19: 
+   20:     const major = manager.getMajor();
+   21: 
+   22:     const subjects = {
+   23:         IT: [
+   24:             ["programming", "Lập trình"],
+   25:             ["database", "Cơ sở dữ liệu"],
+   26:             ["network", "Mạng máy tính"],
+   27:             ["analysis", "Phân tích hệ thống"]
+   28:         ],
+   29:         THERMAL: [
+   30:             ["thermodynamics", "Nhiệt động lực học"],
+   31:             ["refrigeration", "Kỹ thuật lạnh"],
+   32:             ["hvac", "Hệ thống HVAC"],
+   33:             ["control", "Điều khiển và tự động hóa"]
+   34:         ]
+   35:     };
+   36: 
+   37:     const names = {
+   38:         IT: "Công nghệ thông tin",
+   39:         THERMAL: "Công nghệ kỹ thuật nhiệt"
+   40:     };
+   41: 
+   42: 
+   43:     // EDUPATH_ACADEMIC_PROFILE_20_MAJORS
+   44:     const catalog = window.EduPathProfileCatalogV25;
+   45: 
+   46:     const configuredMajors =
+   47:         catalog?.getMajors?.() || [];
+   48: 
+   49:     for (const item of configuredMajors) {
+   50: 
+   51:         if (
+   52:             item.active !== true ||
+   53:             item.profileSupported !== true ||
+   54:             Object.prototype.hasOwnProperty.call(
+   55:                 subjects, item.id
+   56:             )
+   57:         ) {
+   58:             continue;
+   59:         }
+   60: 
+   61:         const skills = catalog.getSkills(item.id);
+   62: 
+   63:         if (
+   64:             !Array.isArray(skills) ||
+   65:             skills.length !== 9 ||
+   66:             !skills.every(skill =>
+   67:                 typeof skill.id === "string" &&
+   68:                 typeof skill.name === "string" &&
+   69:                 skill.min === 1 &&
+   70:                 skill.max === 5
+   71:             )
+   72:         ) {
+   73:             continue;
+   74:         }
+   75: 
+   76:         subjects[item.id] = skills.map(
+   77:             skill => [skill.id, skill.name]
+   78:         );
+   79: 
+   80:         names[item.id] = item.name;
+   81:     }
+   82: 
+   83:     const configuration = Object.freeze({
+   84:         version: "25.02.AUDIT05C3B",
+   85: 
+   86:         // EDUPATH_ACADEMIC_CANONICAL_V25
+   87: 
+   88:         getCanonicalSkills(majorId) {
+   89: 
+   90:             const item = catalog?.getMajor?.(majorId);
+   91: 
+   92:             if (
+   93:                 !item ||
+   94:                 item.active !== true ||
+   95:                 item.profileSupported !== true
+   96:             ) {
+   97:                 return [];
+   98:             }
+   99: 
+  100:             return (
+  101:                 catalog.getSkills(item.id) || []
+  102:             ).map(skill => ({
+  103:                 id: skill.id,
+  104:                 name: skill.name,
+  105:                 min: skill.min,
+  106:                 max: skill.max
+  107:             }));
+  108:         },
+  109: 
+  110:         getSkillContract(majorId) {
+  111: 
+  112:             const item = catalog?.getMajor?.(majorId);
+  113: 
+  114:             if (
+  115:                 !item ||
+  116:                 item.active !== true ||
+  117:                 item.profileSupported !== true
+  118:             ) {
+  119:                 return null;
+  120:             }
+  121: 
+  122:             const canonical = (
+  123:                 catalog.getSkills(item.id) || []
+  124:             ).map(skill => ({
+  125:                 id: skill.id,
+  126:                 name: skill.name,
+  127:                 min: skill.min,
+  128:                 max: skill.max
+  129:             }));
+  130: 
+  131:             const existing = (
+  132:                 subjects[item.id] || []
+  133:             ).map(([id, name]) => ({
+  134:                 id,
+  135:                 name
+  136:             }));
+  137: 
+  138:             const legacy =
+  139:                 item.id === "IT" ||
+  140:                 item.id === "THERMAL";
+  141: 
+  142:             return {
+  143:                 majorId: item.id,
+  144:                 programCode: item.code,
+  145:                 majorName: item.name,
+  146: 
+  147:                 canonicalSkills: canonical,
+  148:                 academicSkills: existing,
+  149: 
+  150:                 canonicalCount: canonical.length,
+  151:                 academicCount: existing.length,
+  152: 
+  153:                 legacyCompatibility: legacy,
+  154:                 automaticScoreConversion: false,
+  155: 
+  156:                 scoreMin: 1,
+  157:                 scoreMax: 5,
+  158: 
+  159:                 source: "V25_PROFILE_CATALOG"
+  160:             };
+  161:         },
+  162: 
+  163:         getCanonicalStatus() {
+  164: 
+  165:             const majors = (
+  166:                 catalog?.getMajors?.() || []
+  167:             ).filter(item =>
+  168:                 item.active === true &&
+  169:                 item.profileSupported === true
+  170:             );
+  171: 
+  172:             return {
+  173:                 version: "25.02.AUDIT05C3B",
+  174:                 totalMajors: majors.length,
+  175: 
+  176:                 totalCanonicalSkills:
+  177:                     majors.reduce(
+  178:                         (sum, item) =>
+  179:                             sum +
+  180:                             catalog.getSkills(
+  181:                                 item.id
+  182:                             ).length,
+  183:                         0
+  184:                     ),
+  185: 
+  186:                 totalAcademicSkills:
+  187:                     Object.values(subjects).reduce(
+  188:                         (sum, skills) =>
+  189:                             sum + skills.length,
+  190:                         0
+  191:                     ),
+  192: 
+  193:                 legacyCompatibility: true,
+  194:                 automaticScoreConversion: false
+  195:             };
+  196:         },
+  197: 
+  198:         getMajors() {
+  199:             return Object.keys(subjects);
+  200:         },
+  201: 
+  202:         getSkills(majorId) {
+  203:             return (subjects[majorId] || []).map(
+  204:                 ([id, name]) => ({id, name})
+  205:             );
+  206:         },
+  207: 
+  208:         getMajorName(majorId) {
+  209:             return names[majorId] || null;
+  210:         }
+  211:     });
+  212: 
+  213:     window.EduPathAcademicConfigV25 = configuration;
+  214: 
+  215:     const key = profile && major
+  216:         ? "edupath_academic_form_v1_" +
+  217:           encodeURIComponent(profile.studentId) +
+  218:           "_" + major
+  219:         : null;
+  220: 
+  221:     const panel = document.createElement("div");
+  222:     panel.id = "epStudentAcademicForm";
+  223:     panel.className = "ep-academic-panel academic-box";
+  224: 
+  225:     if (!key || !subjects[major]) {
+  226:         panel.innerHTML = `
+  227:             <h3>Thông tin học tập cá nhân</h3>
+  228:             <p>Vui lòng tạo hồ sơ và chọn ngành chính
+  229:             trước khi thực hiện đánh giá.</p>
+  230:         `;
+  231:     } else {
+  232:         panel.innerHTML = `
+  233:             <h3>Thông tin học tập cá nhân</h3>
+  234:             <p>Biểu mẫu dành cho sinh viên EAUT.</p>
+  235: 
+  236:             <div class="ep-student-major">
+  237:                 <strong>Ngành học chính</strong>
+  238:                 <p id="epStudentMajorName"></p>
+  239:                 <small>Được lấy từ hồ sơ sinh viên.</small>
+  240:             </div>
+  241: 
+  242:             <form id="epStudentAcademicDataForm">
+  243:                 <div class="ep-student-fields">
+  244:                     <label>
+  245:                         Học kỳ hiện tại
+  246:                         <select name="semester" required>
+  247:                             <option value="">Chọn học kỳ</option>
+  248:                         </select>
+  249:                     </label>
+  250: 
+  251:                     <label>
+  252:                         GPA tích lũy (hệ 4)
+  253:                         <input name="gpa" type="number"
+  254:                             min="0" max="4" step="0.01"
+  255:                             placeholder="Ví dụ: 2.80" required>
+  256:                     </label>
+  257: 
+  258:                     <label>
+  259:                         Tín chỉ đã tích lũy
+  260:                         <input name="credits" type="number"
+  261:                             min="0" max="300" step="1"
+  262:                             placeholder="Ví dụ: 81" required>
+  263:                     </label>
+  264:                 </div>
+  265: 
+  266:                 <h4>Tự đánh giá kỹ năng chuyên ngành</h4>
+  267:                 <p>1 = Cần hỗ trợ, 5 = Thành thạo</p>
+  268: 
+  269:                 <div id="epStudentSkillFields"></div>
+  270: 
+  271:                 <button type="submit" class="ep-student-save">
+  272:                     Lưu thông tin học tập
+  273:                 </button>
+  274: 
+  275:                 <p id="epStudentFormStatus"
+  276:                    role="status" aria-live="polite"></p>
+  277:             </form>
+  278:         `;
+  279:     }
+  280: 
+  281:     const firstPanel = section.querySelector(".ep-academic-panel");
+  282: 
+  283:     if (firstPanel) {
+  284:         firstPanel.before(panel);
+  285:     } else {
+  286:         section.appendChild(panel);
+  287:     }
+  288: 
+  289:     if (!key || !subjects[major]) return;
+  290: 
+  291:     document.getElementById("epStudentMajorName").textContent =
+  292:         names[major];
+  293: 
+  294:     const form = document.getElementById(
+  295:         "epStudentAcademicDataForm"
+  296:     );
+  297: 
+  298:     const semester = form.elements.namedItem("semester");
+  299: 
+  300:     for (let i = 1; i <= 12; i++) {
+  301:         const option = document.createElement("option");
+  302:         option.value = String(i);
+  303:         option.textContent = "Học kỳ " + i;
+  304:         semester.appendChild(option);
+  305:     }
+  306: 
+  307:     const skillContainer = document.getElementById(
+  308:         "epStudentSkillFields"
+  309:     );
+  310: 
+  311:     subjects[major].forEach(([id, label]) => {
+  312:         const wrapper = document.createElement("label");
+  313:         wrapper.className = "ep-student-skill";
+  314: 
+  315:         const title = document.createElement("span");
+  316:         title.textContent = label;
+  317: 
+  318:         const select = document.createElement("select");
+  319:         select.name = "skill_" + id;
+  320:         select.required = true;
+  321: 
+  322:         const placeholder = document.createElement("option");
+  323:         placeholder.value = "";
+  324:         placeholder.textContent = "Chọn mức độ";
+  325:         select.appendChild(placeholder);
+  326: 
+  327:         for (let i = 1; i <= 5; i++) {
+  328:             const option = document.createElement("option");
+  329:             option.value = String(i);
+  330:             option.textContent = i + "/5";
+  331:             select.appendChild(option);
+  332:         }
+  333: 
+  334:         wrapper.append(title, select);
+  335:         skillContainer.appendChild(wrapper);
+  336:     });
+  337: 
+  338:     try {
+  339:         const raw = localStorage.getItem(key);
+  340: 
+  341:         if (raw) {
+  342:             const saved = JSON.parse(raw);
+  343: 
+  344:             if (
+  345:                 saved &&
+  346:                 saved.version === 1 &&
+  347:                 saved.major === major &&
+  348:                 saved.studentId === profile.studentId
+  349:             ) {
+  350:                 const values = {
+  351:                     semester: saved.semester,
+  352:                     gpa: saved.gpa,
+  353:                     credits: saved.credits
+  354:                 };
+  355: 
+  356:                 for (const [name, value] of Object.entries(values)) {
+  357:                     const field = form.elements.namedItem(name);
+  358: 
+  359:                     if (field && value !== null && value !== undefined) {
+  360:                         field.value = String(value);
+  361:                     }
+  362:                 }
+  363: 
+  364:                 for (const [id] of subjects[major]) {
+  365:                     const field = form.elements.namedItem("skill_" + id);
+  366:                     const value = saved.skills?.[id];
+  367: 
+  368:                     if (field && value != null) {
+  369:                         field.value = String(value);
+  370:                     }
+  371:                 }
+  372:             }
+  373:         }
+  374:     } catch (error) {
+  375:         console.warn("Cannot restore academic form:", error);
+  376:     }
+  377: 
+  378:     form.addEventListener("submit", event => {
+  379:         event.preventDefault();
+  380:         // EDUPATH_ACADEMIC_STALE_FORM_GUARD
+  381: 
+  382:         if (
+  383:             event.currentTarget !== form ||
+  384:             !form.isConnected ||
+  385:             document.getElementById(
+  386:                 "epStudentAcademicDataForm"
+  387:             ) !== form ||
+  388:             sessionStorage.getItem(
+  389:                 "edupath_active_student_v1"
+  390:             ) !== profile.studentId
+  391:         ) {
+  392:             return;
+  393:         }
+  394: 
+  395: 
+  396:         const status = document.getElementById(
+  397:             "epStudentFormStatus"
+  398:         );
+  399: 
+  400:         const currentProfile = manager.load();
+  401: 
+  402:         if (
+  403:             !currentProfile ||
+  404:             currentProfile.studentId !== profile.studentId ||
+  405:             currentProfile.major !== major
+  406:         ) {
+  407:             status.textContent =
+  408:                 "Hồ sơ đã thay đổi. Vui lòng tải lại trang.";
+  409:             return;
+  410:         }
+  411: 
+  412:         const gpa = Number(form.elements.namedItem("gpa").value);
+  413:         const credits = Number(
+  414:             form.elements.namedItem("credits").value
+  415:         );
+  416:         const semesterValue = Number(
+  417:             form.elements.namedItem("semester").value
+  418:         );
+  419: 
+  420:         const skills = {};
+  421: 
+  422:         for (const [id] of subjects[major]) {
+  423:             skills[id] = Number(
+  424:                 form.elements.namedItem("skill_" + id).value
+  425:             );
+  426:         }
+  427: 
+  428:         const valid =
+  429:             form.checkValidity() &&
+  430:             Number.isFinite(gpa) &&
+  431:             gpa >= 0 && gpa <= 4 &&
+  432:             Number.isInteger(credits) &&
+  433:             credits >= 0 && credits <= 300 &&
+  434:             Number.isInteger(semesterValue) &&
+  435:             semesterValue >= 1 && semesterValue <= 12 &&
+  436:             Object.values(skills).every(
+  437:                 value => Number.isInteger(value) &&
+  438:                          value >= 1 && value <= 5
+  439:             );
+  440: 
+  441:         if (!valid) {
+  442:             status.textContent = "Vui lòng kiểm tra dữ liệu nhập.";
+  443:             form.reportValidity();
+  444:             return;
+  445:         }
+  446: 
+  447:         const data = {
+  448:             version: 1,
+  449:             studentId: profile.studentId,
+  450:             major,
+  451:             semester: semesterValue,
+  452:             gpa,
+  453:             credits,
+  454:             skills,
+  455:             updatedAt: new Date().toISOString()
+  456:         };
+  457: 
+  458:         try {
+  459:             localStorage.setItem(key, JSON.stringify(data));
+  460:             status.textContent = "Đã lưu thông tin học tập.";
+  461:         } catch (error) {
+  462:             status.textContent =
+  463:                 "Không thể lưu dữ liệu trên trình duyệt.";
+  464:             console.error(error);
+  465:         }
+  466:     });
+  467: 
+  468:     const style = document.createElement("style");
+  469:     style.id = "epStudentAcademicFormStyle";
+  470: 
+  471:     style.textContent = `
+  472:         #epStudentAcademicForm {
+  473:             color: inherit;
+  474:         }
+  475: 
+  476:         #epStudentAcademicForm .ep-student-major {
+  477:             padding: 16px;
+  478:             border-radius: 14px;
+  479:             background: rgba(120,130,150,.09);
+  480:             margin: 16px 0;
+  481:         }
+  482: 
+  483:         #epStudentAcademicForm .ep-student-fields {
+  484:             display: grid;
+  485:             grid-template-columns:
+  486:                 repeat(auto-fit, minmax(190px, 1fr));
+  487:             gap: 14px;
+  488:         }
+  489: 
+  490:         #epStudentAcademicForm label {
+  491:             display: flex;
+  492:             flex-direction: column;
+  493:             gap: 7px;
+  494:             margin: 12px 0;
+  495:         }
+  496: 
+  497:         #epStudentAcademicForm input,
+  498:         #epStudentAcademicForm select {
+  499:             width: 100%;
+  500:             box-sizing: border-box;
+  501:             padding: 11px;
+  502:             border-radius: 11px;
+  503:             border: 1px solid #94a3b8;
+  504:             background: var(--ep-input-bg, #fff);
+  505:             color: var(--ep-text, #111827);
+  506:             font: inherit;
+  507:         }
+  508: 
+  509:         #epStudentAcademicForm .ep-student-save {
+  510:             margin-top: 18px;
+  511:             padding: 12px 20px;
+  512:             border: none;
+  513:             border-radius: 12px;
+  514:             background: #635bdb;
+  515:             color: white;
+  516:             cursor: pointer;
+  517:         }
+  518: 
+  519:         #epStudentFormStatus {
+  520:             margin-top: 12px;
+  521:         }
+  522:     `;
+  523: 
+  524:     style.id = "epStudentAcademicLifecycleStyle";
+  525: 
+  526:     if (!document.getElementById(style.id)) {
+  527:         document.head.appendChild(style);
+  528:     }
+  529: 
+  530:     window.EduPathStudentAcademicForm = Object.freeze({
+  531:         ready: true,
+  532:         version: "21E.1M.5D.3C.3A",
+  533:         major
+  534:     });
+  535: 
+  536:     console.log("[Student Academic Form] READY", major);
+  537: 
+  538:     }
+  539: 
+  540:     window.EduPathAcademicFormLifecycleV25 = Object.freeze({
+  541:         version: "25.02.AUDIT05C5B2B",
+  542:         mount
+  543:     });
+  544: 
+  545:     // Preserve original startup behavior.
+  546:     mount();
+  547: 
+  548: })();
+================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\eaut_academic_v2_storage.js
+SCOPE: SANDBOX
+LINES: 423
+================================================================================
+    1: /* EP2349_READY_WRAPPER */
+    2: (() => {
+    3:     "use strict";
+    4: 
+    5:     let initialized = false;
+    6:     let observer = null;
+    7:     let timer = null;
+    8: 
+    9:     let mountedForm = null;
+   10:     let lifecycleEnabled = true;
+   11:     let lifecycleGeneration = 0;
+   12:     let mountCount = 0;
+   13:     let unmountCount = 0;
+   14: 
+   15:     function ready() {
+   16:         try {
+   17:             const form = document.getElementById(
+   18:                 "epStudentAcademicDataForm"
+   19:             );
+   20: 
+   21:             const profile =
+   22:                 window.EduPathStudentProfile?.load?.();
+   23: 
+   24:             const fields = [
+   25:                 "academic_year",
+   26:                 "credits_expected",
+   27:                 "failed_courses",
+   28:                 "academic_warning",
+   29:                 "study_hours_per_week",
+   30:                 "attendance_rate",
+   31:                 "data_source",
+   32:                 "consent_status"
+   33:             ];
+   34: 
+   35:             return !!(
+   36:                 form &&
+   37:                 profile?.studentId &&
+   38:                 profile?.major &&
+   39:                 fields.every(
+   40:                     name => form.elements.namedItem(name)
+   41:                 )
+   42:             );
+   43:         } catch {
+   44:             return false;
+   45:         }
+   46:     }
+   47: 
+   48:     function run() {
+   49:         if (
+   50:             !lifecycleEnabled ||
+   51:             initialized ||
+   52:             !ready()
+   53:         ) return;
+   54: 
+   55:         mountedForm = document.getElementById(
+   56:             "epStudentAcademicDataForm"
+   57:         );
+   58: 
+   59:         initialized = true;
+   60:         mountCount++;
+   61: 
+   62:         stopWaiting();
+   63: 
+   64:         try {
+   65: 
+   66: (() => {
+   67:     "use strict";
+   68: 
+   69:     const form = document.getElementById(
+   70:         "epStudentAcademicDataForm"
+   71:     );
+   72:     const fields = document.getElementById(
+   73:         "epAcademicV2Fields"
+   74:     );
+   75:     const manager = window.EduPathStudentProfile;
+   76: 
+   77:     // EDUPATH_ACADEMIC_V2_STORAGE_20_MAJORS
+   78: 
+   79:     const catalog = window.EduPathProfileCatalogV25;
+   80: 
+   81:     const initialProfile = manager?.load?.();
+   82: 
+   83:     const initialScope = initialProfile
+   84:         ? Object.freeze({
+   85:             studentId: initialProfile.studentId,
+   86:             major: initialProfile.major
+   87:         })
+   88:         : null;
+   89: 
+   90:     function validAcademicMajor(majorId) {
+   91: 
+   92:         const item = catalog?.getMajor?.(majorId);
+   93: 
+   94:         return !!(
+   95:             item &&
+   96:             item.id === majorId &&
+   97:             item.active === true &&
+   98:             item.profileSupported === true
+   99:         );
+  100:     }
+  101: 
+  102:     function validAcademicScope(profile) {
+  103: 
+  104:         return !!(
+  105:             profile &&
+  106:             initialScope &&
+  107:             profile.studentId === initialScope.studentId &&
+  108:             profile.major === initialScope.major &&
+  109:             profile.studentId === sessionStorage.getItem(
+  110:                 "edupath_active_student_v1"
+  111:             ) &&
+  112:             form.isConnected &&
+  113:             document.getElementById(
+  114:                 "epStudentAcademicDataForm"
+  115:             ) === form &&
+  116:             window.EduPathStudentAcademicForm?.major
+  117:                 === profile.major
+  118:         );
+  119:     }
+  120: 
+  121:     window.EduPathAcademicV2StorageContract = Object.freeze({
+  122:         version: "25.02.AUDIT05C4A",
+  123: 
+  124:         supportsMajor(majorId) {
+  125:             return validAcademicMajor(majorId);
+  126:         },
+  127: 
+  128:         getStatus() {
+  129: 
+  130:             const majors = (
+  131:                 catalog?.getMajors?.() || []
+  132:             ).filter(item =>
+  133:                 validAcademicMajor(item.id)
+  134:             );
+  135: 
+  136:             return {
+  137:                 version: "25.02.AUDIT05C4A",
+  138:                 totalMajors: majors.length,
+  139:                 accountScopeGuard: true,
+  140:                 storageSchemaChanged: false,
+  141:                 automaticDataMigration: false
+  142:             };
+  143:         }
+  144:     });
+  145: 
+  146: 
+  147:     if (!form || !fields || !manager) {
+  148:         console.warn("[EAUT V2] Storage dependencies missing");
+  149:         return;
+  150:     }
+  151: 
+  152:     if (!validAcademicScope(initialProfile)) {
+  153:         return;
+  154:     }
+  155: 
+  156:     if (document.getElementById("epAcademicV2Save")) {
+  157:         throw new Error("Duplicate academic save button");
+  158:     }
+  159: 
+  160:     const button = document.createElement("button");
+  161:     button.type = "button";
+  162:     button.id = "epAcademicV2Save";
+  163:     button.textContent = "Lưu dữ liệu học thuật EAUT v2";
+  164: 
+  165:     const status = document.createElement("p");
+  166:     status.id = "epAcademicV2SaveStatus";
+  167:     status.setAttribute("role", "status");
+  168: 
+  169:     fields.after(button, status);
+  170: 
+  171:     const read = name =>
+  172:         form.elements.namedItem(name)?.value.trim() ?? "";
+  173: 
+  174:     const integer = value =>
+  175:         /^\d+$/.test(value) ? Number(value) : NaN;
+  176: 
+  177:     const decimal = value =>
+  178:         value !== "" ? Number(value) : NaN;
+  179: 
+  180:     const validYear = value => {
+  181:         const m = /^(\d{4})-(\d{4})$/.exec(value);
+  182:         return !!m && Number(m[2]) === Number(m[1]) + 1;
+  183:     };
+  184: 
+  185:     const bindingGeneration = lifecycleGeneration;
+  186: 
+  187:     button.addEventListener("click", () => {
+  188: 
+  189:         if (
+  190:             !lifecycleEnabled ||
+  191:             bindingGeneration !== lifecycleGeneration ||
+  192:             mountedForm !== form ||
+  193:             !button.isConnected ||
+  194:             document.getElementById(
+  195:                 "epAcademicV2Save"
+  196:             ) !== button
+  197:         ) {
+  198:             return;
+  199:         }
+  200: 
+  201:         const profile = manager.load();
+  202: 
+  203:         if (!profile?.studentId ||
+  204:             !validAcademicMajor(profile.major) ||
+  205:             !validAcademicScope(profile)) {
+  206:             status.textContent = "Hồ sơ sinh viên không hợp lệ.";
+  207:             return;
+  208:         }
+  209: 
+  210:         const data = {
+  211:             student_id: profile.studentId,
+  212:             major: profile.major,
+  213:             semester: integer(read("semester")),
+  214:             academic_year: read("academic_year"),
+  215:             assessment_date: (() => {
+  216:                 const d = new Date();
+  217:                 const y = d.getFullYear();
+  218:                 const m = String(d.getMonth() + 1).padStart(2, "0");
+  219:                 const day = String(d.getDate()).padStart(2, "0");
+  220:                 return `${y}-${m}-${day}`;
+  221:             })(),
+  222:             gpa_4: decimal(read("gpa")),
+  223:             credits_earned: integer(read("credits")),
+  224:             credits_expected: integer(read("credits_expected")),
+  225:             failed_courses: integer(read("failed_courses")),
+  226:             academic_warning: read("academic_warning"),
+  227:             study_hours_per_week: decimal(
+  228:                 read("study_hours_per_week")
+  229:             ),
+  230:             attendance_rate: decimal(read("attendance_rate")),
+  231:             data_source: read("data_source"),
+  232:             consent_status: read("consent_status")
+  233:         };
+  234: 
+  235:         const valid =
+  236:             Number.isInteger(data.semester) &&
+  237:             data.semester >= 1 && data.semester <= 20 &&
+  238:             validYear(data.academic_year) &&
+  239:             Number.isFinite(data.gpa_4) &&
+  240:             data.gpa_4 >= 0 && data.gpa_4 <= 4 &&
+  241:             Number.isInteger(data.credits_earned) &&
+  242:             data.credits_earned >= 0 &&
+  243:             data.credits_earned <= 300 &&
+  244:             Number.isInteger(data.credits_expected) &&
+  245:             data.credits_expected >= 1 &&
+  246:             data.credits_expected <= 300 &&
+  247:             Number.isInteger(data.failed_courses) &&
+  248:             data.failed_courses >= 0 &&
+  249:             data.failed_courses <= 100 &&
+  250:             ["none", "warning", "probation", "unknown"]
+  251:                 .includes(data.academic_warning) &&
+  252:             Number.isFinite(data.study_hours_per_week) &&
+  253:             data.study_hours_per_week >= 0 &&
+  254:             data.study_hours_per_week <= 168 &&
+  255:             Number.isFinite(data.attendance_rate) &&
+  256:             data.attendance_rate >= 0 &&
+  257:             data.attendance_rate <= 100 &&
+  258:             ["real", "synthetic", "unknown"]
+  259:                 .includes(data.data_source) &&
+  260:             ["yes", "no", "unknown"]
+  261:                 .includes(data.consent_status);
+  262: 
+  263:         if (!valid) {
+  264:             status.textContent =
+  265:                 "Dữ liệu v2 chưa hợp lệ hoặc còn thiếu.";
+  266:             return;
+  267:         }
+  268: 
+  269:         const key =
+  270:             "edupath_academic_v2_" +
+  271:             encodeURIComponent(profile.studentId) +
+  272:             "_" + profile.major;
+  273: 
+  274:         try {
+  275:             localStorage.setItem(key, JSON.stringify(data));
+  276:             status.textContent =
+  277:                 "Đã lưu dữ liệu EAUT v2 trên trình duyệt.";
+  278:             console.log("[EAUT V2] Saved locally");
+  279:         } catch (error) {
+  280:             status.textContent = "Không thể lưu dữ liệu v2.";
+  281:             console.error(error);
+  282:         }
+  283:     });
+  284: 
+  285:     console.log("[EAUT V2] Storage ready");
+  286: })();
+  287: 
+  288: 
+  289:             console.log("[EP2349] Deferred initialization completed");
+  290: 
+  291:         } catch (error) {
+  292:             console.error("[EP2349] Initialization failed", error);
+  293:         }
+  294:     }
+  295: 
+  296:     function start() {
+  297:         if (
+  298:             !lifecycleEnabled ||
+  299:             initialized ||
+  300:             observer !== null
+  301:         ) return;
+  302: 
+  303:         observer = new MutationObserver(run);
+  304: 
+  305:         observer.observe(document.body, {
+  306:             childList: true,
+  307:             subtree: true
+  308:         });
+  309: 
+  310:         timer = setInterval(run, 300);
+  311: 
+  312:         window.addEventListener("hashchange", run);
+  313: 
+  314:         run();
+  315:     }
+  316: 
+  317:     // EDUPATH_ACADEMIC_STORAGE_LIFECYCLE
+  318: 
+  319:     function stopWaiting() {
+  320: 
+  321:         observer?.disconnect();
+  322:         observer = null;
+  323: 
+  324:         if (timer !== null) {
+  325:             clearInterval(timer);
+  326:             timer = null;
+  327:         }
+  328: 
+  329:         window.removeEventListener("hashchange", run);
+  330: 
+  331:         document.removeEventListener(
+  332:             "DOMContentLoaded",
+  333:             start
+  334:         );
+  335:     }
+  336: 
+  337:     function unmount() {
+  338: 
+  339:         lifecycleEnabled = false;
+  340:         lifecycleGeneration++;
+  341: 
+  342:         stopWaiting();
+  343: 
+  344:         if (mountedForm) {
+  345:             mountedForm.querySelector(
+  346:                 "#epAcademicV2Save"
+  347:             )?.remove();
+  348: 
+  349:             mountedForm.querySelector(
+  350:                 "#epAcademicV2SaveStatus"
+  351:             )?.remove();
+  352:         }
+  353: 
+  354:         initialized = false;
+  355:         mountedForm = null;
+  356:         unmountCount++;
+  357: 
+  358:         return true;
+  359:     }
+  360: 
+  361:     function mount() {
+  362: 
+  363:         const currentForm = document.getElementById(
+  364:             "epStudentAcademicDataForm"
+  365:         );
+  366: 
+  367:         if (
+  368:             initialized &&
+  369:             mountedForm === currentForm &&
+  370:             currentForm?.isConnected &&
+  371:             lifecycleEnabled
+  372:         ) {
+  373:             return true;
+  374:         }
+  375: 
+  376:         unmount();
+  377: 
+  378:         lifecycleEnabled = true;
+  379: 
+  380:         // Explicit mounts are synchronous.
+  381:         // No new polling timer is started here.
+  382:         run();
+  383: 
+  384:         return initialized;
+  385:     }
+  386: 
+  387:     window.EduPathAcademicStorageLifecycleV25 = Object.freeze({
+  388: 
+  389:         version: "25.02.AUDIT05C5B2C",
+  390: 
+  391:         mount,
+  392:         unmount,
+  393: 
+  394:         getStatus() {
+  395:             return {
+  396:                 initialized,
+  397:                 enabled: lifecycleEnabled,
+  398:                 generation: lifecycleGeneration,
+  399:                 mountCount,
+  400:                 unmountCount,
+  401:                 formConnected:
+  402:                     !!mountedForm?.isConnected,
+  403:                 currentFormMatched:
+  404:                     !!mountedForm &&
+  405:                     mountedForm === document.getElementById(
+  406:                         "epStudentAcademicDataForm"
+  407:                     ),
+  408:                 observerActive: observer !== null,
+  409:                 timerActive: timer !== null
+  410:             };
+  411:         }
+  412:     });
+  413: 
+  414:     if (document.readyState === "loading") {
+  415:         document.addEventListener(
+  416:             "DOMContentLoaded",
+  417:             start,
+  418:             { once: true }
+  419:         );
+  420:     } else {
+  421:         start();
+  422:     }
+  423: })();
+================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\eaut_academic_v2_restore.js
+SCOPE: SANDBOX
+LINES: 335
+================================================================================
+    1: /* EP2349_READY_WRAPPER */
+    2: (() => {
+    3:     "use strict";
+    4: 
+    5: 
+    6:     // EDUPATH_ACADEMIC_V2_RESTORE_20_MAJORS
+    7: 
+    8:     function validRestoreMajor(majorId) {
+    9: 
+   10:         const item =
+   11:             window.EduPathProfileCatalogV25
+   12:                 ?.getMajor?.(majorId);
+   13: 
+   14:         return !!(
+   15:             item &&
+   16:             item.id === majorId &&
+   17:             item.active === true &&
+   18:             item.profileSupported === true
+   19:         );
+   20:     }
+   21: 
+   22:     function validRestoreScope(profile, form) {
+   23: 
+   24:         return !!(
+   25:             profile?.studentId &&
+   26:             validRestoreMajor(profile.major) &&
+   27:             profile.studentId ===
+   28:                 sessionStorage.getItem(
+   29:                     "edupath_active_student_v1"
+   30:                 ) &&
+   31:             form?.isConnected &&
+   32:             document.getElementById(
+   33:                 "epStudentAcademicDataForm"
+   34:             ) === form &&
+   35:             window.EduPathStudentAcademicForm
+   36:                 ?.major === profile.major
+   37:         );
+   38:     }
+   39: 
+   40:     window.EduPathAcademicV2RestoreContract =
+   41:         Object.freeze({
+   42: 
+   43:             version: "25.02.AUDIT05C4B",
+   44: 
+   45:             supportsMajor(majorId) {
+   46:                 return validRestoreMajor(majorId);
+   47:             },
+   48: 
+   49:             getStatus() {
+   50: 
+   51:                 const majors = (
+   52:                     window.EduPathProfileCatalogV25
+   53:                         ?.getMajors?.() || []
+   54:                 ).filter(item =>
+   55:                     validRestoreMajor(item.id)
+   56:                 );
+   57: 
+   58:                 return {
+   59:                     version: "25.02.AUDIT05C4B",
+   60:                     totalMajors: majors.length,
+   61:                     accountScopeGuard: true,
+   62:                     readOnly: true,
+   63:                     storageSchemaChanged: false
+   64:                 };
+   65:             }
+   66:         });
+   67: 
+   68:     let initialized = false;
+   69:     let observer = null;
+   70:     let timer = null;
+   71: 
+   72:     let mountedForm = null;
+   73:     let lifecycleEnabled = true;
+   74:     let lifecycleGeneration = 0;
+   75:     let mountCount = 0;
+   76:     let unmountCount = 0;
+   77: 
+   78:     function ready() {
+   79:         try {
+   80:             const form = document.getElementById(
+   81:                 "epStudentAcademicDataForm"
+   82:             );
+   83: 
+   84:             const profile =
+   85:                 window.EduPathStudentProfile?.load?.();
+   86: 
+   87:             const fields = [
+   88:                 "academic_year",
+   89:                 "credits_expected",
+   90:                 "failed_courses",
+   91:                 "academic_warning",
+   92:                 "study_hours_per_week",
+   93:                 "attendance_rate",
+   94:                 "data_source",
+   95:                 "consent_status"
+   96:             ];
+   97: 
+   98:             return !!(
+   99:                 validRestoreScope(profile, form) &&
+  100:                 document.getElementById("epAcademicV2Save") &&
+  101:                 fields.every(
+  102:                     name => form.elements.namedItem(name)
+  103:                 )
+  104:             );
+  105:         } catch {
+  106:             return false;
+  107:         }
+  108:     }
+  109: 
+  110:     function run() {
+  111:         if (
+  112:             !lifecycleEnabled ||
+  113:             initialized ||
+  114:             !ready()
+  115:         ) return;
+  116: 
+  117:         mountedForm = document.getElementById(
+  118:             "epStudentAcademicDataForm"
+  119:         );
+  120: 
+  121:         initialized = true;
+  122:         mountCount++;
+  123: 
+  124:         stopWaiting();
+  125: 
+  126:         try {
+  127: 
+  128: (() => {
+  129:     "use strict";
+  130: 
+  131:     const form = document.getElementById(
+  132:         "epStudentAcademicDataForm"
+  133:     );
+  134: 
+  135:     const manager = window.EduPathStudentProfile;
+  136:     const profile = manager?.load?.();
+  137: 
+  138:     if (!validRestoreScope(profile, form)) {
+  139:         console.warn("[EAUT V2] Restore dependencies missing");
+  140:         return;
+  141:     }
+  142: 
+  143:     const key =
+  144:         "edupath_academic_v2_" +
+  145:         encodeURIComponent(profile.studentId) +
+  146:         "_" + profile.major;
+  147: 
+  148:     let data;
+  149: 
+  150:     try {
+  151:         const raw = localStorage.getItem(key);
+  152: 
+  153:         if (!raw) {
+  154:             console.log("[EAUT V2] No saved record to restore");
+  155:             return;
+  156:         }
+  157: 
+  158:         data = JSON.parse(raw);
+  159:     } catch (error) {
+  160:         console.warn("[EAUT V2] Invalid saved data", error);
+  161:         return;
+  162:     }
+  163: 
+  164:     if (
+  165:         !data ||
+  166:         data.student_id !== profile.studentId ||
+  167:         data.major !== profile.major
+  168:     ) {
+  169:         console.warn("[EAUT V2] Profile mismatch");
+  170:         return;
+  171:     }
+  172: 
+  173:     const fields = [
+  174:         "academic_year",
+  175:         "credits_expected",
+  176:         "failed_courses",
+  177:         "academic_warning",
+  178:         "study_hours_per_week",
+  179:         "attendance_rate",
+  180:         "data_source",
+  181:         "consent_status"
+  182:     ];
+  183: 
+  184:     let restored = 0;
+  185: 
+  186:     for (const name of fields) {
+  187:         const element = form.elements.namedItem(name);
+  188: 
+  189:         if (
+  190:             element &&
+  191:             Object.prototype.hasOwnProperty.call(data, name) &&
+  192:             data[name] !== null &&
+  193:             data[name] !== undefined
+  194:         ) {
+  195:             element.value = String(data[name]);
+  196:             restored++;
+  197:         }
+  198:     }
+  199: 
+  200:     console.log(
+  201:         "[EAUT V2] Restored fields:",
+  202:         restored,
+  203:         "/",
+  204:         fields.length
+  205:     );
+  206: })();
+  207: 
+  208: 
+  209:             console.log("[EP2349] Deferred initialization completed");
+  210: 
+  211:         } catch (error) {
+  212:             console.error("[EP2349] Initialization failed", error);
+  213:         }
+  214:     }
+  215: 
+  216:     function start() {
+  217:         if (
+  218:             !lifecycleEnabled ||
+  219:             initialized ||
+  220:             observer !== null
+  221:         ) return;
+  222: 
+  223:         observer = new MutationObserver(run);
+  224: 
+  225:         observer.observe(document.body, {
+  226:             childList: true,
+  227:             subtree: true
+  228:         });
+  229: 
+  230:         timer = setInterval(run, 300);
+  231: 
+  232:         window.addEventListener("hashchange", run);
+  233: 
+  234:         run();
+  235:     }
+  236: 
+  237:     // EDUPATH_ACADEMIC_RESTORE_LIFECYCLE
+  238: 
+  239:     function stopWaiting() {
+  240: 
+  241:         observer?.disconnect();
+  242:         observer = null;
+  243: 
+  244:         if (timer !== null) {
+  245:             clearInterval(timer);
+  246:             timer = null;
+  247:         }
+  248: 
+  249:         window.removeEventListener("hashchange", run);
+  250: 
+  251:         document.removeEventListener(
+  252:             "DOMContentLoaded",
+  253:             start
+  254:         );
+  255:     }
+  256: 
+  257:     function unmount() {
+  258: 
+  259:         lifecycleEnabled = false;
+  260:         lifecycleGeneration++;
+  261: 
+  262:         stopWaiting();
+  263: 
+  264: 
+  265: 
+  266:         initialized = false;
+  267:         mountedForm = null;
+  268:         unmountCount++;
+  269: 
+  270:         return true;
+  271:     }
+  272: 
+  273:     function mount() {
+  274: 
+  275:         const currentForm = document.getElementById(
+  276:             "epStudentAcademicDataForm"
+  277:         );
+  278: 
+  279:         if (
+  280:             initialized &&
+  281:             mountedForm === currentForm &&
+  282:             currentForm?.isConnected &&
+  283:             lifecycleEnabled
+  284:         ) {
+  285:             return true;
+  286:         }
+  287: 
+  288:         unmount();
+  289: 
+  290:         lifecycleEnabled = true;
+  291: 
+  292:         // Explicit mounts are synchronous.
+  293:         // No new polling timer is started here.
+  294:         run();
+  295: 
+  296:         return initialized;
+  297:     }
+  298: 
+  299:     window.EduPathAcademicRestoreLifecycleV25 = Object.freeze({
+  300: 
+  301:         version: "25.02.AUDIT05C5B2C",
+  302: 
+  303:         mount,
+  304:         unmount,
+  305: 
+  306:         getStatus() {
+  307:             return {
+  308:                 initialized,
+  309:                 enabled: lifecycleEnabled,
+  310:                 generation: lifecycleGeneration,
+  311:                 mountCount,
+  312:                 unmountCount,
+  313:                 formConnected:
+  314:                     !!mountedForm?.isConnected,
+  315:                 currentFormMatched:
+  316:                     !!mountedForm &&
+  317:                     mountedForm === document.getElementById(
+  318:                         "epStudentAcademicDataForm"
+  319:                     ),
+  320:                 observerActive: observer !== null,
+  321:                 timerActive: timer !== null
+  322:             };
+  323:         }
+  324:     });
+  325: 
+  326:     if (document.readyState === "loading") {
+  327:         document.addEventListener(
+  328:             "DOMContentLoaded",
+  329:             start,
+  330:             { once: true }
+  331:         );
+  332:     } else {
+  333:         start();
+  334:     }
+  335: })();
+================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\eaut_academic_v2_extension.js
+SCOPE: SANDBOX
+LINES: 122
+================================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     // EDUPATH_ACADEMIC_EXTENSION_LIFECYCLE
+    5: 
+    6:     function mount() {
+    7: 
+    8:     "use strict";
+    9: 
+   10:     const form = document.getElementById(
+   11:         "epStudentAcademicDataForm"
+   12:     );
+   13: 
+   14:     const manager = window.EduPathStudentProfile;
+   15:     const profile = manager?.load?.();
+   16: 
+   17:     if (!form || !profile?.studentId || !profile?.major) {
+   18:         console.warn("[EAUT V2] Dependencies unavailable");
+   19:         return;
+   20:     }
+   21: 
+   22:     if (document.getElementById("epAcademicV2Fields")) {
+   23:         return;
+   24:     }
+   25: 
+   26:     const container = document.createElement("fieldset");
+   27:     container.id = "epAcademicV2Fields";
+   28: 
+   29:     container.innerHTML = `
+   30:         <legend>Thông tin học thuật bổ sung</legend>
+   31: 
+   32:         <label>
+   33:             Năm học
+   34:             <input name="academic_year"
+   35:                    placeholder="2026-2027"
+   36:                    pattern="[0-9]{4}-[0-9]{4}">
+   37:         </label>
+   38: 
+   39:         <label>
+   40:             Tín chỉ tích lũy dự kiến đến học kỳ hiện tại
+   41:             <input name="credits_expected"
+   42:                    type="number" min="1" max="300"
+   43:                    step="1">
+   44:         </label>
+   45: 
+   46:         <label>
+   47:             Số học phần chưa đạt
+   48:             <input name="failed_courses"
+   49:                    type="number" min="0" max="100"
+   50:                    step="1">
+   51:         </label>
+   52: 
+   53:         <label>
+   54:             Trạng thái cảnh báo học vụ chính thức
+   55:             <select name="academic_warning">
+   56:                 <option value="">Chọn trạng thái</option>
+   57:                 <option value="none">Không bị cảnh báo</option>
+   58:                 <option value="warning">Cảnh báo học vụ</option>
+   59:                 <option value="probation">Theo dõi học vụ đặc biệt</option>
+   60:                 <option value="unknown">Chưa xác minh</option>
+   61:             </select>
+   62:         </label>
+   63: 
+   64:         <label>
+   65:             Số giờ tự học mỗi tuần
+   66:             <input name="study_hours_per_week"
+   67:                    type="number" min="0" max="168"
+   68:                    step="0.5">
+   69:         </label>
+   70: 
+   71:         <label>
+   72:             Tỷ lệ tham gia học tập (%)
+   73:             <input name="attendance_rate"
+   74:                    type="number" min="0" max="100"
+   75:                    step="0.1">
+   76:         </label>
+   77: 
+   78:         <label>
+   79:             Nguồn dữ liệu
+   80:             <select name="data_source">
+   81:                 <option value="">Chọn nguồn</option>
+   82:                 <option value="real">Dữ liệu thực</option>
+   83:                 <option value="synthetic">Dữ liệu giả lập</option>
+   84:                 <option value="unknown">Chưa xác định</option>
+   85:             </select>
+   86:         </label>
+   87: 
+   88:         <label>
+   89:             Đồng ý sử dụng dữ liệu cho nghiên cứu
+   90:             <select name="consent_status">
+   91:                 <option value="">Chọn trạng thái</option>
+   92:                 <option value="yes">Đồng ý</option>
+   93:                 <option value="no">Không đồng ý</option>
+   94:                 <option value="unknown">Chưa xác định</option>
+   95:             </select>
+   96:         </label>
+   97:     `;
+   98: 
+   99:     const submitButton = form.querySelector(
+  100:         'button[type="submit"]'
+  101:     );
+  102: 
+  103:     if (!submitButton) {
+  104:         console.warn("[EAUT V2] Submit button unavailable");
+  105:         return;
+  106:     }
+  107: 
+  108:     submitButton.before(container);
+  109: 
+  110:     console.log("[EAUT V2] Extension mounted");
+  111: 
+  112:     }
+  113: 
+  114:     window.EduPathAcademicExtensionLifecycleV25 = Object.freeze({
+  115:         version: "25.02.AUDIT05C5B2B",
+  116:         mount
+  117:     });
+  118: 
+  119:     // Preserve original startup behavior.
+  120:     mount();
+  121: 
+  122: })();
+================================================================================
+FILE: D:\EduPath_AI\Tests\FULL_AUDIT05C5B2D2A_20261209_124519_663\SANDBOX\js\sandbox_bootstrap.js
+SCOPE: SANDBOX
+LINES: 185
+================================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     if (
+    5:         location.origin !==
+    6:         "http://127.0.0.1:5520"
+    7:     ) {
+    8:         throw new Error("Sandbox origin required");
+    9:     }
+   10: 
+   11:     const catalog =
+   12:         window.EduPathProfileCatalogV25;
+   13: 
+   14:     if (!catalog) {
+   15:         throw new Error("Catalog unavailable");
+   16:     }
+   17: 
+   18:     const allowedIds = /^980000\d{2}$/;
+   19: 
+   20:     const activeKey =
+   21:         "edupath_active_student_v1";
+   22: 
+   23:     let profile = null;
+   24: 
+   25:     function normalize(studentId, major) {
+   26: 
+   27:         if (!allowedIds.test(studentId)) {
+   28:             throw new Error("Synthetic ID required");
+   29:         }
+   30: 
+   31:         const record = catalog.getMajor(major);
+   32: 
+   33:         if (
+   34:             !record ||
+   35:             record.id !== major ||
+   36:             !record.active ||
+   37:             !record.profileSupported
+   38:         ) {
+   39:             throw new Error("Invalid major");
+   40:         }
+   41: 
+   42:         return Object.freeze({
+   43:             version: 1,
+   44:             studentId,
+   45:             major
+   46:         });
+   47:     }
+   48: 
+   49:     function transition(studentId, major) {
+   50: 
+   51:         const previous = profile;
+   52: 
+   53:         const next = normalize(
+   54:             studentId,
+   55:             major
+   56:         );
+   57: 
+   58:         if (
+   59:             previous?.studentId === next.studentId &&
+   60:             previous?.major === next.major
+   61:         ) {
+   62:             return false;
+   63:         }
+   64: 
+   65:         sessionStorage.setItem(
+   66:             activeKey,
+   67:             next.studentId
+   68:         );
+   69: 
+   70:         profile = next;
+   71: 
+   72:         window.dispatchEvent(
+   73:             new CustomEvent(
+   74:                 "edupath:v25:profile-changed",
+   75:                 {
+   76:                     detail: Object.freeze({
+   77:                         reason:
+   78:                             !previous
+   79:                                 ? "CREATED"
+   80:                                 : previous.studentId !==
+   81:                                   next.studentId
+   82:                                     ? "ACCOUNT_CHANGED"
+   83:                                     : "MAJOR_UPDATED",
+   84: 
+   85:                         previousMajor:
+   86:                             previous?.major || null,
+   87: 
+   88:                         major: next.major,
+   89: 
+   90:                         majorChanged:
+   91:                             previous?.major !==
+   92:                                 next.major
+   93:                     })
+   94:                 }
+   95:             )
+   96:         );
+   97: 
+   98:         return true;
+   99:     }
+  100: 
+  101:     function logout() {
+  102: 
+  103:         const previous = profile;
+  104: 
+  105:         profile = null;
+  106: 
+  107:         sessionStorage.removeItem(activeKey);
+  108: 
+  109:         window.dispatchEvent(
+  110:             new CustomEvent(
+  111:                 "edupath:v25:profile-changed",
+  112:                 {
+  113:                     detail: Object.freeze({
+  114:                         reason: "LOGOUT",
+  115:                         previousMajor:
+  116:                             previous?.major || null,
+  117:                         major: null,
+  118:                         majorChanged: !!previous
+  119:                     })
+  120:                 }
+  121:             )
+  122:         );
+  123: 
+  124:         return true;
+  125:     }
+  126: 
+  127:     const params = new URLSearchParams(
+  128:         location.search
+  129:     );
+  130: 
+  131:     const initialId =
+  132:         params.get("student") || "98000001";
+  133: 
+  134:     const initialMajor =
+  135:         params.get("major") || "MECH";
+  136: 
+  137:     profile = normalize(
+  138:         initialId,
+  139:         initialMajor
+  140:     );
+  141: 
+  142:     sessionStorage.setItem(
+  143:         activeKey,
+  144:         profile.studentId
+  145:     );
+  146: 
+  147:     window.EduPathStudentProfile =
+  148:         Object.freeze({
+  149:             load() {
+  150:                 return profile
+  151:                     ? { ...profile }
+  152:                     : null;
+  153:             },
+  154: 
+  155:             hasProfile() {
+  156:                 return !!profile;
+  157:             },
+  158: 
+  159:             getMajor() {
+  160:                 return profile?.major || null;
+  161:             }
+  162:         });
+  163: 
+  164:     window.EduPathLifecycleSandbox =
+  165:         Object.freeze({
+  166:             version: "25.02.AUDIT05C5B2D2A",
+  167: 
+  168:             ready: true,
+  169:             syntheticOnly: true,
+  170:             productionBackend: false,
+  171: 
+  172:             transition,
+  173:             logout,
+  174: 
+  175:             getStatus() {
+  176:                 return {
+  177:                     ready: true,
+  178:                     authenticated: !!profile,
+  179:                     major: profile?.major || null,
+  180:                     syntheticOnly: true,
+  181:                     productionBackend: false
+  182:                 };
+  183:             }
+  184:         });
+  185: })();
+================================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_student_profile.js
+SCOPE: PRODUCTION
+LINES: 181
+================================================================================
+    1: /* EDUPATH STUDENT PROFILE V1 */
+    2: (function () {
+    3:     "use strict";
+    4: 
+    5:     const KEY = "edupath_eaut_student_profile_v2:";
+    6:     // EDUPATH_ACCOUNT_SCOPE_1P3C
+    7:     function activeStudentId() {
+    8:         const id = sessionStorage.getItem(
+    9:             "edupath_active_student_v1"
+   10:         );
+   11:         return /^\d{8}$/.test(id || "") ? id : null;
+   12:     }
+   13: 
+   14:     function scopedKey(prefix, suffix) {
+   15:         const id = activeStudentId();
+   16:         return id ? prefix + "student:" + id + ":" + suffix : null;
+   17:     }
+   18:     // EDUPATH_PROFILE_MANAGER_20_MAJORS
+   19:     const MAJORS = Object.freeze(
+   20:         window.EduPathProfileCatalogV25
+   21:             ?.getMajors()
+   22:             ?.filter(item =>
+   23:                 item.active === true &&
+   24:                 item.profileSupported === true
+   25:             )
+   26:             ?.map(item => item.id)
+   27:         ?? ["IT", "THERMAL"]
+   28:     );
+   29: 
+   30:     function validMajor(major) {
+   31:         return MAJORS.includes(major);
+   32:     }
+   33: 
+   34:     function validStudentId(studentId) {
+   35:         return typeof studentId === "string" &&
+   36:             studentId.trim().length > 0 &&
+   37:             studentId.trim().length <= 100;
+   38:     }
+   39: 
+   40:     function validProfile(profile) {
+   41:         return !!(
+   42:             profile &&
+   43:             typeof profile === "object" &&
+   44:             !Array.isArray(profile) &&
+   45:             profile.version === 1 &&
+   46:             validStudentId(profile.studentId) &&
+   47:             validMajor(profile.major)
+   48:         );
+   49:     }
+   50: 
+   51:     function load() {
+   52:         try {
+   53:             const raw = localStorage.getItem(scopedKey(KEY, "profile"));
+   54: 
+   55:             if (!raw) return null;
+   56: 
+   57:             const profile = JSON.parse(raw);
+   58: 
+   59:             return validProfile(profile)
+   60:                 ? profile
+   61:                 : null;
+   62:         } catch (error) {
+   63:             console.warn("Student profile load failed:", error);
+   64:             return null;
+   65:         }
+   66:     }
+   67: 
+   68:     function hasProfile() {
+   69:         return load() !== null;
+   70:     }
+   71: 
+   72:     // EDUPATH_PROFILE_LIFECYCLE_V25
+   73: 
+   74:     function notifyProfileChanged(reason, previous, current) {
+   75:         try {
+   76:             const detail = Object.freeze({
+   77:                 reason,
+   78:                 previousMajor: previous?.major || null,
+   79:                 major: current?.major || null,
+   80:                 majorChanged:
+   81:                     (previous?.major || null) !==
+   82:                     (current?.major || null)
+   83:             });
+   84: 
+   85:             window.dispatchEvent(
+   86:                 new CustomEvent(
+   87:                     "edupath:v25:profile-changed",
+   88:                     { detail }
+   89:                 )
+   90:             );
+   91:         } catch (error) {
+   92:             console.warn(
+   93:                 "[EduPath] Profile event failed",
+   94:                 error
+   95:             );
+   96:         }
+   97:     }
+   98: 
+   99:     function create(studentId, major) {
+  100:         if (!activeStudentId() || hasProfile()) return false;
+  101: 
+  102:         if (!validStudentId(studentId) ||
+  103:             !validMajor(major) ||
+  104:             studentId.trim() !== activeStudentId()) {
+  105:             return false;
+  106:         }
+  107: 
+  108:         const profile = {
+  109:             version: 1,
+  110:             studentId: studentId.trim(),
+  111:             major: major,
+  112:             createdAt: new Date().toISOString(),
+  113:             updatedAt: new Date().toISOString()
+  114:         };
+  115: 
+  116:         try {
+  117:             localStorage.setItem(
+  118:                 scopedKey(KEY, "profile"),
+  119:                 JSON.stringify(profile)
+  120:             );
+  121: 
+  122:             notifyProfileChanged(
+  123:                 "CREATED",
+  124:                 null,
+  125:                 profile
+  126:             );
+  127: 
+  128:             return true;
+  129:         } catch (error) {
+  130:             console.warn("Student profile create failed:", error);
+  131:             return false;
+  132:         }
+  133:     }
+  134: 
+  135:     function updateMajor(newMajor) {
+  136:         if (!activeStudentId() || !validMajor(newMajor)) return false;
+  137: 
+  138:         const profile = load();
+  139: 
+  140:         if (!profile) return false;
+  141: 
+  142:         const updated = {
+  143:             ...profile,
+  144:             major: newMajor,
+  145:             updatedAt: new Date().toISOString()
+  146:         };
+  147: 
+  148:         try {
+  149:             localStorage.setItem(
+  150:                 scopedKey(KEY, "profile"),
+  151:                 JSON.stringify(updated)
+  152:             );
+  153: 
+  154:             if (profile.major !== updated.major) {
+  155:                 notifyProfileChanged(
+  156:                     "MAJOR_UPDATED",
+  157:                     profile,
+  158:                     updated
+  159:                 );
+  160:             }
+  161: 
+  162:             return true;
+  163:         } catch (error) {
+  164:             console.warn("Student profile update failed:", error);
+  165:             return false;
+  166:         }
+  167:     }
+  168: 
+  169:     function getMajor() {
+  170:         const profile = load();
+  171:         return profile ? profile.major : null;
+  172:     }
+  173: 
+  174:     window.EduPathStudentProfile = Object.freeze({
+  175:         load,
+  176:         hasProfile,
+  177:         create,
+  178:         updateMajor,
+  179:         getMajor
+  180:     });
+  181: })();
+================================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_profile_update_controller.js
+SCOPE: PRODUCTION
+LINES: 149
+================================================================================
+    1: /* EDUPATH PROFILE UPDATE CONTROLLER V1 */
+    2: (function () {
+    3:     "use strict";
+    4: 
+    5:     function initialize(options = {}) {
+    6:         const manager = window.EduPathStudentProfile;
+    7:         const updateUI = window.EduPathProfileUpdate;
+    8:         const profileUI = window.EduPathProfileUI;
+    9:         const controller = window.EduPathProfileController;
+   10: 
+   11:         const profileContainer =
+   12:             document.getElementById("studentProfileSection");
+   13: 
+   14:         const actions =
+   15:             document.getElementById("profileUpdateActions");
+   16: 
+   17:         const button =
+   18:             document.getElementById("updateProfileButton");
+   19: 
+   20:         const updateContainer =
+   21:             document.getElementById("profileUpdateSection");
+   22: 
+   23:         if (
+   24:             !manager ||
+   25:             !updateUI ||
+   26:             !profileUI ||
+   27:             !controller ||
+   28:             !profileContainer ||
+   29:             !actions ||
+   30:             !button ||
+   31:             !updateContainer
+   32:         ) {
+   33:             return {
+   34:                 success: false,
+   35:                 reason: "DEPENDENCY_MISSING"
+   36:             };
+   37:         }
+   38: 
+   39:         const majors = Array.isArray(options.majors)
+   40:             ? options.majors
+   41:             : [];
+   42: 
+   43:         let editing = false;
+   44: 
+   45:         function showView() {
+   46:             editing = false;
+   47: 
+   48:             updateContainer.hidden = true;
+   49:             updateContainer.replaceChildren();
+   50: 
+   51:             profileContainer.hidden = false;
+   52: 
+   53:             const profile = manager.load();
+   54: 
+   55:             actions.hidden = !profile;
+   56:             button.disabled = !profile;
+   57: 
+   58:             return profile;
+   59:         }
+   60: 
+   61:         function showUpdate() {
+   62:             if (!manager.load()) {
+   63:                 return {
+   64:                     success: false,
+   65:                     reason: "PROFILE_NOT_FOUND"
+   66:                 };
+   67:             }
+   68: 
+   69:             const result = updateUI.render(
+   70:                 updateContainer,
+   71:                 {
+   72:                     majors,
+   73: 
+   74:                     onCancel() {
+   75:                         showView();
+   76:                     },
+   77: 
+   78:                     onUpdated() {
+   79:                         controller.applyProfile();
+   80: 
+   81:                         profileUI.render(
+   82:                             profileContainer,
+   83:                             { majors }
+   84:                         );
+   85:                         showView();
+   86: 
+   87:                         // EDUPATH_DASHBOARD_PROFILE_SYNC_V1
+   88:                         const dashboardUI = window.EduPathDashboardUI;
+   89: 
+   90:                         if (
+   91:                             dashboardUI &&
+   92:                             typeof dashboardUI.render === "function"
+   93:                         ) {
+   94:                             try {
+   95:                                 dashboardUI.render();
+   96:                             } catch (error) {
+   97:                                 console.error(
+   98:                                     "[EduPath] Dashboard sync failed",
+   99:                                     error
+  100:                                 );
+  101:                             }
+  102:                         }
+  103: 
+  104:                         if (
+  105:                             typeof options.onUpdated === "function"
+  106:                         ) {
+  107:                             options.onUpdated(manager.load());
+  108:                         }
+  109:                     }
+  110:                 }
+  111:             );
+  112: 
+  113:             if (!result.success) {
+  114:                 return result;
+  115:             }
+  116: 
+  117:             editing = true;
+  118:             profileContainer.hidden = true;
+  119:             updateContainer.hidden = false;
+  120:             actions.hidden = true;
+  121: 
+  122:             return {
+  123:                 success: true,
+  124:                 mode: "UPDATE"
+  125:             };
+  126:         }
+  127: 
+  128:         button.addEventListener("click", showUpdate);
+  129: 
+  130:         showView();
+  131: 
+  132:         return {
+  133:             success: true,
+  134:             mode: "READY",
+  135: 
+  136:             isEditing() {
+  137:                 return editing;
+  138:             },
+  139: 
+  140:             showView,
+  141:             showUpdate
+  142:         };
+  143:     }
+  144: 
+  145:     window.EduPathProfileUpdateController =
+  146:         Object.freeze({
+  147:             initialize
+  148:         });
+  149: })();
+================================================================================
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_simple_portal_v1.js
+SCOPE: PRODUCTION
+LINES: 3649
+================================================================================
+    1: /* EduPath AI - SIMPLIFY A1: student 4 fields + authenticated advisor + opt-in roadmap alerts.
+    2: 
+    3: 
+    4:    This UI does NOT grant advisor privileges. All advisor data is checked by FastAPI.
+    5: 
+    6: 
+    7: */
+    8: 
+    9: 
+   10: (() => {
+   11: 
+   12: 
+   13:   'use strict';
+   14: 
+   15: 
+   16:   if (window.EduPathSimplePortalV1) return;
+   17: 
+   18: 
+   19: 
+   20: 
+   21: 
+   22:   const API = 'http://127.0.0.1:8000';
+   23: 
+   24: 
+   25:   const STUDENT = 'edupath_active_student_v1';
+   26: 
+   27: 
+   28:   const NAME = 'edupath_student_identity_v1:';
+   29: 
+   30: 
+   31:   const COHORT = 'edupath_student_cohort_v1:';
+   32: 
+   33: 
+   34:   const DEVICE = 'edupath_simple_device_v1:';
+   35: 
+   36: 
+   37:   const SHARE = 'edupath_simple_share_v1:';
+   38: 
+   39: 
+   40:   // EDUPATH_PORTAL_20_MAJORS
+   41:   const profileCatalog = window.EduPathProfileCatalogV25;
+   42: 
+   43:   const portalMajors = (
+   44:     profileCatalog?.getMajors?.() || []
+   45:   ).filter(item =>
+   46:     item.active === true &&
+   47:     item.profileSupported === true
+   48:   );
+   49: 
+   50:   const majors = Object.freeze(
+   51:     Object.fromEntries(
+   52:       portalMajors.map(item => [item.id, item.name])
+   53:     )
+   54:   );
+   55: 
+   56: 
+   57:   function advisorMajorName(code) {
+   58: 
+   59: 
+   60:     const program = eautProgramCatalog.find(
+   61: 
+   62: 
+   63:       p => p.code === code
+   64: 
+   65: 
+   66:     );
+   67: 
+   68: 
+   69:     return profileCatalog?.getMajor?.(code)?.name
+   70:       || program?.name_vi || majors[code] || code;
+   71: 
+   72: 
+   73:   }
+   74: 
+   75: 
+   76: 
+   77: 
+   78: 
+   79:   // EAUT-08 FIX: Load catalog without changing legacy authentication.
+   80: 
+   81: 
+   82:   let eautProgramCatalog = [];
+   83: 
+   84: 
+   85: 
+   86: 
+   87: 
+   88:   async function loadEautProgramCatalog() {
+   89: 
+   90: 
+   91:     try {
+   92: 
+   93: 
+   94:       const response = await fetch('/api/eaut/programs', {
+   95: 
+   96: 
+   97:         cache: 'no-store'
+   98: 
+   99: 
+  100:       });
+  101: 
+  102: 
+  103:       if (!response.ok) throw new Error('Catalog API unavailable');
+  104: 
+  105: 
+  106: 
+  107: 
+  108: 
+  109:       const data = await response.json();
+  110: 
+  111: 
+  112:       if (!Array.isArray(data.programs) || data.programs.length !== 20) {
+  113: 
+  114: 
+  115:         throw new Error('Invalid EAUT catalog');
+  116: 
+  117: 
+  118:       }
+  119: 
+  120: 
+  121: 
+  122: 
+  123: 
+  124:       eautProgramCatalog = data.programs;
+  125: 
+  126: 
+  127:       window.dispatchEvent(new Event('eaut:programs-loaded'));
+  128: 
+  129: 
+  130: 
+  131: 
+  132: 
+  133:       const select = document.getElementById('epRoleMajor1P2');
+  134: 
+  135: 
+  136:       if (select && select.tagName === 'SELECT') {
+  137: 
+  138: 
+  139:         const previous = select.value;
+  140: 
+  141:         const previousId =
+  142:           profileCatalog?.getMajorId?.(previous)
+  143:           || previous;
+  144: 
+  145:         if (portalMajors.length !== 20) {
+  146:           throw new Error('Profile catalog incomplete');
+  147:         }
+  148: 
+  149:         const placeholder = Array.from(select.options)
+  150:           .find(option => !option.value);
+  151: 
+  152:         const options = [
+  153:           placeholder
+  154:             ? placeholder.cloneNode(true)
+  155:             : new Option('Chon nganh hoc', '')
+  156:         ];
+  157: 
+  158:         for (const item of portalMajors) {
+  159:           const option = new Option(item.name, item.id);
+  160: 
+  161:           option.disabled = false;
+  162:           option.dataset.programCode = item.code;
+  163: 
+  164:           options.push(option);
+  165:         }
+  166: 
+  167:         select.replaceChildren(...options);
+  168: 
+  169:         select.value = portalMajors.some(
+  170:           item => item.id === previousId
+  171:         ) ? previousId : '';
+  172: 
+  173: 
+  174:       }
+  175: 
+  176: 
+  177: 
+  178: 
+  179: 
+  180:       return eautProgramCatalog;
+  181: 
+  182: 
+  183:     } catch (error) {
+  184: 
+  185: 
+  186:       console.warn('[EAUT-08]', error.message);
+  187: 
+  188: 
+  189:       return [];
+  190: 
+  191: 
+  192:     }
+  193: 
+  194: 
+  195:   }
+  196: 
+  197: 
+  198: 
+  199: 
+  200: 
+  201:   window.EduPathEAUTPrograms = {
+  202: 
+  203: 
+  204:     load: loadEautProgramCatalog,
+  205: 
+  206: 
+  207:     getAll: () => [...eautProgramCatalog]
+  208: 
+  209: 
+  210:   };
+  211: 
+  212: 
+  213: 
+  214: 
+  215: 
+  216:   loadEautProgramCatalog();
+  217: 
+  218: 
+  219: 
+  220: 
+  221: 
+  222:   const $ = id => document.getElementById(id);
+  223: 
+  224: 
+  225:   const chooser = $('epRoleChooser1P2');
+  226: 
+  227: 
+  228:   const form = $('epRoleForm1P2');
+  229: 
+  230: 
+  231:   const idInput = $('epRoleId1P2');
+  232: 
+  233: 
+  234:   const nameInput = $('epRoleName1P2');
+  235: 
+  236: 
+  237:   const majorInput = $('epRoleMajor1P2');
+  238: 
+  239: 
+  240:   const fields = $('epStudentFields1P2');
+  241: 
+  242: 
+  243:   const status = $('epRoleStatus1P2');
+  244: 
+  245: 
+  246:   const brand = document.querySelector('.ep-brand');
+  247: 
+  248: 
+  249:   if (!chooser || !form || !idInput || !nameInput || !majorInput || !fields || !status || !brand) return;
+  250: 
+  251: 
+  252: 
+  253: 
+  254: 
+  255:   let role = null;
+  256: 
+  257: 
+  258:   let advisorToken = null; // Advisor token is memory-only, never browser storage.
+  259: 
+  260: 
+  261:   let advisorId = null;
+  262: 
+  263: 
+  264:   let advisorStudents = [];
+  265: 
+  266: 
+  267:   let syncTimer = null;
+  268: 
+  269: 
+  270:   let shareTask = null;
+  271: 
+  272: 
+  273:   let stopPending = false;
+  274: 
+  275: 
+  276:   /* SIMPLIFY A4.4 SERVER SYNC */
+  277: 
+  278: 
+  279:   const SHARE_CHANGE = 'edupath_simple_share_change_v1';
+  280: 
+  281: 
+  282:   let shareServerState = null;
+  283: 
+  284: 
+  285:   let shareServerStudentId = null;
+  286: 
+  287: 
+  288:   let shareStatusTask = null;
+  289: 
+  290: 
+  291:   let shareStatusRevision = 0;
+  292: 
+  293: 
+  294:   let pendingProgressChange = false;
+  295: 
+  296: 
+  297:   let advisorPanel = null;
+  298: 
+  299: 
+  300:   /* SIMPLIFY A1.6 */
+  301: 
+  302: 
+  303:   let advisorSelectedId = null;
+  304: 
+  305: 
+  306:   let advisorRefreshing = false;
+  307: 
+  308: 
+  309:   let advisorFilter = 'all';
+  310: 
+  311: 
+  312:   /* SIMPLIFY A1.3 */
+  313: 
+  314: 
+  315:   let advisorCohort = 'all';
+  316: 
+  317: 
+  318:   let advisorMajor = 'all';
+  319: 
+  320: 
+  321:   let advisorSort = 'risk';
+  322: 
+  323: 
+  324:   let advisorQuery = '';
+  325: 
+  326: 
+  327:   function formatUpdated(value) {
+  328: 
+  329: 
+  330:     if (!value) return 'Chưa chia sẻ';
+  331: 
+  332: 
+  333:     const d = new Date(value);
+  334: 
+  335: 
+  336:     return Number.isNaN(d.getTime()) ? 'Không rõ' :
+  337: 
+  338: 
+  339:       d.toLocaleString('vi-VN', {dateStyle: 'short', timeStyle: 'short'});
+  340: 
+  341: 
+  342:   }
+  343: 
+  344: 
+  345: 
+  346: 
+  347: 
+  348:   function el(tag, text, cls) {
+  349: 
+  350: 
+  351:     const node = document.createElement(tag);
+  352: 
+  353: 
+  354:     if (text !== undefined && text !== null) node.textContent = String(text);
+  355: 
+  356: 
+  357:     if (cls) node.className = cls;
+  358: 
+  359: 
+  360:     return node;
+  361: 
+  362: 
+  363:   }
+  364: 
+  365: 
+  366:   function showMessage(message) { status.textContent = message; }
+  367: 
+  368: 
+  369:   function currentStudent() {
+  370: 
+  371: 
+  372:     const id = sessionStorage.getItem(STUDENT);
+  373: 
+  374: 
+  375:     return /^\d{8}$/.test(id || '') ? id : null;
+  376: 
+  377: 
+  378:   }
+  379: 
+  380: 
+  381:   function cohortValue(id) {
+  382: 
+  383: 
+  384:     const value = localStorage.getItem(COHORT + id) || '';
+  385: 
+  386: 
+  387:     return /^K(?:1[3-9]|[2-4]\d|50)$/.test(value) ? value : '';
+  388: 
+  389: 
+  390:   }
+  391: 
+  392: 
+  393:   function storedName(id) {
+  394: 
+  395: 
+  396:     try { return JSON.parse(localStorage.getItem(NAME + id) || '{}').name || 'Sinh viên'; }
+  397: 
+  398: 
+  399:     catch { return 'Sinh viên'; }
+  400: 
+  401: 
+  402:   }
+  403: 
+  404: 
+  405:   function request(path, options = {}) {
+  406: 
+  407: 
+  408:     return fetch(API + path, {cache: 'no-store', ...options}).then(async response => {
+  409: 
+  410: 
+  411:       const data = await response.json().catch(() => ({}));
+  412: 
+  413: 
+  414:       if (!response.ok) {
+  415: 
+  416: 
+  417:         const detail = typeof data.detail === 'string' ? data.detail : 'HTTP ' + response.status;
+  418: 
+  419: 
+  420:         const error = new Error(detail);
+  421: 
+  422: 
+  423:         error.status = response.status;
+  424: 
+  425: 
+  426:         throw error;
+  427: 
+  428: 
+  429:       }
+  430: 
+  431: 
+  432:       return data;
+  433: 
+  434: 
+  435:     });
+  436: 
+  437: 
+  438:   }
+  439: 
+  440: 
+  441:   function jsonPost(path, payload, token) {
+  442: 
+  443: 
+  444:     const headers = {'Content-Type': 'application/json'};
+  445: 
+  446: 
+  447:     if (token) headers.Authorization = 'Bearer ' + token;
+  448: 
+  449: 
+  450:     return request(path, {method: 'POST', headers, body: JSON.stringify(payload)});
+  451: 
+  452: 
+  453:   }
+  454: 
+  455: 
+  456:   function setupFields() {
+  457: 
+  458: 
+  459:     const intro = chooser.querySelector('p');
+  460: 
+  461: 
+  462:     if (intro) intro.textContent = 'Sinh viên nhập thông tin để học. Cố vấn đăng nhập riêng để theo dõi tiến độ.';
+  463: 
+  464: 
+  465:     const title = chooser.querySelector('h2');
+  466: 
+  467: 
+  468:     if (title) title.textContent = 'Hồ sơ EduPath AI';
+  469: 
+  470: 
+  471: 
+  472: 
+  473: 
+  474:     const cohortLabel = el('label', 'Khóa học');
+  475: 
+  476: 
+  477:     cohortLabel.htmlFor = 'epSimpleCohort';
+  478: 
+  479: 
+  480:     const cohort = el('select');
+  481: 
+  482: 
+  483:     cohort.id = 'epSimpleCohort';
+  484: 
+  485: 
+  486:     cohort.append(new Option('Chọn khóa học', ''));
+  487: 
+  488: 
+  489:     for (let n = 13; n <= 30; n++) cohort.append(new Option('K' + n, String(n)));
+  490: 
+  491: 
+  492:     fields.append(cohortLabel, cohort);
+  493: 
+  494: 
+  495: 
+  496: 
+  497: 
+  498:     const passwordBox = el('div');
+  499: 
+  500: 
+  501:     passwordBox.id = 'epSimpleAdvisorPasswordWrap';
+  502: 
+  503: 
+  504:     passwordBox.hidden = true;
+  505: 
+  506: 
+  507:     const passLabel = el('label', 'Mật khẩu cố vấn');
+  508: 
+  509: 
+  510:     passLabel.htmlFor = 'epSimpleAdvisorPassword';
+  511: 
+  512: 
+  513:     const pass = el('input');
+  514: 
+  515: 
+  516:     pass.id = 'epSimpleAdvisorPassword';
+  517: 
+  518: 
+  519:     pass.type = 'password';
+  520: 
+  521: 
+  522:     pass.autocomplete = 'current-password';
+  523: 
+  524: 
+  525:     pass.maxLength = 256;
+  526: 
+  527: 
+  528:     passwordBox.append(passLabel, pass);
+  529: 
+  530: 
+  531:     fields.insertAdjacentElement('afterend', passwordBox);
+  532: 
+  533: 
+  534: 
+  535: 
+  536: 
+  537:     const privacy = el('p', 'Hồ sơ được lưu trên máy chủ. Cố vấn chỉ nhìn thấy hồ sơ và tiến độ khi bạn chủ động bật chia sẻ. Dừng chia sẻ sẽ ẩn hồ sơ khỏi danh sách cố vấn.', 'ep-simple-note');
+  538: 
+  539: 
+  540:     privacy.id = 'epSimplePrivacyNote';
+  541: 
+  542: 
+  543:     form.append(privacy);
+  544: 
+  545: 
+  546:     const note = chooser.querySelector('.ep-role-note');
+  547: 
+  548: 
+  549:     if (note) note.textContent = 'Mã sinh viên là thông tin tự khai, chưa xác minh với nhà trường. Không nhập dữ liệu nhạy cảm.';
+  550: 
+  551: 
+  552: 
+  553: 
+  554: 
+  555:     chooser.querySelectorAll('[data-role]').forEach(button => {
+  556: 
+  557: 
+  558:       button.addEventListener('click', () => {
+  559: 
+  560: 
+  561:         role = button.dataset.role;
+  562: 
+  563: 
+  564:         const studentMode = role === 'student';
+  565: 
+  566: 
+  567:         if (idLabel) idLabel.textContent = studentMode ? 'Mã sinh viên' : 'Mã cố vấn';
+  568: 
+  569: 
+  570:         // Do not carry fields or autofilled values across student/advisor roles.
+  571: 
+  572: 
+  573:         idInput.value = '';
+  574: 
+  575: 
+  576:         nameInput.value = '';
+  577: 
+  578: 
+  579:         majorInput.value = '';
+  580: 
+  581: 
+  582:         cohort.value = '';
+  583: 
+  584: 
+  585:         pass.value = '';
+  586: 
+  587: 
+  588:         passwordBox.hidden = studentMode;
+  589: 
+  590: 
+  591:         pass.required = !studentMode;
+  592: 
+  593: 
+  594:         cohort.required = studentMode;
+  595: 
+  596: 
+  597:         nameInput.required = studentMode;
+  598: 
+  599: 
+  600:         majorInput.required = studentMode;
+  601: 
+  602: 
+  603:         idInput.placeholder = studentMode ? '8 chữ số' : 'Ví dụ: gv15082006';
+  604: 
+  605: 
+  606:         const submit = form.querySelector('button[type="submit"]');
+  607: 
+  608: 
+  609:         if (submit) submit.textContent = studentMode ? 'Lưu hồ sơ và tiếp tục' : 'Đăng nhập cố vấn';
+  610: 
+  611: 
+  612:         privacy.hidden = !studentMode;
+  613: 
+  614: 
+  615:         showMessage('');
+  616: 
+  617: 
+  618:       });
+  619: 
+  620: 
+  621:     });
+  622: 
+  623: 
+  624:     return {cohort, pass};
+  625: 
+  626: 
+  627:   }
+  628: 
+  629: 
+  630: 
+  631: 
+  632: 
+  633:   const {cohort, pass} = setupFields();
+  634: 
+  635: 
+  636:   // A1.2: Keep browser autofill from placing an old account ID in the name field.
+  637: 
+  638: 
+  639:   idInput.setAttribute('autocomplete', 'off');
+  640: 
+  641: 
+  642:   idInput.setAttribute('name', 'edupath_account_id');
+  643: 
+  644: 
+  645:   nameInput.setAttribute('autocomplete', 'off');
+  646: 
+  647: 
+  648:   nameInput.setAttribute('name', 'edupath_student_full_name');
+  649: 
+  650: 
+  651:   const idLabel = chooser.querySelector('label[for="epRoleId1P2"]');
+  652: 
+  653: 
+  654:   const header = el('div');
+  655: 
+  656: 
+  657:   header.id = 'epAccountHeader1P3E';
+  658: 
+  659: 
+  660:   brand.insertAdjacentElement('afterend', header);
+  661: 
+  662: 
+  663: 
+  664: 
+  665: 
+  666:   /* SIMPLIFY A1.5 NO-FLICKER */
+  667: 
+  668: 
+  669:   let advisorGuard = null;
+  670: 
+  671: 
+  672: 
+  673: 
+  674: 
+  675:   function enforceAdvisorView() {
+  676: 
+  677: 
+  678:     if (!advisorToken) return;
+  679: 
+  680: 
+  681: 
+  682: 
+  683: 
+  684:     const root = document.documentElement;
+  685: 
+  686: 
+  687: 
+  688: 
+  689: 
+  690:     if (!root.classList.contains('ep-simple-advisor-active')) {
+  691: 
+  692: 
+  693:       root.classList.add('ep-simple-advisor-active');
+  694: 
+  695: 
+  696:     }
+  697: 
+  698: 
+  699: 
+  700: 
+  701: 
+  702:     for (const node of [chooser, form]) {
+  703: 
+  704: 
+  705:       if (!node.hidden) node.hidden = true;
+  706: 
+  707: 
+  708: 
+  709: 
+  710: 
+  711:       if (node.style.getPropertyValue('display') !== 'none' ||
+  712: 
+  713: 
+  714:           node.style.getPropertyPriority('display') !== 'important') {
+  715: 
+  716: 
+  717:         node.style.setProperty('display', 'none', 'important');
+  718: 
+  719: 
+  720:       }
+  721: 
+  722: 
+  723:     }
+  724: 
+  725: 
+  726:   }
+  727: 
+  728: 
+  729: 
+  730: 
+  731: 
+  732:   function setAdvisorMode(active) {
+  733: 
+  734: 
+  735:     if (!active && advisorGuard) {
+  736: 
+  737: 
+  738:       advisorGuard.disconnect();
+  739: 
+  740: 
+  741:       advisorGuard = null;
+  742: 
+  743: 
+  744:     }
+  745: 
+  746: 
+  747:     document.documentElement.classList.toggle('ep-simple-advisor-active', active);
+  748: 
+  749: 
+  750:     if (active) {
+  751: 
+  752: 
+  753:       chooser.hidden = true;
+  754: 
+  755: 
+  756:       chooser.setAttribute('aria-hidden', 'true');
+  757: 
+  758: 
+  759:       form.hidden = true;
+  760: 
+  761: 
+  762:       // Legacy K13 profile scripts may reset chooser.display after clicks.
+  763: 
+  764: 
+  765:       // Hide the form separately so it cannot appear beneath the advisor panel.
+  766: 
+  767: 
+  768:       chooser.style.setProperty('display', 'none', 'important');
+  769: 
+  770: 
+  771:       form.style.setProperty('display', 'none', 'important');
+  772: 
+  773: 
+  774: 
+  775: 
+  776: 
+  777:       if (!advisorGuard) {
+  778: 
+  779: 
+  780:         advisorGuard = new MutationObserver(enforceAdvisorView);
+  781: 
+  782: 
+  783: 
+  784: 
+  785: 
+  786:         advisorGuard.observe(document.documentElement, {
+  787: 
+  788: 
+  789:           attributes: true,
+  790: 
+  791: 
+  792:           attributeFilter: ['class']
+  793: 
+  794: 
+  795:         });
+  796: 
+  797: 
+  798: 
+  799: 
+  800: 
+  801:         for (const node of [chooser, form]) {
+  802: 
+  803: 
+  804:           advisorGuard.observe(node, {
+  805: 
+  806: 
+  807:             attributes: true,
+  808: 
+  809: 
+  810:             attributeFilter: ['hidden', 'style']
+  811: 
+  812: 
+  813:           });
+  814: 
+  815: 
+  816:         }
+  817: 
+  818: 
+  819:       }
+  820: 
+  821: 
+  822: 
+  823: 
+  824: 
+  825:       enforceAdvisorView();
+  826: 
+  827: 
+  828:     } else {
+  829: 
+  830: 
+  831:       chooser.style.removeProperty('display');
+  832: 
+  833: 
+  834:       chooser.removeAttribute('aria-hidden');
+  835: 
+  836: 
+  837:       chooser.hidden = false;
+  838: 
+  839: 
+  840:       form.style.removeProperty('display');
+  841: 
+  842: 
+  843:       form.hidden = true;
+  844: 
+  845: 
+  846:     }
+  847: 
+  848: 
+  849:   }
+  850: 
+  851: 
+  852: 
+  853: 
+  854: 
+  855:   function renderHeader() {
+  856: 
+  857: 
+  858:     header.replaceChildren();
+  859: 
+  860: 
+  861:     if (advisorToken && advisorId) {
+  862: 
+  863: 
+  864:       const info = el('div', null, 'ep-account-info');
+  865: 
+  866: 
+  867:       info.append(el('strong', 'Cố vấn học tập'), el('span', advisorId));
+  868: 
+  869: 
+  870:       const logout = el('button', 'Đăng xuất cố vấn');
+  871: 
+  872: 
+  873:       logout.type = 'button';
+  874: 
+  875: 
+  876:       logout.addEventListener('click', advisorLogout);
+  877: 
+  878: 
+  879:       header.append(info, logout);
+  880: 
+  881: 
+  882:       return;
+  883: 
+  884: 
+  885:     }
+  886: 
+  887: 
+  888:     const id = currentStudent();
+  889: 
+  890: 
+  891:     if (!id) return;
+  892: 
+  893: 
+  894:     const profile = window.EduPathStudentProfile?.load();
+  895: 
+  896: 
+  897:     if (!profile || profile.studentId !== id) return;
+  898: 
+  899: 
+  900:     const info = el('div', null, 'ep-account-info');
+  901: 
+  902: 
+  903:     info.append(
+  904: 
+  905: 
+  906:       el('strong', storedName(id)),
+  907: 
+  908: 
+  909:       el('span', id + ' · ' + (majors[profile.major] || profile.major) +
+  910: 
+  911: 
+  912:         (cohortValue(id) ? ' · ' + cohortValue(id) : ''))
+  913: 
+  914: 
+  915:     );
+  916: 
+  917: 
+  918:     const logout = el('button', 'Thoát hồ sơ');
+  919: 
+  920: 
+  921:     logout.type = 'button';
+  922: 
+  923: 
+  924:     logout.addEventListener('click', () => {
+  925: 
+  926: 
+  927:       sessionStorage.removeItem(STUDENT);
+  928: 
+  929: 
+  930:       location.hash = '#profile';
+  931: 
+  932: 
+  933:       location.reload();
+  934: 
+  935: 
+  936:     });
+  937: 
+  938: 
+  939:     header.append(info, logout);
+  940: 
+  941: 
+  942:   }
+  943: 
+  944: 
+  945: 
+  946: 
+  947: 
+  948:   function checkLocalProfile(id, major, name) {
+  949: 
+  950: 
+  951:     const previous = sessionStorage.getItem(STUDENT);
+  952: 
+  953: 
+  954:     sessionStorage.setItem(STUDENT, id);
+  955: 
+  956: 
+  957:     const existing = window.EduPathStudentProfile?.load();
+  958: 
+  959: 
+  960:     if (previous === null) sessionStorage.removeItem(STUDENT);
+  961: 
+  962: 
+  963:     else sessionStorage.setItem(STUDENT, previous);
+  964: 
+  965: 
+  966:     const saved = localStorage.getItem(NAME + id);
+  967: 
+  968: 
+  969:     let oldName = null;
+  970: 
+  971: 
+  972:     try { oldName = saved ? JSON.parse(saved).name : null; } catch {}
+  973: 
+  974: 
+  975:     if (existing && existing.major !== major) return 'Ngành học không khớp hồ sơ đã lưu trên trình duyệt.';
+  976: 
+  977: 
+  978:     if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';
+  979: 
+  980: 
+  981:     return null;
+  982: 
+  983: 
+  984:   }
+  985: 
+  986: 
+  987: 
+  988: 
+  989: 
+  990:   async function registerStudent() {
+  991: 
+  992: 
+  993:     if (advisorToken) {
+  994: 
+  995: 
+  996:       showMessage('Hãy đăng xuất cố vấn trước khi đăng ký sinh viên.');
+  997: 
+  998: 
+  999:       return;
+ 1000: 
+ 1001: 
+ 1002:     }
+ 1003: 
+ 1004: 
+ 1005:     const id = idInput.value.trim();
+ 1006: 
+ 1007: 
+ 1008:     const name = nameInput.value.trim().replace(/\s+/g, ' ');
+ 1009: 
+ 1010: 
+ 1011:     const major =
+ 1012:       profileCatalog?.getMajorId?.(majorInput.value)
+ 1013:       || '';
+ 1014: 
+ 1015: 
+ 1016:     const year = Number(cohort.value);
+ 1017: 
+ 1018: 
+ 1019:     if (!/^\d{8}$/.test(id) || name.length < 2 || name.length > 100 ||
+ 1020: 
+ 1021: 
+ 1022:         !/\p{L}/u.test(name) || !portalMajors.some(item => item.id === major) ||
+ 1023: 
+ 1024: 
+ 1025:         !Number.isInteger(year) || year < 13 || year > 30) {
+ 1026: 
+ 1027: 
+ 1028:       showMessage('Nhập mã sinh viên 8 chữ số, họ tên có chữ cái, ngành học và khóa K13–K30.');
+ 1029: 
+ 1030: 
+ 1031:       return;
+ 1032: 
+ 1033: 
+ 1034:     }
+ 1035: 
+ 1036: 
+ 1037:     const conflict = checkLocalProfile(id, major, name);
+ 1038: 
+ 1039: 
+ 1040:     if (conflict) { showMessage(conflict); return; }
+ 1041: 
+ 1042: 
+ 1043:     const probe = '__ep_simple_probe__';
+ 1044: 
+ 1045: 
+ 1046:     try { localStorage.setItem(probe, 'ok'); localStorage.removeItem(probe); }
+ 1047: 
+ 1048: 
+ 1049:     catch { showMessage('Trình duyệt đang chặn lưu hồ sơ cục bộ.'); return; }
+ 1050: 
+ 1051: 
+ 1052:     showMessage('Đang đăng ký hồ sơ...');
+ 1053: 
+ 1054: 
+ 1055:     const button = form.querySelector('button[type="submit"]');
+ 1056: 
+ 1057: 
+ 1058:     if (button) button.disabled = true;
+ 1059: 
+ 1060: 
+ 1061:     try {
+ 1062: 
+ 1063: 
+ 1064:       const device = localStorage.getItem(DEVICE + id);
+ 1065: 
+ 1066: 
+ 1067:       const data = await jsonPost('/api/simple/students/register', {
+ 1068: 
+ 1069: 
+ 1070:         student_id: id, full_name: name, major, cohort: year,
+ 1071: 
+ 1072: 
+ 1073:         device_token: device || null
+ 1074: 
+ 1075: 
+ 1076:       });
+ 1077: 
+ 1078: 
+ 1079:       const token = data.device_token || device;
+ 1080: 
+ 1081: 
+ 1082:       if (!token) throw new Error('Không có mã thiết bị để hoàn tất đăng ký.');
+ 1083: 
+ 1084: 
+ 1085:       localStorage.setItem(DEVICE + id, token);
+ 1086: 
+ 1087: 
+ 1088:       const previous = sessionStorage.getItem(STUDENT);
+ 1089: 
+ 1090: 
+ 1091:       sessionStorage.setItem(STUDENT, id);
+ 1092: 
+ 1093: 
+ 1094:       const existing = window.EduPathStudentProfile?.load();
+ 1095: 
+ 1096: 
+ 1097:       if (!existing && !window.EduPathStudentProfile?.create(id, major)) {
+ 1098: 
+ 1099: 
+ 1100:         if (previous === null) sessionStorage.removeItem(STUDENT);
+ 1101: 
+ 1102: 
+ 1103:         else sessionStorage.setItem(STUDENT, previous);
+ 1104: 
+ 1105: 
+ 1106:         throw new Error('Không thể tạo hồ sơ K13 cục bộ.');
+ 1107: 
+ 1108: 
+ 1109:       }
+ 1110: 
+ 1111: 
+ 1112:       localStorage.setItem(NAME + id, JSON.stringify({name}));
+ 1113: 
+ 1114: 
+ 1115:       localStorage.setItem(COHORT + id, 'K' + year);
+ 1116: 
+ 1117: 
+ 1118:       showMessage('Đăng ký thành công. Đang mở Dashboard K13...');
+ 1119: 
+ 1120: 
+ 1121:       location.hash = '#profile';
+ 1122: 
+ 1123: 
+ 1124:       location.reload();
+ 1125: 
+ 1126: 
+ 1127:     } catch (error) {
+ 1128: 
+ 1129: 
+ 1130:       showMessage(error.status === 409
+ 1131: 
+ 1132: 
+ 1133:         ? 'Mã sinh viên đã được đăng ký trên thiết bị khác. Cần cố vấn xác minh để chuyển thiết bị.'
+ 1134: 
+ 1135: 
+ 1136:         : 'Không thể đăng ký: ' + error.message);
+ 1137: 
+ 1138: 
+ 1139:     } finally { if (button) button.disabled = false; }
+ 1140: 
+ 1141: 
+ 1142:   }
+ 1143: 
+ 1144: 
+ 1145: 
+ 1146: 
+ 1147: 
+ 1148:   function currentSummary() {
+ 1149: 
+ 1150: 
+ 1151:     const data = window.EduPathDashboardController?.getDashboardData();
+ 1152: 
+ 1153: 
+ 1154:     const summary = data?.summary;
+ 1155: 
+ 1156: 
+ 1157:     if (data?.status !== 'READY' || !summary) return null;
+ 1158: 
+ 1159: 
+ 1160:     const total = Number(summary.total);
+ 1161: 
+ 1162: 
+ 1163:     const completed = Number(summary.completed);
+ 1164: 
+ 1165: 
+ 1166:     if (!Number.isSafeInteger(total) || total <= 0 || total > 10000 ||
+ 1167: 
+ 1168: 
+ 1169:         !Number.isSafeInteger(completed) || completed < 0 || completed > total ||
+ 1170: 
+ 1171: 
+ 1172:         !/^[A-Za-z0-9_-]{1,128}$/.test(String(summary.planId || ''))) return null;
+ 1173: 
+ 1174: 
+ 1175:     return {plan_id: String(summary.planId), total_tasks: total, completed_tasks: completed};
+ 1176: 
+ 1177: 
+ 1178:   }
+ 1179: 
+ 1180: 
+ 1181:   function announceShareChange() {
+ 1182: 
+ 1183: 
+ 1184:     // Only a change signal: never store a token or student ID here.
+ 1185: 
+ 1186: 
+ 1187:     try {
+ 1188: 
+ 1189: 
+ 1190:       localStorage.setItem(
+ 1191: 
+ 1192: 
+ 1193:         SHARE_CHANGE,
+ 1194: 
+ 1195: 
+ 1196:         String(Date.now()) + ':' + Math.random().toString(36).slice(2)
+ 1197: 
+ 1198: 
+ 1199:       );
+ 1200: 
+ 1201: 
+ 1202:     } catch (_) {
+ 1203: 
+ 1204: 
+ 1205:       // Storage may be disabled.
+ 1206: 
+ 1207: 
+ 1208:     }
+ 1209: 
+ 1210: 
+ 1211:   }
+ 1212: 
+ 1213: 
+ 1214: 
+ 1215: 
+ 1216: 
+ 1217:   function refreshStudentShareStatus() {
+ 1218: 
+ 1219: 
+ 1220:     const id = currentStudent();
+ 1221: 
+ 1222: 
+ 1223:     const device = id && localStorage.getItem(DEVICE + id);
+ 1224: 
+ 1225: 
+ 1226: 
+ 1227: 
+ 1228: 
+ 1229:     if (!id || !device || advisorToken || stopPending || shareTask) {
+ 1230: 
+ 1231: 
+ 1232:       return Promise.resolve(false);
+ 1233: 
+ 1234: 
+ 1235:     }
+ 1236: 
+ 1237: 
+ 1238: 
+ 1239: 
+ 1240: 
+ 1241:     if (shareStatusTask) return shareStatusTask;
+ 1242: 
+ 1243: 
+ 1244: 
+ 1245: 
+ 1246: 
+ 1247:     const revision = shareStatusRevision;
+ 1248: 
+ 1249: 
+ 1250:     shareServerStudentId = id;
+ 1251: 
+ 1252: 
+ 1253: 
+ 1254: 
+ 1255: 
+ 1256:     shareStatusTask = (async () => {
+ 1257: 
+ 1258: 
+ 1259:       try {
+ 1260: 
+ 1261: 
+ 1262:         const result = await jsonPost(
+ 1263: 
+ 1264: 
+ 1265:           '/api/simple/students/progress/status',
+ 1266: 
+ 1267: 
+ 1268:           {
+ 1269: 
+ 1270: 
+ 1271:             student_id: id,
+ 1272: 
+ 1273: 
+ 1274:             device_token: device
+ 1275: 
+ 1276: 
+ 1277:           }
+ 1278: 
+ 1279: 
+ 1280:         );
+ 1281: 
+ 1282: 
+ 1283: 
+ 1284: 
+ 1285: 
+ 1286:         if (
+ 1287: 
+ 1288: 
+ 1289:           revision !== shareStatusRevision ||
+ 1290: 
+ 1291: 
+ 1292:           currentStudent() !== id ||
+ 1293: 
+ 1294: 
+ 1295:           stopPending ||
+ 1296: 
+ 1297: 
+ 1298:           shareTask
+ 1299: 
+ 1300: 
+ 1301:         ) {
+ 1302: 
+ 1303: 
+ 1304:           return false;
+ 1305: 
+ 1306: 
+ 1307:         }
+ 1308: 
+ 1309: 
+ 1310: 
+ 1311: 
+ 1312: 
+ 1313:         if (typeof result.sharing !== 'boolean') {
+ 1314: 
+ 1315: 
+ 1316:           throw new Error('Phản hồi trạng thái không hợp lệ.');
+ 1317: 
+ 1318: 
+ 1319:         }
+ 1320: 
+ 1321: 
+ 1322: 
+ 1323: 
+ 1324: 
+ 1325:         shareServerState = result.sharing;
+ 1326: 
+ 1327: 
+ 1328: 
+ 1329: 
+ 1330: 
+ 1331:         if (shareServerState) {
+ 1332: 
+ 1333: 
+ 1334:           localStorage.setItem(SHARE + id, '1');
+ 1335: 
+ 1336: 
+ 1337:         } else {
+ 1338: 
+ 1339: 
+ 1340:           localStorage.removeItem(SHARE + id);
+ 1341: 
+ 1342: 
+ 1343:         }
+ 1344: 
+ 1345: 
+ 1346: 
+ 1347: 
+ 1348: 
+ 1349:         const output = $('epSimpleShareStatus');
+ 1350: 
+ 1351: 
+ 1352: 
+ 1353: 
+ 1354: 
+ 1355:         if (output) {
+ 1356: 
+ 1357: 
+ 1358:           output.textContent = shareServerState
+ 1359: 
+ 1360: 
+ 1361:             ? 'Máy chủ xác nhận: đang chia sẻ tiến độ với cố vấn.'
+ 1362: 
+ 1363: 
+ 1364:             : 'Máy chủ xác nhận: đã tắt chia sẻ; cố vấn không thấy hồ sơ này.';
+ 1365: 
+ 1366: 
+ 1367:         }
+ 1368: 
+ 1369: 
+ 1370: 
+ 1371: 
+ 1372: 
+ 1373:         renderProfileExtras();
+ 1374: 
+ 1375: 
+ 1376: 
+ 1377: 
+ 1378: 
+ 1379:         if (shareServerState && pendingProgressChange) {
+ 1380: 
+ 1381: 
+ 1382:           onProgressUpdated();
+ 1383: 
+ 1384: 
+ 1385:         }
+ 1386: 
+ 1387: 
+ 1388: 
+ 1389: 
+ 1390: 
+ 1391:         if (!shareServerState) {
+ 1392: 
+ 1393: 
+ 1394:           pendingProgressChange = false;
+ 1395: 
+ 1396: 
+ 1397:         }
+ 1398: 
+ 1399: 
+ 1400: 
+ 1401: 
+ 1402: 
+ 1403:         return true;
+ 1404: 
+ 1405: 
+ 1406: 
+ 1407: 
+ 1408: 
+ 1409:       } catch (error) {
+ 1410: 
+ 1411: 
+ 1412:         if (
+ 1413: 
+ 1414: 
+ 1415:           revision === shareStatusRevision &&
+ 1416: 
+ 1417: 
+ 1418:           currentStudent() === id
+ 1419: 
+ 1420: 
+ 1421:         ) {
+ 1422: 
+ 1423: 
+ 1424:           shareServerState = null;
+ 1425: 
+ 1426: 
+ 1427: 
+ 1428: 
+ 1429: 
+ 1430:           const output = $('epSimpleShareStatus');
+ 1431: 
+ 1432: 
+ 1433: 
+ 1434: 
+ 1435: 
+ 1436:           if (output) {
+ 1437: 
+ 1438: 
+ 1439:             output.textContent =
+ 1440: 
+ 1441: 
+ 1442:               'Chưa xác minh được trạng thái chia sẻ từ máy chủ: ' +
+ 1443: 
+ 1444: 
+ 1445:               error.message;
+ 1446: 
+ 1447: 
+ 1448:           }
+ 1449: 
+ 1450: 
+ 1451: 
+ 1452: 
+ 1453: 
+ 1454:           renderProfileExtras();
+ 1455: 
+ 1456: 
+ 1457:         }
+ 1458: 
+ 1459: 
+ 1460: 
+ 1461: 
+ 1462: 
+ 1463:         return false;
+ 1464: 
+ 1465: 
+ 1466: 
+ 1467: 
+ 1468: 
+ 1469:       } finally {
+ 1470: 
+ 1471: 
+ 1472:         shareStatusTask = null;
+ 1473: 
+ 1474: 
+ 1475:       }
+ 1476: 
+ 1477: 
+ 1478:     })();
+ 1479: 
+ 1480: 
+ 1481: 
+ 1482: 
+ 1483: 
+ 1484:     return shareStatusTask;
+ 1485: 
+ 1486: 
+ 1487:   }
+ 1488: 
+ 1489: 
+ 1490: 
+ 1491: 
+ 1492: 
+ 1493:   function syncProgress(id, manual = false) {
+ 1494: 
+ 1495: 
+ 1496:     const output = $('epSimpleShareStatus');
+ 1497: 
+ 1498: 
+ 1499:     if (stopPending) {
+ 1500: 
+ 1501: 
+ 1502:       if (output && manual) output.textContent = 'Đang dừng chia sẻ, vui lòng chờ.';
+ 1503: 
+ 1504: 
+ 1505:       return Promise.resolve(false);
+ 1506: 
+ 1507: 
+ 1508:     }
+ 1509: 
+ 1510: 
+ 1511:     if (shareTask) return shareTask;
+ 1512: 
+ 1513: 
+ 1514:     const device = localStorage.getItem(DEVICE + id);
+ 1515: 
+ 1516: 
+ 1517:     const summary = currentSummary();
+ 1518: 
+ 1519: 
+ 1520:     if (!device) {
+ 1521: 
+ 1522: 
+ 1523:       if (output) output.textContent = 'Hồ sơ chưa được đăng ký với máy chủ. Hãy thoát và đăng ký lại.';
+ 1524: 
+ 1525: 
+ 1526:       return Promise.resolve(false);
+ 1527: 
+ 1528: 
+ 1529:     }
+ 1530: 
+ 1531: 
+ 1532:     if (!summary) {
+ 1533: 
+ 1534: 
+ 1535:       if (output && manual) output.textContent = 'Chưa có lộ trình hợp lệ để chia sẻ.';
+ 1536: 
+ 1537: 
+ 1538:       return Promise.resolve(false);
+ 1539: 
+ 1540: 
+ 1541:     }
+ 1542: 
+ 1543: 
+ 1544:     shareStatusRevision++;
+ 1545: 
+ 1546: 
+ 1547:     shareServerStudentId = id;
+ 1548: 
+ 1549: 
+ 1550:     shareTask = (async () => {
+ 1551: 
+ 1552: 
+ 1553:       try {
+ 1554: 
+ 1555: 
+ 1556:         const result = await jsonPost('/api/simple/students/progress', {
+ 1557: 
+ 1558: 
+ 1559:           student_id: id, device_token: device, ...summary
+ 1560: 
+ 1561: 
+ 1562:         });
+ 1563: 
+ 1564: 
+ 1565:         shareServerState = true;
+ 1566: 
+ 1567: 
+ 1568:         pendingProgressChange = false;
+ 1569: 
+ 1570: 
+ 1571:         localStorage.setItem(SHARE + id, '1');
+ 1572: 
+ 1573: 
+ 1574:         announceShareChange();
+ 1575: 
+ 1576: 
+ 1577:         if (output) output.textContent = 'Máy chủ đã nhận tiến độ lộ trình: ' + result.progress_percent + '%.';
+ 1578: 
+ 1579: 
+ 1580:         return true;
+ 1581: 
+ 1582: 
+ 1583:       } catch (error) {
+ 1584: 
+ 1585: 
+ 1586:         if (output) output.textContent = 'Chia sẻ thất bại: ' + error.message;
+ 1587: 
+ 1588: 
+ 1589:         return false;
+ 1590: 
+ 1591: 
+ 1592:       } finally {
+ 1593: 
+ 1594: 
+ 1595:         shareTask = null;
+ 1596: 
+ 1597: 
+ 1598:         renderProfileExtras();
+ 1599: 
+ 1600: 
+ 1601:       }
+ 1602: 
+ 1603: 
+ 1604:     })();
+ 1605: 
+ 1606: 
+ 1607:     renderProfileExtras();
+ 1608: 
+ 1609: 
+ 1610:     return shareTask;
+ 1611: 
+ 1612: 
+ 1613:   }
+ 1614: 
+ 1615: 
+ 1616:   async function stopSharing(id) {
+ 1617: 
+ 1618: 
+ 1619:     if (stopPending) return;
+ 1620: 
+ 1621: 
+ 1622:     stopPending = true;
+ 1623: 
+ 1624: 
+ 1625:     shareStatusRevision++;
+ 1626: 
+ 1627: 
+ 1628:     shareServerStudentId = id;
+ 1629: 
+ 1630: 
+ 1631:     if (syncTimer) { clearTimeout(syncTimer); syncTimer = null; }
+ 1632: 
+ 1633: 
+ 1634:     const device = localStorage.getItem(DEVICE + id);
+ 1635: 
+ 1636: 
+ 1637:     const output = $('epSimpleShareStatus');
+ 1638: 
+ 1639: 
+ 1640:     renderProfileExtras();
+ 1641: 
+ 1642: 
+ 1643:     try {
+ 1644: 
+ 1645: 
+ 1646:       if (!device) throw new Error('Không tìm thấy mã thiết bị của hồ sơ.');
+ 1647: 
+ 1648: 
+ 1649:       // Wait for any in-flight update before requesting deletion.
+ 1650: 
+ 1651: 
+ 1652:       if (shareTask) await shareTask;
+ 1653: 
+ 1654: 
+ 1655:       await jsonPost('/api/simple/students/progress/stop', {student_id: id, device_token: device});
+ 1656: 
+ 1657: 
+ 1658:       shareServerState = false;
+ 1659: 
+ 1660: 
+ 1661:       pendingProgressChange = false;
+ 1662: 
+ 1663: 
+ 1664:       localStorage.removeItem(SHARE + id);
+ 1665: 
+ 1666: 
+ 1667:       announceShareChange();
+ 1668: 
+ 1669: 
+ 1670:       if (output) output.textContent = 'Máy chủ xác nhận đã dừng chia sẻ. Cố vấn sẽ không thấy hồ sơ khi tải danh sách mới.';
+ 1671: 
+ 1672: 
+ 1673:     } catch (error) {
+ 1674: 
+ 1675: 
+ 1676:       if (output) output.textContent = 'Không thể dừng chia sẻ: ' + error.message;
+ 1677: 
+ 1678: 
+ 1679:     } finally {
+ 1680: 
+ 1681: 
+ 1682:       stopPending = false;
+ 1683: 
+ 1684: 
+ 1685:       renderProfileExtras();
+ 1686: 
+ 1687: 
+ 1688:     }
+ 1689: 
+ 1690: 
+ 1691:   }
+ 1692: 
+ 1693: 
+ 1694:   function renderProfileExtras() {
+ 1695: 
+ 1696: 
+ 1697:     const id = currentStudent();
+ 1698: 
+ 1699: 
+ 1700:     if (!id) return;
+ 1701: 
+ 1702: 
+ 1703:     const chosenShare =
+ 1704: 
+ 1705:       shareServerStudentId === id &&
+ 1706: 
+ 1707:       shareServerState === true;
+ 1708: 
+ 1709: 
+ 1710:     const card = $('epProfileView1P4A');
+ 1711: 
+ 1712: 
+ 1713:     const grid = card?.querySelector('.ep-1p4f-grid');
+ 1714: 
+ 1715: 
+ 1716:     if (!grid) return;
+ 1717: 
+ 1718: 
+ 1719:     let cohortField = $('epSimpleCohortField');
+ 1720: 
+ 1721: 
+ 1722:     if (!cohortField) {
+ 1723: 
+ 1724: 
+ 1725:       cohortField = el('div', null, 'ep-1p4f-field');
+ 1726: 
+ 1727: 
+ 1728:       cohortField.id = 'epSimpleCohortField';
+ 1729: 
+ 1730: 
+ 1731:       cohortField.append(el('span', 'Khóa học'), el('strong', cohortValue(id) || 'Chưa cập nhật'));
+ 1732: 
+ 1733: 
+ 1734:       grid.append(cohortField);
+ 1735: 
+ 1736: 
+ 1737:     }
+ 1738: 
+ 1739: 
+ 1740:     let share = $('epSimpleShareBox');
+ 1741: 
+ 1742: 
+ 1743:     if (!share) {
+ 1744: 
+ 1745: 
+ 1746:       share = el('section', null, 'ep-simple-share');
+ 1747: 
+ 1748: 
+ 1749:       share.id = 'epSimpleShareBox';
+ 1750: 
+ 1751: 
+ 1752:       share.append(
+ 1753: 
+ 1754: 
+ 1755:         el('h3', 'Chia sẻ tiến độ lộ trình với cố vấn'),
+ 1756: 
+ 1757: 
+ 1758:         el('p', 'Chỉ chia sẻ số nhiệm vụ hoàn thành trong lộ trình, không chia sẻ điểm số. Bạn có thể dừng chia sẻ và xóa tiến độ đã gửi bất cứ lúc nào.', 'ep-simple-note')
+ 1759: 
+ 1760: 
+ 1761:       );
+ 1762: 
+ 1763: 
+ 1764:       const overview = el('div', null, 'ep-simple-progress-preview');
+ 1765: 
+ 1766: 
+ 1767:       overview.id = 'epSimpleProgressPreview';
+ 1768: 
+ 1769: 
+ 1770:       overview.setAttribute('role', 'group');
+ 1771: 
+ 1772: 
+ 1773:       overview.setAttribute('aria-label', 'Tóm tắt tiến độ và lựa chọn chia sẻ');
+ 1774: 
+ 1775: 
+ 1776:       share.append(overview);
+ 1777: 
+ 1778: 
+ 1779:       const actions = el('div', null, 'ep-simple-actions');
+ 1780: 
+ 1781: 
+ 1782:       const start = el('button', 'Bật chia sẻ / cập nhật tiến độ');
+ 1783: 
+ 1784: 
+ 1785:       start.type = 'button';
+ 1786: 
+ 1787: 
+ 1788:       start.addEventListener('click', async () => { await syncProgress(id, true); renderProfileExtras(); });
+ 1789: 
+ 1790: 
+ 1791:       const stop = el('button', 'Dừng chia sẻ');
+ 1792: 
+ 1793: 
+ 1794:       stop.type = 'button';
+ 1795: 
+ 1796: 
+ 1797:       stop.addEventListener('click', () => {
+ 1798: 
+ 1799: 
+ 1800:         if (window.confirm('Dừng chia sẻ tiến độ với cố vấn? Tiến độ đã gửi sẽ được xóa khỏi máy chủ.')) {
+ 1801: 
+ 1802: 
+ 1803:           stopSharing(id);
+ 1804: 
+ 1805: 
+ 1806:         }
+ 1807: 
+ 1808: 
+ 1809:       });
+ 1810: 
+ 1811: 
+ 1812:       actions.append(start, stop);
+ 1813: 
+ 1814: 
+ 1815:       share.append(actions);
+ 1816: 
+ 1817: 
+ 1818:       const message = el('p', '', 'ep-simple-note');
+ 1819: 
+ 1820: 
+ 1821:       message.id = 'epSimpleShareStatus';
+ 1822: 
+ 1823: 
+ 1824:       message.setAttribute('role', 'status');
+ 1825: 
+ 1826: 
+ 1827:       message.setAttribute('aria-live', 'polite');
+ 1828: 
+ 1829: 
+ 1830:       share.append(message);
+ 1831: 
+ 1832: 
+ 1833:       card.append(share);
+ 1834: 
+ 1835: 
+ 1836:     }
+ 1837: 
+ 1838: 
+ 1839:     /* SIMPLIFY A4.3 STUDENT UX */
+ 1840: 
+ 1841: 
+ 1842:     const overview = $('epSimpleProgressPreview');
+ 1843: 
+ 1844: 
+ 1845: 
+ 1846: 
+ 1847: 
+ 1848:     if (overview) {
+ 1849: 
+ 1850: 
+ 1851:       const summary = currentSummary();
+ 1852: 
+ 1853: 
+ 1854: 
+ 1855: 
+ 1856: 
+ 1857:       overview.replaceChildren();
+ 1858: 
+ 1859: 
+ 1860: 
+ 1861: 
+ 1862: 
+ 1863:       overview.append(el('strong', shareServerStudentId === id && shareServerState !== null
+ 1864: 
+ 1865: 
+ 1866:         ? (chosenShare ? 'Máy chủ xác nhận: đang chia sẻ' : 'Máy chủ xác nhận: chưa chia sẻ')
+ 1867: 
+ 1868: 
+ 1869:         : (chosenShare ? 'Thiết bị ghi nhận đã bật chia sẻ; đang xác minh với máy chủ'
+ 1870: 
+ 1871: 
+ 1872:           : 'Chưa xác minh trạng thái chia sẻ với máy chủ')));
+ 1873: 
+ 1874: 
+ 1875: 
+ 1876: 
+ 1877: 
+ 1878:       if (summary) {
+ 1879: 
+ 1880: 
+ 1881:         const percent = (
+ 1882: 
+ 1883: 
+ 1884:           100 * summary.completed_tasks / summary.total_tasks
+ 1885: 
+ 1886: 
+ 1887:         ).toFixed(1);
+ 1888: 
+ 1889: 
+ 1890: 
+ 1891: 
+ 1892: 
+ 1893:         overview.append(el('p',
+ 1894: 
+ 1895: 
+ 1896:           'Tiến độ lộ trình: ' +
+ 1897: 
+ 1898: 
+ 1899:           summary.completed_tasks + '/' +
+ 1900: 
+ 1901: 
+ 1902:           summary.total_tasks +
+ 1903: 
+ 1904: 
+ 1905:           ' nhiệm vụ (' + percent + '%).',
+ 1906: 
+ 1907: 
+ 1908:           'ep-simple-note'
+ 1909: 
+ 1910: 
+ 1911:         ));
+ 1912: 
+ 1913: 
+ 1914: 
+ 1915: 
+ 1916: 
+ 1917:         const bar = el('progress');
+ 1918: 
+ 1919: 
+ 1920:         bar.max = summary.total_tasks;
+ 1921: 
+ 1922: 
+ 1923:         bar.value = summary.completed_tasks;
+ 1924: 
+ 1925: 
+ 1926: 
+ 1927: 
+ 1928: 
+ 1929:         bar.setAttribute(
+ 1930: 
+ 1931: 
+ 1932:           'aria-label',
+ 1933: 
+ 1934: 
+ 1935:           'Số nhiệm vụ đã hoàn thành trong lộ trình'
+ 1936: 
+ 1937: 
+ 1938:         );
+ 1939: 
+ 1940: 
+ 1941: 
+ 1942: 
+ 1943: 
+ 1944:         overview.append(bar);
+ 1945: 
+ 1946: 
+ 1947:       } else {
+ 1948: 
+ 1949: 
+ 1950:         overview.append(el('p',
+ 1951: 
+ 1952: 
+ 1953:           'Chưa đủ dữ liệu lộ trình để tính tiến độ. Bạn vẫn có thể tạo hoặc cập nhật lộ trình trước khi chia sẻ.',
+ 1954: 
+ 1955: 
+ 1956:           'ep-simple-note'
+ 1957: 
+ 1958: 
+ 1959:         ));
+ 1960: 
+ 1961: 
+ 1962:       }
+ 1963: 
+ 1964: 
+ 1965:     }
+ 1966: 
+ 1967: 
+ 1968: 
+ 1969: 
+ 1970: 
+ 1971:     const buttons = share.querySelectorAll('button');
+ 1972: 
+ 1973: 
+ 1974:     if (buttons[0]) {
+ 1975: 
+ 1976: 
+ 1977:       buttons[0].disabled = !!shareTask || stopPending;
+ 1978: 
+ 1979: 
+ 1980:       buttons[0].textContent = shareTask ? 'Đang cập nhật…' : 'Bật chia sẻ / cập nhật tiến độ';
+ 1981: 
+ 1982: 
+ 1983:     }
+ 1984: 
+ 1985: 
+ 1986:     if (buttons[1]) {
+ 1987: 
+ 1988: 
+ 1989:       buttons[1].hidden = !chosenShare;
+ 1990: 
+ 1991: 
+ 1992:       buttons[1].disabled = stopPending;
+ 1993: 
+ 1994: 
+ 1995:       buttons[1].textContent = stopPending ? 'Đang dừng…' : 'Dừng chia sẻ';
+ 1996: 
+ 1997: 
+ 1998:     }
+ 1999: 
+ 2000: 
+ 2001:     const message = $('epSimpleShareStatus');
+ 2002: 
+ 2003: 
+ 2004:     if (message && !message.textContent) {
+ 2005: 
+ 2006: 
+ 2007:       message.textContent = !localStorage.getItem(DEVICE + id)
+ 2008: 
+ 2009: 
+ 2010:         ? 'Hồ sơ K13 cũ: hãy thoát và đăng ký lại để cố vấn có thể theo dõi.'
+ 2011: 
+ 2012: 
+ 2013:         : localStorage.getItem(SHARE + id) === '1'
+ 2014: 
+ 2015: 
+ 2016:           ? 'Đang bật chia sẻ tiến độ. Có thể dừng bất cứ lúc nào.'
+ 2017: 
+ 2018: 
+ 2019:           : 'Chưa chia sẻ tiến độ. Cố vấn chưa nhìn thấy hồ sơ của bạn.';
+ 2020: 
+ 2021: 
+ 2022:     }
+ 2023: 
+ 2024: 
+ 2025:   }
+ 2026: 
+ 2027: 
+ 2028: 
+ 2029: 
+ 2030: 
+ 2031:   function buildAdvisorPanel() {
+ 2032: 
+ 2033: 
+ 2034:     if (advisorPanel) return advisorPanel;
+ 2035: 
+ 2036: 
+ 2037:     advisorPanel = el('section', null, 'ep-simple-advisor');
+ 2038: 
+ 2039: 
+ 2040:     advisorPanel.id = 'epSimpleAdvisorPanel';
+ 2041: 
+ 2042: 
+ 2043:     chooser.insertAdjacentElement('afterend', advisorPanel);
+ 2044: 
+ 2045: 
+ 2046:     return advisorPanel;
+ 2047: 
+ 2048: 
+ 2049:   }
+ 2050: 
+ 2051: 
+ 2052:   /* SIMPLIFY A1.4 */
+ 2053: 
+ 2054: 
+ 2055:   function riskName(code) {
+ 2056: 
+ 2057: 
+ 2058:     return ({high: 'Ưu tiên trao đổi', medium: 'Nên xem kế hoạch', normal: 'Đã cập nhật',
+ 2059: 
+ 2060: 
+ 2061:       no_data: 'Chưa đủ dữ liệu', stale: 'Cần cập nhật'})[code] || 'Chưa rõ';
+ 2062: 
+ 2063: 
+ 2064:   }
+ 2065: 
+ 2066: 
+ 2067:   function riskDetails(student) {
+ 2068: 
+ 2069: 
+ 2070:     if (student.risk_code === 'no_data') return 'Chưa có tiến độ được chia sẻ.';
+ 2071: 
+ 2072: 
+ 2073:     if (student.risk_code === 'stale') return 'Dữ liệu tiến độ đã quá 30 ngày.';
+ 2074: 
+ 2075: 
+ 2076:     return student.completed_tasks + '/' + student.total_tasks + ' nhiệm vụ (' +
+ 2077: 
+ 2078: 
+ 2079:       Number(student.progress_percent).toFixed(1) + '%). ' +
+ 2080: 
+ 2081: 
+ 2082:       'Chưa có thời hạn mục tiêu nên không thể kết luận tiến độ chậm hay đúng kế hoạch.';
+ 2083: 
+ 2084: 
+ 2085:   }
+ 2086: 
+ 2087: 
+ 2088:   function renderAdvisor() {
+ 2089: 
+ 2090: 
+ 2091:     const panel = buildAdvisorPanel();
+ 2092: 
+ 2093: 
+ 2094: 
+ 2095: 
+ 2096: 
+ 2097:     const savedScrollY = panel.childElementCount
+ 2098: 
+ 2099: 
+ 2100:       ? window.scrollY
+ 2101: 
+ 2102: 
+ 2103:       : null;
+ 2104: 
+ 2105: 
+ 2106: 
+ 2107: 
+ 2108: 
+ 2109:     const restoreRefreshFocus =
+ 2110: 
+ 2111: 
+ 2112:       panel.contains(document.activeElement) &&
+ 2113: 
+ 2114: 
+ 2115:       document.activeElement?.tagName === 'BUTTON' &&
+ 2116: 
+ 2117: 
+ 2118:       document.activeElement.dataset.epRefresh === '1';
+ 2119: 
+ 2120: 
+ 2121: 
+ 2122: 
+ 2123: 
+ 2124:     panel.replaceChildren();
+ 2125: 
+ 2126: 
+ 2127:     const head = el('div', null, 'ep-simple-advisor-head');
+ 2128: 
+ 2129: 
+ 2130:     head.append(
+ 2131: 
+ 2132: 
+ 2133:       el('h2', 'Cố vấn học tập — Sinh viên đang chia sẻ'),
+ 2134: 
+ 2135: 
+ 2136:       el('p', 'Sinh viên tự đăng ký. Gợi ý trao đổi chỉ dựa trên tỷ lệ nhiệm vụ tự chia sẻ và thời điểm cập nhật; chưa có hạn hoàn thành nên không phải kết luận học chậm hay đánh giá học vụ.', 'ep-simple-note')
+ 2137: 
+ 2138: 
+ 2139:     );
+ 2140: 
+ 2141: 
+ 2142:     panel.append(head);
+ 2143: 
+ 2144: 
+ 2145:     const counts = {high: 0, medium: 0, normal: 0, no_data: 0, stale: 0};
+ 2146: 
+ 2147: 
+ 2148:     advisorStudents.forEach(s => { if (counts[s.risk_code] !== undefined) counts[s.risk_code]++; });
+ 2149: 
+ 2150: 
+ 2151:     const stats = el('div', null, 'ep-simple-stats');
+ 2152: 
+ 2153: 
+ 2154:     [
+ 2155: 
+ 2156: 
+ 2157:       ['Sinh viên đang chia sẻ', advisorStudents.length],
+ 2158: 
+ 2159: 
+ 2160:       ['Ưu tiên trao đổi', counts.high],
+ 2161: 
+ 2162: 
+ 2163:       ['Nên xem kế hoạch', counts.medium],
+ 2164: 
+ 2165: 
+ 2166:       ['Cần cập nhật', counts.stale]
+ 2167: 
+ 2168: 
+ 2169:     ].forEach(([label, value]) => {
+ 2170: 
+ 2171: 
+ 2172:       const item = el('div', null, 'ep-simple-stat');
+ 2173: 
+ 2174: 
+ 2175:       item.append(el('span', label), el('strong', value));
+ 2176: 
+ 2177: 
+ 2178:       stats.append(item);
+ 2179: 
+ 2180: 
+ 2181:     });
+ 2182: 
+ 2183: 
+ 2184:     panel.append(stats);
+ 2185: 
+ 2186: 
+ 2187:     if (!advisorStudents.length) {
+ 2188: 
+ 2189: 
+ 2190:       panel.append(el('p',
+ 2191: 
+ 2192: 
+ 2193:         'Chưa có sinh viên bật chia sẻ tiến độ. Chỉ những hồ sơ đã đồng ý chia sẻ mới xuất hiện tại đây.',
+ 2194: 
+ 2195: 
+ 2196:         'ep-simple-note'));
+ 2197: 
+ 2198: 
+ 2199:     }
+ 2200: 
+ 2201: 
+ 2202:     const tools = el('div', null, 'ep-simple-tools');
+ 2203: 
+ 2204: 
+ 2205:     const search = el('input');
+ 2206: 
+ 2207: 
+ 2208:     search.type = 'search';
+ 2209: 
+ 2210: 
+ 2211:     search.placeholder = 'Tìm mã, họ tên, ngành hoặc khóa...';
+ 2212: 
+ 2213: 
+ 2214:     search.setAttribute('aria-label', 'Tìm sinh viên');
+ 2215: 
+ 2216: 
+ 2217:     const filter = el('select');
+ 2218: 
+ 2219: 
+ 2220:     [['all','Tất cả trạng thái'],['high','Ưu tiên trao đổi'],['medium','Nên xem kế hoạch'],
+ 2221: 
+ 2222: 
+ 2223:       ['normal','Đã cập nhật'],['stale','Cần cập nhật']]
+ 2224: 
+ 2225: 
+ 2226:       .forEach(([value, label]) => filter.append(new Option(label, value)));
+ 2227: 
+ 2228: 
+ 2229:     filter.value = advisorFilter;
+ 2230: 
+ 2231: 
+ 2232:     const cohortFilter = el('select');
+ 2233: 
+ 2234: 
+ 2235:     cohortFilter.setAttribute('aria-label', 'Lọc theo khóa');
+ 2236: 
+ 2237: 
+ 2238:     cohortFilter.append(new Option('Tất cả khóa', 'all'));
+ 2239: 
+ 2240: 
+ 2241:     [...new Set(advisorStudents.map(s => Number(s.cohort))
+ 2242: 
+ 2243: 
+ 2244:       .filter(n => Number.isInteger(n) && n >= 13))].sort((a, b) => a - b)
+ 2245: 
+ 2246: 
+ 2247:       .forEach(n => cohortFilter.append(new Option('K' + n, String(n))));
+ 2248: 
+ 2249: 
+ 2250:     if (![...cohortFilter.options].some(o => o.value === advisorCohort)) advisorCohort = 'all';
+ 2251: 
+ 2252: 
+ 2253:     cohortFilter.value = advisorCohort;
+ 2254: 
+ 2255: 
+ 2256:     const majorFilter = el('select');
+ 2257: 
+ 2258: 
+ 2259:     majorFilter.setAttribute('aria-label', 'Lọc theo ngành');
+ 2260: 
+ 2261: 
+ 2262:     [['all', 'Tất cả ngành'], ['IT', 'Công nghệ thông tin'],
+ 2263: 
+ 2264: 
+ 2265:       ['THERMAL', 'Công nghệ kỹ thuật nhiệt']]
+ 2266: 
+ 2267: 
+ 2268:       .forEach(([v, label]) => majorFilter.append(new Option(label, v)));
+ 2269: 
+ 2270: 
+ 2271:     majorFilter.value = advisorMajor;
+ 2272: 
+ 2273: 
+ 2274: 
+ 2275: 
+ 2276: 
+ 2277:     // EAUT-09-FIX: Synchronize advisor filter with EAUT catalog.
+ 2278: 
+ 2279: 
+ 2280:     const syncEautAdvisorMajors = () => {
+ 2281:       const selected =
+ 2282:         profileCatalog?.getMajorId?.(advisorMajor)
+ 2283:         || advisorMajor;
+ 2284: 
+ 2285:       const options = [
+ 2286:         new Option('T' + '\u1ea5t c\u1ea3 ng\u00e0nh', 'all')
+ 2287:       ];
+ 2288: 
+ 2289:       for (const item of portalMajors) {
+ 2290:         options.push(new Option(item.name, item.id));
+ 2291:       }
+ 2292: 
+ 2293:       majorFilter.replaceChildren(...options);
+ 2294: 
+ 2295:       advisorMajor = portalMajors.some(
+ 2296:         item => item.id === selected
+ 2297:       ) ? selected : 'all';
+ 2298: 
+ 2299:       majorFilter.value = advisorMajor;
+ 2300:     };
+ 2301: 
+ 2302: 
+ 2303: 
+ 2304: 
+ 2305: 
+ 2306:     syncEautAdvisorMajors();
+ 2307: 
+ 2308: 
+ 2309:     window.addEventListener(
+ 2310: 
+ 2311: 
+ 2312:       'eaut:programs-loaded',
+ 2313: 
+ 2314: 
+ 2315:       syncEautAdvisorMajors
+ 2316: 
+ 2317: 
+ 2318:     );
+ 2319: 
+ 2320: 
+ 2321: 
+ 2322: 
+ 2323: 
+ 2324:     const order = el('select');
+ 2325: 
+ 2326: 
+ 2327:     order.setAttribute('aria-label', 'Sắp xếp danh sách');
+ 2328: 
+ 2329: 
+ 2330:     [['risk', 'Ưu tiên hỗ trợ trước'], ['recent', 'Cập nhật gần nhất'],
+ 2331: 
+ 2332: 
+ 2333:       ['name', 'Họ tên A–Z']]
+ 2334: 
+ 2335: 
+ 2336:       .forEach(([v, label]) => order.append(new Option(label, v)));
+ 2337: 
+ 2338: 
+ 2339:     order.value = advisorSort;
+ 2340: 
+ 2341: 
+ 2342:     search.value = advisorQuery;
+ 2343: 
+ 2344: 
+ 2345:     const refresh = el('button', 'Làm mới');
+ 2346: 
+ 2347: 
+ 2348:     refresh.type = 'button';
+ 2349: 
+ 2350: 
+ 2351:     refresh.dataset.epRefresh = '1';
+ 2352: 
+ 2353: 
+ 2354:     refresh.addEventListener('click', refreshAdvisor);
+ 2355: 
+ 2356: 
+ 2357:     const reset = el('button', 'Xóa bộ lọc');
+ 2358: 
+ 2359: 
+ 2360:     reset.type = 'button';
+ 2361: 
+ 2362: 
+ 2363:     reset.dataset.epResetFilters = '1';
+ 2364: 
+ 2365: 
+ 2366:     reset.addEventListener('click', () => {
+ 2367: 
+ 2368: 
+ 2369:       search.value = '';
+ 2370: 
+ 2371: 
+ 2372:       filter.value = 'all';
+ 2373: 
+ 2374: 
+ 2375:       cohortFilter.value = 'all';
+ 2376: 
+ 2377: 
+ 2378:       majorFilter.value = 'all';
+ 2379: 
+ 2380: 
+ 2381:       order.value = 'risk';
+ 2382: 
+ 2383: 
+ 2384:       advisorSelectedId = null;
+ 2385: 
+ 2386: 
+ 2387:       draw();
+ 2388: 
+ 2389: 
+ 2390:       search.focus({preventScroll: true});
+ 2391: 
+ 2392: 
+ 2393:     });
+ 2394: 
+ 2395: 
+ 2396:     tools.append(search, filter, cohortFilter, majorFilter, order, refresh, reset);
+ 2397: 
+ 2398: 
+ 2399:     panel.append(tools);
+ 2400: 
+ 2401: 
+ 2402:     const visible = el('p', '', 'ep-simple-note');
+ 2403: 
+ 2404: 
+ 2405:     visible.id = 'epSimpleVisibleCount';
+ 2406: 
+ 2407: 
+ 2408:     visible.setAttribute('aria-live', 'polite');
+ 2409: 
+ 2410: 
+ 2411:     panel.append(visible);
+ 2412: 
+ 2413: 
+ 2414:     const notice = el('p', 'Đã tải danh sách.', 'ep-simple-note');
+ 2415: 
+ 2416: 
+ 2417:     notice.id = 'epSimpleAdvisorNotice';
+ 2418: 
+ 2419: 
+ 2420:     notice.setAttribute('role', 'status');
+ 2421: 
+ 2422: 
+ 2423:     panel.append(notice);
+ 2424: 
+ 2425: 
+ 2426:     const warning = el('section', null, 'ep-simple-alerts');
+ 2427: 
+ 2428: 
+ 2429:     warning.append(el('h3', 'Gợi ý trao đổi về tiến độ'));
+ 2430: 
+ 2431: 
+ 2432:     const alertList = el('div', null, 'ep-simple-alert-list');
+ 2433: 
+ 2434: 
+ 2435:     warning.append(alertList);
+ 2436: 
+ 2437: 
+ 2438:     panel.append(warning);
+ 2439: 
+ 2440: 
+ 2441:     const wrap = el('div', null, 'ep-simple-table-wrap');
+ 2442: 
+ 2443: 
+ 2444:     const table = el('table');
+ 2445: 
+ 2446: 
+ 2447:     table.append(el('caption', 'Danh sách sinh viên đang chia sẻ tiến độ', 'ep-simple-sr-only'));
+ 2448: 
+ 2449: 
+ 2450:     const thead = el('thead');
+ 2451: 
+ 2452: 
+ 2453:     const tr = el('tr');
+ 2454: 
+ 2455: 
+ 2456:     ['Mã SV', 'Họ và tên', 'Ngành', 'Khóa', 'Tiến độ', 'Trạng thái', 'Cập nhật'].forEach(x => {
+ 2457: 
+ 2458: 
+ 2459:       const th = el('th', x);
+ 2460: 
+ 2461: 
+ 2462:       th.scope = 'col';
+ 2463: 
+ 2464: 
+ 2465:       tr.append(th);
+ 2466: 
+ 2467: 
+ 2468:     });
+ 2469: 
+ 2470: 
+ 2471:     thead.append(tr);
+ 2472: 
+ 2473: 
+ 2474:     const tbody = el('tbody');
+ 2475: 
+ 2476: 
+ 2477:     table.append(thead, tbody);
+ 2478: 
+ 2479: 
+ 2480:     wrap.append(table);
+ 2481: 
+ 2482: 
+ 2483:     panel.append(wrap);
+ 2484: 
+ 2485: 
+ 2486:     const emptyFiltered = el('p', 'Không có sinh viên phù hợp bộ lọc. Hãy thử từ khóa khác hoặc xóa bộ lọc.', 'ep-simple-empty-filter ep-simple-note');
+ 2487: 
+ 2488: 
+ 2489:     emptyFiltered.id = 'epSimpleEmptyFiltered';
+ 2490: 
+ 2491: 
+ 2492:     emptyFiltered.hidden = true;
+ 2493: 
+ 2494: 
+ 2495:     panel.append(emptyFiltered);
+ 2496: 
+ 2497: 
+ 2498:     const detail = el('p', 'Chọn một sinh viên để xem thông tin tiến độ.', 'ep-simple-note');
+ 2499: 
+ 2500: 
+ 2501:     detail.id = 'epSimpleAdvisorDetail';
+ 2502: 
+ 2503: 
+ 2504:     panel.append(detail);
+ 2505: 
+ 2506: 
+ 2507:     detail.setAttribute('aria-live', 'polite');
+ 2508: 
+ 2509: 
+ 2510: 
+ 2511: 
+ 2512: 
+ 2513:     function showAdvisorDetail(s) {
+ 2514: 
+ 2515: 
+ 2516:       detail.textContent = s.full_name + ' (' + s.student_id + ') — ' + riskDetails(s) +
+ 2517: 
+ 2518: 
+ 2519:         ' Nguồn: nhiệm vụ lộ trình tự chia sẻ.';
+ 2520: 
+ 2521: 
+ 2522:     }
+ 2523: 
+ 2524: 
+ 2525: 
+ 2526: 
+ 2527: 
+ 2528:     function draw() {
+ 2529: 
+ 2530: 
+ 2531:       advisorFilter = filter.value;
+ 2532: 
+ 2533: 
+ 2534:       advisorCohort = cohortFilter.value;
+ 2535: 
+ 2536: 
+ 2537:       advisorMajor = majorFilter.value;
+ 2538: 
+ 2539: 
+ 2540:       advisorSort = order.value;
+ 2541: 
+ 2542: 
+ 2543:       advisorQuery = search.value;
+ 2544: 
+ 2545: 
+ 2546:       const query = advisorQuery.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+ 2547: 
+ 2548: 
+ 2549:       const selected = advisorStudents.filter(s => {
+ 2550: 
+ 2551: 
+ 2552:         const content = [s.student_id, s.full_name, advisorMajorName(s.major), 'K' + s.cohort]
+ 2553: 
+ 2554: 
+ 2555:           .join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+ 2556: 
+ 2557: 
+ 2558:         return content.includes(query) && (filter.value === 'all' || s.risk_code === filter.value)
+ 2559: 
+ 2560: 
+ 2561:           && (cohortFilter.value === 'all' || String(s.cohort) === cohortFilter.value)
+ 2562: 
+ 2563: 
+ 2564:           && (majorFilter.value === 'all' || s.major === majorFilter.value);
+ 2565: 
+ 2566: 
+ 2567:       });
+ 2568: 
+ 2569: 
+ 2570:       const priority = {high: 0, medium: 1, stale: 2, no_data: 3, normal: 4};
+ 2571: 
+ 2572: 
+ 2573:       selected.sort((a, b) => {
+ 2574: 
+ 2575: 
+ 2576:         if (advisorSort === 'name') return a.full_name.localeCompare(b.full_name, 'vi');
+ 2577: 
+ 2578: 
+ 2579:         if (advisorSort === 'recent') return String(b.progress_updated_at || '')
+ 2580: 
+ 2581: 
+ 2582:           .localeCompare(String(a.progress_updated_at || ''));
+ 2583: 
+ 2584: 
+ 2585:         return (priority[a.risk_code] ?? 9) - (priority[b.risk_code] ?? 9)
+ 2586: 
+ 2587: 
+ 2588:           || a.full_name.localeCompare(b.full_name, 'vi');
+ 2589: 
+ 2590: 
+ 2591:       });
+ 2592: 
+ 2593: 
+ 2594:       visible.textContent = 'Hiển thị ' + selected.length + '/' + advisorStudents.length + ' sinh viên.';
+ 2595: 
+ 2596: 
+ 2597:       emptyFiltered.hidden = selected.length > 0 || advisorStudents.length === 0;
+ 2598: 
+ 2599: 
+ 2600:       tbody.replaceChildren();
+ 2601: 
+ 2602: 
+ 2603:       selected.forEach(s => {
+ 2604: 
+ 2605: 
+ 2606:         const row = el('tr');
+ 2607: 
+ 2608: 
+ 2609:         row.tabIndex = 0;
+ 2610: 
+ 2611: 
+ 2612:         row.dataset.risk = s.risk_code;
+ 2613: 
+ 2614: 
+ 2615:         row.dataset.selected =
+ 2616: 
+ 2617: 
+ 2618:           String(s.student_id) === advisorSelectedId ? 'true' : 'false';
+ 2619: 
+ 2620: 
+ 2621:         [s.student_id, s.full_name, advisorMajorName(s.major), 'K' + s.cohort,
+ 2622: 
+ 2623: 
+ 2624:           s.progress_percent === null ? '—' : Number(s.progress_percent).toFixed(1) + '%',
+ 2625: 
+ 2626: 
+ 2627:           riskName(s.risk_code), formatUpdated(s.progress_updated_at)]
+ 2628: 
+ 2629: 
+ 2630:           .forEach(v => row.append(el('td', v)));
+ 2631: 
+ 2632: 
+ 2633:         const select = () => {
+ 2634: 
+ 2635: 
+ 2636:           advisorSelectedId = String(s.student_id);
+ 2637: 
+ 2638: 
+ 2639:           tbody.querySelectorAll('tr[data-selected="true"]').forEach(r => {
+ 2640: 
+ 2641: 
+ 2642:             r.dataset.selected = 'false';
+ 2643: 
+ 2644: 
+ 2645:           });
+ 2646: 
+ 2647: 
+ 2648:           row.dataset.selected = 'true';
+ 2649: 
+ 2650: 
+ 2651:           showAdvisorDetail(s);
+ 2652: 
+ 2653: 
+ 2654:         };
+ 2655: 
+ 2656: 
+ 2657:         row.addEventListener('click', select);
+ 2658: 
+ 2659: 
+ 2660:         row.addEventListener('keydown', e => {
+ 2661: 
+ 2662: 
+ 2663:           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(); }
+ 2664: 
+ 2665: 
+ 2666:         });
+ 2667: 
+ 2668: 
+ 2669:         tbody.append(row);
+ 2670: 
+ 2671: 
+ 2672:       });
+ 2673: 
+ 2674: 
+ 2675:       const chosen = selected.find(
+ 2676: 
+ 2677: 
+ 2678:         s => String(s.student_id) === advisorSelectedId
+ 2679: 
+ 2680: 
+ 2681:       );
+ 2682: 
+ 2683: 
+ 2684: 
+ 2685: 
+ 2686: 
+ 2687:       if (chosen) {
+ 2688: 
+ 2689: 
+ 2690:         showAdvisorDetail(chosen);
+ 2691: 
+ 2692: 
+ 2693:       } else {
+ 2694: 
+ 2695: 
+ 2696:         detail.textContent =
+ 2697: 
+ 2698: 
+ 2699:           'Chọn một sinh viên để xem thông tin tiến độ.';
+ 2700: 
+ 2701: 
+ 2702:       }
+ 2703: 
+ 2704: 
+ 2705: 
+ 2706: 
+ 2707: 
+ 2708:       alertList.replaceChildren();
+ 2709: 
+ 2710: 
+ 2711:       selected.filter(s => s.risk_code === 'high' || s.risk_code === 'medium')
+ 2712: 
+ 2713: 
+ 2714:         .forEach(s => {
+ 2715: 
+ 2716: 
+ 2717:           const card = el('article', null, 'ep-simple-alert');
+ 2718: 
+ 2719: 
+ 2720:           card.dataset.risk = s.risk_code;
+ 2721: 
+ 2722: 
+ 2723:           card.append(
+ 2724: 
+ 2725: 
+ 2726:             el('strong', s.full_name + ' · ' + s.student_id),
+ 2727: 
+ 2728: 
+ 2729:             el('p', riskName(s.risk_code)),
+ 2730: 
+ 2731: 
+ 2732:             el('p', riskDetails(s)),
+ 2733: 
+ 2734: 
+ 2735:             el('p', 'Đề xuất: trao đổi về mục tiêu và thời hạn tự đặt; không suy đoán học chậm chỉ từ tỷ lệ hoàn thành.', 'ep-simple-note')
+ 2736: 
+ 2737: 
+ 2738:           );
+ 2739: 
+ 2740: 
+ 2741:           alertList.append(card);
+ 2742: 
+ 2743: 
+ 2744:         });
+ 2745: 
+ 2746: 
+ 2747:       if (!alertList.children.length) alertList.append(el('p', 'Không có cảnh báo phù hợp bộ lọc.', 'ep-simple-note'));
+ 2748: 
+ 2749: 
+ 2750:     }
+ 2751: 
+ 2752: 
+ 2753:     search.addEventListener('input', draw);
+ 2754: 
+ 2755: 
+ 2756:     filter.addEventListener('change', draw);
+ 2757: 
+ 2758: 
+ 2759:     cohortFilter.addEventListener('change', draw);
+ 2760: 
+ 2761: 
+ 2762:     majorFilter.addEventListener('change', draw);
+ 2763: 
+ 2764: 
+ 2765:     order.addEventListener('change', draw);
+ 2766: 
+ 2767: 
+ 2768:     draw();
+ 2769: 
+ 2770: 
+ 2771: 
+ 2772: 
+ 2773: 
+ 2774:     if (savedScrollY !== null) {
+ 2775: 
+ 2776: 
+ 2777:       const maxY = Math.max(
+ 2778: 
+ 2779: 
+ 2780:         0,
+ 2781: 
+ 2782: 
+ 2783:         document.documentElement.scrollHeight - window.innerHeight
+ 2784: 
+ 2785: 
+ 2786:       );
+ 2787: 
+ 2788: 
+ 2789: 
+ 2790: 
+ 2791: 
+ 2792:       const desiredY = Math.min(savedScrollY, maxY);
+ 2793: 
+ 2794: 
+ 2795: 
+ 2796: 
+ 2797: 
+ 2798:       if (Math.abs(window.scrollY - desiredY) > 1) {
+ 2799: 
+ 2800: 
+ 2801:         window.scrollTo(0, desiredY);
+ 2802: 
+ 2803: 
+ 2804:       }
+ 2805: 
+ 2806: 
+ 2807: 
+ 2808: 
+ 2809: 
+ 2810:       if (restoreRefreshFocus) {
+ 2811: 
+ 2812: 
+ 2813:         refresh.focus({preventScroll: true});
+ 2814: 
+ 2815: 
+ 2816:       }
+ 2817: 
+ 2818: 
+ 2819:     }
+ 2820: 
+ 2821: 
+ 2822: 
+ 2823: 
+ 2824: 
+ 2825:     enforceAdvisorView();
+ 2826: 
+ 2827: 
+ 2828:   }
+ 2829: 
+ 2830: 
+ 2831:   async function refreshAdvisor() {
+ 2832: 
+ 2833: 
+ 2834:     if (!advisorToken || advisorRefreshing) return;
+ 2835: 
+ 2836: 
+ 2837: 
+ 2838: 
+ 2839: 
+ 2840:     advisorRefreshing = true;
+ 2841: 
+ 2842: 
+ 2843:     const requestedToken = advisorToken;
+ 2844: 
+ 2845: 
+ 2846: 
+ 2847: 
+ 2848: 
+ 2849:     const button = advisorPanel?.querySelector(
+ 2850: 
+ 2851: 
+ 2852:       '[data-ep-refresh="1"]'
+ 2853: 
+ 2854: 
+ 2855:     );
+ 2856: 
+ 2857: 
+ 2858: 
+ 2859: 
+ 2860: 
+ 2861:     if (button) {
+ 2862: 
+ 2863: 
+ 2864:       button.textContent = 'Đang làm mới…';
+ 2865: 
+ 2866: 
+ 2867:       button.setAttribute('aria-busy', 'true');
+ 2868: 
+ 2869: 
+ 2870:     }
+ 2871: 
+ 2872: 
+ 2873: 
+ 2874: 
+ 2875: 
+ 2876:     const notice = $('epSimpleAdvisorNotice');
+ 2877: 
+ 2878: 
+ 2879:     if (notice) {
+ 2880: 
+ 2881: 
+ 2882:       notice.textContent = 'Đang tải danh sách…';
+ 2883: 
+ 2884: 
+ 2885:     }
+ 2886: 
+ 2887: 
+ 2888: 
+ 2889: 
+ 2890: 
+ 2891:     try {
+ 2892: 
+ 2893: 
+ 2894:       const data = await request('/api/simple/advisors/students', {
+ 2895: 
+ 2896: 
+ 2897:         headers: {Authorization: 'Bearer ' + requestedToken}
+ 2898: 
+ 2899: 
+ 2900:       });
+ 2901: 
+ 2902: 
+ 2903: 
+ 2904: 
+ 2905: 
+ 2906:       if (advisorToken !== requestedToken) return;
+ 2907: 
+ 2908: 
+ 2909: 
+ 2910: 
+ 2911: 
+ 2912:       advisorStudents = Array.isArray(data.students)
+ 2913: 
+ 2914: 
+ 2915:         ? data.students
+ 2916: 
+ 2917: 
+ 2918:         : [];
+ 2919: 
+ 2920: 
+ 2921: 
+ 2922: 
+ 2923: 
+ 2924:       if (advisorSelectedId &&
+ 2925: 
+ 2926: 
+ 2927:           !advisorStudents.some(
+ 2928: 
+ 2929: 
+ 2930:             s => String(s.student_id) === advisorSelectedId
+ 2931: 
+ 2932: 
+ 2933:           )) {
+ 2934: 
+ 2935: 
+ 2936:         advisorSelectedId = null;
+ 2937: 
+ 2938: 
+ 2939:       }
+ 2940: 
+ 2941: 
+ 2942: 
+ 2943: 
+ 2944: 
+ 2945:       renderAdvisor();
+ 2946: 
+ 2947: 
+ 2948: 
+ 2949: 
+ 2950: 
+ 2951:       const synced = $('epSimpleAdvisorNotice');
+ 2952: 
+ 2953: 
+ 2954: 
+ 2955: 
+ 2956: 
+ 2957:       if (synced) {
+ 2958: 
+ 2959: 
+ 2960:         synced.textContent =
+ 2961: 
+ 2962: 
+ 2963:           'Đã đồng bộ với máy chủ lúc ' +
+ 2964: 
+ 2965: 
+ 2966:           new Date().toLocaleTimeString('vi-VN', {
+ 2967: 
+ 2968: 
+ 2969:             hour: '2-digit',
+ 2970: 
+ 2971: 
+ 2972:             minute: '2-digit'
+ 2973: 
+ 2974: 
+ 2975:           }) + '.';
+ 2976: 
+ 2977: 
+ 2978:       }
+ 2979: 
+ 2980: 
+ 2981: 
+ 2982: 
+ 2983: 
+ 2984:     } catch (error) {
+ 2985: 
+ 2986: 
+ 2987:       if (advisorToken !== requestedToken) return;
+ 2988: 
+ 2989: 
+ 2990: 
+ 2991: 
+ 2992: 
+ 2993:       if (error.status === 401 || error.status === 403) {
+ 2994: 
+ 2995: 
+ 2996:         advisorToken = null;
+ 2997: 
+ 2998: 
+ 2999:         advisorId = null;
+ 3000: 
+ 3001: 
+ 3002:         advisorStudents = [];
+ 3003: 
+ 3004: 
+ 3005:         advisorSelectedId = null;
+ 3006: 
+ 3007: 
+ 3008: 
+ 3009: 
+ 3010: 
+ 3011:         setAdvisorMode(false);
+ 3012: 
+ 3013: 
+ 3014: 
+ 3015: 
+ 3016: 
+ 3017:         advisorPanel?.remove();
+ 3018: 
+ 3019: 
+ 3020:         advisorPanel = null;
+ 3021: 
+ 3022: 
+ 3023:         role = null;
+ 3024: 
+ 3025: 
+ 3026: 
+ 3027: 
+ 3028: 
+ 3029:         renderHeader();
+ 3030: 
+ 3031: 
+ 3032: 
+ 3033: 
+ 3034: 
+ 3035:         showMessage(
+ 3036: 
+ 3037: 
+ 3038:           'Phiên cố vấn đã hết hạn hoặc không còn quyền. Vui lòng đăng nhập lại.'
+ 3039: 
+ 3040: 
+ 3041:         );
+ 3042: 
+ 3043: 
+ 3044: 
+ 3045: 
+ 3046: 
+ 3047:       } else {
+ 3048: 
+ 3049: 
+ 3050:         // Do not keep showing a cached list after sharing may have been revoked.
+ 3051: 
+ 3052: 
+ 3053:         advisorStudents = [];
+ 3054: 
+ 3055: 
+ 3056:         advisorSelectedId = null;
+ 3057: 
+ 3058: 
+ 3059:         renderAdvisor();
+ 3060: 
+ 3061: 
+ 3062:         const info = $('epSimpleAdvisorNotice');
+ 3063: 
+ 3064: 
+ 3065:         if (info) info.textContent =
+ 3066: 
+ 3067: 
+ 3068:           'Không tải được dữ liệu mới. Đã ẩn danh sách cũ để bảo vệ quyền riêng tư. ' + error.message;
+ 3069: 
+ 3070: 
+ 3071:       }
+ 3072: 
+ 3073: 
+ 3074: 
+ 3075: 
+ 3076: 
+ 3077:     } finally {
+ 3078: 
+ 3079: 
+ 3080:       advisorRefreshing = false;
+ 3081: 
+ 3082: 
+ 3083: 
+ 3084: 
+ 3085: 
+ 3086:       const currentButton = advisorPanel?.querySelector(
+ 3087: 
+ 3088: 
+ 3089:         '[data-ep-refresh="1"]'
+ 3090: 
+ 3091: 
+ 3092:       );
+ 3093: 
+ 3094: 
+ 3095: 
+ 3096: 
+ 3097: 
+ 3098:       if (currentButton) {
+ 3099: 
+ 3100: 
+ 3101:         currentButton.textContent = 'Làm mới';
+ 3102: 
+ 3103: 
+ 3104:         currentButton.removeAttribute('aria-busy');
+ 3105: 
+ 3106: 
+ 3107:       }
+ 3108: 
+ 3109: 
+ 3110:     }
+ 3111: 
+ 3112: 
+ 3113:   }
+ 3114: 
+ 3115: 
+ 3116:   async function loginAdvisor() {
+ 3117: 
+ 3118: 
+ 3119:     if (currentStudent()) { showMessage('Vui lòng thoát hồ sơ sinh viên trước.'); return; }
+ 3120: 
+ 3121: 
+ 3122:     const id = idInput.value.trim().toLowerCase();
+ 3123: 
+ 3124: 
+ 3125:     if (!/^gv\d{8}$/.test(id) || !pass.value) {
+ 3126: 
+ 3127: 
+ 3128:       showMessage('Nhập mã cố vấn dạng gv + 8 chữ số và mật khẩu.');
+ 3129: 
+ 3130: 
+ 3131:       return;
+ 3132: 
+ 3133: 
+ 3134:     }
+ 3135: 
+ 3136: 
+ 3137:     const button = form.querySelector('button[type="submit"]');
+ 3138: 
+ 3139: 
+ 3140:     if (button) button.disabled = true;
+ 3141: 
+ 3142: 
+ 3143:     showMessage('Đang xác thực cố vấn...');
+ 3144: 
+ 3145: 
+ 3146:     try {
+ 3147: 
+ 3148: 
+ 3149:       const login = await jsonPost('/api/k14/auth/login', {user_id: id, password: pass.value});
+ 3150: 
+ 3151: 
+ 3152:       pass.value = '';
+ 3153: 
+ 3154: 
+ 3155:       if (login.role !== 'advisor' || !login.access_token) {
+ 3156: 
+ 3157: 
+ 3158:         if (login.access_token) await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});
+ 3159: 
+ 3160: 
+ 3161:         throw new Error('Tài khoản không có quyền cố vấn.');
+ 3162: 
+ 3163: 
+ 3164:       }
+ 3165: 
+ 3166: 
+ 3167:       const me = await request('/api/k14/auth/me', {
+ 3168: 
+ 3169: 
+ 3170:         headers: {Authorization: 'Bearer ' + login.access_token}
+ 3171: 
+ 3172: 
+ 3173:       });
+ 3174: 
+ 3175: 
+ 3176:       if (me.role !== 'advisor' || me.user_id !== id) {
+ 3177: 
+ 3178: 
+ 3179:         await jsonPost('/api/k14/auth/logout', {}, login.access_token).catch(() => {});
+ 3180: 
+ 3181: 
+ 3182:         throw new Error('Không xác minh được vai trò cố vấn.');
+ 3183: 
+ 3184: 
+ 3185:       }
+ 3186: 
+ 3187: 
+ 3188:       advisorToken = login.access_token;
+ 3189: 
+ 3190: 
+ 3191:       advisorId = id;
+ 3192: 
+ 3193: 
+ 3194:       setAdvisorMode(true);
+ 3195: 
+ 3196: 
+ 3197:       location.hash = '#profile';
+ 3198: 
+ 3199: 
+ 3200:       renderHeader();
+ 3201: 
+ 3202: 
+ 3203:       await refreshAdvisor();
+ 3204: 
+ 3205: 
+ 3206:     } catch (error) {
+ 3207: 
+ 3208: 
+ 3209:       showMessage('Đăng nhập thất bại: ' + error.message);
+ 3210: 
+ 3211: 
+ 3212:     } finally { pass.value = ''; if (button) button.disabled = false; }
+ 3213: 
+ 3214: 
+ 3215:   }
+ 3216: 
+ 3217: 
+ 3218:   async function advisorLogout() {
+ 3219: 
+ 3220: 
+ 3221:     const token = advisorToken;
+ 3222: 
+ 3223: 
+ 3224:     advisorToken = null;
+ 3225: 
+ 3226: 
+ 3227:     advisorId = null;
+ 3228: 
+ 3229: 
+ 3230:     advisorStudents = [];
+ 3231: 
+ 3232: 
+ 3233:     advisorSelectedId = null;
+ 3234: 
+ 3235: 
+ 3236:     // Clear advisor data from the screen before waiting for the network.
+ 3237: 
+ 3238: 
+ 3239:     setAdvisorMode(false);
+ 3240: 
+ 3241: 
+ 3242:     advisorPanel?.remove();
+ 3243: 
+ 3244: 
+ 3245:     advisorPanel = null;
+ 3246: 
+ 3247: 
+ 3248:     role = null;
+ 3249: 
+ 3250: 
+ 3251:     form.hidden = true;
+ 3252: 
+ 3253: 
+ 3254:     location.hash = '#profile';
+ 3255: 
+ 3256: 
+ 3257:     renderHeader();
+ 3258: 
+ 3259: 
+ 3260:     let revoked = true;
+ 3261: 
+ 3262: 
+ 3263:     if (token) {
+ 3264: 
+ 3265: 
+ 3266:       try { await jsonPost('/api/k14/auth/logout', {}, token); }
+ 3267: 
+ 3268: 
+ 3269:       catch { revoked = false; }
+ 3270: 
+ 3271: 
+ 3272:     }
+ 3273: 
+ 3274: 
+ 3275:     showMessage(revoked ? 'Đã đăng xuất cố vấn.' :
+ 3276: 
+ 3277: 
+ 3278:       'Đã đóng giao diện cố vấn, nhưng chưa xác nhận được việc thu hồi phiên trên máy chủ.');
+ 3279: 
+ 3280: 
+ 3281:   }
+ 3282: 
+ 3283: 
+ 3284: 
+ 3285: 
+ 3286: 
+ 3287:   form.addEventListener('submit', event => {
+ 3288: 
+ 3289: 
+ 3290:     event.preventDefault();
+ 3291: 
+ 3292: 
+ 3293:     event.stopImmediatePropagation(); // Block legacy demo validation handlers.
+ 3294: 
+ 3295: 
+ 3296:     if (role === 'student') registerStudent();
+ 3297: 
+ 3298: 
+ 3299:     else if (role === 'advisor') loginAdvisor();
+ 3300: 
+ 3301: 
+ 3302:     else showMessage('Hãy chọn vai trò trước.');
+ 3303: 
+ 3304: 
+ 3305:   }, true);
+ 3306: 
+ 3307: 
+ 3308: 
+ 3309: 
+ 3310: 
+ 3311:   function onProgressUpdated() {
+ 3312: 
+ 3313: 
+ 3314:     const id = currentStudent();
+ 3315: 
+ 3316: 
+ 3317: 
+ 3318: 
+ 3319: 
+ 3320:     if (!id || stopPending) return;
+ 3321: 
+ 3322: 
+ 3323: 
+ 3324: 
+ 3325: 
+ 3326:     if (
+ 3327: 
+ 3328: 
+ 3329:       shareServerStudentId !== id ||
+ 3330: 
+ 3331: 
+ 3332:       shareServerState !== true
+ 3333: 
+ 3334: 
+ 3335:     ) {
+ 3336: 
+ 3337: 
+ 3338:       pendingProgressChange = true;
+ 3339: 
+ 3340: 
+ 3341:       return;
+ 3342: 
+ 3343: 
+ 3344:     }
+ 3345: 
+ 3346: 
+ 3347: 
+ 3348: 
+ 3349: 
+ 3350:     pendingProgressChange = false;
+ 3351: 
+ 3352: 
+ 3353: 
+ 3354: 
+ 3355: 
+ 3356:     if (syncTimer) clearTimeout(syncTimer);
+ 3357: 
+ 3358: 
+ 3359:     syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);
+ 3360: 
+ 3361: 
+ 3362:   }
+ 3363: 
+ 3364: 
+ 3365:   window.addEventListener('edupath:progress-updated', onProgressUpdated);
+ 3366: 
+ 3367: 
+ 3368:   window.addEventListener('edupath:progress-updated', renderProfileExtras);
+ 3369: 
+ 3370: 
+ 3371:   function afterRender() {
+ 3372: 
+ 3373: 
+ 3374:     if (advisorToken) setAdvisorMode(true);
+ 3375: 
+ 3376: 
+ 3377:     renderHeader();
+ 3378: 
+ 3379: 
+ 3380:     renderProfileExtras();
+ 3381: 
+ 3382: 
+ 3383:     const id = currentStudent();
+ 3384: 
+ 3385: 
+ 3386:     if (id && localStorage.getItem(DEVICE + id)) {
+ 3387:       if (shareServerStudentId !== id || shareServerState === null) {
+ 3388:         const shareNotice = $('epSimpleShareStatus');
+ 3389:         if (shareNotice) {
+ 3390:           shareNotice.textContent =
+ 3391:             '?ang x?c minh tr?ng th?i chia s? v?i m?y ch??';
+ 3392:         }
+ 3393:       }
+ 3394: 
+ 3395: 
+ 3396: 
+ 3397:       refreshStudentShareStatus();
+ 3398: 
+ 3399: 
+ 3400:     }
+ 3401: 
+ 3402: 
+ 3403:   }
+ 3404: 
+ 3405: 
+ 3406:   function init() {
+ 3407: 
+ 3408: 
+ 3409:     // Legacy advisor mode was a demo with no server authentication. Retire its session.
+ 3410: 
+ 3411: 
+ 3412:     sessionStorage.removeItem('edupath_advisor_demo_v1');
+ 3413: 
+ 3414: 
+ 3415:     afterRender();
+ 3416: 
+ 3417: 
+ 3418:     setTimeout(afterRender, 80); // K13 profile card is created by a later script.
+ 3419: 
+ 3420: 
+ 3421:     window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));
+ 3422: 
+ 3423: 
+ 3424: 
+ 3425: 
+ 3426: 
+ 3427:     function syncVisibleView() {
+ 3428: 
+ 3429: 
+ 3430:       if (document.visibilityState !== 'visible') return;
+ 3431: 
+ 3432: 
+ 3433: 
+ 3434: 
+ 3435: 
+ 3436:       if (advisorToken) {
+ 3437: 
+ 3438: 
+ 3439:         const active = document.activeElement;
+ 3440: 
+ 3441: 
+ 3442: 
+ 3443: 
+ 3444: 
+ 3445:         if (
+ 3446: 
+ 3447: 
+ 3448:           advisorPanel?.contains(active) &&
+ 3449: 
+ 3450: 
+ 3451:           /^(INPUT|SELECT|TEXTAREA)$/.test(active?.tagName || '')
+ 3452: 
+ 3453: 
+ 3454:         ) {
+ 3455: 
+ 3456: 
+ 3457:           return;
+ 3458: 
+ 3459: 
+ 3460:         }
+ 3461: 
+ 3462: 
+ 3463: 
+ 3464: 
+ 3465: 
+ 3466:         refreshAdvisor();
+ 3467: 
+ 3468: 
+ 3469: 
+ 3470: 
+ 3471: 
+ 3472:       } else if (currentStudent()) {
+ 3473: 
+ 3474: 
+ 3475:         refreshStudentShareStatus();
+ 3476: 
+ 3477: 
+ 3478:       }
+ 3479: 
+ 3480: 
+ 3481:     }
+ 3482: 
+ 3483: 
+ 3484: 
+ 3485: 
+ 3486: 
+ 3487:     window.addEventListener('focus', syncVisibleView);
+ 3488: 
+ 3489: 
+ 3490: 
+ 3491: 
+ 3492: 
+ 3493:     document.addEventListener(
+ 3494: 
+ 3495: 
+ 3496:       'visibilitychange',
+ 3497: 
+ 3498: 
+ 3499:       syncVisibleView
+ 3500: 
+ 3501: 
+ 3502:     );
+ 3503: 
+ 3504: 
+ 3505: 
+ 3506: 
+ 3507: 
+ 3508:     window.addEventListener('storage', event => {
+ 3509: 
+ 3510: 
+ 3511:       const id = currentStudent();
+ 3512: 
+ 3513: 
+ 3514: 
+ 3515: 
+ 3516: 
+ 3517:       if (
+ 3518: 
+ 3519: 
+ 3520:         event.key !== SHARE_CHANGE &&
+ 3521: 
+ 3522: 
+ 3523:         (!id || event.key !== SHARE + id)
+ 3524: 
+ 3525: 
+ 3526:       ) {
+ 3527: 
+ 3528: 
+ 3529:         return;
+ 3530: 
+ 3531: 
+ 3532:       }
+ 3533: 
+ 3534: 
+ 3535: 
+ 3536: 
+ 3537: 
+ 3538:       if (advisorToken) {
+ 3539: 
+ 3540: 
+ 3541:         if (document.visibilityState === 'visible') {
+ 3542: 
+ 3543: 
+ 3544:           refreshAdvisor();
+ 3545: 
+ 3546: 
+ 3547:         }
+ 3548: 
+ 3549: 
+ 3550: 
+ 3551: 
+ 3552: 
+ 3553:       } else if (id) {
+ 3554: 
+ 3555: 
+ 3556:         // Pause automatic uploads until server status is checked.
+ 3557: 
+ 3558: 
+ 3559:         shareServerState = null;
+ 3560: 
+ 3561: 
+ 3562:         shareStatusRevision++;
+ 3563: 
+ 3564:         renderProfileExtras();
+ 3565:         const shareNotice = $('epSimpleShareStatus');
+ 3566:         if (shareNotice) {
+ 3567:           shareNotice.textContent =
+ 3568:             '?ang x?c minh tr?ng th?i chia s? v?i m?y ch??';
+ 3569:         }
+ 3570: 
+ 3571:         if (syncTimer) {
+ 3572: 
+ 3573: 
+ 3574:           clearTimeout(syncTimer);
+ 3575: 
+ 3576: 
+ 3577:           syncTimer = null;
+ 3578: 
+ 3579: 
+ 3580:         }
+ 3581: 
+ 3582: 
+ 3583: 
+ 3584: 
+ 3585: 
+ 3586:         if (shareStatusTask) {
+ 3587: 
+ 3588: 
+ 3589:           shareStatusTask.finally(refreshStudentShareStatus);
+ 3590: 
+ 3591: 
+ 3592:         } else {
+ 3593: 
+ 3594: 
+ 3595:           refreshStudentShareStatus();
+ 3596: 
+ 3597: 
+ 3598:         }
+ 3599: 
+ 3600: 
+ 3601:       }
+ 3602: 
+ 3603: 
+ 3604:     });
+ 3605: 
+ 3606: 
+ 3607: 
+ 3608: 
+ 3609: 
+ 3610:     // Other browsers cannot receive same-origin storage events.
+ 3611: 
+ 3612: 
+ 3613:     setInterval(syncVisibleView, 30000);
+ 3614: 
+ 3615: 
+ 3616:     document.addEventListener('click', () => {
+ 3617: 
+ 3618: 
+ 3619:       if (advisorToken) {
+ 3620: 
+ 3621: 
+ 3622:         enforceAdvisorView();
+ 3623: 
+ 3624: 
+ 3625:       } else {
+ 3626: 
+ 3627: 
+ 3628:         setTimeout(renderProfileExtras, 0);
+ 3629: 
+ 3630: 
+ 3631:       }
+ 3632: 
+ 3633: 
+ 3634:     });
+ 3635: 
+ 3636: 
+ 3637:   }
+ 3638: 
+ 3639: 
+ 3640:   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once: true});
+ 3641: 
+ 3642: 
+ 3643:   else init();
+ 3644: 
+ 3645: 
+ 3646:   window.EduPathSimplePortalV1 = Object.freeze({refresh: afterRender});
+ 3647: 
+ 3648: 
+ 3649: })();

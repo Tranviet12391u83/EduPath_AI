@@ -1,0 +1,231 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B3A3",
+    "Status":  "PASS",
+    "Passed":  48,
+    "Failed":  0,
+    "Total":  48,
+    "Sandbox":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B3A3_20261209_133028_341",
+    "ModifiedFiles":  [
+                          "eaut_academic_student_form.js",
+                          "eaut_academic_v2_storage.js",
+                          "eaut_academic_lifecycle_controller_v25.js"
+                      ],
+    "OriginalSHA256":  {
+                           "eaut_academic_v2_storage.js":  "33917A2BA36688E08849ABDF4B06BF297AE556C2E2031720B4E9F258360D2835",
+                           "eaut_academic_lifecycle_controller_v25.js":  "AEA63B8F89042E04D9A95A500AAF034D09D4E71D9CD5A08BB195199F6A23D2DF",
+                           "eaut_academic_student_form.js":  "B8D37A6FF3E609BD36968065520EAD753B04C9961E2F23D1300CC696F95A609F"
+                       },
+    "PatchedSHA256":  {
+                          "eaut_academic_v2_storage.js":  "66D9376A6F381982A43EB5011277BCB0E685208A5D209AEEEE5BC4DB74D1FC93",
+                          "eaut_academic_lifecycle_controller_v25.js":  "E1AA2FEE70DBD2EC13F45D36E60C42C4146D9C5A6B9A51E69ADB4A8CA198610E",
+                          "eaut_academic_student_form.js":  "C9E68003ADEF761F0DA18DC9A0BD4386C840409EDB0C3A3911E6C2513A67E86B"
+                      },
+    "ProtectedFiles":  476,
+    "PreviousRuntimePassed":  164,
+    "PreviousRuntimeTotal":  164,
+    "SaveSynchronizationImplemented":  true,
+    "IndependentBaselines":  true,
+    "PersistedRecordValidation":  true,
+    "AutomaticStorageWrites":  false,
+    "TransitionGuardImplemented":  false,
+    "BeforeUnloadImplemented":  false,
+    "SyntaxVerified":  false,
+    "RuntimeVerified":  false,
+    "ProductionModified":  false,
+    "SQLiteModified":  false,
+    "Checks":  [
+                   {
+                       "Check":  "Sandbox exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Previous installation report exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Previous installation PASS 28/28",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Draft controller SHA256 matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V1 stale guard preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V2 generation guard preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Expected draft controller version",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync not installed: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync not installed: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync not installed: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup verified: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync marker unique: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync marker unique: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save sync marker unique: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Success event follows write: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Storage write count unchanged: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Success event follows write: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Storage write count unchanged: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V1 stale guard retained",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "V2 stale generation guard retained",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Controller save listener installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Persisted record validation installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Current form identity checked",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Independent save counters installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save synchronization enabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Transition guard remains disabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No controller storage writes",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No controller network operations",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original unchanged: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original unchanged: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original unchanged: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Candidate installed: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source hash changed: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Candidate installed: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source hash changed: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Candidate installed: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source hash changed: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All protected files unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup remains valid: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup remains valid: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup remains valid: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   }
+               ]
+}

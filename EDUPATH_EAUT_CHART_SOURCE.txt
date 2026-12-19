@@ -1,0 +1,508 @@
+===== EAUT CHART SOURCE AUDIT =====
+MODE: READ ONLY
+
+===== FILE: js\academic_risk_chart.js =====
+TOTAL LINES: 222
+L1: (() => {
+L2:     "use strict";
+L3: 
+L4:     const resultElement = document.getElementById("academicRiskResult");
+L5:     const probabilityElement = document.getElementById(
+L6:         "academicProbabilityResult"
+L7:     );
+L8: 
+L9:     if (!resultElement || !probabilityElement) {
+L10:         console.warn("EduPath Risk Chart: Missing result elements.");
+L11:         return;
+L12:     }
+L13: 
+L14:     if (document.getElementById("edupathRiskChart")) {
+L15:         return;
+L16:     }
+L17: 
+L18:     const wrapper = document.createElement("section");
+L19:     wrapper.id = "edupathRiskChart";
+L20:     wrapper.style.cssText = [
+L21:         "margin-top:18px",
+L22:         "padding:20px",
+L23:         "background:#fff",
+L24:         "border:1px solid #dbe3ef",
+L25:         "border-radius:12px"
+L26:     ].join(";");
+L27: 
+L28:     wrapper.innerHTML = `
+L29:         <h3 style="margin:0 0 8px">
+L30:             Biểu đồ xác suất học thuật
+L31:         </h3>
+L32:         <p id="riskChartMessage" style="color:#64748b">
+L33:             Chưa có kết quả dự đoán Risk.
+L34:         </p>
+L35:         <div id="riskChartBars"></div>
+L36:         <p id="riskChartExplanation"
+L37:            style="line-height:1.7;margin-top:14px"></p>
+L38:         <details style="margin-top:14px">
+L39:             <summary style="cursor:pointer">
+L40:                 Xem dữ liệu xác suất gốc
+L41:             </summary>
+L42:             <pre id="riskChartRaw"
+L43:                  style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+L44:         </details>
+L45:     `;
+L46: 
+L47:     probabilityElement.insertAdjacentElement("afterend", wrapper);
+L48: 
+L49:     const labels = {
+L50:         Dropout: "Nguy cơ bỏ học",
+L51:         Enrolled: "Đang theo học",
+L52:         Graduate: "Hoàn thành chương trình"
+L53:     };
+L54: 
+L55:     const colors = {
+L56:         Dropout: "#e16b69",
+L57:         Enrolled: "#e3a340",
+L58:         Graduate: "#24967b"
+L59:     };
+L60: 
+L61:     function parseJson(value) {
+L62:         if (!value) return null;
+L63: 
+L64:         try {
+L65:             return JSON.parse(value);
+L66:         } catch {
+L67:             return null;
+L68:         }
+L69:     }
+L70: 
+L71:     function extractProbabilities() {
+L72:         const candidates = [
+L73:             parseJson(probabilityElement.textContent.trim()),
+L74:             parseJson(resultElement.textContent.trim())
+L75:         ];
+L76: 
+L77:         for (const candidate of candidates) {
+L78:             if (!candidate || typeof candidate !== "object") {
+L79:                 continue;
+L80:             }
+L81: 
+L82:             const probabilities =
+L83:                 candidate.probabilities ||
+L84:                 candidate.class_probabilities ||
+L85:                 candidate.prediction_probabilities ||
+L86:                 candidate;
+L87: 
+L88:             if (!probabilities ||
+L89:                 typeof probabilities !== "object") {
+L90:                 continue;
+L91:             }
+L92: 
+L93:             const keys = ["Dropout", "Enrolled", "Graduate"];
+L94: 
+L95:             if (!keys.every(key =>
+L96:                 Object.prototype.hasOwnProperty.call(
+L97:                     probabilities, key
+L98:                 )
+L99:             )) {
+L100:                 continue;
+L101:             }
+L102: 
+L103:             const values = keys.map(key => probabilities[key]);
+L104: 
+L105:             if (!values.every(value =>
+L106:                 typeof value === "number" &&
+L107:                 Number.isFinite(value) &&
+L108:                 value >= 0 &&
+L109:                 value <= 1
+L110:             )) {
+L111:                 continue;
+L112:             }
+L113: 
+L114:             const sum = values.reduce((a, b) => a + b, 0);
+L115: 
+L116:             if (Math.abs(sum - 1) > 0.02) {
+L117:                 continue;
+L118:             }
+L119: 
+L120:             return probabilities;
+L121:         }
+L122: 
+L123:         return null;
+L124:     }
+L125: 
+L126:     function render() {
+L127:         const probabilities = extractProbabilities();
+L128: 
+L129:         if (!probabilities) {
+L130:             document.getElementById("riskChartMessage").textContent =
+L131:                 "Chưa có dữ liệu xác suất hợp lệ để hiển thị.";
+L132: 
+L133:             document.getElementById("riskChartBars").replaceChildren();
+L134:             document.getElementById("riskChartExplanation").textContent = "";
+L135:             document.getElementById("riskChartRaw").textContent = "";
+L136:             return;
+L137:         }
+L138: 
+L139:         const keys = ["Dropout", "Enrolled", "Graduate"];
+L140: 
+L141:         const predicted = keys.reduce((best, key) =>
+L142:             probabilities[key] > probabilities[best] ? key : best
+L143:         );
+L144: 
+L145:         const bars = document.getElementById("riskChartBars");
+L146:         bars.replaceChildren();
+L147: 
+L148:         keys.forEach(key => {
+L149:             const percent = probabilities[key] * 100;
+L150: 
+L151:             const item = document.createElement("div");
+L152:             item.style.marginBottom = "18px";
+L153: 
+L154:             const header = document.createElement("div");
+L155:             header.style.cssText =
+L156:                 "display:flex;justify-content:space-between;" +
+L157:                 "gap:12px;margin-bottom:8px;font-weight:600;";
+L158: 
+L159:             const label = document.createElement("span");
+L160:             label.textContent = labels[key];
+L161: 
+L162:             const value = document.createElement("span");
+L163:             value.textContent = percent.toFixed(2) + "%";
+L164: 
+L165:             header.append(label, value);
+L166: 
+L167:             const track = document.createElement("div");
+L168:             track.style.cssText =
+L169:                 "height:14px;background:#e8edf5;" +
+L170:                 "border-radius:99px;overflow:hidden;";
+L171: 
+L172:             const fill = document.createElement("div");
+L173:             fill.style.width = percent + "%";
+L174:             fill.style.height = "100%";
+L175:             fill.style.background = colors[key];
+L176:             fill.style.borderRadius = "99px";
+L177: 
+L178:             track.appendChild(fill);
+L179:             item.append(header, track);
+L180: 
+L181:             bars.appendChild(item);
+L182:         });
+L183: 
+L184:         document.getElementById("riskChartMessage").textContent =
+L185:             "Nhóm có xác suất cao nhất: " + labels[predicted];
+L186: 
+L187:         document.getElementById("riskChartExplanation").textContent =
+L188:             "Đây là xác suất do mô hình Logistic Regression ước lượng " +
+L189:             "dựa trên dữ liệu đầu vào. Kết quả chỉ hỗ trợ nhận diện " +
+L190:             "xu hướng học tập, không phải kết luận chắc chắn về sinh viên.";
+L191: 
+L192:         document.getElementById("riskChartRaw").textContent =
+L193:             JSON.stringify(probabilities, null, 2);
+L194:     }
+L195: 
+L196:     let scheduled = false;
+L197: 
+L198:     const observer = new MutationObserver(() => {
+L199:         if (scheduled) return;
+L200: 
+L201:         scheduled = true;
+L202: 
+L203:         queueMicrotask(() => {
+L204:             scheduled = false;
+L205:             render();
+L206:         });
+L207:     });
+L208: 
+L209:     observer.observe(probabilityElement, {
+L210:         childList: true,
+L211:         characterData: true,
+L212:         subtree: true
+L213:     });
+L214: 
+L215:     observer.observe(resultElement, {
+L216:         childList: true,
+L217:         characterData: true,
+L218:         subtree: true
+L219:     });
+L220: 
+L221:     render();
+L222: })();
+
+===== FILE: js\academic_cluster_chart.js =====
+TOTAL LINES: 277
+L1: (() => {
+L2:     "use strict";
+L3: 
+L4:     const source = document.getElementById(
+L5:         "academicClusterResult"
+L6:     );
+L7: 
+L8:     if (!source) {
+L9:         console.warn(
+L10:             "EduPath Clustering: Result element not found."
+L11:         );
+L12:         return;
+L13:     }
+L14: 
+L15:     if (document.getElementById("edupathClusterCard")) {
+L16:         return;
+L17:     }
+L18: 
+L19:     const profiles = {
+L20:         0: {
+L21:             title: "Nhóm cần hỗ trợ học tập chuyên sâu",
+L22:             english: "Academic Disengagement / High Risk",
+L23:             description:
+L24:                 "Cụm có đặc điểm học tập gắn với mức độ tham gia " +
+L25:                 "hoặc kết quả học tập thấp hơn trong dữ liệu phân cụm.",
+L26:             recommendations: [
+L27:                 "Rà soát các học phần chưa đạt.",
+L28:                 "Xây dựng kế hoạch học tập theo tuần.",
+L29:                 "Tăng cường hỗ trợ từ cố vấn học tập.",
+L30:                 "Theo dõi tiến độ và đánh giá lại định kỳ."
+L31:             ]
+L32:         },
+L33:         1: {
+L34:             title: "Nhóm tiến trình học tập ổn định",
+L35:             english: "Regular Academic Progress",
+L36:             description:
+L37:                 "Cụm thể hiện tiến trình học tập tương đối ổn định " +
+L38:                 "theo đặc điểm của mô hình K-Means.",
+L39:             recommendations: [
+L40:                 "Duy trì lịch học tập đều đặn.",
+L41:                 "Theo dõi kết quả sau mỗi học kỳ.",
+L42:                 "Phát triển kỹ năng chuyên môn.",
+L43:                 "Xây dựng mục tiêu học tập dài hạn."
+L44:             ]
+L45:         },
+L46:         2: {
+L47:             title: "Nhóm học tập khối lượng cao và đạt kết quả tốt",
+L48:             english: "High-Load Successful Progress",
+L49:             description:
+L50:                 "Cụm có đặc điểm gắn với khối lượng học tập cao " +
+L51:                 "và tiến trình hoàn thành học phần thuận lợi.",
+L52:             recommendations: [
+L53:                 "Duy trì hiệu quả học tập hiện tại.",
+L54:                 "Cân đối khối lượng học và thời gian nghỉ ngơi.",
+L55:                 "Tham gia dự án nghiên cứu hoặc thực hành.",
+L56:                 "Phát triển năng lực chuyên sâu."
+L57:             ]
+L58:         }
+L59:     };
+L60: 
+L61:     const supportNames = {
+L62:         "Intensive Support": "Hỗ trợ chuyên sâu",
+L63:         "Standard Support": "Hỗ trợ tiêu chuẩn",
+L64:         "Light Support": "Hỗ trợ nhẹ",
+L65:         "Advanced Support": "Hỗ trợ nâng cao",
+L66:         "Self-Directed Support": "Hỗ trợ tự định hướng"
+L67:     };
+L68: 
+L69:     const card = document.createElement("section");
+L70:     card.id = "edupathClusterCard";
+L71:     card.style.cssText = [
+L72:         "margin-top:18px",
+L73:         "padding:22px",
+L74:         "border:1px solid #dbe3ef",
+L75:         "border-radius:12px",
+L76:         "background:#ffffff"
+L77:     ].join(";");
+L78: 
+L79:     source.insertAdjacentElement("afterend", card);
+L80: 
+L81:     function element(tag, content, css) {
+L82:         const node = document.createElement(tag);
+L83: 
+L84:         if (content !== undefined) {
+L85:             node.textContent = String(content);
+L86:         }
+L87: 
+L88:         if (css) {
+L89:             node.style.cssText = css;
+L90:         }
+L91: 
+L92:         return node;
+L93:     }
+L94: 
+L95:     function parseClusterResult() {
+L96:         const raw = source.textContent.trim();
+L97: 
+L98:         if (!raw || !raw.startsWith("{")) {
+L99:             return null;
+L100:         }
+L101: 
+L102:         try {
+L103:             const data = JSON.parse(raw);
+L104: 
+L105:             if (
+L106:                 !data ||
+L107:                 typeof data !== "object" ||
+L108:                 Array.isArray(data)
+L109:             ) {
+L110:                 return null;
+L111:             }
+L112: 
+L113:             if (
+L114:                 !Number.isInteger(data.cluster_id) ||
+L115:                 !Object.prototype.hasOwnProperty.call(
+L116:                     profiles,
+L117:                     data.cluster_id
+L118:                 )
+L119:             ) {
+L120:                 return null;
+L121:             }
+L122: 
+L123:             return data;
+L124:         } catch {
+L125:             return null;
+L126:         }
+L127:     }
+L128: 
+L129:     function render() {
+L130:         const data = parseClusterResult();
+L131: 
+L132:         card.replaceChildren();
+L133: 
+L134:         if (!data) {
+L135:             card.appendChild(
+L136:                 element(
+L137:                     "p",
+L138:                     "Chưa có kết quả phân nhóm hợp lệ.",
+L139:                     "color:#64748b;margin:0;"
+L140:                 )
+L141:             );
+L142:             return;
+L143:         }
+L144: 
+L145:         const profile = profiles[data.cluster_id];
+L146: 
+L147:         const header = element(
+L148:             "div",
+L149:             undefined,
+L150:             "display:flex;justify-content:space-between;" +
+L151:             "align-items:center;gap:12px;flex-wrap:wrap;"
+L152:         );
+L153: 
+L154:         const title = element(
+L155:             "h3",
+L156:             "Kết quả phân nhóm sinh viên",
+L157:             "margin:0;font-size:19px;"
+L158:         );
+L159: 
+L160:         const badge = element(
+L161:             "span",
+L162:             "CỤM " + data.cluster_id,
+L163:             "padding:7px 13px;background:#e8efff;" +
+L164:             "color:#315efb;border-radius:99px;font-weight:700;"
+L165:         );
+L166: 
+L167:         header.append(title, badge);
+L168:         card.appendChild(header);
+L169: 
+L170:         card.appendChild(
+L171:             element(
+L172:                 "h3",
+L173:                 profile.title,
+L174:                 "margin:20px 0 6px;font-size:21px;"
+L175:             )
+L176:         );
+L177: 
+L178:         card.appendChild(
+L179:             element(
+L180:                 "p",
+L181:                 typeof data.cluster_name === "string"
+L182:                     ? data.cluster_name
+L183:                     : profile.english,
+L184:                 "color:#64748b;margin:0 0 18px;"
+L185:             )
+L186:         );
+L187: 
+L188:         const support = typeof data.support_level === "string"
+L189:             ? data.support_level
+L190:             : "Chưa xác định";
+L191: 
+L192:         const supportVietnamese =
+L193:             supportNames[support] || support;
+L194: 
+L195:         const supportBox = element(
+L196:             "div",
+L197:             undefined,
+L198:             "background:#f1f5ff;padding:15px;" +
+L199:             "border-radius:10px;margin-bottom:18px;"
+L200:         );
+L201: 
+L202:         supportBox.appendChild(
+L203:             element(
+L204:                 "strong",
+L205:                 "Mức hỗ trợ: " + supportVietnamese
+L206:             )
+L207:         );
+L208: 
+L209:         supportBox.appendChild(
+L210:             element(
+L211:                 "p",
+L212:                 support,
+L213:                 "margin:5px 0 0;color:#64748b;"
+L214:             )
+L215:         );
+L216: 
+L217:         card.appendChild(supportBox);
+L218: 
+L219:         card.appendChild(
+L220:             element(
+L221:                 "p",
+L222:                 profile.description,
+L223:                 "line-height:1.7;"
+L224:             )
+L225:         );
+L226: 
+L227:         card.appendChild(
+L228:             element(
+L229:                 "h4",
+L230:                 "Đề xuất hỗ trợ học tập",
+L231:                 "margin:20px 0 10px;"
+L232:             )
+L233:         );
+L234: 
+L235:         const list = document.createElement("ul");
+L236:         list.style.cssText =
+L237:             "padding-left:22px;line-height:1.9;";
+L238: 
+L239:         profile.recommendations.forEach(text => {
+L240:             list.appendChild(element("li", text));
+L241:         });
+L242: 
+L243:         card.appendChild(list);
+L244: 
+L245:         card.appendChild(
+L246:             element(
+L247:                 "p",
+L248:                 "Lưu ý: Đây là diễn giải và đề xuất dựa trên " +
+L249:                 "nhóm phân cụm, không phải dự đoán chắc chắn " +
+L250:                 "về kết quả học tập của một sinh viên.",
+L251:                 "color:#64748b;font-size:13px;" +
+L252:                 "line-height:1.6;margin-top:18px;"
+L253:             )
+L254:         );
+L255:     }
+L256: 
+L257:     let scheduled = false;
+L258: 
+L259:     const observer = new MutationObserver(() => {
+L260:         if (scheduled) return;
+L261: 
+L262:         scheduled = true;
+L263: 
+L264:         queueMicrotask(() => {
+L265:             scheduled = false;
+L266:             render();
+L267:         });
+L268:     });
+L269: 
+L270:     observer.observe(source, {
+L271:         childList: true,
+L272:         characterData: true,
+L273:         subtree: true
+L274:     });
+L275: 
+L276:     render();
+L277: })();
+

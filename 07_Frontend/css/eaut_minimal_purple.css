@@ -1,0 +1,468 @@
+/* EduPath AI - Minimal Purple Design Tokens */
+/* Phase 1: Variables only. No existing selectors overridden. */
+
+:root {
+    --ep-primary: #6D28D9;
+    --ep-primary-light: #8B5CF6;
+    --ep-primary-soft: #EDE9FE;
+
+    --ep-mint: #5EEAD4;
+    --ep-mint-dark: #0F766E;
+    --ep-gold: #FBBF24;
+
+    --ep-bg: #F8F7FC;
+    --ep-surface: #FFFFFF;
+    --ep-surface-alt: #F1EFF8;
+
+    --ep-text: #1A202C;
+    --ep-text-muted: #64748B;
+    --ep-border: #E5E1F0;
+
+    --ep-radius-sm: 12px;
+    --ep-radius-md: 18px;
+    --ep-radius-lg: 24px;
+
+    --ep-shadow:
+        0 12px 32px rgba(49, 24, 94, 0.08);
+
+    --ep-gradient:
+        linear-gradient(120deg, #6D28D9, #8B5CF6);
+}
+
+/* Future opt-in dark theme */
+[data-ep-theme="dark"] {
+    --ep-bg: #1A202C;
+    --ep-surface: #252B3B;
+    --ep-surface-alt: #30374B;
+
+    --ep-text: #E2E8F0;
+    --ep-text-muted: #A8B3C7;
+    --ep-border: #3E465A;
+
+    --ep-primary-soft: #3B2C60;
+    --ep-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+/* Responsive and motion rules will be added
+   after the current layout is inspected. */
+
+/* ===== EDUPATH_PURPLE_DASHBOARD_V1 ===== */
+
+/* Main dashboard surface */
+#personalDashboardSection {
+    background: var(--ep-surface);
+    border: 1px solid var(--ep-border);
+    border-radius: var(--ep-radius-lg);
+    box-shadow: var(--ep-shadow);
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Dashboard heading */
+#personalDashboardSection h2 {
+    color: var(--ep-text);
+}
+
+/* Major badge */
+#dashboardMajorBadge {
+    background: var(--ep-primary-soft);
+    color: var(--ep-primary);
+    border: 1px solid rgba(109, 40, 217, 0.12);
+    border-radius: 999px;
+}
+
+/* KPI values */
+#dashboardTotalTasks,
+#dashboardCompletedTasks,
+#dashboardProgressPercent,
+#dashboardNextWeek {
+    color: var(--ep-primary);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+#dashboardCompletedTasks {
+    color: var(--ep-mint-dark);
+}
+
+/* Progress track */
+#personalDashboardSection progress {
+    accent-color: var(--ep-primary-light);
+}
+
+/* Progress fill */
+#dashboardProgressBar {
+    background: var(--ep-gradient);
+    border-radius: 999px;
+    transition: width 0.35s ease;
+}
+
+/* Status message */
+#dashboardStatusMessage {
+    color: var(--ep-text-muted);
+}
+
+/* Hero accent */
+.hero h1 {
+    color: var(--ep-text);
+}
+
+.hero p {
+    color: var(--ep-text-muted);
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    #personalDashboardSection,
+    #dashboardProgressBar {
+        transition: none;
+    }
+}
+
+/* ===== END EDUPATH_PURPLE_DASHBOARD_V1 ===== */
+
+/* ===== EDUPATH_PURPLE_KPI_V1 ===== */
+
+/* KPI card surfaces */
+#personalDashboardSection article:has(#dashboardTotalTasks),
+#personalDashboardSection article:has(#dashboardCompletedTasks),
+#personalDashboardSection article:has(#dashboardProgressPercent),
+#personalDashboardSection article:has(#dashboardNextWeek) {
+    border-radius: 20px;
+    padding: 22px;
+    border: 1px solid rgba(109, 40, 217, 0.08);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Total tasks */
+#personalDashboardSection article:has(#dashboardTotalTasks) {
+    background: #F1EBFF;
+}
+
+/* Completed tasks */
+#personalDashboardSection article:has(#dashboardCompletedTasks) {
+    background: #E6F8F2;
+}
+
+/* Learning progress */
+#personalDashboardSection article:has(#dashboardProgressPercent) {
+    background: #EEE9FF;
+}
+
+/* Next week */
+#personalDashboardSection article:has(#dashboardNextWeek) {
+    background: #FFF4DC;
+}
+
+/* KPI value colors */
+#dashboardTotalTasks {
+    color: #6D28D9;
+}
+
+#dashboardCompletedTasks {
+    color: #0F766E;
+}
+
+#dashboardProgressPercent {
+    color: #7C3AED;
+}
+
+#dashboardNextWeek {
+    color: #B45309;
+}
+
+/* Hover interaction */
+@media (hover: hover) {
+    #personalDashboardSection article:has(#dashboardTotalTasks):hover,
+    #personalDashboardSection article:has(#dashboardCompletedTasks):hover,
+    #personalDashboardSection article:has(#dashboardProgressPercent):hover,
+    #personalDashboardSection article:has(#dashboardNextWeek):hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(75, 37, 135, 0.12);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #personalDashboardSection article:has(#dashboardTotalTasks),
+    #personalDashboardSection article:has(#dashboardCompletedTasks),
+    #personalDashboardSection article:has(#dashboardProgressPercent),
+    #personalDashboardSection article:has(#dashboardNextWeek) {
+        transition: none;
+    }
+}
+
+/* ===== END EDUPATH_PURPLE_KPI_V1 ===== */
+
+/* ===== EDUPATH_PURPLE_HEADER_HERO_V1 ===== */
+
+/* Page background */
+body:has(#personalDashboardSection) {
+    background: var(--ep-bg);
+    color: var(--ep-text);
+}
+
+/* Header */
+body:has(#personalDashboardSection) header {
+    background: var(--ep-surface);
+    border-bottom: 1px solid var(--ep-border);
+    box-shadow: 0 4px 18px rgba(49, 24, 94, 0.04);
+}
+
+/* Header links */
+body:has(#personalDashboardSection) header a {
+    color: var(--ep-primary);
+    transition: color 0.2s ease;
+}
+
+body:has(#personalDashboardSection) header a:hover {
+    color: var(--ep-primary-light);
+}
+
+/* Hero container */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #F8F7FC 0%,
+        #F0EAFE 55%,
+        #EDE9FE 100%
+    );
+    border-radius: 28px;
+}
+
+/* Hero title */
+.hero h1 {
+    color: var(--ep-text);
+    letter-spacing: -0.035em;
+}
+
+/* Hero description */
+.hero p {
+    color: var(--ep-text-muted);
+}
+
+/* Purple accents */
+.hero .eyebrow,
+.hero .kicker,
+.hero .badge {
+    color: var(--ep-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        border-radius: 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -0.025em;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    body:has(#personalDashboardSection) header a {
+        transition: none;
+    }
+}
+
+/* ===== END EDUPATH_PURPLE_HEADER_HERO_V1 ===== */
+
+/* ===== EDUPATH_DARK_MODE_V1 ===== */
+
+/* Page */
+html[data-ep-theme="dark"] body:has(#personalDashboardSection) {
+    background: var(--ep-bg);
+    color: var(--ep-text);
+    color-scheme: dark;
+}
+
+/* Header */
+html[data-ep-theme="dark"] body:has(#personalDashboardSection) header {
+    background: var(--ep-surface);
+    border-color: var(--ep-border);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+html[data-ep-theme="dark"] header a {
+    color: #C4B5FD;
+}
+
+/* Hero */
+html[data-ep-theme="dark"] .hero {
+    background: linear-gradient(
+        135deg,
+        #252B3B 0%,
+        #30284B 55%,
+        #392B5A 100%
+    );
+    border: 1px solid var(--ep-border);
+}
+
+html[data-ep-theme="dark"] .hero h1 {
+    color: var(--ep-text);
+}
+
+html[data-ep-theme="dark"] .hero p {
+    color: var(--ep-text-muted);
+}
+
+/* Dashboard surface */
+html[data-ep-theme="dark"] #personalDashboardSection {
+    background: var(--ep-surface);
+    color: var(--ep-text);
+    border-color: var(--ep-border);
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection h2 {
+    color: var(--ep-text);
+}
+
+/* KPI cards */
+html[data-ep-theme="dark"] #personalDashboardSection article:has(#dashboardTotalTasks) {
+    background: #352B50;
+    border-color: #51416F;
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection article:has(#dashboardCompletedTasks) {
+    background: #203E3C;
+    border-color: #37645F;
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection article:has(#dashboardProgressPercent) {
+    background: #302B50;
+    border-color: #51416F;
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection article:has(#dashboardNextWeek) {
+    background: #443825;
+    border-color: #685337;
+}
+
+/* KPI numbers */
+html[data-ep-theme="dark"] #dashboardTotalTasks,
+html[data-ep-theme="dark"] #dashboardProgressPercent {
+    color: #C4B5FD;
+}
+
+html[data-ep-theme="dark"] #dashboardCompletedTasks {
+    color: #5EEAD4;
+}
+
+html[data-ep-theme="dark"] #dashboardNextWeek {
+    color: #FBBF24;
+}
+
+/* KPI labels */
+html[data-ep-theme="dark"] #personalDashboardSection article {
+    color: var(--ep-text);
+}
+
+html[data-ep-theme="dark"] #personalDashboardSection article :is(
+    small, label, p
+) {
+    color: var(--ep-text-muted);
+}
+
+/* Major badge */
+html[data-ep-theme="dark"] #dashboardMajorBadge {
+    background: #3B2C60;
+    color: #DDD6FE;
+    border-color: #5B458D;
+}
+
+/* Status */
+html[data-ep-theme="dark"] #dashboardStatusMessage {
+    color: var(--ep-text-muted);
+}
+
+/* ===== END EDUPATH_DARK_MODE_V1 ===== */
+
+/* ===== EDUPATH_DARK_DASHBOARD_FIX_V1 ===== */
+
+html[data-ep-theme="dark"] body #personalDashboardSection.eaut-personal-dashboard {
+    background-color: var(--ep-surface) !important;
+    color: var(--ep-text);
+}
+
+/* ===== END EDUPATH_DARK_DASHBOARD_FIX_V1 ===== */
+/* ===== EDUPATH_THEME_BUTTON_V1 ===== */
+
+#epThemeToggle.ep-theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+    margin: 8px;
+
+    border: 1px solid #DDD6FE;
+    border-radius: 999px;
+
+    background: #EDE9FE;
+    color: #6D28D9;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+#epThemeToggle.ep-theme-toggle:hover {
+    background: #DDD6FE;
+    border-color: #C4B5FD;
+    box-shadow: 0 4px 14px rgba(109, 40, 217, 0.14);
+    transform: translateY(-1px);
+}
+
+#epThemeToggle.ep-theme-toggle:active {
+    transform: translateY(0);
+}
+
+#epThemeToggle.ep-theme-toggle:focus-visible {
+    outline: 3px solid #8B5CF6;
+    outline-offset: 3px;
+}
+
+html[data-ep-theme="dark"] #epThemeToggle.ep-theme-toggle {
+    background: #38304F;
+    color: #C4B5FD;
+    border-color: #655185;
+}
+
+html[data-ep-theme="dark"] #epThemeToggle.ep-theme-toggle:hover {
+    background: #493B67;
+    border-color: #8B5CF6;
+    box-shadow: 0 4px 14px rgba(139, 92, 246, 0.18);
+}
+
+@media (max-width: 520px) {
+    #epThemeToggle.ep-theme-toggle {
+        padding: 8px 12px;
+        margin: 6px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #epThemeToggle.ep-theme-toggle {
+        transition: none;
+    }
+}
+
+/* ===== END EDUPATH_THEME_BUTTON_V1 ===== */

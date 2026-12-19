@@ -1,0 +1,83 @@
+EDUPATH AI - RISK FEATURE CONTRACT
+Total features: 30
+
+ 1. Marital status | Sample: 1.0
+ 2. Application mode | Sample: 17.0
+ 3. Application order | Sample: 5.0
+ 4. Course | Sample: 171.0
+ 5. Daytime/evening attendance	 | Sample: 1.0
+ 6. Previous qualification | Sample: 1.0
+ 7. Previous qualification (grade) | Sample: 122.0
+ 8. Nacionality | Sample: 1.0
+ 9. Mother's qualification | Sample: 19.0
+10. Father's qualification | Sample: 12.0
+11. Mother's occupation | Sample: 5.0
+12. Father's occupation | Sample: 9.0
+13. Admission grade | Sample: 127.3
+14. Displaced | Sample: 1.0
+15. Educational special needs | Sample: 0.0
+16. Debtor | Sample: 0.0
+17. Tuition fees up to date | Sample: 1.0
+18. Gender | Sample: 1.0
+19. Scholarship holder | Sample: 0.0
+20. Age at enrollment | Sample: 20.0
+21. International | Sample: 0.0
+22. Curricular units 1st sem (credited) | Sample: 0.0
+23. Curricular units 1st sem (enrolled) | Sample: 0.0
+24. Curricular units 1st sem (evaluations) | Sample: 0.0
+25. Curricular units 1st sem (approved) | Sample: 0.0
+26. Curricular units 1st sem (grade) | Sample: 0.0
+27. Curricular units 1st sem (without evaluations) | Sample: 0.0
+28. Unemployment rate | Sample: 10.8
+29. Inflation rate | Sample: 1.4
+30. GDP | Sample: 1.74
+
+FULL INPUT CONTRACT
+{
+    "model": "Logistic Regression",
+    "scenario": "After Semester 1",
+    "input_type": "Academic data",
+    "features": [
+        "Marital status",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance\t",
+        "Previous qualification",
+        "Previous qualification (grade)",
+        "Nacionality",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Admission grade",
+        "Displaced",
+        "Educational special needs",
+        "Debtor",
+        "Tuition fees up to date",
+        "Gender",
+        "Scholarship holder",
+        "Age at enrollment",
+        "International",
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (grade)",
+        "Curricular units 1st sem (without evaluations)",
+        "Unemployment rate",
+        "Inflation rate",
+        "GDP"
+    ],
+    "output_classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+    ],
+    "notes": [
+        "Input must follow the original UCI feature schema.",
+        "Career skill scores are not valid inputs for this model.",
+        "Categorical codes must preserve the original dataset encoding.",
+        "Prediction is decision-support information, not a causal conclusion."
+    ]
+}

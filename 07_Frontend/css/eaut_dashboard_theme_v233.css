@@ -1,0 +1,96 @@
+/* EduPath AI V1.8.8.23.3 - Dashboard Theme */
+
+html[data-ep-theme="dark"] {
+    --ep-roadmap-card-bg: #202d43;
+    --ep-roadmap-inner-bg: #293951;
+    --ep-roadmap-title: #f3f6ff;
+    --ep-roadmap-text: #c0cee3;
+    --ep-roadmap-border: #40516d;
+    --ep-roadmap-accent: #8175e8;
+}
+
+html[data-ep-theme="light"] {
+    --ep-roadmap-card-bg: #ffffff;
+    --ep-roadmap-inner-bg: #f0f5ff;
+    --ep-roadmap-title: #17243b;
+    --ep-roadmap-text: #52627a;
+    --ep-roadmap-border: #dce5f2;
+    --ep-roadmap-accent: #3266eb;
+}
+
+/* Header */
+#epMainNav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+#epMainNav > * {
+    flex-shrink: 0;
+}
+
+/* Roadmap main cards */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 > div,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 section,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 article {
+    background: var(--ep-roadmap-card-bg) !important;
+    color: var(--ep-roadmap-text) !important;
+    border-color: var(--ep-roadmap-border) !important;
+    border-radius: 20px !important;
+}
+
+/* Roadmap inner cards */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 section > div,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 article > div {
+    background-color: var(--ep-roadmap-inner-bg) !important;
+    border-color: var(--ep-roadmap-border) !important;
+}
+
+/* Headings */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 h1,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 h2,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 h3,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 h4,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 strong {
+    color: var(--ep-roadmap-title) !important;
+}
+
+/* Text */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 p,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 span,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 label,
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 li {
+    color: var(--ep-roadmap-text) !important;
+}
+
+/* Progress */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 progress {
+    width: 100%;
+    accent-color: var(--ep-roadmap-accent);
+}
+
+/* Keyboard focus */
+[data-ep-page="roadmap"]
+#epLegacyRoadmapRendererV1 input:focus-visible {
+    outline: 2px solid var(--ep-roadmap-accent);
+    outline-offset: 3px;
+}

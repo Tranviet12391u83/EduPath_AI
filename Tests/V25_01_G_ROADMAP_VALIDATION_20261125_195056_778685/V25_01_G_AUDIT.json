@@ -1,0 +1,3583 @@
+{
+  "Version": "25.01.G",
+  "Status": "PASS",
+  "Pass": 888,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 888,
+  "MultiMajorsTested": 18,
+  "MultiMajorsPassed": 18,
+  "RoadmapsGenerated": 54,
+  "TasksGenerated": 1296,
+  "LegacyMajorsPending": [
+    "IT",
+    "THERMAL"
+  ],
+  "DurationsTested": [
+    4,
+    8,
+    12
+  ],
+  "SyntheticDataOnly": true,
+  "EngineRuntimeVerified": true,
+  "FrontendRuntimeVerified": false,
+  "ProductionInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_G_ROADMAP_VALIDATION_20261125_195056_778685",
+  "Tests": [
+    {
+      "Test": "edupath_k14.sqlite3_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_STABLE.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_multimajor_engine.py_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "UNIFIED_MAJOR_REGISTRY_V25.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_01_F2_AUDIT.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "eaut_majors.json_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_F2_PASS_21",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Multi_Major_Count_18",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_36_Multi_Major_Data_Files_Exist",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Engine_Supported_Majors_Match_Registry",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Question_Rule_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Question_Rule_CrossReference",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Analysis_9_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Gap_Calculation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Gap_Sorting",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Average_Score",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Recommendations_9",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_4W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_8W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Plan_Metadata",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Week_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Task_Count",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Task_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Task_Fields",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Initial_Progress",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Skill_References",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Task_Rotation",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_12W_Deterministic_Output",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Missing_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Extra_Answer",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Score_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Score_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Score_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Score_'3'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Score_3.5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Duration_0",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Duration_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Duration_16",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Duration_True",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Reject_Duration_'8'",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Boundary_Score_1",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Boundary_Score_5",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unknown_Major_Rejected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Legacy_IT_Excluded_From_MultiMajor",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Legacy_THERMAL_Excluded_From_MultiMajor",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_18_Majors_Passed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Total_54_Roadmaps",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Total_1296_Tasks",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_ROADMAP_VALIDATION_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SYNTHETIC_ROADMAPS_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_ROADMAP_VALIDATION_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Protected_Sources_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

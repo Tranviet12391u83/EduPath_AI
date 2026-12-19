@@ -1,0 +1,83 @@
+[
+  {
+    "id": "NURSING01",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Giải phẫu sinh lý ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING02",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điều dưỡng cơ bản ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING03",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kiểm soát nhiễm khuẩn ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING04",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Chăm sóc người bệnh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING05",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dược lý cơ bản ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING06",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Giao tiếp điều dưỡng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING07",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đánh giá tình trạng người bệnh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING08",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý chăm sóc ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "NURSING09",
+    "group": "NURSING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đạo đức điều dưỡng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

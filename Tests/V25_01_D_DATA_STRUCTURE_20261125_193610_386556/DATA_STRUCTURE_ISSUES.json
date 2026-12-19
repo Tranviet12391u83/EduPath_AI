@@ -1,0 +1,43 @@
+{
+  "ParseErrors": [],
+  "EmptyRoots": [],
+  "NonContainerRoots": [],
+  "MixedFieldTypes": [
+    {
+      "Category": "GOAL_MAPPING",
+      "Field": "Chưa xác định",
+      "Types": {
+        "STR": 1,
+        "ARRAY": 2
+      },
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "Category": "GOAL_MAPPING",
+      "Field": "Tiếng Anh chuyên ngành",
+      "Types": {
+        "STR": 1,
+        "ARRAY": 1
+      },
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "Category": "OTHER",
+      "Field": "credits_earned",
+      "Types": {
+        "ARRAY": 2,
+        "STR": 1
+      },
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "Category": "OTHER",
+      "Field": "credits_expected",
+      "Types": {
+        "ARRAY": 2,
+        "STR": 1
+      },
+      "Status": "REVIEW_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "CareerDirections": 6,
+    "LearningGoals": 5,
+    "SkillPriorities": 6,
+    "MappedOptions": 16,
+    "UnmappedOptions": 1,
+    "Status": "LEGACY_SOURCE_FOUND"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "CareerDirections": 6,
+    "LearningGoals": 5,
+    "SkillPriorities": 6,
+    "MappedOptions": 15,
+    "UnmappedOptions": 2,
+    "Status": "LEGACY_SOURCE_FOUND"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "CareerDirections": 0,
+    "LearningGoals": 0,
+    "SkillPriorities": 0,
+    "MappedOptions": 0,
+    "UnmappedOptions": 0,
+    "Status": "SOURCE_NOT_CONFIRMED"
+  }
+]

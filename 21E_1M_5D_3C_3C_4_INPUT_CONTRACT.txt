@@ -1,0 +1,117 @@
+===== EDUPATH AI INPUT CONTRACT =====
+
+===== risk_input_contract.json =====
+{
+    "model": "Logistic Regression",
+    "scenario": "After Semester 1",
+    "input_type": "Academic data",
+    "features": [
+        "Marital status",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance\t",
+        "Previous qualification",
+        "Previous qualification (grade)",
+        "Nacionality",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Admission grade",
+        "Displaced",
+        "Educational special needs",
+        "Debtor",
+        "Tuition fees up to date",
+        "Gender",
+        "Scholarship holder",
+        "Age at enrollment",
+        "International",
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (grade)",
+        "Curricular units 1st sem (without evaluations)",
+        "Unemployment rate",
+        "Inflation rate",
+        "GDP"
+    ],
+    "output_classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+    ],
+    "notes": [
+        "Input must follow the original UCI feature schema.",
+        "Career skill scores are not valid inputs for this model.",
+        "Categorical codes must preserve the original dataset encoding.",
+        "Prediction is decision-support information, not a causal conclusion."
+    ]
+}
+
+===== cluster_input_mapping.json =====
+{
+    "admission_grade": "Admission grade",
+    "previous_qualification_grade": "Previous qualification (grade)",
+    "age_at_enrollment": "Age at enrollment",
+    "sem1_enrolled": "Curricular units 1st sem (enrolled)",
+    "sem1_evaluations": "Curricular units 1st sem (evaluations)",
+    "sem1_approved": "Curricular units 1st sem (approved)",
+    "sem1_grade": "Curricular units 1st sem (grade)",
+    "sem1_without_evaluations": "Curricular units 1st sem (without evaluations)"
+}
+
+===== ml_feature_schema.json =====
+{
+    "risk_model": {
+        "scenario": "After Semester 1",
+        "algorithm": "Logistic Regression",
+        "features": [
+            "Marital status",
+            "Application mode",
+            "Application order",
+            "Course",
+            "Daytime/evening attendance\t",
+            "Previous qualification",
+            "Previous qualification (grade)",
+            "Nacionality",
+            "Mother's qualification",
+            "Father's qualification",
+            "Mother's occupation",
+            "Father's occupation",
+            "Admission grade",
+            "Displaced",
+            "Educational special needs",
+            "Debtor",
+            "Tuition fees up to date",
+            "Gender",
+            "Scholarship holder",
+            "Age at enrollment",
+            "International",
+            "Curricular units 1st sem (credited)",
+            "Curricular units 1st sem (enrolled)",
+            "Curricular units 1st sem (evaluations)",
+            "Curricular units 1st sem (approved)",
+            "Curricular units 1st sem (grade)",
+            "Curricular units 1st sem (without evaluations)",
+            "Unemployment rate",
+            "Inflation rate",
+            "GDP"
+        ]
+    },
+    "clustering": {
+        "algorithm": "KMeans",
+        "k": 3,
+        "features": [
+            "Admission grade",
+            "Previous qualification (grade)",
+            "Age at enrollment",
+            "Curricular units 1st sem (enrolled)",
+            "Curricular units 1st sem (evaluations)",
+            "Curricular units 1st sem (approved)",
+            "Curricular units 1st sem (grade)",
+            "Curricular units 1st sem (without evaluations)"
+        ]
+    }
+}

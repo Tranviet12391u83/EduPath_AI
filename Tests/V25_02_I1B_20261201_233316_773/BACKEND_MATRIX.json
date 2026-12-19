@@ -1,0 +1,122 @@
+[
+  {
+    "Major": "IT",
+    "ExpectedCode": "EAUT001",
+    "BackendCode": "EAUT001",
+    "Status": "PASS"
+  },
+  {
+    "Major": "MECH",
+    "ExpectedCode": "EAUT002",
+    "BackendCode": "EAUT002",
+    "Status": "PASS"
+  },
+  {
+    "Major": "AUTO",
+    "ExpectedCode": "EAUT003",
+    "BackendCode": "EAUT003",
+    "Status": "PASS"
+  },
+  {
+    "Major": "THERMAL",
+    "ExpectedCode": "EAUT004",
+    "BackendCode": "EAUT004",
+    "Status": "PASS"
+  },
+  {
+    "Major": "CONTROL",
+    "ExpectedCode": "EAUT005",
+    "BackendCode": "EAUT005",
+    "Status": "PASS"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ExpectedCode": "EAUT006",
+    "BackendCode": "EAUT006",
+    "Status": "PASS"
+  },
+  {
+    "Major": "CIVIL",
+    "ExpectedCode": "EAUT007",
+    "BackendCode": "EAUT007",
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD",
+    "ExpectedCode": "EAUT008",
+    "BackendCode": "EAUT008",
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ExpectedCode": "EAUT009",
+    "BackendCode": "EAUT009",
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ExpectedCode": "EAUT010",
+    "BackendCode": "EAUT010",
+    "Status": "PASS"
+  },
+  {
+    "Major": "BUSINESS",
+    "ExpectedCode": "EAUT011",
+    "BackendCode": "EAUT011",
+    "Status": "PASS"
+  },
+  {
+    "Major": "MARKETING",
+    "ExpectedCode": "EAUT012",
+    "BackendCode": "EAUT012",
+    "Status": "PASS"
+  },
+  {
+    "Major": "BANKING",
+    "ExpectedCode": "EAUT013",
+    "BackendCode": "EAUT013",
+    "Status": "PASS"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ExpectedCode": "EAUT014",
+    "BackendCode": "EAUT014",
+    "Status": "PASS"
+  },
+  {
+    "Major": "LAW",
+    "ExpectedCode": "EAUT015",
+    "BackendCode": "EAUT015",
+    "Status": "PASS"
+  },
+  {
+    "Major": "ENGLISH",
+    "ExpectedCode": "EAUT016",
+    "BackendCode": "EAUT016",
+    "Status": "PASS"
+  },
+  {
+    "Major": "HOTEL",
+    "ExpectedCode": "EAUT017",
+    "BackendCode": "EAUT017",
+    "Status": "PASS"
+  },
+  {
+    "Major": "TOURISM",
+    "ExpectedCode": "EAUT018",
+    "BackendCode": "EAUT018",
+    "Status": "PASS"
+  },
+  {
+    "Major": "PHARMACY",
+    "ExpectedCode": "EAUT019",
+    "BackendCode": "EAUT019",
+    "Status": "PASS"
+  },
+  {
+    "Major": "NURSING",
+    "ExpectedCode": "EAUT020",
+    "BackendCode": "EAUT020",
+    "Status": "PASS"
+  }
+]

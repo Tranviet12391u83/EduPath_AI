@@ -1,0 +1,202 @@
+[
+  {
+    "Major": "IT",
+    "ProgramCode": "EAUT001",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MECH",
+    "ProgramCode": "EAUT002",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "LAW",
+    "ProgramCode": "EAUT015",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  },
+  {
+    "Major": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Criteria": 0,
+    "UniqueCriteria": false,
+    "ScaleVerified": true,
+    "Pass": 5,
+    "Total": 10,
+    "Status": "FAIL"
+  }
+]

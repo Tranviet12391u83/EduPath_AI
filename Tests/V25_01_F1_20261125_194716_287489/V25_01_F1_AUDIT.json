@@ -1,0 +1,197 @@
+{
+  "Version": "25.01.F.1",
+  "Status": "WARN",
+  "Pass": 42,
+  "Warn": 1,
+  "Fail": 0,
+  "Total": 43,
+  "RegistryMajors": 20,
+  "VerifiedSkillRules": 180,
+  "LegacyMappingOptions": 34,
+  "MappedOptions": 31,
+  "UnmappedOptions": 3,
+  "MappingIssues": 0,
+  "GlobalCareerEntries": 3,
+  "GlobalCareerOwnershipVerified": false,
+  "MajorsWithCareerSources": 2,
+  "MajorsPendingCareerSources": 18,
+  "ProductionInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_F1_20261125_194716_287489",
+  "Tests": [
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_F_PASS_25",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Verified_Skill_Registry_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Config_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Main_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Mapping_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Thermal_Mapping_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Verified_180_Skill_Rules",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Nine_Skill_Rules_Per_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Major_ID_Matches",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Three_Mapping_Groups",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Unmapped_Notes_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Major_ID_Matches",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Three_Mapping_Groups",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Unmapped_Notes_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Legacy_Mapping_References_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_UIDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Empty_Mappings_Documented",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Requirements_Assignment_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Global_Career_Static_Dictionary",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Matrix_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Source_Coverage_20_Majors",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Export_UNIFIED_CAREER_REGISTRY_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_CAREER_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_MAPPING_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_UNMAPPED_OPTIONS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_GLOBAL_CAREER_REQUIREMENTS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Config_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Main_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Mapping_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Thermal_Mapping_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

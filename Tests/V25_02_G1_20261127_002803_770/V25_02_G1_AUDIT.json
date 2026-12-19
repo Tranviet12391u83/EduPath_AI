@@ -1,0 +1,98 @@
+{
+  "Version": "25.02.G.1",
+  "Status": "PASS",
+  "Pass": 16,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 16,
+  "ActiveScripts": 80,
+  "LocalAssets": 143,
+  "ProtectedFiles": 151,
+  "IntegrationCategories": 14,
+  "SourceModified": false,
+  "DatabaseModified": false,
+  "FrontendModified": false,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_G1_20261127_002803_770",
+  "Tests": [
+    {
+      "Name": "Frontend entry exists",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Active local assets exist",
+      "Status": "PASS",
+      "Detail": "[]"
+    },
+    {
+      "Name": "Locate LegacyITAPI",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Locate LegacyThermalAPI",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Locate MultiMajorAPI",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Locate RoadmapStorage",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Locate StudentSession",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Locate ProgressEngine",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 06_Backend/main.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 06_Backend/eaut_unified_roadmap_router_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 06_Backend/eaut_unified_roadmap_engine_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected file exists: Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Source baseline unchanged",
+      "Status": "PASS",
+      "Detail": "[]"
+    }
+  ]
+}

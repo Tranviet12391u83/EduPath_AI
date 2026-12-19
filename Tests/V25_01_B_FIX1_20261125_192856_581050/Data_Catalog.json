@@ -1,0 +1,122 @@
+[
+  {
+    "id": "IT",
+    "name": "Công nghệ thông tin",
+    "group": "IT",
+    "active": true
+  },
+  {
+    "id": "MECH",
+    "name": "Công nghệ Chế tạo máy",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "AUTO",
+    "name": "Công nghệ Kỹ thuật Ô tô",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "THERMAL",
+    "name": "Công nghệ Kỹ thuật Nhiệt (Nhiệt - Điện lạnh)",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "CONTROL",
+    "name": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "ELECTRIC",
+    "name": "Công nghệ Kỹ thuật Điện - Điện tử",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "CIVIL",
+    "name": "Kỹ thuật Xây dựng",
+    "group": "ENGINEERING",
+    "active": true
+  },
+  {
+    "id": "FOOD",
+    "name": "Công nghệ Thực phẩm",
+    "group": "FOOD",
+    "active": true
+  },
+  {
+    "id": "FOOD_BUSINESS",
+    "name": "Chuyên ngành Công nghệ & Kinh doanh Thực phẩm",
+    "group": "FOOD",
+    "active": true
+  },
+  {
+    "id": "FOOD_NUTRITION",
+    "name": "Chuyên ngành Khoa học Thực phẩm & Dinh dưỡng",
+    "group": "FOOD",
+    "active": true
+  },
+  {
+    "id": "BUSINESS",
+    "name": "Quản trị Kinh doanh",
+    "group": "BUSINESS",
+    "active": true
+  },
+  {
+    "id": "MARKETING",
+    "name": "Chuyên ngành Marketing",
+    "group": "BUSINESS",
+    "active": true
+  },
+  {
+    "id": "BANKING",
+    "name": "Tài chính Ngân hàng",
+    "group": "BUSINESS",
+    "active": true
+  },
+  {
+    "id": "ACCOUNTING",
+    "name": "Kế toán",
+    "group": "BUSINESS",
+    "active": true
+  },
+  {
+    "id": "LAW",
+    "name": "Luật",
+    "group": "LAW",
+    "active": true
+  },
+  {
+    "id": "ENGLISH",
+    "name": "Ngôn ngữ Anh",
+    "group": "LANGUAGE",
+    "active": true
+  },
+  {
+    "id": "HOTEL",
+    "name": "Quản trị Khách sạn",
+    "group": "TOURISM",
+    "active": true
+  },
+  {
+    "id": "TOURISM",
+    "name": "Quản trị Dịch vụ Du lịch & Lữ hành",
+    "group": "TOURISM",
+    "active": true
+  },
+  {
+    "id": "PHARMACY",
+    "name": "Dược học",
+    "group": "HEALTH",
+    "active": true
+  },
+  {
+    "id": "NURSING",
+    "name": "Điều dưỡng",
+    "group": "HEALTH",
+    "active": true
+  }
+]

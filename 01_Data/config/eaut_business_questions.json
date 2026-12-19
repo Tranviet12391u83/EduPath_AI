@@ -1,0 +1,83 @@
+[
+  {
+    "id": "BUSINESS01",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị học ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS02",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Marketing căn bản ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS03",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị nhân lực ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS04",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS05",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị chiến lược ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS06",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị vận hành ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS07",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phân tích kinh doanh ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS08",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý dự án ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "BUSINESS09",
+    "group": "BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Khởi nghiệp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

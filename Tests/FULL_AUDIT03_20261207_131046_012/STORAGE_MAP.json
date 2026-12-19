@@ -1,0 +1,146 @@
+{
+  "account": [
+    {
+      "table": "accounts",
+      "rows": 2,
+      "matching_columns": [
+        "user_id"
+      ]
+    },
+    {
+      "table": "auth_login_limits",
+      "rows": 1,
+      "matching_columns": []
+    },
+    {
+      "table": "auth_sessions",
+      "rows": 27,
+      "matching_columns": [
+        "user_id"
+      ]
+    }
+  ],
+  "student": [
+    {
+      "table": "advisor_student_assignments",
+      "rows": 1,
+      "matching_columns": [
+        "student_id"
+      ]
+    },
+    {
+      "table": "consultation_history",
+      "rows": 0,
+      "matching_columns": [
+        "student_id"
+      ]
+    },
+    {
+      "table": "simple_student_progress",
+      "rows": 1,
+      "matching_columns": [
+        "student_id"
+      ]
+    },
+    {
+      "table": "simple_student_registry",
+      "rows": 2,
+      "matching_columns": [
+        "student_id"
+      ]
+    },
+    {
+      "table": "student_progress",
+      "rows": 0,
+      "matching_columns": [
+        "student_id"
+      ]
+    },
+    {
+      "table": "students",
+      "rows": 1,
+      "matching_columns": [
+        "student_id"
+      ]
+    }
+  ],
+  "advisor": [
+    {
+      "table": "advisor_student_assignments",
+      "rows": 1,
+      "matching_columns": [
+        "advisor_id"
+      ]
+    },
+    {
+      "table": "advisors",
+      "rows": 1,
+      "matching_columns": [
+        "advisor_id"
+      ]
+    },
+    {
+      "table": "consultation_history",
+      "rows": 0,
+      "matching_columns": [
+        "advisor_id"
+      ]
+    }
+  ],
+  "major": [
+    {
+      "table": "eaut_program_catalog",
+      "rows": 20,
+      "matching_columns": [
+        "program_type"
+      ]
+    },
+    {
+      "table": "simple_student_registry",
+      "rows": 2,
+      "matching_columns": [
+        "major"
+      ]
+    },
+    {
+      "table": "students",
+      "rows": 1,
+      "matching_columns": [
+        "major"
+      ]
+    }
+  ],
+  "academic": [],
+  "roadmap": [
+    {
+      "table": "simple_student_progress",
+      "rows": 1,
+      "matching_columns": [
+        "plan_id",
+        "total_tasks",
+        "completed_tasks"
+      ]
+    }
+  ],
+  "progress": [
+    {
+      "table": "consultation_history",
+      "rows": 0,
+      "matching_columns": []
+    },
+    {
+      "table": "simple_student_progress",
+      "rows": 1,
+      "matching_columns": [
+        "progress_percent"
+      ]
+    },
+    {
+      "table": "student_progress",
+      "rows": 0,
+      "matching_columns": [
+        "progress_percent"
+      ]
+    }
+  ]
+}

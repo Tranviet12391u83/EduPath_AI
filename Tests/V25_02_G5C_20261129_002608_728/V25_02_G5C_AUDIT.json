@@ -1,0 +1,169 @@
+{
+  "Version": "25.02.G.5.C",
+  "Status": "PASS",
+  "Pass": 38,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 38,
+  "RendererInstalled": true,
+  "BrowserRuntimeVerified": false,
+  "LegacyHandlersReplaced": false,
+  "ProgressConnected": false,
+  "RollbackVerified": null,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_02_G5C_20261129_002608_728",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_G5C_20261129_002608_728",
+  "Tests": [
+    {
+      "Test": "HTML exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected source manifest",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unified API ready",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Duration module registration",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Managed markers <!-- EP_ROADMAP_RENDERER_V25_BEGIN -->",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique anchor </body>",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Managed markers <!-- EP_ROADMAP_RENDERER_CSS_V25_BEGIN -->",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique anchor </head>",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique renderer JS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unique renderer CSS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Correct module order",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Dark and light theme",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No storage writes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No API calls",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No legacy event interception",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed eaut_roadmap_renderer_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed eaut_roadmap_renderer_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Installed eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP eaut_roadmap_renderer_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP eaut_roadmap_renderer_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 06_Backend/main.py",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 06_Backend/eaut_unified_roadmap_router_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_unified_assessment_v2350.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_multimajor_ui_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_it_form.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_form.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_roadmap_store.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_multimajor_roadmap_bridge_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_unified_roadmap_api_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_assessment_bridge_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/js/eaut_roadmap_duration_ui_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 07_Frontend/css/eaut_roadmap_duration_ui_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Protected Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "LAW01",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Lý luận nhà nước và pháp luật ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW02",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Luật hiến pháp ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW03",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Luật dân sự ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW04",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Luật hình sự ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW05",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Luật thương mại ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW06",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Luật hành chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW07",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Tố tụng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW08",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiên cứu văn bản pháp luật ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "LAW09",
+    "group": "LAW_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kỹ năng tư vấn pháp lý ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

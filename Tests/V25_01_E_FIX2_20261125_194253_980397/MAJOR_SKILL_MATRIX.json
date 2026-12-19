@@ -1,0 +1,182 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_it_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_mech_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_auto_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_thermal_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_control_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_electric_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_civil_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_food_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_food_business_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_food_nutrition_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_business_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_marketing_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_banking_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_accounting_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_law_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_english_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_hotel_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_tourism_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_pharmacy_skill_rules.json",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "SourceRecords": 9,
+    "ValidRecords": 9,
+    "Issues": 0,
+    "SourceFile": "01_Data/config/eaut_nursing_skill_rules.json",
+    "Status": "PASS"
+  }
+]

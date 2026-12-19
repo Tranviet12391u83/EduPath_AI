@@ -1,0 +1,293 @@
+﻿{
+    "Stage":  "FINAL01_RAPID_SYSTEM_AUDIT",
+    "Status":  "PASS",
+    "Passed":  18,
+    "Failed":  0,
+    "Warnings":  0,
+    "JavaScriptFiles":  133,
+    "HTMLFiles":  34,
+    "CSSFiles":  159,
+    "PythonFiles":  29,
+    "EntryScriptReferences":  98,
+    "MissingScripts":  [
+
+                       ],
+    "AdvisorSourceFiles":  [
+                               {
+                                   "Name":  "06_Backend\\eaut_k14_auth_core.py",
+                                   "Count":  7
+                               },
+                               {
+                                   "Name":  "06_Backend\\eaut_k14_database.py",
+                                   "Count":  1
+                               },
+                               {
+                                   "Name":  "07_Frontend\\js\\eaut_account_ui_1p3e.js",
+                                   "Count":  1
+                               },
+                               {
+                                   "Name":  "07_Frontend\\js\\eaut_simple_portal_v1.js",
+                                   "Count":  1
+                               }
+                           ],
+    "AdvisorAPIs":  [
+                        {
+                            "Method":  "POST",
+                            "Path":  "/api/k14/auth/login",
+                            "Operation":  "login_api_k14_auth_login_post"
+                        },
+                        {
+                            "Method":  "GET",
+                            "Path":  "/api/k14/auth/me",
+                            "Operation":  "me_api_k14_auth_me_get"
+                        },
+                        {
+                            "Method":  "POST",
+                            "Path":  "/api/k14/auth/logout",
+                            "Operation":  "logout_api_k14_auth_logout_post"
+                        },
+                        {
+                            "Method":  "GET",
+                            "Path":  "/api/k14/data/advisors/me/students",
+                            "Operation":  "assigned_students_api_k14_data_advisors_me_students_get"
+                        },
+                        {
+                            "Method":  "GET",
+                            "Path":  "/api/k14/data/advisors/me/students/{student_id}/history",
+                            "Operation":  "advisor_student_history_api_k14_data_advisors_me_students__student_id__history_get"
+                        },
+                        {
+                            "Method":  "GET",
+                            "Path":  "/api/simple/advisors/students",
+                            "Operation":  "advisor_students_api_simple_advisors_students_get"
+                        }
+                    ],
+    "SyncMatrix":  [
+                       {
+                           "Feature":  "edupath:v25:profile-changed",
+                           "References":  1,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_student_profile.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "edupath:v25:academic-save-success",
+                           "References":  0,
+                           "Files":  [
+
+                                     ]
+                       },
+                       {
+                           "Feature":  "edupath:v25:progress-updated",
+                           "References":  3,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_progress_tasks_v25.js",
+                                         "07_Frontend\\js\\eaut_progress_writer_v25.js",
+                                         "07_Frontend\\js\\eaut_roadmap_tasks_v25.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "progress-updated",
+                           "References":  39,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_ai_dashboard_v2348.js",
+                                         "07_Frontend\\js\\eaut_auto_analysis_v2353.js",
+                                         "07_Frontend\\js\\eaut_daily_tasks_v1.js",
+                                         "07_Frontend\\js\\eaut_dashboard_ui.js",
+                                         "07_Frontend\\js\\eaut_home_layout_v1.js",
+                                         "07_Frontend\\js\\eaut_home_sticky_summary_v1.js",
+                                         "07_Frontend\\js\\eaut_intelligent_analysis_v2352.js",
+                                         "07_Frontend\\js\\eaut_learning_analytics_v1.js",
+                                         "07_Frontend\\js\\eaut_learning_details_v24.js",
+                                         "07_Frontend\\js\\eaut_learning_recommendations_v1.js",
+                                         "07_Frontend\\js\\eaut_learning_timeline_v24.js",
+                                         "07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+                                         "07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+                                         "07_Frontend\\js\\eaut_personalized_recommendations_v2353.js",
+                                         "07_Frontend\\js\\eaut_progress.js",
+                                         "07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+                                         "07_Frontend\\js\\eaut_progress_stable_v24.js",
+                                         "07_Frontend\\js\\eaut_progress_tasks_v25.js",
+                                         "07_Frontend\\js\\eaut_progress_unified_v1.js",
+                                         "07_Frontend\\js\\eaut_progress_writer_v25.js",
+                                         "07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+                                         "07_Frontend\\js\\eaut_roadmap_progress_sync.js",
+                                         "07_Frontend\\js\\eaut_roadmap_tasks_v25.js",
+                                         "07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+                                         "07_Frontend\\js\\eaut_simple_portal_v1.js",
+                                         "07_Frontend\\js\\eaut_skill_gap_v1.js",
+                                         "07_Frontend\\js\\eaut_skill_overview_v1.js",
+                                         "07_Frontend\\js\\eaut_smart_tasks_v2353.js",
+                                         "07_Frontend\\js\\eaut_task_filter_v24.js",
+                                         "07_Frontend\\js\\eaut_thermal_live_sync_v16.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "EduPathAcademicLifecycleControllerV25",
+                           "References":  0,
+                           "Files":  [
+
+                                     ]
+                       },
+                       {
+                           "Feature":  "EduPathAcademicStorageLifecycleV25",
+                           "References":  1,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_academic_v2_storage.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "EduPathAcademicRestoreLifecycleV25",
+                           "References":  1,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_academic_v2_restore.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "EduPathProfileCatalogV25",
+                           "References":  11,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_academic_student_form.js",
+                                         "07_Frontend\\js\\eaut_academic_v2_restore.js",
+                                         "07_Frontend\\js\\eaut_academic_v2_storage.js",
+                                         "07_Frontend\\js\\eaut_profile_catalog_v25.js",
+                                         "07_Frontend\\js\\eaut_profile_session_1p4f.js",
+                                         "07_Frontend\\js\\eaut_profile_ui.js",
+                                         "07_Frontend\\js\\eaut_profile_update.js",
+                                         "07_Frontend\\js\\eaut_simple_portal_v1.js",
+                                         "07_Frontend\\js\\eaut_student_profile.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "EduPathAcademicConfigV25",
+                           "References":  1,
+                           "Files":  [
+                                         "07_Frontend\\js\\eaut_academic_student_form.js"
+                                     ]
+                       },
+                       {
+                           "Feature":  "beforeunload",
+                           "References":  0,
+                           "Files":  [
+
+                                     ]
+                       }
+                   ],
+    "BackendPort":  8000,
+    "APIOperations":  38,
+    "Services":  [
+                     {
+                         "Port":  5500,
+                         "PID":  "6652",
+                         "State":  "LISTENING"
+                     },
+                     {
+                         "Port":  5501,
+                         "PID":  "16400",
+                         "State":  "LISTENING"
+                     },
+                     {
+                         "Port":  5519,
+                         "PID":  "",
+                         "State":  "STOPPED"
+                     },
+                     {
+                         "Port":  5520,
+                         "PID":  "",
+                         "State":  "STOPPED"
+                     },
+                     {
+                         "Port":  8000,
+                         "PID":  "18268",
+                         "State":  "LISTENING"
+                     },
+                     {
+                         "Port":  8001,
+                         "PID":  "",
+                         "State":  "STOPPED"
+                     },
+                     {
+                         "Port":  8080,
+                         "PID":  "",
+                         "State":  "STOPPED"
+                     }
+                 ],
+    "SQLiteSHA256Before":  "9AEDDD920335A738C2393F488913DB3A5256BF9C149C97607A0294F7BB444566",
+    "SQLiteSHA256After":  "9AEDDD920335A738C2393F488913DB3A5256BF9C149C97607A0294F7BB444566",
+    "ProductionSourceModified":  false,
+    "Checks":  [
+                   {
+                       "Check":  "Frontend exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backend exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Python exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Automation Python exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "EAUT entry point exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: home",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: profile",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: analysis",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: roadmap",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: progress",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SPA route reference: about",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Referenced local scripts exist",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Advisor source candidates discovered",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backend OpenAPI reachable",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite read-only integrity",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Production website HTTP 200",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite SHA256 unchanged",
+                       "Status":  "PASS"
+                   }
+               ],
+    "Report":  "D:\\EduPath_AI\\Tests\\FINAL01_RAPID_SYSTEM_AUDIT_20261213_113600_976"
+}

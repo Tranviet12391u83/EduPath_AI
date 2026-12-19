@@ -1,0 +1,266 @@
+﻿[
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "EventListener",
+        "Line":  114,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "EventListener",
+        "Line":  94,
+        "Text":  "cancel.addEventListener(\"click\", () =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "EventListener",
+        "Line":  100,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "EventListener",
+        "Line":  128,
+        "Text":  "button.addEventListener(\"click\", showUpdate);"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "EventDispatch",
+        "Line":  41,
+        "Text":  "select.dispatchEvent("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventDispatch",
+        "Line":  127,
+        "Text":  "window.dispatchEvent(new Event(\u0027eaut:programs-loaded\u0027));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  558,
+        "Text":  "button.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  876,
+        "Text":  "logout.addEventListener(\u0027click\u0027, advisorLogout);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  924,
+        "Text":  "logout.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  1788,
+        "Text":  "start.addEventListener(\u0027click\u0027, async () =\u003e { await syncProgress(id, true); renderProfileExtras(); });"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  1797,
+        "Text":  "stop.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2309,
+        "Text":  "window.addEventListener("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2354,
+        "Text":  "refresh.addEventListener(\u0027click\u0027, refreshAdvisor);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2366,
+        "Text":  "reset.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2657,
+        "Text":  "row.addEventListener(\u0027click\u0027, select);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2660,
+        "Text":  "row.addEventListener(\u0027keydown\u0027, e =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2753,
+        "Text":  "search.addEventListener(\u0027input\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2756,
+        "Text":  "filter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2759,
+        "Text":  "cohortFilter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2762,
+        "Text":  "majorFilter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2765,
+        "Text":  "order.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3287,
+        "Text":  "form.addEventListener(\u0027submit\u0027, event =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3365,
+        "Text":  "window.addEventListener(\u0027edupath:progress-updated\u0027, onProgressUpdated);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3368,
+        "Text":  "window.addEventListener(\u0027edupath:progress-updated\u0027, renderProfileExtras);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3421,
+        "Text":  "window.addEventListener(\u0027hashchange\u0027, () =\u003e setTimeout(renderProfileExtras, 0));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3487,
+        "Text":  "window.addEventListener(\u0027focus\u0027, syncVisibleView);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3493,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3508,
+        "Text":  "window.addEventListener(\u0027storage\u0027, event =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3616,
+        "Text":  "document.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3640,
+        "Text":  "if (document.readyState === \u0027loading\u0027) document.addEventListener(\u0027DOMContentLoaded\u0027, init, {once: true});"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "EventListener",
+        "Line":  372,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  168,
+        "Text":  "button.addEventListener(\"click\", () =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  274,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  280,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "EventListener",
+        "Line":  217,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "EventListener",
+        "Line":  223,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  299,
+        "Text":  "button.addEventListener(\"click\", async () =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  363,
+        "Text":  "window.addEventListener(\"hashchange\", schedule);"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  376,
+        "Text":  "document.addEventListener(\"DOMContentLoaded\", init, {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  189,
+        "Text":  "panel.addEventListener(\"toggle\", sync);"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  210,
+        "Text":  "document.addEventListener(\"click\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  288,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "EventListener",
+        "Line":  183,
+        "Text":  "W.addEventListener(\"hashchange\",sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "EventListener",
+        "Line":  184,
+        "Text":  "W.addEventListener(\"pageshow\",sync);"
+    }
+]

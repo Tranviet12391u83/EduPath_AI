@@ -1,0 +1,12 @@
+===== EAUT VALIDATOR TEST REPORT =====
+PASS: valid_real | valid=1 | invalid=0 | eligible=1
+PASS: valid_synthetic | valid=1 | invalid=0 | eligible=0
+PASS: gpa_out_of_range | valid=0 | invalid=1 | eligible=0
+PASS: gpa_missing | valid=0 | invalid=1 | eligible=0
+PASS: invalid_major | valid=0 | invalid=1 | eligible=0
+PASS: invalid_semester | valid=0 | invalid=1 | eligible=0
+PASS: negative_credits | valid=0 | invalid=1 | eligible=0
+PASS: attendance_over_100 | valid=0 | invalid=1 | eligible=0
+PASS: duplicate_student_id | valid=1 | invalid=1 | eligible=1
+PASS: no_consent | valid=1 | invalid=0 | eligible=0
+RESULT: 10/10 PASS

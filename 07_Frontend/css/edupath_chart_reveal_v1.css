@@ -1,0 +1,16 @@
+/* EduPath AI - Chart Reveal v1 */
+
+@keyframes epChartReveal {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.chart-card.ep-chart-revealed {
+    animation: epChartReveal 400ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .chart-card.ep-chart-revealed {
+        animation: none !important;
+    }
+}

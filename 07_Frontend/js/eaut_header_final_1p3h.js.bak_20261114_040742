@@ -1,0 +1,163 @@
+﻿/* EDUPATH HEADER FINAL 1P3H */
+(() => {
+  "use strict";
+
+  function applyLayout() {
+    const header = document.querySelector(".eaut-header");
+    const brand = header?.querySelector(".ep-brand");
+    const account = document.getElementById(
+      "epAccountHeader1P3E"
+    );
+
+    if (!header || !brand) return;
+
+    let group = document.getElementById(
+      "epBrandAccountGroup"
+    );
+
+    if (!group) {
+      group = document.createElement("div");
+      group.id = "epBrandAccountGroup";
+      brand.parentNode.insertBefore(group, brand);
+      group.appendChild(brand);
+    }
+
+    if (account && account.parentElement !== group) {
+      group.appendChild(account);
+    }
+
+    if (account) {
+      const logout = account.querySelector("button");
+      if (logout) {
+        logout.title = "Thoát hồ sơ";
+        logout.setAttribute(
+          "aria-label", "Thoát hồ sơ"
+        );
+      }
+    }
+
+    if (document.getElementById(
+      "epHeaderFinalStyle1P3H"
+    )) return;
+
+    const style = document.createElement("style");
+    style.id = "epHeaderFinalStyle1P3H";
+
+    style.textContent = `
+      .eaut-header {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 12px !important;
+      }
+
+      #epBrandAccountGroup {
+        display: flex !important;
+        align-items: center !important;
+        gap: 10px !important;
+        order: 0 !important;
+        flex: 0 0 auto !important;
+        min-width: 0 !important;
+      }
+
+      #epBrandAccountGroup .ep-brand {
+        margin: 0 !important;
+        flex-shrink: 0 !important;
+      }
+
+      #epAccountHeader1P3E {
+        display: flex !important;
+        align-items: center !important;
+        flex-wrap: nowrap !important;
+        gap: 7px !important;
+        margin: 0 !important;
+        padding: 6px 9px !important;
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: 245px !important;
+        border-radius: 11px !important;
+        border: 1px solid rgba(150,150,180,.25) !important;
+        background: rgba(120,120,160,.10) !important;
+      }
+
+      #epAccountHeader1P3E .ep-account-info {
+        min-width: 0 !important;
+        gap: 1px !important;
+      }
+
+      #epAccountHeader1P3E strong {
+        font-size: 11px !important;
+        line-height: 1.3 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+      }
+
+      #epAccountHeader1P3E span {
+        font-size: 10px !important;
+        line-height: 1.3 !important;
+        opacity: .8 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+      }
+
+      #epAccountHeader1P3E button {
+        font-size: 0 !important;
+        width: 30px !important;
+        height: 30px !important;
+        min-width: 30px !important;
+        padding: 0 !important;
+        border-radius: 8px !important;
+        display: grid !important;
+        place-items: center !important;
+      }
+
+      #epAccountHeader1P3E button::before {
+        content: "↪";
+        font-size: 19px;
+        line-height: 1;
+      }
+
+      .eaut-header #epMainNav {
+        order: 1 !important;
+        margin-left: auto !important;
+        margin-right: 0 !important;
+      }
+
+      html[data-ep-theme="dark"]
+      #epAccountHeader1P3E {
+        background: #30374a !important;
+        color: #f2f4ff !important;
+        border-color: #46506a !important;
+      }
+
+      html[data-ep-theme="light"]
+      #epAccountHeader1P3E {
+        background: #f5f3ff !important;
+        color: #202a4d !important;
+        border-color: #ded8ff !important;
+      }
+
+      @media (max-width: 1100px) {
+        .eaut-header {
+          flex-wrap: wrap !important;
+        }
+
+        .eaut-header #epMainNav {
+          margin-left: 0 !important;
+        }
+      }
+    `;
+
+    document.head.appendChild(style);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded", applyLayout, { once: true }
+    );
+  } else {
+    applyLayout();
+  }
+})();

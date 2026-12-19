@@ -1,0 +1,40 @@
+{
+  "stage": "FULL_AUDIT04B",
+  "status": "PASS",
+  "passed": 11,
+  "total": 11,
+  "active_scripts": 97,
+  "v25_modules": 17,
+  "event_references": {
+    "edupath:profile-updated": 9,
+    "edupath:roadmap-updated": 8,
+    "edupath:skill-analysis-invalidated": 4,
+    "edupath:skill-analysis-updated": 4,
+    "edupath:progress-updated": 36,
+    "edupath:v25:progress-updated": 3,
+    "edupath:v25:roadmap-generated": 7,
+    "edupath:v25:roadmap-saved": 6,
+    "edupath:mm-roadmap-saved": 16,
+    "edupath:major-selected": 6
+  },
+  "storage_references": 134,
+  "progress_references": 85,
+  "dependency_references": 88,
+  "timer_references": 112,
+  "checks": {
+    "Active scripts 97/97": true,
+    "V25 modules 17/17": true,
+    "Event references captured": true,
+    "Storage references captured": true,
+    "V25 dependencies captured": true,
+    "Progress references captured": true,
+    "Timer references captured": true,
+    "Core source exported": true,
+    "Source hashes unchanged": true,
+    "HTML unchanged": true,
+    "SQLite hash unchanged": true
+  },
+  "source_modified": false,
+  "database_written": false,
+  "runtime_verified": false
+}

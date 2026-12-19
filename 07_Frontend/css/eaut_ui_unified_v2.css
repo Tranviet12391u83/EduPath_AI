@@ -1,0 +1,149 @@
+/* EDUPATH UI UNIFIED V2 */
+
+/* Shared controls */
+html[data-ep-theme="dark"] main select,
+html[data-ep-theme="dark"] main input:not([type="checkbox"]),
+html[data-ep-theme="dark"] main textarea {
+    background-color: #202738 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #414b63 !important;
+    border-radius: 14px !important;
+    padding: 14px 16px !important;
+    color-scheme: dark;
+}
+
+html[data-ep-theme="dark"] main select:focus,
+html[data-ep-theme="dark"] main input:focus,
+html[data-ep-theme="dark"] main textarea:focus {
+    outline: 2px solid rgba(139,92,246,.45);
+    outline-offset: 2px;
+    border-color: #a78bfa !important;
+}
+
+html[data-ep-theme="dark"] main option {
+    background: #202738;
+    color: #f1f5f9;
+}
+
+/* Main cards */
+html[data-ep-theme="dark"] main .eaut-card {
+    background: #252b3b !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #3e465a !important;
+    border-radius: 28px !important;
+}
+
+html[data-ep-theme="dark"] main .eaut-card h1,
+html[data-ep-theme="dark"] main .eaut-card h2,
+html[data-ep-theme="dark"] main .eaut-card h3 {
+    color: #f1f5f9 !important;
+}
+
+/* Buttons */
+main .eaut-action-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+main .eaut-action-group button {
+    flex: 1 1 180px;
+    min-height: 48px;
+    border-radius: 15px !important;
+    font-weight: 650;
+}
+
+html[data-ep-theme="dark"] main .eaut-resume-button {
+    background: #38304f !important;
+    color: #d8c7ff !important;
+    border: 1px solid #64518c !important;
+}
+
+/* Progress cards */
+html[data-ep-theme="dark"] main [class*="progress-summary"],
+html[data-ep-theme="dark"] main [class*="progress-overview"],
+html[data-ep-theme="dark"] main [class*="progress-card"] {
+    background: #202838 !important;
+    color: #e2e8f0 !important;
+    border-color: #414b63 !important;
+}
+
+/* Native progress */
+html[data-ep-theme="dark"] main progress {
+    accent-color: #8b5cf6;
+}
+
+/* IT Roadmap content */
+html[data-ep-theme="dark"] #itRoadmapResult {
+    color: #e2e8f0 !important;
+}
+
+html[data-ep-theme="dark"] #itRoadmapResult h1,
+html[data-ep-theme="dark"] #itRoadmapResult h2,
+html[data-ep-theme="dark"] #itRoadmapResult h3,
+html[data-ep-theme="dark"] #itRoadmapResult h4 {
+    color: #f1f5f9 !important;
+}
+
+/* Completion checkbox row */
+html[data-ep-theme="dark"] .it-progress-label {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    padding: 15px 18px !important;
+    background: #30384b !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #46516a !important;
+    border-radius: 15px !important;
+    cursor: pointer;
+}
+
+.it-progress-checkbox {
+    width: 20px !important;
+    height: 20px !important;
+    flex-shrink: 0;
+    accent-color: #8b5cf6;
+}
+
+/* Timeline */
+html[data-ep-theme="dark"] .ep-roadmap-timeline {
+    color: #e2e8f0;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-week {
+    border-radius: 18px;
+}
+
+html[data-ep-theme="dark"] .ep-timeline-task {
+    border-radius: 14px;
+}
+
+/* Light Mode */
+html[data-ep-theme="light"] .it-progress-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 18px;
+    background: #f8faff;
+    color: #253047;
+    border: 1px solid #dce3f0;
+    border-radius: 15px;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+    main .eaut-action-group {
+        flex-direction: column;
+    }
+
+    main .eaut-action-group button {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    html[data-ep-theme="dark"] main .eaut-card {
+        border-radius: 20px !important;
+    }
+}
+
+/* END EDUPATH UI UNIFIED V2 */

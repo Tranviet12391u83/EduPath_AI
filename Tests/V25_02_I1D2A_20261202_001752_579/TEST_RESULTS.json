@@ -1,0 +1,162 @@
+[
+  {
+    "major": "IT",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "MECH",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "AUTO",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "THERMAL",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "CONTROL",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "CIVIL",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "FOOD",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "MARKETING",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "BANKING",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "LAW",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "HOTEL",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "TOURISM",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  },
+  {
+    "major": "NURSING",
+    "case": "BASELINE_NOT_ESTABLISHED",
+    "status": "WARN",
+    "response": {
+      "detail": "Score identifiers do not match major"
+    }
+  }
+]

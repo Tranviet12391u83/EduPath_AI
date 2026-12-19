@@ -1,0 +1,41 @@
+{
+    "student_input": [
+        "student_id",
+        "career_goal",
+        "current_skills"
+    ],
+    "skill_gap_output": [
+        "student_id",
+        "career_goal",
+        "skill",
+        "current_score",
+        "required_score",
+        "gap",
+        "priority",
+        "priority_weight",
+        "learning_rank"
+    ],
+    "learning_path_output": [
+        "student_id",
+        "career_goal",
+        "skill",
+        "current_score",
+        "required_score",
+        "gap",
+        "priority",
+        "learning_level",
+        "recommendation",
+        "learning_step"
+    ],
+    "decision_output": [
+        "student_id",
+        "career_goal",
+        "decision_mode",
+        "risk_status",
+        "cluster",
+        "skill_urgency",
+        "top_skill_gaps",
+        "first_priority_skill",
+        "first_recommendation"
+    ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Prediction | EduPath AI</title>
+    <link rel="stylesheet" href="css/risk.css">
+</head>
+<body>
+    <div class="risk-shell">
+        <header class="risk-header">
+            <a class="risk-brand" href="index.html">EduPath AI</a>
+            <nav aria-label="Điều hướng chính">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a class="selected" aria-current="page" href="risk.html">Risk Prediction</a>
+                <a href="dashboard.html#academicSection">Clustering</a>
+                <a href="dashboard.html#analysisSection">Skill Gap</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="risk-hero">
+                <span class="eyebrow">ACADEMIC INTELLIGENCE</span>
+                <h1>Academic Risk Prediction</h1>
+                <p>
+                    Dự đoán trạng thái học tập Dropout, Enrolled hoặc Graduate
+                    bằng mô hình Logistic Regression.
+                </p>
+            </section>
+
+            <div class="risk-grid">
+                <section class="risk-card">
+                    <h2>01. Dữ liệu đầu vào</h2>
+                    <p>
+                        Nhập JSON Risk đầy đủ theo hợp đồng 30 đặc trưng
+                        của Backend. Không sử dụng dữ liệu cá nhân thật
+                        khi thử nghiệm nếu chưa được phép.
+                    </p>
+                    <label for="academicRiskInput">Risk data (JSON)</label>
+                    <textarea id="academicRiskInput" rows="15"
+                        spellcheck="false"
+                        placeholder='{"feature_name": 1}'></textarea>
+                    <button id="riskPredictButton" type="button">
+                        Predict Academic Risk
+                    </button>
+                    <p id="academicError" role="alert" aria-live="polite"></p>
+                </section>
+
+                <section class="risk-card">
+                    <h2>02. Kết quả dự đoán</h2>
+                    <div id="academicRiskResult" class="risk-result">
+                        Chưa có kết quả phân tích.
+                    </div>
+                    <div id="academicProbabilityResult"
+                         class="risk-probabilities"></div>
+                </section>
+            </div>
+
+            <p class="risk-disclaimer">
+                Kết quả chỉ mang tính hỗ trợ phân tích học tập,
+                không phải kết luận chắc chắn về tương lai sinh viên.
+            </p>
+        </main>
+    </div>
+
+    <script src="js/academic_risk_chart.js"></script>
+    <script src="js/academic_risk_explanation.js"></script>
+    <script src="js/risk_page.js"></script>
+</body>
+</html>

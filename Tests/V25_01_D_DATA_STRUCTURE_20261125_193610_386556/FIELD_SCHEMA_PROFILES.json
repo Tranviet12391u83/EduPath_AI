@@ -1,0 +1,552 @@
+{
+  "ASSESSMENT": {
+    "id": {
+      "STR": 233
+    },
+    "group": {
+      "STR": 233
+    },
+    "label": {
+      "STR": 233
+    },
+    "type": {
+      "STR": 233
+    },
+    "min": {
+      "INT": 208
+    },
+    "max": {
+      "INT": 205
+    },
+    "required": {
+      "BOOL": 233
+    },
+    "options": {
+      "ARRAY": 21
+    },
+    "source": {
+      "STR": 23
+    },
+    "show_if": {
+      "OBJECT": 1
+    },
+    "question": {
+      "STR": 1
+    },
+    "equals": {
+      "STR": 1
+    },
+    "major_id": {
+      "STR": 2
+    },
+    "version": {
+      "STR": 2
+    },
+    "status": {
+      "STR": 2
+    },
+    "skills": {
+      "OBJECT": 2
+    },
+    "IT01": {
+      "OBJECT": 1
+    },
+    "IT02": {
+      "OBJECT": 1
+    },
+    "IT03": {
+      "OBJECT": 1
+    },
+    "IT04": {
+      "OBJECT": 1
+    },
+    "IT05": {
+      "OBJECT": 1
+    },
+    "IT06": {
+      "OBJECT": 1
+    },
+    "IT07": {
+      "OBJECT": 1
+    },
+    "IT08": {
+      "OBJECT": 1
+    },
+    "IT09": {
+      "OBJECT": 1
+    },
+    "skill_name": {
+      "STR": 18
+    },
+    "topics": {
+      "ARRAY": 18
+    },
+    "topic": {
+      "STR": 72
+    },
+    "learning_objective": {
+      "STR": 72
+    },
+    "learning_activity": {
+      "STR": 72
+    },
+    "deliverable": {
+      "STR": 72
+    },
+    "assessment_criteria": {
+      "STR": 72
+    },
+    "T01": {
+      "OBJECT": 1
+    },
+    "T02": {
+      "OBJECT": 1
+    },
+    "T03": {
+      "OBJECT": 1
+    },
+    "T04": {
+      "OBJECT": 1
+    },
+    "T05": {
+      "OBJECT": 1
+    },
+    "T06": {
+      "OBJECT": 1
+    },
+    "T07": {
+      "OBJECT": 1
+    },
+    "T08": {
+      "OBJECT": 1
+    },
+    "T09": {
+      "OBJECT": 1
+    }
+  },
+  "SKILLS": {
+    "question_id": {
+      "STR": 180
+    },
+    "skill": {
+      "STR": 180
+    },
+    "score_range": {
+      "ARRAY": 180
+    },
+    "priority_rule": {
+      "OBJECT": 180
+    },
+    "suggested_activity": {
+      "STR": 180
+    },
+    "1": {
+      "STR": 180
+    },
+    "2": {
+      "STR": 180
+    },
+    "3": {
+      "STR": 180
+    },
+    "4": {
+      "STR": 180
+    },
+    "5": {
+      "STR": 180
+    },
+    "major_id": {
+      "STR": 1
+    },
+    "version": {
+      "STR": 1
+    },
+    "status": {
+      "STR": 1
+    },
+    "assessment_type": {
+      "STR": 1
+    },
+    "roadmaps": {
+      "OBJECT": 1
+    },
+    "T01": {
+      "OBJECT": 1
+    },
+    "T02": {
+      "OBJECT": 1
+    },
+    "T03": {
+      "OBJECT": 1
+    },
+    "T04": {
+      "OBJECT": 1
+    },
+    "T05": {
+      "OBJECT": 1
+    },
+    "T06": {
+      "OBJECT": 1
+    },
+    "T07": {
+      "OBJECT": 1
+    },
+    "T08": {
+      "OBJECT": 1
+    },
+    "T09": {
+      "OBJECT": 1
+    },
+    "skill_name": {
+      "STR": 9
+    },
+    "duration_weeks": {
+      "INT": 9
+    },
+    "weeks": {
+      "ARRAY": 9
+    },
+    "week": {
+      "INT": 36
+    },
+    "topic": {
+      "STR": 36
+    },
+    "activity": {
+      "STR": 36
+    },
+    "deliverable": {
+      "STR": 36
+    }
+  },
+  "GOAL_MAPPING": {
+    "major_id": {
+      "STR": 2
+    },
+    "version": {
+      "STR": 2
+    },
+    "status": {
+      "STR": 2
+    },
+    "description": {
+      "STR": 2
+    },
+    "IT10": {
+      "OBJECT": 1
+    },
+    "IT11": {
+      "OBJECT": 1
+    },
+    "IT12": {
+      "OBJECT": 1
+    },
+    "unmapped_goals": {
+      "OBJECT": 2
+    },
+    "Chưa xác định": {
+      "STR": 1,
+      "ARRAY": 2
+    },
+    "Lập trình": {
+      "ARRAY": 1
+    },
+    "Cơ sở dữ liệu": {
+      "ARRAY": 1
+    },
+    "Phát triển Web": {
+      "ARRAY": 1
+    },
+    "Mạng máy tính": {
+      "ARRAY": 1
+    },
+    "Trí tuệ nhân tạo": {
+      "ARRAY": 1
+    },
+    "Công nghệ phần mềm": {
+      "ARRAY": 1
+    },
+    "Củng cố kiến thức nền tảng": {
+      "ARRAY": 1
+    },
+    "Xây dựng dự án thực hành": {
+      "ARRAY": 1
+    },
+    "Nâng cao kỹ năng lập trình": {
+      "ARRAY": 1
+    },
+    "Chuẩn bị thực tập": {
+      "ARRAY": 2
+    },
+    "Chuẩn bị việc làm": {
+      "ARRAY": 2
+    },
+    "Phát triển phần mềm và Web": {
+      "ARRAY": 1
+    },
+    "Trí tuệ nhân tạo và Khoa học dữ liệu": {
+      "ARRAY": 1
+    },
+    "Mạng máy tính và An toàn thông tin": {
+      "ARRAY": 1
+    },
+    "Cơ sở dữ liệu và Hệ thống thông tin": {
+      "ARRAY": 1
+    },
+    "Kiểm thử và Công nghệ phần mềm": {
+      "ARRAY": 1
+    },
+    "T10": {
+      "OBJECT": 1
+    },
+    "T11": {
+      "OBJECT": 1
+    },
+    "T12": {
+      "OBJECT": 1
+    },
+    "Tiếng Anh chuyên ngành": {
+      "STR": 1,
+      "ARRAY": 1
+    },
+    "Tính toán nhiệt": {
+      "ARRAY": 1
+    },
+    "Đọc bản vẽ kỹ thuật": {
+      "ARRAY": 1
+    },
+    "Thiết kế HVAC": {
+      "ARRAY": 1
+    },
+    "Vận hành và bảo trì": {
+      "ARRAY": 1
+    },
+    "An toàn kỹ thuật": {
+      "ARRAY": 1
+    },
+    "Củng cố kiến thức cơ sở": {
+      "ARRAY": 1
+    },
+    "Nâng cao kỹ năng thực hành": {
+      "ARRAY": 1
+    },
+    "Học thiết kế và tính toán": {
+      "ARRAY": 1
+    },
+    "Điều hòa không khí và thông gió": {
+      "ARRAY": 1
+    },
+    "Hệ thống lạnh công nghiệp": {
+      "ARRAY": 1
+    },
+    "Thiết kế hệ thống HVAC": {
+      "ARRAY": 1
+    },
+    "Bảo trì và vận hành thiết bị": {
+      "ARRAY": 1
+    },
+    "Năng lượng và tiết kiệm năng lượng": {
+      "ARRAY": 1
+    }
+  },
+  "ROADMAP": {
+    "major_id": {
+      "STR": 4
+    },
+    "version": {
+      "STR": 4
+    },
+    "status": {
+      "STR": 4
+    },
+    "assessment_type": {
+      "STR": 4
+    },
+    "roadmaps": {
+      "OBJECT": 3
+    },
+    "IT01": {
+      "OBJECT": 1
+    },
+    "IT02": {
+      "OBJECT": 1
+    },
+    "IT03": {
+      "OBJECT": 1
+    },
+    "IT04": {
+      "OBJECT": 1
+    },
+    "IT05": {
+      "OBJECT": 1
+    },
+    "IT06": {
+      "OBJECT": 1
+    },
+    "IT07": {
+      "OBJECT": 1
+    },
+    "IT08": {
+      "OBJECT": 1
+    },
+    "IT09": {
+      "OBJECT": 1
+    },
+    "skill_name": {
+      "STR": 28
+    },
+    "durations": {
+      "OBJECT": 19
+    },
+    "4": {
+      "ARRAY": 19
+    },
+    "8": {
+      "ARRAY": 19
+    },
+    "12": {
+      "ARRAY": 19
+    },
+    "week": {
+      "INT": 492
+    },
+    "topic": {
+      "STR": 492
+    },
+    "phase": {
+      "INT": 432
+    },
+    "activity": {
+      "STR": 492
+    },
+    "deliverable": {
+      "STR": 492
+    },
+    "T01": {
+      "OBJECT": 2
+    },
+    "T02": {
+      "OBJECT": 2
+    },
+    "T03": {
+      "OBJECT": 2
+    },
+    "T04": {
+      "OBJECT": 2
+    },
+    "T05": {
+      "OBJECT": 2
+    },
+    "T06": {
+      "OBJECT": 2
+    },
+    "T07": {
+      "OBJECT": 2
+    },
+    "T08": {
+      "OBJECT": 2
+    },
+    "T09": {
+      "OBJECT": 2
+    },
+    "duration_weeks": {
+      "INT": 9
+    },
+    "weeks": {
+      "ARRAY": 9
+    },
+    "skill_id": {
+      "STR": 1
+    }
+  },
+  "CATALOG": {
+    "id": {
+      "STR": 40
+    },
+    "name": {
+      "STR": 40
+    },
+    "group": {
+      "STR": 40
+    },
+    "active": {
+      "BOOL": 40
+    }
+  },
+  "OTHER": {
+    "schema_name": {
+      "STR": 2
+    },
+    "version": {
+      "STR": 2
+    },
+    "description": {
+      "STR": 2
+    },
+    "columns": {
+      "ARRAY": 2
+    },
+    "allowed_majors": {
+      "ARRAY": 2
+    },
+    "allowed_sources": {
+      "ARRAY": 2
+    },
+    "allowed_consent": {
+      "ARRAY": 2
+    },
+    "numeric_ranges": {
+      "OBJECT": 2
+    },
+    "training_policy": {
+      "OBJECT": 2
+    },
+    "require_real_data": {
+      "BOOL": 2
+    },
+    "require_consent": {
+      "BOOL": 2
+    },
+    "exclude_synthetic": {
+      "BOOL": 2
+    },
+    "exclude_unknown": {
+      "BOOL": 2
+    },
+    "semester": {
+      "ARRAY": 2
+    },
+    "gpa_4": {
+      "ARRAY": 2
+    },
+    "credits_earned": {
+      "ARRAY": 2,
+      "STR": 1
+    },
+    "credits_expected": {
+      "ARRAY": 2,
+      "STR": 1
+    },
+    "study_hours_per_week": {
+      "ARRAY": 2
+    },
+    "attendance_rate": {
+      "ARRAY": 2
+    },
+    "allowed_academic_warning": {
+      "ARRAY": 1
+    },
+    "credit_definition": {
+      "OBJECT": 1
+    },
+    "date_format": {
+      "STR": 1
+    },
+    "risk_training_status": {
+      "STR": 1
+    },
+    "failed_courses": {
+      "ARRAY": 1
+    }
+  }
+}

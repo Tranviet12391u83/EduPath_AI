@@ -1,0 +1,38 @@
+{
+  "Stage": "FINAL02B2",
+  "Status": "FAIL",
+  "Passed": 4,
+  "Failed": 2,
+  "Total": 6,
+  "RealAuthentication": true,
+  "CredentialsExported": false,
+  "TokensExported": false,
+  "StudentRecordsExported": false,
+  "PageErrorCount": 0,
+  "Checks": [
+    {
+      "Check": "Advisor ID format",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Password supplied",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Production website HTTP 200",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Modern portal ready",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Real login HTTP 200",
+      "Status": "FAIL"
+    },
+    {
+      "Check": "Runtime completion: RuntimeError",
+      "Status": "FAIL"
+    }
+  ]
+}

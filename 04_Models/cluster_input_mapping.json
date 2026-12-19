@@ -1,0 +1,10 @@
+{
+    "admission_grade": "Admission grade",
+    "previous_qualification_grade": "Previous qualification (grade)",
+    "age_at_enrollment": "Age at enrollment",
+    "sem1_enrolled": "Curricular units 1st sem (enrolled)",
+    "sem1_evaluations": "Curricular units 1st sem (evaluations)",
+    "sem1_approved": "Curricular units 1st sem (approved)",
+    "sem1_grade": "Curricular units 1st sem (grade)",
+    "sem1_without_evaluations": "Curricular units 1st sem (without evaluations)"
+}

@@ -1,0 +1,8 @@
+/* EDUPATH AI SIDEBAR ROUTE ISOLATION V2352 FIX2 */
+
+html:not([data-ep-ai-route="active"])
+#ep-ai-shortcuts-v2348 {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}

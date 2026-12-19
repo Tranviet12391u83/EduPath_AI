@@ -1,0 +1,621 @@
+﻿===== FILE: js\eaut_spa_navigation.js =====
+(() => {
+    "use strict";
+
+    if (window.EduPathSPA) return;
+
+    const main = document.querySelector("main.eaut-container");
+    const nav = document.getElementById("epMainNav");
+
+    if (!main || !nav) {
+        console.error("[EduPath SPA] Main or nav missing");
+        return;
+    }
+
+    const pages = [
+        "home", "profile", "analysis",
+        "roadmap", "progress", "about"
+    ];
+
+    const byId = id => document.getElementById(id);
+    const children = [...main.children];
+
+    // Keep existing DOM positions and hidden states.
+    const groups = {
+        home: [
+            byId("home"),
+            byId("personalDashboardSection")
+        ],
+        profile: [
+            byId("studentProfileSection"),
+            byId("profileUpdateActions"),
+            byId("profileUpdateSection")
+        ],
+        analysis: [
+            children.find(el =>
+                !el.id &&
+                el.tagName === "SECTION" &&
+                el.querySelector("h1,h2,h3")?.textContent
+                    .includes("Chọn ngành học")
+            ),
+            byId("thermalAssessment"),
+            byId("itAssessment")
+        ],
+        roadmap: [
+            byId("thermalRoadmapResult"),
+            byId("itRoadmapResult")
+        ]
+    };
+
+    // 21E.1M.5D.2: Move existing assessments to Roadmap.
+    // Analysis AI becomes a separate page for future AI modules.
+    groups.roadmap = [
+        ...groups.analysis,
+        ...groups.roadmap
+    ];
+    groups.analysis = [];
+
+    // 21E.1M.5D.3A - New AI Analysis page
+    const aiSection = document.createElement("section");
+    aiSection.id = "epAIAnalysisPage";
+    aiSection.className = "eaut-card";
+    aiSection.dataset.epPage = "analysis";
+
+    aiSection.innerHTML = `
+        <div style="margin-bottom:24px">
+            <h2>Phân tích năng lực học tập</h2>
+            <p>
+                Đánh giá học thuật, dự báo AI,
+                phân tích kỹ năng và đề xuất cải thiện.
+            </p>
+        </div>
+
+        <div class="ep-ai-feature-grid">
+            <article class="ep-ai-feature-card">
+                <h3>Đánh giá sinh viên</h3>
+                <p>
+                    Phân tích thông tin học tập,
+                    điểm số và kết quả học thuật.
+                </p>
+            </article>
+
+            <article class="ep-ai-feature-card">
+                <h3>Dự báo khả năng học tập</h3>
+                <p>
+                    Risk Prediction và
+                    K-Means Student Clustering.
+                </p>
+            </article>
+
+            <article class="ep-ai-feature-card">
+                <h3>Skill Gap Analysis</h3>
+                <p>
+                    Xác định kiến thức và kỹ năng
+                    cần cải thiện.
+                </p>
+            </article>
+
+            <article class="ep-ai-feature-card">
+                <h3>Đề xuất cá nhân hóa</h3>
+                <p>
+                    Decision Engine hỗ trợ
+                    xây dựng kế hoạch cải thiện.
+                </p>
+            </article>
+        </div>
+    `;
+
+    const aiStyle = document.createElement("style");
+    aiStyle.id = "epAIAnalysisStyle";
+    aiStyle.textContent = `
+        .ep-ai-feature-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .ep-ai-feature-card {
+            border: 1px solid
+                var(--ep-border, rgba(130,140,170,.25));
+            border-radius: 18px;
+            padding: 22px;
+            background: rgba(130,140,170,.06);
+        }
+
+        .ep-ai-feature-card h3 {
+            margin: 0 0 12px;
+            font-size: 17px;
+        }
+
+        .ep-ai-feature-card p {
+            margin: 0;
+            line-height: 1.65;
+        }
+
+        @media (max-width: 700px) {
+            .ep-ai-feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    `;
+
+    document.head.appendChild(aiStyle);
+    main.appendChild(aiSection);
+    const owned = new Map();
+
+    for (const [page, elements] of Object.entries(groups)) {
+        for (const el of elements) {
+            if (el) owned.set(el, page);
+        }
+    }
+
+    if (owned.size !== 10) {
+        console.error(
+            "[EduPath SPA] Unexpected section mapping:",
+            owned.size
+        );
+        return;
+    }
+
+    // CSS hides pages without touching HTML hidden attributes.
+    for (const [el, page] of owned) {
+        el.dataset.epPage = page;
+    }
+
+    // Placeholder pages; can be replaced with real content later.
+    const placeholders = {
+        progress: {
+            title: "Tiến độ học tập",
+            description: "Trang Tiến độ đang được hoàn thiện."
+        },
+        about: {
+            title: "Giới thiệu EduPath AI",
+            description: "Trang Giới thiệu đang được hoàn thiện."
+        }
+    };
+
+    for (const [page, content] of Object.entries(placeholders)) {
+        const section = document.createElement("section");
+        section.className = "eaut-card ep-spa-placeholder";
+        section.dataset.epPage = page;
+
+        const heading = document.createElement("h2");
+        heading.textContent = content.title;
+
+        const description = document.createElement("p");
+        description.textContent = content.description;
+
+        section.append(heading, description);
+        main.appendChild(section);
+    }
+
+    function navigate(page, updateHistory = true) {
+        if (!pages.includes(page)) page = "home";
+
+        main.dataset.epActivePage = page;
+
+        nav.querySelectorAll("a[data-page]").forEach(link => {
+            if (link.dataset.page === page) {
+                link.setAttribute("aria-current", "page");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+
+        if (updateHistory && location.hash !== "#" + page) {
+            history.pushState(null, "", "#" + page);
+        }
+
+        window.scrollTo(0, 0);
+        return page;
+    }
+
+    nav.addEventListener("click", event => {
+        const link = event.target.closest("a[data-page]");
+
+        if (!link || !nav.contains(link)) return;
+
+        event.preventDefault();
+        navigate(link.dataset.page);
+    });
+
+    window.addEventListener("popstate", () => {
+        navigate(location.hash.slice(1), false);
+    });
+
+    window.addEventListener("hashchange", () => {
+        navigate(location.hash.slice(1), false);
+    });
+
+    window.EduPathSPA = {
+        navigate,
+        getCurrentPage: () => main.dataset.epActivePage,
+        pages: [...pages]
+    };
+
+    navigate(location.hash.slice(1), false);
+
+    console.log("[EduPath SPA] READY: 6 pages");
+})();
+
+===== FILE: css\ios_navigation.css =====
+/*
+ EduPath AI — Modern iOS Horizontal Navigation
+ Step 58.2B.2
+ Loaded AFTER style.css and ios_theme.css.
+*/
+
+html {
+    scroll-padding-top: 145px;
+}
+
+body {
+    background: var(--ios-bg, #f5f7fb);
+}
+
+.app-layout {
+    min-height: 100vh;
+}
+
+/* Convert existing sidebar into horizontal header */
+.sidebar {
+    position: sticky;
+    top: 12px;
+    inset: auto;
+    width: auto;
+    max-width: 1440px;
+    min-height: auto;
+    margin: 12px auto 0;
+    padding: 12px 22px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    background: rgba(255,255,255,0.97);
+    color: #172033;
+
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 8px 30px rgba(25,45,80,0.07);
+
+    z-index: 100;
+}
+
+/* Brand on the left */
+.sidebar .brand {
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.sidebar .brand-icon {
+    background: #3478f6;
+    border-radius: 15px;
+    color: white;
+}
+
+.sidebar .brand h1 {
+    color: #172033;
+    font-size: 20px;
+}
+
+.sidebar .brand span {
+    color: #718096;
+}
+
+/* Horizontal navigation */
+.sidebar .nav-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 5px;
+    min-width: 0;
+}
+
+.sidebar .nav-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    flex-shrink: 0;
+    padding: 11px 13px;
+
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #66758a;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition:
+        background 200ms ease,
+        color 200ms ease,
+        transform 200ms ease;
+}
+
+.sidebar .nav-item:hover {
+    background: #edf3ff;
+    color: #3478f6;
+}
+
+.sidebar .nav-item.active {
+    background: #e8f0ff;
+    color: #245fd3;
+}
+
+.sidebar .nav-item:focus-visible {
+    outline: 3px solid rgba(52,120,246,0.28);
+    outline-offset: 2px;
+}
+
+/* Small status area on the right */
+.sidebar .sidebar-footer {
+    margin: 0;
+    padding: 0 0 0 16px;
+    border-top: 0;
+    border-left: 1px solid #e8edf4;
+    flex-shrink: 0;
+}
+
+.sidebar .sidebar-footer span {
+    color: #172033;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sidebar .sidebar-footer small {
+    color: #718096;
+}
+
+/* Remove old sidebar offset */
+.main-content {
+    margin-left: 0;
+    max-width: 1440px;
+    margin-right: auto;
+    padding: 0 24px 60px;
+}
+
+/* Preserve existing content and API elements */
+.main-content .topbar {
+    min-height: 95px;
+}
+
+/* Tablet: allow horizontal scrolling of navigation */
+@media (max-width: 1100px) {
+    .sidebar {
+        margin-left: 12px;
+        margin-right: 12px;
+        flex-wrap: wrap;
+    }
+
+    .sidebar .nav-menu {
+        order: 3;
+        flex: 0 0 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 4px 0;
+        scrollbar-width: thin;
+    }
+
+    .sidebar .sidebar-footer {
+        margin-left: auto;
+    }
+
+    .main-content {
+        padding: 0 20px 50px;
+    }
+}
+
+/* Mobile: override old CSS hiding the sidebar */
+@media (max-width: 720px) {
+    html {
+        scroll-padding-top: 180px;
+    }
+
+    .sidebar {
+        display: flex;
+        top: 6px;
+        margin: 6px 8px 0;
+        padding: 12px;
+        gap: 10px;
+        border-radius: 20px;
+    }
+
+    .sidebar .brand h1 {
+        font-size: 17px;
+    }
+
+    .sidebar .brand span {
+        font-size: 10px;
+    }
+
+    .sidebar .brand-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .sidebar .sidebar-footer {
+        display: none;
+    }
+
+    .sidebar .nav-menu {
+        width: 100%;
+        gap: 4px;
+    }
+
+    .sidebar .nav-item {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 16px 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-item {
+        transition: none;
+    }
+}
+
+/* =========================================
+   STEP 58.3B - HOME RETURN LINK
+   ========================================= */
+
+.sidebar .home-return-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    flex-shrink: 0;
+    padding: 11px 14px;
+
+    background: #f0f5ff;
+    color: #3478f6;
+
+    border: 1px solid #dbe6fb;
+    border-radius: 999px;
+
+    font-size: 13px;
+    font-weight: 700;
+    line-height: normal;
+    white-space: nowrap;
+    text-decoration: none;
+
+    transition:
+        background 200ms ease,
+        color 200ms ease;
+}
+
+.sidebar .home-return-link:hover {
+    background: #3478f6;
+    color: #ffffff;
+}
+
+.sidebar .home-return-link:focus-visible {
+    outline: 3px solid rgba(52,120,246,0.35);
+    outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+    .sidebar .home-return-link {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .home-return-link {
+        transition: none;
+    }
+}
+
+===== FILE: js\eaut_dashboard_controller.js =====
+(function () {
+    "use strict";
+
+    const DashboardController = {
+        getCurrentMajor() {
+            const profileAPI = window.EduPathStudentProfile;
+
+            if (!profileAPI ||
+                typeof profileAPI.load !== "function") {
+                return null;
+            }
+
+            const profile = profileAPI.load();
+
+            if (!profile ||
+                !["IT", "THERMAL"].includes(profile.major)) {
+                return null;
+            }
+
+            return profile.major;
+        },
+
+        getDashboardData() {
+            const major = this.getCurrentMajor();
+
+            if (!major) {
+                return {
+                    status: "NO_PROFILE",
+                    major: null,
+                    summary: null
+                };
+            }
+
+            const summaryAPI =
+                window.EduPathProgressSummary;
+
+            if (!summaryAPI ||
+                typeof summaryAPI.summarize !== "function") {
+                return {
+                    status: "SUMMARY_UNAVAILABLE",
+                    major,
+                    summary: null
+                };
+            }
+
+            let summary;
+
+            try {
+                summary = summaryAPI.summarize(major);
+            } catch (error) {
+                console.error(
+                    "[EduPath Dashboard]",
+                    error
+                );
+
+                return {
+                    status: "SUMMARY_ERROR",
+                    major,
+                    summary: null
+                };
+            }
+
+            if (!summary || summary.major !== major) {
+                return {
+                    status: "NO_ROADMAP",
+                    major,
+                    summary: null
+                };
+            }
+
+            return {
+                status: "READY",
+                major,
+                summary: {
+                    planId: summary.planId,
+                    total: summary.total,
+                    completed: summary.completed,
+                    remaining: summary.remaining,
+                    percent: summary.percent,
+                    nextWeek: summary.nextWeek,
+                    weeks: summary.weeks,
+                    savedAt: summary.savedAt
+                }
+            };
+        },
+
+        getStatus() {
+            return this.getDashboardData().status;
+        }
+    };
+
+    window.EduPathDashboardController =
+        DashboardController;
+})();
+

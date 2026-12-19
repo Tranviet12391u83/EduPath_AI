@@ -1,0 +1,68 @@
+{
+  "tool": "EDUPATH_1I8_INTEGRATION_AUDIT",
+  "timestamp": "2026-11-14T02:43:52.374053+07:00",
+  "root": "D:\\EduPath_AI",
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 1
+  },
+  "checks": [
+    {
+      "name": "No duplicated asset references",
+      "status": "PASS",
+      "details": "No duplicates"
+    },
+    {
+      "name": "All local assets exist",
+      "status": "PASS",
+      "details": "62 local asset references found"
+    },
+    {
+      "name": "Learning Analytics installed",
+      "status": "PASS",
+      "details": "references=1, file_exists=True"
+    },
+    {
+      "name": "Skill Overview installed",
+      "status": "PASS",
+      "details": "references=1, file_exists=True"
+    },
+    {
+      "name": "Skill Gap installed",
+      "status": "PASS",
+      "details": "references=1, file_exists=True"
+    },
+    {
+      "name": "Recommendations installed",
+      "status": "PASS",
+      "details": "references=1, file_exists=True"
+    },
+    {
+      "name": "Module loading order",
+      "status": "PASS",
+      "details": "Found order: ['js/eaut_learning_analytics_v1.js', 'js/eaut_skill_overview_v1.js', 'js/eaut_skill_gap_v1.js', 'js/eaut_learning_recommendations_v1.js']"
+    },
+    {
+      "name": "css/eaut_skill_overview_v1.css",
+      "status": "PASS",
+      "details": "CSS reference and file"
+    },
+    {
+      "name": "css/eaut_skill_gap_v1.css",
+      "status": "PASS",
+      "details": "CSS reference and file"
+    },
+    {
+      "name": "css/eaut_learning_recommendations_v1.css",
+      "status": "PASS",
+      "details": "CSS reference and file"
+    },
+    {
+      "name": "JavaScript syntax validation",
+      "status": "SKIP",
+      "details": "Node.js unavailable; syntax NOT verified. Install Node.js later for full audit."
+    }
+  ],
+  "note": "Static audit only. Browser interaction, theme, roadmap syncing and responsiveness require separate manual verification. No project files were modified."
+}

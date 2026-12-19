@@ -1,0 +1,2840 @@
+﻿[
+    {
+        "Module":  "eaut_profile_catalog_v25.js",
+        "Category":  "MajorScope",
+        "Line":  1416,
+        "Text":  "function getMajorId(value) {"
+    },
+    {
+        "Module":  "eaut_profile_catalog_v25.js",
+        "Category":  "MajorScope",
+        "Line":  1458,
+        "Text":  "getMajorId,"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  7,
+        "Text":  "function activeStudentId() {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "Authentication",
+        "Line":  8,
+        "Text":  "const id = sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  8,
+        "Text":  "const id = sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  9,
+        "Text":  "\"edupath_active_student_v1\""
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  14,
+        "Text":  "function scopedKey(prefix, suffix) {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  15,
+        "Text":  "const id = activeStudentId();"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  34,
+        "Text":  "function validStudentId(studentId) {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  35,
+        "Text":  "return typeof studentId === \"string\" \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  36,
+        "Text":  "studentId.trim().length \u003e 0 \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  37,
+        "Text":  "studentId.trim().length \u003c= 100;"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  46,
+        "Text":  "validStudentId(profile.studentId) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "MajorScope",
+        "Line":  47,
+        "Text":  "validMajor(profile.major)"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  53,
+        "Text":  "const raw = localStorage.getItem(scopedKey(KEY, \"profile\"));"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  72,
+        "Text":  "function create(studentId, major) {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  73,
+        "Text":  "if (!activeStudentId() || hasProfile()) return false;"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  75,
+        "Text":  "if (!validStudentId(studentId) ||"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  77,
+        "Text":  "studentId.trim() !== activeStudentId()) {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  83,
+        "Text":  "studentId: studentId.trim(),"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  90,
+        "Text":  "localStorage.setItem("
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  91,
+        "Text":  "scopedKey(KEY, \"profile\"),"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "MajorScope",
+        "Line":  101,
+        "Text":  "function updateMajor(newMajor) {"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "AccountScope",
+        "Line":  102,
+        "Text":  "if (!activeStudentId() || !validMajor(newMajor)) return false;"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  115,
+        "Text":  "localStorage.setItem("
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "StorageAccess",
+        "Line":  116,
+        "Text":  "scopedKey(KEY, \"profile\"),"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "MajorScope",
+        "Line":  128,
+        "Text":  "return profile ? profile.major : null;"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "ProfileAccess",
+        "Line":  131,
+        "Text":  "window.EduPathStudentProfile = Object.freeze({"
+    },
+    {
+        "Module":  "eaut_student_profile.js",
+        "Category":  "MajorScope",
+        "Line":  135,
+        "Text":  "updateMajor,"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "Lifecycle",
+        "Line":  5,
+        "Text":  "function render(container, options = {}) {"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "ProfileAccess",
+        "Line":  6,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "AccountScope",
+        "Line":  43,
+        "Text":  "\"Mã sinh viên: \" + profile.studentId +"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "MajorScope",
+        "Line":  44,
+        "Text":  "\" | Chuyên ngành chính: \" + profile.major;"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "MajorScope",
+        "Line":  51,
+        "Text":  "major: profile.major"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "EventListener",
+        "Line":  114,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "AccountScope",
+        "Line":  117,
+        "Text":  "const studentId = idInput.value.trim();"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "AccountScope",
+        "Line":  120,
+        "Text":  "if (!studentId || !major) {"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "AccountScope",
+        "Line":  126,
+        "Text":  "if (!manager.create(studentId, major)) {"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "Lifecycle",
+        "Line":  132,
+        "Text":  "render(container, options);"
+    },
+    {
+        "Module":  "eaut_profile_ui.js",
+        "Category":  "Lifecycle",
+        "Line":  148,
+        "Text":  "render"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "Lifecycle",
+        "Line":  5,
+        "Text":  "function render(container, options = {}) {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "ProfileAccess",
+        "Line":  6,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  12,
+        "Text":  "typeof manager.updateMajor !== \"function\""
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  53,
+        "Text":  "\"Chuyên ngành hiện tại: \" + profile.major;"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  70,
+        "Text":  "if (major.id === profile.major) continue;"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "EventListener",
+        "Line":  94,
+        "Text":  "cancel.addEventListener(\"click\", () =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "EventListener",
+        "Line":  100,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  105,
+        "Text":  "if (!newMajor || newMajor === profile.major) {"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  120,
+        "Text":  "profile.major + \" sang \" + newMajor + \"?\\n\\n\" +"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  126,
+        "Text":  "const updated = manager.updateMajor(newMajor);"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "MajorScope",
+        "Line":  150,
+        "Text":  "currentMajor: profile.major"
+    },
+    {
+        "Module":  "eaut_profile_update.js",
+        "Category":  "Lifecycle",
+        "Line":  155,
+        "Text":  "render"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Initialization",
+        "Line":  5,
+        "Text":  "function initialize(options = {}) {"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "ProfileAccess",
+        "Line":  6,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Lifecycle",
+        "Line":  69,
+        "Text":  "const result = updateUI.render("
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Lifecycle",
+        "Line":  81,
+        "Text":  "profileUI.render("
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Lifecycle",
+        "Line":  92,
+        "Text":  "typeof dashboardUI.render === \"function\""
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Lifecycle",
+        "Line":  95,
+        "Text":  "dashboardUI.render();"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "EventListener",
+        "Line":  128,
+        "Text":  "button.addEventListener(\"click\", showUpdate);"
+    },
+    {
+        "Module":  "eaut_profile_update_controller.js",
+        "Category":  "Initialization",
+        "Line":  147,
+        "Text":  "initialize"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "ProfileAccess",
+        "Line":  6,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "MajorScope",
+        "Line":  7,
+        "Text":  "const select = document.getElementById(\"majorSelect\");"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "MajorScope",
+        "Line":  28,
+        "Text":  "item =\u003e item.value === profile.major"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "MajorScope",
+        "Line":  38,
+        "Text":  "select.value = profile.major;"
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "EventDispatch",
+        "Line":  41,
+        "Text":  "select.dispatchEvent("
+    },
+    {
+        "Module":  "eaut_profile_controller.js",
+        "Category":  "MajorScope",
+        "Line":  53,
+        "Text":  "major: profile.major"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  25,
+        "Text":  "const STUDENT = \u0027edupath_active_student_v1\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  28,
+        "Text":  "const NAME = \u0027edupath_student_identity_v1:\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventDispatch",
+        "Line":  127,
+        "Text":  "window.dispatchEvent(new Event(\u0027eaut:programs-loaded\u0027));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "MajorScope",
+        "Line":  142,
+        "Text":  "profileCatalog?.getMajorId?.(previous)"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  285,
+        "Text":  "let shareServerStudentId = null;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  306,
+        "Text":  "let advisorRefreshing = false;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  372,
+        "Text":  "const id = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  372,
+        "Text":  "const id = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  384,
+        "Text":  "const value = localStorage.getItem(COHORT + id) || \u0027\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  396,
+        "Text":  "try { return JSON.parse(localStorage.getItem(NAME + id) || \u0027{}\u0027).name || \u0027Sinh viên\u0027; }"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  558,
+        "Text":  "button.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  738,
+        "Text":  "advisorGuard.disconnect();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  780,
+        "Text":  "advisorGuard = new MutationObserver(enforceAdvisorView);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  855,
+        "Text":  "function renderHeader() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  870,
+        "Text":  "const logout = el(\u0027button\u0027, \u0027Đăng xuất cố vấn\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  873,
+        "Text":  "logout.type = \u0027button\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  876,
+        "Text":  "logout.addEventListener(\u0027click\u0027, advisorLogout);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  876,
+        "Text":  "logout.addEventListener(\u0027click\u0027, advisorLogout);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  879,
+        "Text":  "header.append(info, logout);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "ProfileAccess",
+        "Line":  894,
+        "Text":  "const profile = window.EduPathStudentProfile?.load();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  897,
+        "Text":  "if (!profile || profile.studentId !== id) return;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "MajorScope",
+        "Line":  909,
+        "Text":  "el(\u0027span\u0027, id + \u0027 · \u0027 + (majors[profile.major] || profile.major) +"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  918,
+        "Text":  "const logout = el(\u0027button\u0027, \u0027Thoát hồ sơ\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  921,
+        "Text":  "logout.type = \u0027button\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  924,
+        "Text":  "logout.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  924,
+        "Text":  "logout.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  927,
+        "Text":  "sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  927,
+        "Text":  "sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "RouteChange",
+        "Line":  930,
+        "Text":  "location.hash = \u0027#profile\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  939,
+        "Text":  "header.append(info, logout);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  951,
+        "Text":  "const previous = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  951,
+        "Text":  "const previous = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  954,
+        "Text":  "sessionStorage.setItem(STUDENT, id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  954,
+        "Text":  "sessionStorage.setItem(STUDENT, id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "ProfileAccess",
+        "Line":  957,
+        "Text":  "const existing = window.EduPathStudentProfile?.load();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  960,
+        "Text":  "if (previous === null) sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  960,
+        "Text":  "if (previous === null) sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  963,
+        "Text":  "else sessionStorage.setItem(STUDENT, previous);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  963,
+        "Text":  "else sessionStorage.setItem(STUDENT, previous);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  966,
+        "Text":  "const saved = localStorage.getItem(NAME + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  978,
+        "Text":  "if (oldName \u0026\u0026 oldName !== name \u0026\u0026 !localStorage.getItem(DEVICE + id)) return \u0027Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  990,
+        "Text":  "async function registerStudent() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "MajorScope",
+        "Line":  1012,
+        "Text":  "profileCatalog?.getMajorId?.(majorInput.value)"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1046,
+        "Text":  "try { localStorage.setItem(probe, \u0027ok\u0027); localStorage.removeItem(probe); }"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1064,
+        "Text":  "const device = localStorage.getItem(DEVICE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  1067,
+        "Text":  "const data = await jsonPost(\u0027/api/simple/students/register\u0027, {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1070,
+        "Text":  "student_id: id, full_name: name, major, cohort: year,"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1085,
+        "Text":  "localStorage.setItem(DEVICE + id, token);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  1088,
+        "Text":  "const previous = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1088,
+        "Text":  "const previous = sessionStorage.getItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  1091,
+        "Text":  "sessionStorage.setItem(STUDENT, id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1091,
+        "Text":  "sessionStorage.setItem(STUDENT, id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "ProfileAccess",
+        "Line":  1094,
+        "Text":  "const existing = window.EduPathStudentProfile?.load();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "ProfileAccess",
+        "Line":  1097,
+        "Text":  "if (!existing \u0026\u0026 !window.EduPathStudentProfile?.create(id, major)) {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  1100,
+        "Text":  "if (previous === null) sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1100,
+        "Text":  "if (previous === null) sessionStorage.removeItem(STUDENT);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  1103,
+        "Text":  "else sessionStorage.setItem(STUDENT, previous);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1103,
+        "Text":  "else sessionStorage.setItem(STUDENT, previous);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1112,
+        "Text":  "localStorage.setItem(NAME + id, JSON.stringify({name}));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1115,
+        "Text":  "localStorage.setItem(COHORT + id, \u0027K\u0027 + year);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "RouteChange",
+        "Line":  1121,
+        "Text":  "location.hash = \u0027#profile\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1190,
+        "Text":  "localStorage.setItem("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1217,
+        "Text":  "function refreshStudentShareStatus() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1223,
+        "Text":  "const device = id \u0026\u0026 localStorage.getItem(DEVICE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1250,
+        "Text":  "shareServerStudentId = id;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1271,
+        "Text":  "student_id: id,"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1334,
+        "Text":  "localStorage.setItem(SHARE + id, \u00271\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1340,
+        "Text":  "localStorage.removeItem(SHARE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1373,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1454,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1514,
+        "Text":  "const device = localStorage.getItem(DEVICE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1547,
+        "Text":  "shareServerStudentId = id;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1559,
+        "Text":  "student_id: id, device_token: device, ...summary"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1571,
+        "Text":  "localStorage.setItem(SHARE + id, \u00271\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1598,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1607,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1628,
+        "Text":  "shareServerStudentId = id;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1634,
+        "Text":  "const device = localStorage.getItem(DEVICE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1640,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1655,
+        "Text":  "await jsonPost(\u0027/api/simple/students/progress/stop\u0027, {student_id: id, device_token: device});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  1664,
+        "Text":  "localStorage.removeItem(SHARE + id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1685,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1694,
+        "Text":  "function renderProfileExtras() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1705,
+        "Text":  "shareServerStudentId === id \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  1788,
+        "Text":  "start.addEventListener(\u0027click\u0027, async () =\u003e { await syncProgress(id, true); renderProfileExtras(); });"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  1788,
+        "Text":  "start.addEventListener(\u0027click\u0027, async () =\u003e { await syncProgress(id, true); renderProfileExtras(); });"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  1797,
+        "Text":  "stop.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  1863,
+        "Text":  "overview.append(el(\u0027strong\u0027, shareServerStudentId === id \u0026\u0026 shareServerState !== null"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  2007,
+        "Text":  "message.textContent = !localStorage.getItem(DEVICE + id)"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  2013,
+        "Text":  ": localStorage.getItem(SHARE + id) === \u00271\u0027"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2088,
+        "Text":  "function renderAdvisor() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2109,
+        "Text":  "const restoreRefreshFocus ="
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2118,
+        "Text":  "document.activeElement.dataset.epRefresh === \u00271\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "MajorScope",
+        "Line":  2282,
+        "Text":  "profileCatalog?.getMajorId?.(advisorMajor)"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2309,
+        "Text":  "window.addEventListener("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2345,
+        "Text":  "const refresh = el(\u0027button\u0027, \u0027Làm mới\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2348,
+        "Text":  "refresh.type = \u0027button\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2351,
+        "Text":  "refresh.dataset.epRefresh = \u00271\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2354,
+        "Text":  "refresh.addEventListener(\u0027click\u0027, refreshAdvisor);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2354,
+        "Text":  "refresh.addEventListener(\u0027click\u0027, refreshAdvisor);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2366,
+        "Text":  "reset.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2396,
+        "Text":  "tools.append(search, filter, cohortFilter, majorFilter, order, refresh, reset);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2516,
+        "Text":  "detail.textContent = s.full_name + \u0027 (\u0027 + s.student_id + \u0027) — \u0027 + riskDetails(s) +"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2552,
+        "Text":  "const content = [s.student_id, s.full_name, advisorMajorName(s.major), \u0027K\u0027 + s.cohort]"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2618,
+        "Text":  "String(s.student_id) === advisorSelectedId ? \u0027true\u0027 : \u0027false\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2621,
+        "Text":  "[s.student_id, s.full_name, advisorMajorName(s.major), \u0027K\u0027 + s.cohort,"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2636,
+        "Text":  "advisorSelectedId = String(s.student_id);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2657,
+        "Text":  "row.addEventListener(\u0027click\u0027, select);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2660,
+        "Text":  "row.addEventListener(\u0027keydown\u0027, e =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2678,
+        "Text":  "s =\u003e String(s.student_id) === advisorSelectedId"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2726,
+        "Text":  "el(\u0027strong\u0027, s.full_name + \u0027 · \u0027 + s.student_id),"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2753,
+        "Text":  "search.addEventListener(\u0027input\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2756,
+        "Text":  "filter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2759,
+        "Text":  "cohortFilter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2762,
+        "Text":  "majorFilter.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  2765,
+        "Text":  "order.addEventListener(\u0027change\u0027, draw);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2810,
+        "Text":  "if (restoreRefreshFocus) {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2813,
+        "Text":  "refresh.focus({preventScroll: true});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2831,
+        "Text":  "async function refreshAdvisor() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2834,
+        "Text":  "if (!advisorToken || advisorRefreshing) return;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2840,
+        "Text":  "advisorRefreshing = true;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2852,
+        "Text":  "\u0027[data-ep-refresh=\"1\"]\u0027"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  2930,
+        "Text":  "s =\u003e String(s.student_id) === advisorSelectedId"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  2945,
+        "Text":  "renderAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3029,
+        "Text":  "renderHeader();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3059,
+        "Text":  "renderAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3080,
+        "Text":  "advisorRefreshing = false;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3089,
+        "Text":  "\u0027[data-ep-refresh=\"1\"]\u0027"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3116,
+        "Text":  "async function loginAdvisor() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3149,
+        "Text":  "const login = await jsonPost(\u0027/api/k14/auth/login\u0027, {user_id: id, password: pass.value});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3155,
+        "Text":  "if (login.role !== \u0027advisor\u0027 || !login.access_token) {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3158,
+        "Text":  "if (login.access_token) await jsonPost(\u0027/api/k14/auth/logout\u0027, {}, login.access_token).catch(() =\u003e {});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3170,
+        "Text":  "headers: {Authorization: \u0027Bearer \u0027 + login.access_token}"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3179,
+        "Text":  "await jsonPost(\u0027/api/k14/auth/logout\u0027, {}, login.access_token).catch(() =\u003e {});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3188,
+        "Text":  "advisorToken = login.access_token;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "RouteChange",
+        "Line":  3197,
+        "Text":  "location.hash = \u0027#profile\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3200,
+        "Text":  "renderHeader();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3203,
+        "Text":  "await refreshAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3218,
+        "Text":  "async function advisorLogout() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "RouteChange",
+        "Line":  3254,
+        "Text":  "location.hash = \u0027#profile\u0027;"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3257,
+        "Text":  "renderHeader();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3266,
+        "Text":  "try { await jsonPost(\u0027/api/k14/auth/logout\u0027, {}, token); }"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3287,
+        "Text":  "form.addEventListener(\u0027submit\u0027, event =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3296,
+        "Text":  "if (role === \u0027student\u0027) registerStudent();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3299,
+        "Text":  "else if (role === \u0027advisor\u0027) loginAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  3329,
+        "Text":  "shareServerStudentId !== id ||"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  3359,
+        "Text":  "syncTimer = setTimeout(() =\u003e { syncTimer = null; syncProgress(id, false); }, 650);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3365,
+        "Text":  "window.addEventListener(\u0027edupath:progress-updated\u0027, onProgressUpdated);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3368,
+        "Text":  "window.addEventListener(\u0027edupath:progress-updated\u0027, renderProfileExtras);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3368,
+        "Text":  "window.addEventListener(\u0027edupath:progress-updated\u0027, renderProfileExtras);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3371,
+        "Text":  "function afterRender() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3377,
+        "Text":  "renderHeader();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3380,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  3386,
+        "Text":  "if (id \u0026\u0026 localStorage.getItem(DEVICE + id)) {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "AccountScope",
+        "Line":  3387,
+        "Text":  "if (shareServerStudentId !== id || shareServerState === null) {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3397,
+        "Text":  "refreshStudentShareStatus();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Initialization",
+        "Line":  3406,
+        "Text":  "function init() {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Authentication",
+        "Line":  3412,
+        "Text":  "sessionStorage.removeItem(\u0027edupath_advisor_demo_v1\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "StorageAccess",
+        "Line":  3412,
+        "Text":  "sessionStorage.removeItem(\u0027edupath_advisor_demo_v1\u0027);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3415,
+        "Text":  "afterRender();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3418,
+        "Text":  "setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  3418,
+        "Text":  "setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3421,
+        "Text":  "window.addEventListener(\u0027hashchange\u0027, () =\u003e setTimeout(renderProfileExtras, 0));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3421,
+        "Text":  "window.addEventListener(\u0027hashchange\u0027, () =\u003e setTimeout(renderProfileExtras, 0));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  3421,
+        "Text":  "window.addEventListener(\u0027hashchange\u0027, () =\u003e setTimeout(renderProfileExtras, 0));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "RouteChange",
+        "Line":  3421,
+        "Text":  "window.addEventListener(\u0027hashchange\u0027, () =\u003e setTimeout(renderProfileExtras, 0));"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3466,
+        "Text":  "refreshAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3475,
+        "Text":  "refreshStudentShareStatus();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3487,
+        "Text":  "window.addEventListener(\u0027focus\u0027, syncVisibleView);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3493,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3508,
+        "Text":  "window.addEventListener(\u0027storage\u0027, event =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3544,
+        "Text":  "refreshAdvisor();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3564,
+        "Text":  "renderProfileExtras();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3589,
+        "Text":  "shareStatusTask.finally(refreshStudentShareStatus);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3595,
+        "Text":  "refreshStudentShareStatus();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  3613,
+        "Text":  "setInterval(syncVisibleView, 30000);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3616,
+        "Text":  "document.addEventListener(\u0027click\u0027, () =\u003e {"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3628,
+        "Text":  "setTimeout(renderProfileExtras, 0);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "TimerObserver",
+        "Line":  3628,
+        "Text":  "setTimeout(renderProfileExtras, 0);"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Initialization",
+        "Line":  3640,
+        "Text":  "if (document.readyState === \u0027loading\u0027) document.addEventListener(\u0027DOMContentLoaded\u0027, init, {once: true});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "EventListener",
+        "Line":  3640,
+        "Text":  "if (document.readyState === \u0027loading\u0027) document.addEventListener(\u0027DOMContentLoaded\u0027, init, {once: true});"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Initialization",
+        "Line":  3643,
+        "Text":  "else init();"
+    },
+    {
+        "Module":  "eaut_simple_portal_v1.js",
+        "Category":  "Lifecycle",
+        "Line":  3646,
+        "Text":  "window.EduPathSimplePortalV1 = Object.freeze({refresh: afterRender});"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "ProfileAccess",
+        "Line":  4,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  5,
+        "Text":  "const section = document.getElementById(\"academicSection\");"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  82,
+        "Text":  "getCanonicalSkills(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  84,
+        "Text":  "const item = catalog?.getMajor?.(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  104,
+        "Text":  "getSkillContract(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  106,
+        "Text":  "const item = catalog?.getMajor?.(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  137,
+        "Text":  "majorId: item.id,"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  196,
+        "Text":  "getSkills(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  197,
+        "Text":  "return (subjects[majorId] || []).map("
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  202,
+        "Text":  "getMajorName(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  203,
+        "Text":  "return names[majorId] || null;"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AccountScope",
+        "Line":  211,
+        "Text":  "encodeURIComponent(profile.studentId) +"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  216,
+        "Text":  "panel.id = \"epStudentAcademicForm\";"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  236,
+        "Text":  "\u003cform id=\"epStudentAcademicDataForm\"\u003e"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  289,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "StorageAccess",
+        "Line":  333,
+        "Text":  "const raw = localStorage.getItem(key);"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AccountScope",
+        "Line":  342,
+        "Text":  "saved.studentId === profile.studentId"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "Lifecycle",
+        "Line":  369,
+        "Text":  "console.warn(\"Cannot restore academic form:\", error);"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "EventListener",
+        "Line":  372,
+        "Text":  "form.addEventListener(\"submit\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AccountScope",
+        "Line":  383,
+        "Text":  "currentProfile.studentId !== profile.studentId ||"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "MajorScope",
+        "Line":  384,
+        "Text":  "currentProfile.major !== major"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AccountScope",
+        "Line":  428,
+        "Text":  "studentId: profile.studentId,"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "StorageAccess",
+        "Line":  438,
+        "Text":  "localStorage.setItem(key, JSON.stringify(data));"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  448,
+        "Text":  "style.id = \"epStudentAcademicFormStyle\";"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  451,
+        "Text":  "#epStudentAcademicForm {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  455,
+        "Text":  "#epStudentAcademicForm .ep-student-major {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  462,
+        "Text":  "#epStudentAcademicForm .ep-student-fields {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  469,
+        "Text":  "#epStudentAcademicForm label {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  476,
+        "Text":  "#epStudentAcademicForm input,"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  477,
+        "Text":  "#epStudentAcademicForm select {"
+    },
+    {
+        "Module":  "eaut_academic_student_form.js",
+        "Category":  "AcademicDOM",
+        "Line":  488,
+        "Text":  "#epStudentAcademicForm .ep-student-save {"
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "AcademicDOM",
+        "Line":  5,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "ProfileAccess",
+        "Line":  8,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "AccountScope",
+        "Line":  11,
+        "Text":  "if (!form || !profile?.studentId || !profile?.major) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "AcademicDOM",
+        "Line":  16,
+        "Text":  "if (document.getElementById(\"epAcademicV2Fields\")) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "AcademicDOM",
+        "Line":  21,
+        "Text":  "container.id = \"epAcademicV2Fields\";"
+    },
+    {
+        "Module":  "eaut_academic_v2_extension.js",
+        "Category":  "Lifecycle",
+        "Line":  104,
+        "Text":  "console.log(\"[EAUT V2] Extension mounted\");"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Initialization",
+        "Line":  5,
+        "Text":  "let initialized = false;"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  12,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  16,
+        "Text":  "window.EduPathStudentProfile?.load?.();"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  31,
+        "Text":  "profile?.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Initialization",
+        "Line":  43,
+        "Text":  "if (initialized || !ready()) return;"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Initialization",
+        "Line":  45,
+        "Text":  "initialized = true;"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "TimerObserver",
+        "Line":  47,
+        "Text":  "observer?.disconnect();"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "TimerObserver",
+        "Line":  50,
+        "Text":  "clearInterval(timer);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "RouteChange",
+        "Line":  53,
+        "Text":  "window.removeEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  61,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  64,
+        "Text":  "\"epAcademicV2Fields\""
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  66,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  72,
+        "Text":  "const initialProfile = manager?.load?.();"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  74,
+        "Text":  "const initialScope = initialProfile"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  76,
+        "Text":  "studentId: initialProfile.studentId,"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  76,
+        "Text":  "studentId: initialProfile.studentId,"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  77,
+        "Text":  "major: initialProfile.major"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  77,
+        "Text":  "major: initialProfile.major"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  81,
+        "Text":  "function validAcademicMajor(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  83,
+        "Text":  "const item = catalog?.getMajor?.(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  87,
+        "Text":  "item.id === majorId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ScopeGuard",
+        "Line":  93,
+        "Text":  "function validAcademicScope(profile) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  97,
+        "Text":  "initialScope \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  98,
+        "Text":  "profile.studentId === initialScope.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  98,
+        "Text":  "profile.studentId === initialScope.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ProfileAccess",
+        "Line":  99,
+        "Text":  "profile.major === initialScope.major \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  99,
+        "Text":  "profile.major === initialScope.major \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  100,
+        "Text":  "profile.studentId === sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Authentication",
+        "Line":  100,
+        "Text":  "profile.studentId === sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "StorageAccess",
+        "Line":  100,
+        "Text":  "profile.studentId === sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  101,
+        "Text":  "\"edupath_active_student_v1\""
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ScopeGuard",
+        "Line":  103,
+        "Text":  "form.isConnected \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  105,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  108,
+        "Text":  "=== profile.major"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  115,
+        "Text":  "supportsMajor(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  116,
+        "Text":  "return validAcademicMajor(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  145,
+        "Text":  "button.id = \"epAcademicV2Save\";"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AcademicDOM",
+        "Line":  149,
+        "Text":  "status.id = \"epAcademicV2SaveStatus\";"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  168,
+        "Text":  "button.addEventListener(\"click\", () =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  171,
+        "Text":  "if (!profile?.studentId ||"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  172,
+        "Text":  "!validAcademicMajor(profile.major) ||"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "ScopeGuard",
+        "Line":  173,
+        "Text":  "!validAcademicScope(profile)) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  179,
+        "Text":  "student_id: profile.studentId,"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  180,
+        "Text":  "major: profile.major,"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "AccountScope",
+        "Line":  239,
+        "Text":  "encodeURIComponent(profile.studentId) +"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "MajorScope",
+        "Line":  240,
+        "Text":  "\"_\" + profile.major;"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "StorageAccess",
+        "Line":  243,
+        "Text":  "localStorage.setItem(key, JSON.stringify(data));"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "TimerObserver",
+        "Line":  265,
+        "Text":  "observer = new MutationObserver(run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "TimerObserver",
+        "Line":  272,
+        "Text":  "timer = setInterval(run, 300);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  274,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "RouteChange",
+        "Line":  274,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Initialization",
+        "Line":  279,
+        "Text":  "if (document.readyState === \"loading\") {"
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "EventListener",
+        "Line":  280,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_academic_v2_storage.js",
+        "Category":  "Initialization",
+        "Line":  281,
+        "Text":  "\"DOMContentLoaded\","
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  6,
+        "Text":  "// EDUPATH_ACADEMIC_V2_RESTORE_20_MAJORS"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  8,
+        "Text":  "function validRestoreMajor(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  8,
+        "Text":  "function validRestoreMajor(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  12,
+        "Text":  "?.getMajor?.(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  16,
+        "Text":  "item.id === majorId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  22,
+        "Text":  "function validRestoreScope(profile, form) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ScopeGuard",
+        "Line":  22,
+        "Text":  "function validRestoreScope(profile, form) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AccountScope",
+        "Line":  25,
+        "Text":  "profile?.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  26,
+        "Text":  "validRestoreMajor(profile.major) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  26,
+        "Text":  "validRestoreMajor(profile.major) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AccountScope",
+        "Line":  27,
+        "Text":  "profile.studentId ==="
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Authentication",
+        "Line":  28,
+        "Text":  "sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "StorageAccess",
+        "Line":  28,
+        "Text":  "sessionStorage.getItem("
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AccountScope",
+        "Line":  29,
+        "Text":  "\"edupath_active_student_v1\""
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ScopeGuard",
+        "Line":  31,
+        "Text":  "form?.isConnected \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AcademicDOM",
+        "Line":  33,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  36,
+        "Text":  "?.major === profile.major"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  40,
+        "Text":  "window.EduPathAcademicV2RestoreContract ="
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  45,
+        "Text":  "supportsMajor(majorId) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  46,
+        "Text":  "return validRestoreMajor(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  46,
+        "Text":  "return validRestoreMajor(majorId);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  55,
+        "Text":  "validRestoreMajor(item.id)"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Initialization",
+        "Line":  68,
+        "Text":  "let initialized = false;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AcademicDOM",
+        "Line":  75,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ProfileAccess",
+        "Line":  79,
+        "Text":  "window.EduPathStudentProfile?.load?.();"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  93,
+        "Text":  "validRestoreScope(profile, form) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ScopeGuard",
+        "Line":  93,
+        "Text":  "validRestoreScope(profile, form) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AcademicDOM",
+        "Line":  94,
+        "Text":  "document.getElementById(\"epAcademicV2Save\") \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Initialization",
+        "Line":  105,
+        "Text":  "if (initialized || !ready()) return;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Initialization",
+        "Line":  107,
+        "Text":  "initialized = true;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "TimerObserver",
+        "Line":  109,
+        "Text":  "observer?.disconnect();"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "TimerObserver",
+        "Line":  112,
+        "Text":  "clearInterval(timer);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "RouteChange",
+        "Line":  115,
+        "Text":  "window.removeEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AcademicDOM",
+        "Line":  123,
+        "Text":  "\"epStudentAcademicDataForm\""
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ProfileAccess",
+        "Line":  126,
+        "Text":  "const manager = window.EduPathStudentProfile;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  129,
+        "Text":  "if (!validRestoreScope(profile, form)) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "ScopeGuard",
+        "Line":  129,
+        "Text":  "if (!validRestoreScope(profile, form)) {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  130,
+        "Text":  "console.warn(\"[EAUT V2] Restore dependencies missing\");"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AccountScope",
+        "Line":  136,
+        "Text":  "encodeURIComponent(profile.studentId) +"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  137,
+        "Text":  "\"_\" + profile.major;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "StorageAccess",
+        "Line":  142,
+        "Text":  "const raw = localStorage.getItem(key);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  145,
+        "Text":  "console.log(\"[EAUT V2] No saved record to restore\");"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "AccountScope",
+        "Line":  157,
+        "Text":  "data.student_id !== profile.studentId ||"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "MajorScope",
+        "Line":  158,
+        "Text":  "data.major !== profile.major"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  175,
+        "Text":  "let restored = 0;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  187,
+        "Text":  "restored++;"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  192,
+        "Text":  "\"[EAUT V2] Restored fields:\","
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Lifecycle",
+        "Line":  193,
+        "Text":  "restored,"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "TimerObserver",
+        "Line":  208,
+        "Text":  "observer = new MutationObserver(run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "TimerObserver",
+        "Line":  215,
+        "Text":  "timer = setInterval(run, 300);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "EventListener",
+        "Line":  217,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "RouteChange",
+        "Line":  217,
+        "Text":  "window.addEventListener(\"hashchange\", run);"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Initialization",
+        "Line":  222,
+        "Text":  "if (document.readyState === \"loading\") {"
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "EventListener",
+        "Line":  223,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_academic_v2_restore.js",
+        "Category":  "Initialization",
+        "Line":  224,
+        "Text":  "\"DOMContentLoaded\","
+    },
+    {
+        "Module":  "eaut_academic_integration.js",
+        "Category":  "AcademicDOM",
+        "Line":  6,
+        "Text":  "if (!page || document.getElementById(\"academicSection\")) {"
+    },
+    {
+        "Module":  "eaut_academic_integration.js",
+        "Category":  "AcademicDOM",
+        "Line":  12,
+        "Text":  "section.id = \"academicSection\";"
+    },
+    {
+        "Module":  "eaut_academic_integration.js",
+        "Category":  "Initialization",
+        "Line":  120,
+        "Text":  "async function initialize() {"
+    },
+    {
+        "Module":  "eaut_academic_integration.js",
+        "Category":  "Initialization",
+        "Line":  141,
+        "Text":  "initialize().catch(error =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "AcademicDOM",
+        "Line":  4,
+        "Text":  "const FORM_ID = \"epStudentAcademicDataForm\";"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  111,
+        "Text":  "function renderResult(target, data, result) {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  208,
+        "Text":  "function mount() {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  299,
+        "Text":  "button.addEventListener(\"click\", async () =\u003e {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  324,
+        "Text":  "renderResult(output, payload, result);"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  351,
+        "Text":  "mount();"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Initialization",
+        "Line":  355,
+        "Text":  "function init() {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  356,
+        "Text":  "mount();"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "TimerObserver",
+        "Line":  358,
+        "Text":  "new MutationObserver(schedule).observe(document.body, {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  363,
+        "Text":  "window.addEventListener(\"hashchange\", schedule);"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "RouteChange",
+        "Line":  363,
+        "Text":  "window.addEventListener(\"hashchange\", schedule);"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Lifecycle",
+        "Line":  366,
+        "Text":  "mount,"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Initialization",
+        "Line":  375,
+        "Text":  "if (document.readyState === \"loading\") {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Initialization",
+        "Line":  376,
+        "Text":  "document.addEventListener(\"DOMContentLoaded\", init, {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "EventListener",
+        "Line":  376,
+        "Text":  "document.addEventListener(\"DOMContentLoaded\", init, {"
+    },
+    {
+        "Module":  "eaut_academic_dashboard_v2349.js",
+        "Category":  "Initialization",
+        "Line":  380,
+        "Text":  "init();"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "Lifecycle",
+        "Line":  32,
+        "Text":  "function mount() {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  189,
+        "Text":  "panel.addEventListener(\"toggle\", sync);"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  210,
+        "Text":  "document.addEventListener(\"click\", event =\u003e {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "TimerObserver",
+        "Line":  269,
+        "Text":  "const observer = new MutationObserver(attempt);"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "Lifecycle",
+        "Line":  272,
+        "Text":  "if (mount()) {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "TimerObserver",
+        "Line":  273,
+        "Text":  "observer.disconnect();"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "TimerObserver",
+        "Line":  274,
+        "Text":  "clearInterval(timer);"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "TimerObserver",
+        "Line":  283,
+        "Text":  "timer = setInterval(attempt, 500);"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "Initialization",
+        "Line":  287,
+        "Text":  "if (document.readyState === \"loading\") {"
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "EventListener",
+        "Line":  288,
+        "Text":  "document.addEventListener("
+    },
+    {
+        "Module":  "eaut_advanced_academic_v2352.js",
+        "Category":  "Initialization",
+        "Line":  289,
+        "Text":  "\"DOMContentLoaded\", start, { once: true }"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "MajorScope",
+        "Line":  88,
+        "Text":  "contract.contract.major_id === major,"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "MajorScope",
+        "Line":  112,
+        "Text":  "definition.contract.major_id === major,"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "MajorScope",
+        "Line":  193,
+        "Text":  "major_id: major,"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "RouteChange",
+        "Line":  208,
+        "Text":  "[\"#analysis\", \"#ai\"].includes("
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "RouteChange",
+        "Line":  209,
+        "Text":  "location.hash"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "MajorScope",
+        "Line":  222,
+        "Text":  "\"ep2350MajorSelect\""
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "ScopeGuard",
+        "Line":  231,
+        "Text":  "root.isConnected \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "ScopeGuard",
+        "Line":  232,
+        "Text":  "selector.isConnected \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "RouteChange",
+        "Line":  234,
+        "Text":  "[\"#analysis\", \"#ai\"].includes("
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "RouteChange",
+        "Line":  235,
+        "Text":  "location.hash"
+    },
+    {
+        "Module":  "eaut_assessment_bridge_v25.js",
+        "Category":  "MajorScope",
+        "Line":  244,
+        "Text":  "\"epMultiMajorSelect\""
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  7,
+        "Text":  "\"edupath_active_student_v1\";"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  26,
+        "Text":  "function validStudentId(value) {"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  41,
+        "Text":  "if (!validStudentId(raw)) return null;"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  44,
+        "Text":  "profile.studentId !== raw ||"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  45,
+        "Text":  "!validMajor(profile.major)) {"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  50,
+        "Text":  "studentId: raw,"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  51,
+        "Text":  "majorId: profile.major"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  58,
+        "Text":  "validStudentId(context.studentId) \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  59,
+        "Text":  "validMajor(context.majorId)"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "Authentication",
+        "Line":  65,
+        "Text":  "const raw = sessionStorage.getItem(SESSION);"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "StorageAccess",
+        "Line":  65,
+        "Text":  "const raw = sessionStorage.getItem(SESSION);"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "ProfileAccess",
+        "Line":  68,
+        "Text":  "window.EduPathStudentProfile?.load?.();"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  83,
+        "Text":  "active.studentId === context.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  84,
+        "Text":  "active.majorId === context.majorId"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  95,
+        "Text":  "\"student:\" + context.studentId +"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  96,
+        "Text":  "\":\" + context.majorId;"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  115,
+        "Text":  "record.studentId === context.studentId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  116,
+        "Text":  "record.majorId === context.majorId \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "MajorScope",
+        "Line":  130,
+        "Text":  "Major: active?.majorId ?? null,"
+    },
+    {
+        "Module":  "eaut_account_isolation_v25.js",
+        "Category":  "AccountScope",
+        "Line":  142,
+        "Text":  "validStudentId,"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  7,
+        "Text":  "if (W.EduPathMajorIdentityV24) return;"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "RouteChange",
+        "Line":  18,
+        "Text":  "/^#\\/?roadmap(?:[/?]|$)/i.test(location.hash);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  33,
+        "Text":  "const card = D.getElementById(\"majorSelect\")"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  51,
+        "Text":  "wrapper.id = \"epMajorIdentityV24\";"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "ScopeGuard",
+        "Line":  126,
+        "Text":  "!wrapper?.isConnected"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "ScopeGuard",
+        "Line":  165,
+        "Text":  "!!original?.isConnected \u0026\u0026"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  169,
+        "Text":  "\"#epMajorIdentityV24\""
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "TimerObserver",
+        "Line":  175,
+        "Text":  "const observer = new MutationObserver(sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "EventListener",
+        "Line":  183,
+        "Text":  "W.addEventListener(\"hashchange\",sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "RouteChange",
+        "Line":  183,
+        "Text":  "W.addEventListener(\"hashchange\",sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "EventListener",
+        "Line":  184,
+        "Text":  "W.addEventListener(\"pageshow\",sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  186,
+        "Text":  "W.EduPathMajorIdentityV24 = {"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "Lifecycle",
+        "Line":  192,
+        "Text":  "destroy() {"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "TimerObserver",
+        "Line":  193,
+        "Text":  "observer.disconnect();"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "RouteChange",
+        "Line":  195,
+        "Text":  "W.removeEventListener(\"hashchange\",sync);"
+    },
+    {
+        "Module":  "eaut_major_identity_v24.js",
+        "Category":  "MajorScope",
+        "Line":  200,
+        "Text":  "delete W.EduPathMajorIdentityV24;"
+    }
+]

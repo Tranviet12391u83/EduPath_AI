@@ -1,0 +1,49 @@
+{
+  "/eaut/thermal/roadmap": [
+    "js/eaut_form.js"
+  ],
+  "/eaut/it/roadmap": [
+    "js/eaut_it_form.js"
+  ],
+  "/api/k14/auth/logout": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/simple/students/progress/stop": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/k14/auth/me": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/simple/advisors/students": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/k14/auth/login": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/eaut/programs": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/simple/students/progress": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/simple/students/register": [
+    "js/eaut_simple_portal_v1.js"
+  ],
+  "/api/simple/students/progress/status": [
+    "js/eaut_simple_portal_v1.js",
+    "js/eaut_a45_student_tools.js"
+  ],
+  "/api/eaut/multimajor": [
+    "js/eaut_multimajor_ui_v1.js"
+  ],
+  "/eaut/cluster": [
+    "js/eaut_academic_dashboard_v2349.js",
+    "js/eaut_ml_integration_v2352.js"
+  ],
+  "/academic/analyze": [
+    "js/eaut_ml_integration_v2352.js"
+  ],
+  "/api/eaut/v25/roadmap": [
+    "js/eaut_unified_roadmap_api_v25.js"
+  ]
+}

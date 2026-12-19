@@ -1,0 +1,83 @@
+[
+  {
+    "id": "AUTO01",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Cấu tạo ô tô ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO02",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Động cơ ô tô ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO03",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hệ thống truyền lực ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO04",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điện và điện tử ô tô ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO05",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Chẩn đoán kỹ thuật ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO06",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Bảo dưỡng ô tô ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO07",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hệ thống điều khiển ô tô ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO08",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực Công nghệ ô tô điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "AUTO09",
+    "group": "AUTO_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn kỹ thuật ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

@@ -1,0 +1,1315 @@
+{
+  "LegacyITAPI": [
+    {
+      "File": "07_Frontend/js/eaut_it_form.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 716,
+          "Code": "\"http://127.0.0.1:8000/eaut/it/roadmap\","
+        }
+      ]
+    }
+  ],
+  "LegacyThermalAPI": [
+    {
+      "File": "07_Frontend/js/eaut_form.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 585,
+          "Code": "\"http://127.0.0.1:8000/eaut/thermal/roadmap\","
+        }
+      ]
+    }
+  ],
+  "MultiMajorAPI": [
+    {
+      "File": "07_Frontend/js/eaut_multimajor_ui_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 6,
+          "Code": "const API = '/api/eaut/multimajor';"
+        }
+      ]
+    }
+  ],
+  "UnifiedV25API": [],
+  "RoadmapStorage": [
+    {
+      "File": "07_Frontend/js/eaut_roadmap_store.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 5,
+          "Code": "const PREFIX = \"edupath_eaut_roadmap_v1:\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_dashboard_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 32,
+          "Code": "? readJSON(\"edupath_eaut_roadmap_v1:\" + major)"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_unified_major_selector_v2.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 57,
+          "Code": "prefix: `edupath_eaut_roadmap_v1:student:${id}:`,"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_multimajor_controller_v2.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 37,
+          "Code": "`edupath_eaut_roadmap_v1:student:${id}:${record.major}`;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 45,
+          "Code": "`edupath_eaut_roadmap_v1:student:${student}:${record.major}`;"
+        }
+      ]
+    }
+  ],
+  "ProgressStorage": [
+    {
+      "File": "07_Frontend/js/eaut_progress.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 4,
+          "Code": "const PREFIX = \"edupath_eaut_progress_v2:\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_dashboard_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 38,
+          "Code": "? readJSON(\"edupath_eaut_progress_v1:\" + plan.planId) || {}"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_multimajor_controller_v2.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 62,
+          "Code": "`edupath_eaut_progress_v2:student:${id}:${planId}`;"
+        },
+        {
+          "Line": 77,
+          "Code": "const v1 = read(`edupath_eaut_progress_v1:${planId}`);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 395,
+          "Code": "const key = `edupath_eaut_progress_v1:${data.planId}`;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_stats_v14.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 268,
+          "Code": "event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_thermal_live_sync_v16.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 177,
+          "Code": "event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+        }
+      ]
+    }
+  ],
+  "StudentSession": [
+    {
+      "File": "07_Frontend/js/eaut_student_profile.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 9,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 8,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_store.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 10,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_account_ui_1p3e.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 5,
+          "Code": "const SESSION = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_simple_portal_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 25,
+          "Code": "const STUDENT = 'edupath_active_student_v1';"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_profile_role_visibility_1p4b.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 7,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_profile_session_1p4f.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 6,
+          "Code": "const SESSION = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_student_route_fix_1p4k13c2.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 11,
+          "Code": "const STUDENT = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_a45_student_tools.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 7,
+          "Code": "const STUDENT = 'edupath_active_student_v1';"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_multimajor_roadmap_bridge_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 9,
+          "Code": "const SESSION = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_mm_roadmap_autorestore_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 6,
+          "Code": "const SESSION_KEY = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_mm_progress_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 6,
+          "Code": "const SESSION_KEY = \"edupath_active_student_v1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_unified_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 18,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_unified_major_selector_v2.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 13,
+          "Code": "\"edupath_active_student_v1\""
+        }
+      ]
+    }
+  ],
+  "ProgressEvent": [
+    {
+      "File": "07_Frontend/js/eaut_progress.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 112,
+          "Code": "new CustomEvent(\"edupath:progress-updated\", {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_dashboard_ui.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 148,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_progress_sync.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 5,
+          "Code": "const EVENT_NAME = \"edupath:progress-updated\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_daily_tasks_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 166,
+          "Code": "window.addEventListener(\"edupath:progress-updated\", render);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_analytics_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 317,
+          "Code": "for (const eventName of [\"edupath:progress-updated\", \"hashchange\", \"pageshow\", \"focus\", \"storage\"]) {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_home_layout_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 163,
+          "Code": "window.addEventListener('edupath:progress-updated', () => { refresh(); refreshJumps(); });"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_home_sticky_summary_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 149,
+          "Code": "window.addEventListener('edupath:progress-updated', refresh);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_skill_overview_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 74,
+          "Code": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_skill_gap_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 49,
+          "Code": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_recommendations_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 55,
+          "Code": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_simple_portal_v1.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 3383,
+          "Code": "window.addEventListener('edupath:progress-updated', onProgressUpdated);"
+        },
+        {
+          "Line": 3386,
+          "Code": "window.addEventListener('edupath:progress-updated', renderProfileExtras);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_unified_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 130,
+          "Code": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_multimajor_controller_v2.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 294,
+          "Code": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 349,
+          "Code": "window.addEventListener(\"edupath:progress-updated\", () => {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_stats_v14.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 264,
+          "Code": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_thermal_live_sync_v16.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 170,
+          "Code": "\"edupath:progress-updated\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_ai_dashboard_v2348.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 278,
+          "Code": "\"edupath:progress-updated\", renderStats"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_intelligent_analysis_v2352.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 539,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_personalized_recommendations_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 466,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_auto_analysis_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 414,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_smart_tasks_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 490,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_dashboard_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 328,
+          "Code": "\"edupath:progress-updated\",schedule"
+        },
+        {
+          "Line": 352,
+          "Code": "\"edupath:progress-updated\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_timeline_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 387,
+          "Code": "\"edupath:progress-updated\",schedule"
+        },
+        {
+          "Line": 414,
+          "Code": "\"edupath:progress-updated\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_task_filter_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 423,
+          "Code": "\"edupath:progress-updated\",schedule"
+        },
+        {
+          "Line": 474,
+          "Code": "\"edupath:progress-updated\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 797,
+          "Code": "D.addEventListener(\"edupath:progress-updated\",schedule);"
+        },
+        {
+          "Line": 867,
+          "Code": "D.removeEventListener(\"edupath:progress-updated\",schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_details_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 662,
+          "Code": "\"edupath:progress-updated\",schedule"
+        },
+        {
+          "Line": 717,
+          "Code": "\"edupath:progress-updated\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_stable_v24.js",
+      "Occurrences": 4,
+      "Samples": [
+        {
+          "Line": 553,
+          "Code": "\"edupath:progress-updated\","
+        },
+        {
+          "Line": 622,
+          "Code": "\"edupath:progress-updated\","
+        },
+        {
+          "Line": 763,
+          "Code": "\"edupath:progress-updated\","
+        },
+        {
+          "Line": 812,
+          "Code": "\"edupath:progress-updated\","
+        }
+      ]
+    }
+  ],
+  "MultiMajorSaveEvent": [
+    {
+      "File": "07_Frontend/js/eaut_multimajor_roadmap_bridge_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 189,
+          "Code": "\"edupath:mm-roadmap-saved\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_ai_dashboard_v2348.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 282,
+          "Code": "\"edupath:mm-roadmap-saved\", renderStats"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_intelligent_analysis_v2352.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 540,
+          "Code": "\"edupath:mm-roadmap-saved\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_personalized_recommendations_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 467,
+          "Code": "\"edupath:mm-roadmap-saved\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_auto_analysis_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 415,
+          "Code": "\"edupath:mm-roadmap-saved\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_smart_tasks_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 491,
+          "Code": "\"edupath:mm-roadmap-saved\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_dashboard_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 332,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "Line": 356,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_timeline_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 391,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "Line": 418,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_task_filter_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 427,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "Line": 478,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 798,
+          "Code": "D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "Line": 868,
+          "Code": "D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_details_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 666,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "Line": 721,
+          "Code": "\"edupath:mm-roadmap-saved\",schedule"
+        }
+      ]
+    }
+  ],
+  "ThemeController": [
+    {
+      "File": "07_Frontend/js/eaut_theme.js",
+      "Occurrences": 4,
+      "Samples": [
+        {
+          "Line": 31,
+          "Code": "const dark = root.getAttribute(\"data-ep-theme\") === \"dark\";"
+        },
+        {
+          "Line": 48,
+          "Code": "root.setAttribute(\"data-ep-theme\", normalized);"
+        },
+        {
+          "Line": 59,
+          "Code": "const current = root.getAttribute(\"data-ep-theme\");"
+        },
+        {
+          "Line": 96,
+          "Code": "root.getAttribute(\"data-ep-theme\") || \"light\","
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_account_ui_1p3e.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 64,
+          "Code": "html[data-ep-theme=\"dark\"]"
+        },
+        {
+          "Line": 68,
+          "Code": "html[data-ep-theme=\"light\"]"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_profile_session_1p4f.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 253,
+          "Code": "html[data-ep-theme=\"light\"] #epProfileView1P4A {"
+        },
+        {
+          "Line": 259,
+          "Code": "html[data-ep-theme=\"light\"] .ep-1p4f-field {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_ai_workspace_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 462,
+          "Code": ".getAttribute(\"data-ep-theme\")"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_cleanup_v24.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 235,
+          "Code": "\"data-ep-theme\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 595,
+          "Code": "D.documentElement.getAttribute(\"data-ep-theme\")"
+        },
+        {
+          "Line": 773,
+          "Code": "attributeFilter:[\"data-ep-theme\"]"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_details_v24.js",
+      "Occurrences": 3,
+      "Samples": [
+        {
+          "Line": 364,
+          "Code": ".getAttribute(\"data-ep-theme\");"
+        },
+        {
+          "Line": 630,
+          "Code": "attributeFilter:[\"data-ep-theme\"]"
+        },
+        {
+          "Line": 743,
+          "Code": ".getAttribute(\"data-ep-theme\"),"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_ai_workspace_alignment_v24.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 259,
+          "Code": ".getAttribute(\"data-ep-theme\"),"
+        }
+      ]
+    }
+  ],
+  "RoadmapRenderer": [
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 5,
+          "Code": "const HOST_ID = \"epLegacyRoadmapRendererV1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_stats_v14.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 5,
+          "Code": "const HOST_ID = \"epLegacyRoadmapRendererV1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_thermal_live_sync_v16.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 104,
+          "Code": "\"epLegacyRoadmapRendererV1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_dashboard_v24.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 145,
+          "Code": "\"epLegacyRoadmapRendererV1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_timeline_v24.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 9,
+          "Code": "const rootId = \"epLegacyRoadmapRendererV1\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_cleanup_v24.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 29,
+          "Code": "\"epLegacyRoadmapRendererV1\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_task_filter_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 22,
+          "Code": "\"epLegacyRoadmapRendererV1\""
+        },
+        {
+          "Line": 189,
+          "Code": "\"#epLegacyRoadmapRendererV1 .ep24-filter-hidden\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+      "Occurrences": 4,
+      "Samples": [
+        {
+          "Line": 81,
+          "Code": "\"#epLegacyRoadmapRendererV1 .tl-navigation\""
+        },
+        {
+          "Line": 603,
+          "Code": "#epLegacyRoadmapRendererV1 .tl-navigation,"
+        },
+        {
+          "Line": 643,
+          "Code": "#epLegacyRoadmapRendererV1"
+        },
+        {
+          "Line": 653,
+          "Code": "#epLegacyRoadmapRendererV1 .tl-navigation p"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_details_v24.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 299,
+          "Code": "\"#epLegacyRoadmapRendererV1 .tl-navigation\","
+        },
+        {
+          "Line": 492,
+          "Code": "\"#epLegacyRoadmapRendererV1 .tl-week-button\""
+        }
+      ]
+    }
+  ],
+  "ProgressEngine": [
+    {
+      "File": "07_Frontend/js/eaut_progress.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 148,
+          "Code": "window.EduPathProgress = Object.freeze({"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_summary.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 7,
+          "Code": "const progressManager = window.EduPathProgress;"
+        },
+        {
+          "Line": 87,
+          "Code": "window.EduPathProgressSummary = Object.freeze({"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_form.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 184,
+          "Code": "const progressManager = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_it_form.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 339,
+          "Code": "const progressManager = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_dashboard_controller.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 35,
+          "Code": "window.EduPathProgressSummary;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_roadmap_timeline.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 32,
+          "Code": "window.EduPathProgress?.load?.(plan.planId) || {};"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_dashboard_v1.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 4,
+          "Code": "if (window.EduPathProgressDashboard) return;"
+        },
+        {
+          "Line": 195,
+          "Code": "window.EduPathProgressDashboard = {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_daily_tasks_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 11,
+          "Code": "const progressApi = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_analytics_v1.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 3,
+          "Code": "* Sources: EduPathStudentProfile, EduPathRoadmapStore, EduPathProgress."
+        },
+        {
+          "Line": 36,
+          "Code": "const progressAPI = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_skill_overview_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 13,
+          "Code": "const progress=window.EduPathProgress?.load?.(record.planId);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_learning_recommendations_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 13,
+          "Code": "const progress=window.EduPathProgress?.load?.(record.planId);"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_multimajor_roadmap_bridge_v1.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 128,
+          "Code": "if (!window.EduPathProgress?.setCompleted) {"
+        },
+        {
+          "Line": 201,
+          "Code": "const progressApi = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_mm_progress_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 85,
+          "Code": "const progress = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_unified_v1.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 121,
+          "Code": "window.EduPathProgressUnifiedV1 = {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_multimajor_controller_v2.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 237,
+          "Code": "window.EduPathProgressUnifiedV1?.refresh?.();"
+        },
+        {
+          "Line": 282,
+          "Code": "window.EduPathProgressControllerV2 = {"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_renderer_v1.js",
+      "Occurrences": 3,
+      "Samples": [
+        {
+          "Line": 204,
+          "Code": "const progress = window.EduPathProgress;"
+        },
+        {
+          "Line": 251,
+          "Code": "const api = window.EduPathProgress;"
+        },
+        {
+          "Line": 363,
+          "Code": "const progress = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_legacy_roadmap_stats_v14.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 13,
+          "Code": "const progress = window.EduPathProgress;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_thermal_live_sync_v16.js",
+      "Occurrences": 2,
+      "Samples": [
+        {
+          "Line": 13,
+          "Code": "const progress = window.EduPathProgress;"
+        },
+        {
+          "Line": 123,
+          "Code": "window.EduPathProgressControllerV2;"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_progress_stable_v24.js",
+      "Occurrences": 13,
+      "Samples": [
+        {
+          "Line": 11,
+          "Code": "W.EduPathProgressTasksV24?.destroy?.();"
+        },
+        {
+          "Line": 46,
+          "Code": "const C = W.EduPathProgressControllerV2;"
+        },
+        {
+          "Line": 47,
+          "Code": "const E = W.EduPathProgress;"
+        },
+        {
+          "Line": 477,
+          "Code": "const E = W.EduPathProgress;"
+        },
+        {
+          "Line": 478,
+          "Code": "const C = W.EduPathProgressControllerV2;"
+        },
+        {
+          "Line": 559,
+          "Code": "W.EduPathProgressTasksV24 = {"
+        },
+        {
+          "Line": 630,
+          "Code": "delete W.EduPathProgressTasksV24;"
+        },
+        {
+          "Line": 649,
+          "Code": "W.EduPathProgressGuardV24?.destroy?.();"
+        },
+        {
+          "Line": 662,
+          "Code": "const P = W.EduPathProgressTasksV24;"
+        },
+        {
+          "Line": 663,
+          "Code": "const C = W.EduPathProgressControllerV2;"
+        },
+        {
+          "Line": 767,
+          "Code": "W.EduPathProgressGuardV24 = {"
+        },
+        {
+          "Line": 779,
+          "Code": "const P = W.EduPathProgressTasksV24;"
+        }
+      ]
+    }
+  ],
+  "AssessmentForm": [
+    {
+      "File": "07_Frontend/js/eaut_unified_assessment_v2350.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 4,
+          "Code": "const ID = \"epUnifiedAssessmentV2350\";"
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_skill_analytics_v2351.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 8,
+          "Code": "\"epUnifiedAssessmentV2350\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_intelligent_analysis_v2352.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 522,
+          "Code": "\"#epUnifiedAssessmentV2350\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_personalized_recommendations_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 454,
+          "Code": "\"#epUnifiedAssessmentV2350\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_auto_analysis_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 17,
+          "Code": "\"epUnifiedAssessmentV2350\""
+        }
+      ]
+    },
+    {
+      "File": "07_Frontend/js/eaut_ai_workspace_v2353.js",
+      "Occurrences": 1,
+      "Samples": [
+        {
+          "Line": 9,
+          "Code": "[\"Đánh giá kỹ năng\", \"epUnifiedAssessmentV2350\"],"
+        }
+      ]
+    }
+  ],
+  "RoadmapWorkspace": [
+    {
+      "File": "07_Frontend/js/eaut_roadmap_workspace_v24.js",
+      "Occurrences": 3,
+      "Samples": [
+        {
+          "Line": 10,
+          "Code": "\"EduPathRoadmapWorkspaceV24\","
+        },
+        {
+          "Line": 818,
+          "Code": "W.EduPathRoadmapWorkspaceV24 = {"
+        },
+        {
+          "Line": 876,
+          "Code": "delete W.EduPathRoadmapWorkspaceV24;"
+        }
+      ]
+    }
+  ]
+}

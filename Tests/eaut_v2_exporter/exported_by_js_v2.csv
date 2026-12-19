@@ -1,0 +1,2 @@
+student_id,major,semester,academic_year,assessment_date,gpa_4,credits_earned,credits_expected,failed_courses,academic_warning,study_hours_per_week,attendance_rate,data_source,consent_status
+TEST_JS_EXPORT_001,IT,5,2026-2027,2026-11-12,3.2,85,80,1,none,15,90,synthetic,unknown

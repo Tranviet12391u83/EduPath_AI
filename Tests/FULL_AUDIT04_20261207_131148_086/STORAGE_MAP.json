@@ -1,0 +1,60 @@
+{
+  "sessionStorage:edupath_active_student_v1": {
+    "readers": [
+      {
+        "file": "js/eaut_student_profile.js",
+        "line": 8
+      },
+      {
+        "file": "js/eaut_progress.js",
+        "line": 7
+      },
+      {
+        "file": "js/eaut_roadmap_store.js",
+        "line": 9
+      },
+      {
+        "file": "js/eaut_profile_role_visibility_1p4b.js",
+        "line": 6
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 17
+      },
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 12
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 39
+      },
+      {
+        "file": "js/eaut_roadmap_page_v25.js",
+        "line": 42
+      }
+    ],
+    "writers": [],
+    "removers": []
+  },
+  "sessionStorage:edupath_advisor_demo_v1": {
+    "readers": [],
+    "writers": [],
+    "removers": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3430
+      }
+    ]
+  },
+  "localStorage:edupath_student_identity_v1:": {
+    "readers": [
+      {
+        "file": "js/eaut_profile_session_1p4f.js",
+        "line": 45
+      }
+    ],
+    "writers": [],
+    "removers": []
+  }
+}

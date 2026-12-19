@@ -1,0 +1,233 @@
+{
+  "ExistingPaths": 32,
+  "RawChangedPaths": 1,
+  "SemanticChangedPaths": 0,
+  "GlobalDifferences": [],
+  "SecurityDifferences": [],
+  "Comparisons": [
+    {
+      "Path": "/",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/health",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/careers",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/analyze",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/academic/analyze",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/eaut/thermal/roadmap",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/eaut/it/roadmap",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/eaut/cluster",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/health",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/auth/login",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/auth/me",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/auth/logout",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/data/students/me",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/data/students/{student_id}",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/data/advisors/me/students",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/k14/data/advisors/me/students/{student_id}/history",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/simple/students/register",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/simple/students/progress",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/simple/students/progress/status",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/simple/students/progress/stop",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/simple/advisors/students",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/programs",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/multimajor/majors",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/multimajor/{major_id}/questions",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/multimajor/{major_id}/analyze",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/multimajor/{major_id}/roadmap",
+      "RawEqual": false,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/status",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/majors",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/majors/{identifier}",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/majors/{identifier}/skills",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/majors/{identifier}/careers",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    },
+    {
+      "Path": "/api/eaut/v25/majors/{identifier}/bundle",
+      "RawEqual": true,
+      "SemanticEqual": true,
+      "Status": "PASS",
+      "Differences": []
+    }
+  ]
+}

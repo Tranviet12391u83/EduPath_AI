@@ -1,0 +1,126 @@
+{
+  "Version": "25.01.F",
+  "Status": "PASS",
+  "Pass": 25,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 25,
+  "RegistryMajors": 20,
+  "VerifiedSkillRules": 180,
+  "InspectedSources": 122,
+  "CareerSourceCandidates": 4,
+  "MajorsWithFilenameCandidates": 2,
+  "BackendConsumerCandidates": 22,
+  "CandidateSchemaSignatures": 3,
+  "ParseIssues": 0,
+  "CareerDiscoveryCompleted": true,
+  "CareerSemanticValidationCompleted": false,
+  "CareerSkillMappingVerified": false,
+  "ProductionInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_F_CAREER_VALIDATION_20261125_194356_510447",
+  "Tests": [
+    {
+      "Test": "Previous_Skill_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_FIX2_PASS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Registry_Covers_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Files_Inspected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Source_Candidates_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Candidate_JSON_Parse_Errors_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Matrix_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Consumer_Candidates_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_SOURCE_PROFILES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_SOURCE_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_BACKEND_CONSUMERS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CAREER_DISCOVERY_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skill_Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inspected_Sources_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

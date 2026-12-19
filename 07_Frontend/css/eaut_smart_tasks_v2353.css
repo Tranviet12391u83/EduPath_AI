@@ -1,0 +1,123 @@
+/* EDUPATH SMART TASKS V2353B2 */
+
+#epSmartTasksV2353 {
+    margin: 24px 0;
+    padding: 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(128,128,128,.25);
+    scroll-margin-top: 125px;
+    box-sizing: border-box;
+}
+
+html[data-ep-theme="dark"] #epSmartTasksV2353 {
+    background: #252b3b;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"] #epSmartTasksV2353 {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+#epSmartTasksV2353 .ep2353b-metrics {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px;
+    margin: 18px 0;
+}
+
+#epSmartTasksV2353 .ep2353b-metric,
+#epSmartTasksV2353 .ep2353b-task,
+#epSmartTasksV2353 .ep2353b-uncovered {
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 12px;
+    padding: 16px;
+    background: rgba(128,128,128,.05);
+    overflow-wrap: anywhere;
+}
+
+#epSmartTasksV2353 .ep2353b-metric span {
+    display: block;
+    font-size: 13px;
+}
+
+#epSmartTasksV2353 .ep2353b-metric strong {
+    display: block;
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+#epSmartTasksV2353 .ep2353b-track {
+    height: 9px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(128,128,128,.18);
+}
+
+#epSmartTasksV2353 .ep2353b-fill {
+    height: 100%;
+    background: #22a06b;
+    border-radius: 10px;
+    transition: width .25s ease;
+}
+
+#epSmartTasksV2353 .ep2353b-task {
+    margin: 14px 0;
+}
+
+#epSmartTasksV2353 .ep2353b-task[data-priority="1"] {
+    border-left: 4px solid #dc7650;
+}
+
+#epSmartTasksV2353 .ep2353b-task[data-priority="2"] {
+    border-left: 4px solid #d4a72c;
+}
+
+#epSmartTasksV2353 .ep2353b-task[data-priority="3"] {
+    border-left: 4px solid #22a06b;
+}
+
+#epSmartTasksV2353 .ep2353b-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#epSmartTasksV2353 h3 {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+#epSmartTasksV2353 p {
+    line-height: 1.7;
+}
+
+#epSmartTasksV2353 .ep2353b-note {
+    font-size: 13px;
+    opacity: .85;
+}
+
+#epSmartTasksV2353 .ep2353b-link {
+    display: inline-block;
+    padding: 12px 18px;
+    margin-top: 12px;
+    border-radius: 10px;
+    background: #6258d9;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media(max-width:768px) {
+    #epSmartTasksV2353 {
+        padding: 16px;
+    }
+
+    #epSmartTasksV2353 .ep2353b-metrics {
+        grid-template-columns: 1fr;
+    }
+}

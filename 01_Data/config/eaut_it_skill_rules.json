@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "IT01",
+    "skill": "N\u1ec1n t\u1ea3ng l\u1eadp tr\u00ecnh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Luy\u1ec7n t\u1eadp bi\u1ebfn, \u0111i\u1ec1u ki\u1ec7n, v\u00f2ng l\u1eb7p v\u00e0 h\u00e0m qua c\u00e1c b\u00e0i t\u1eadp l\u1eadp tr\u00ecnh."
+  },
+  {
+    "question_id": "IT02",
+    "skill": "L\u1eadp tr\u00ecnh h\u01b0\u1edbng \u0111\u1ed1i t\u01b0\u1ee3ng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Th\u1ef1c h\u00e0nh l\u1edbp, \u0111\u1ed1i t\u01b0\u1ee3ng, constructor, \u0111\u00f3ng g\u00f3i, k\u1ebf th\u1eeba v\u00e0 \u0111a h\u00ecnh."
+  },
+  {
+    "question_id": "IT03",
+    "skill": "C\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 gi\u1ea3i thu\u1eadt",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Luy\u1ec7n t\u1eadp m\u1ea3ng, danh s\u00e1ch, stack, queue, t\u00ecm ki\u1ebfm, s\u1eafp x\u1ebfp v\u00e0 Dijkstra."
+  },
+  {
+    "question_id": "IT04",
+    "skill": "C\u01a1 s\u1edf d\u1eef li\u1ec7u v\u00e0 SQL",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Thi\u1ebft k\u1ebf CSDL quan h\u1ec7, th\u1ef1c h\u00e0nh SQL, JOIN v\u00e0 chu\u1ea9n h\u00f3a d\u1eef li\u1ec7u."
+  },
+  {
+    "question_id": "IT05",
+    "skill": "Ph\u00e1t tri\u1ec3n \u1ee9ng d\u1ee5ng Web",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "X\u00e2y d\u1ef1ng giao di\u1ec7n HTML/CSS, x\u1eed l\u00fd DOM, ph\u00e1t tri\u1ec3n API v\u00e0 \u1ee9ng d\u1ee5ng Web."
+  },
+  {
+    "question_id": "IT06",
+    "skill": "M\u1ea1ng m\u00e1y t\u00ednh",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "\u00d4n m\u00f4 h\u00ecnh OSI/TCP-IP, chia subnet, c\u1ea5u h\u00ecnh VLAN, routing, DHCP v\u00e0 DNS."
+  },
+  {
+    "question_id": "IT07",
+    "skill": "H\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 h\u1ec7 th\u1ed1ng",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Th\u1ef1c h\u00e0nh l\u1ec7nh Linux, qu\u1ea3n l\u00fd ng\u01b0\u1eddi d\u00f9ng, ph\u00e2n quy\u1ec1n v\u00e0 d\u1ecbch v\u1ee5 h\u1ec7 th\u1ed1ng."
+  },
+  {
+    "question_id": "IT08",
+    "skill": "C\u00f4ng ngh\u1ec7 ph\u1ea7n m\u1ec1m v\u00e0 Git",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Ph\u00e2n t\u00edch y\u00eau c\u1ea7u, thi\u1ebft k\u1ebf UML, qu\u1ea3n l\u00fd Git v\u00e0 vi\u1ebft test case."
+  },
+  {
+    "question_id": "IT09",
+    "skill": "D\u1eef li\u1ec7u v\u00e0 tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o",
+    "score_range": [
+      1,
+      5
+    ],
+    "priority_rule": {
+      "1": "R\u1ea5t cao",
+      "2": "Cao",
+      "3": "Trung b\u00ecnh",
+      "4": "Th\u1ea5p",
+      "5": "Duy tr\u00ec v\u00e0 n\u00e2ng cao"
+    },
+    "suggested_activity": "Th\u1ef1c h\u00e0nh pandas, tr\u1ef1c quan h\u00f3a d\u1eef li\u1ec7u v\u00e0 hu\u1ea5n luy\u1ec7n m\u00f4 h\u00ecnh Machine Learning."
+  }
+]

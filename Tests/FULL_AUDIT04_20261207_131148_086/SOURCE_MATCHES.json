@@ -1,0 +1,5135 @@
+[
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 8,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 43,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(scopedKey(KEY, \"profile\"));"
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 80,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 105,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_student_profile.js",
+    "line": 121,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathStudentProfile = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_profile_ui.js",
+    "line": 97,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", event => {"
+  },
+  {
+    "file": "js/eaut_profile_ui.js",
+    "line": 130,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProfileUI = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_profile_update.js",
+    "line": 85,
+    "types": [
+      "event_listener"
+    ],
+    "source": "cancel.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_profile_update.js",
+    "line": 91,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", event => {"
+  },
+  {
+    "file": "js/eaut_profile_update.js",
+    "line": 145,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProfileUpdate = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_profile_update_controller.js",
+    "line": 128,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", showUpdate);"
+  },
+  {
+    "file": "js/eaut_profile_update_controller.js",
+    "line": 145,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProfileUpdateController ="
+  },
+  {
+    "file": "js/eaut_profile_controller.js",
+    "line": 41,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "select.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_profile_controller.js",
+    "line": 57,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProfileController = Object.freeze({"
+  },
+  {
+    "file": "js/eaut.js",
+    "line": 2,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", async () => {"
+  },
+  {
+    "file": "js/eaut.js",
+    "line": 18,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut.js",
+    "line": 122,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 7,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 55,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(storageKey(planId));"
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 86,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 111,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "window.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 112,
+    "types": [
+      "custom_event"
+    ],
+    "source": "new CustomEvent(\"edupath:progress-updated\", {"
+  },
+  {
+    "file": "js/eaut_progress.js",
+    "line": 148,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgress = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_summary.js",
+    "line": 87,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressSummary = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 9,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 59,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 76,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem("
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 125,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 143,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(storageKey(major));"
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 170,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(storageKey(major));"
+  },
+  {
+    "file": "js/eaut_roadmap_store.js",
+    "line": 178,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapStore = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 2,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", async () => {"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 33,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 117,
+    "types": [
+      "event_listener"
+    ],
+    "source": "continueButton.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 130,
+    "types": [
+      "event_listener"
+    ],
+    "source": "majorSelect.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 451,
+    "types": [
+      "event_listener"
+    ],
+    "source": "progressCheckbox.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 544,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathResumeThermal = resumeThermalRoadmap;"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 545,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", async event => {"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 584,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 1,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", async () => {"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 73,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 213,
+    "types": [
+      "event_listener"
+    ],
+    "source": "continueButton.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 235,
+    "types": [
+      "event_listener"
+    ],
+    "source": "majorSelect.addEventListener(\"change\", hideIT);"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 513,
+    "types": [
+      "event_listener"
+    ],
+    "source": "checkbox.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 597,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathResumeIT = resumeITRoadmap;"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 598,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", async event => {"
+  },
+  {
+    "file": "js/eaut_it_form.js",
+    "line": 714,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut_dashboard_controller.js",
+    "line": 92,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathDashboardController ="
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 144,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathDashboardUI = UI;"
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 147,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 216,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 11,
+    "types": [
+      "storage_read"
+    ],
+    "source": "return localStorage.getItem(STORAGE_KEY) === \"dark\""
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 21,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(STORAGE_KEY, theme);"
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 81,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", toggleTheme);"
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 94,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathTheme = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_theme.js",
+    "line": 102,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", init, {"
+  },
+  {
+    "file": "js/eaut_roadmap_timeline.js",
+    "line": 214,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapTimeline = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_timeline_auto.js",
+    "line": 51,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_roadmap_timeline_auto.js",
+    "line": 77,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapTimelineAuto = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_timeline_auto.js",
+    "line": 85,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", start, {"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync.js",
+    "line": 97,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync.js",
+    "line": 126,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathTimelineProgressSync = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 215,
+    "types": [
+      "timeout"
+    ],
+    "source": "epTransitionTimer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 243,
+    "types": [
+      "event_listener"
+    ],
+    "source": "nav.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 252,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"popstate\", () => {"
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 256,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", () => {"
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 260,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSPA = {"
+  },
+  {
+    "file": "js/eaut_academic_integration.js",
+    "line": 133,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAcademicIntegration = {"
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 160,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 199,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", event => {"
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 265,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(key, JSON.stringify(data));"
+  },
+  {
+    "file": "js/eaut_academic_student_form.js",
+    "line": 332,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathStudentAcademicForm = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 98,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 172,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(key, JSON.stringify(data));"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 194,
+    "types": [
+      "observer"
+    ],
+    "source": "observer = new MutationObserver(run);"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 201,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(run, 300);"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 203,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", run);"
+  },
+  {
+    "file": "js/eaut_academic_v2_storage.js",
+    "line": 209,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 81,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 147,
+    "types": [
+      "observer"
+    ],
+    "source": "observer = new MutationObserver(run);"
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 154,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(run, 300);"
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 156,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", run);"
+  },
+  {
+    "file": "js/eaut_academic_v2_restore.js",
+    "line": 162,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_reveal_v1.js",
+    "line": 36,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_ai_reveal_v1.js",
+    "line": 56,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAIReveal = {"
+  },
+  {
+    "file": "js/eaut_ai_reveal_v1.js",
+    "line": 64,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 10,
+    "types": [
+      "storage_read"
+    ],
+    "source": "return JSON.parse(localStorage.getItem(key) || \"null\");"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 195,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressDashboard = {"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 204,
+    "types": [
+      "event_listener"
+    ],
+    "source": "?.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 205,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 200);"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 208,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", render);"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 212,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_about_v1.js",
+    "line": 128,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAboutDashboard = {"
+  },
+  {
+    "file": "js/eaut_about_v1.js",
+    "line": 134,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_v2_csv_exporter.js",
+    "line": 84,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathV2CSVExporter = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "line": 24,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = localStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "line": 103,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(() => URL.revokeObjectURL(url), 1000);"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_controller.js",
+    "line": 108,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathV2CSVExportController = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "line": 28,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "line": 50,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "line": 61,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_v2_csv_export_ui.js",
+    "line": 70,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathV2CSVExportUI = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 166,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:progress-updated\", render);"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 167,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", render);"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 168,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", render);"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 169,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"focus\", render);"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 170,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", render);"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 173,
+    "types": [
+      "event_listener"
+    ],
+    "source": "nav?.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 179,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathDailyTasks = Object.freeze({ getSource, render });"
+  },
+  {
+    "file": "js/eaut_daily_tasks_v1.js",
+    "line": 181,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", start, { once: true });"
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "line": 318,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(eventName, render);"
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "line": 320,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.getElementById(\"epMainNav\")?.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "line": 325,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathLearningAnalytics = Object.freeze({ getData, render });"
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "line": 327,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", init, { once: true });"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 136,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(refresh);"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 148,
+    "types": [
+      "event_listener"
+    ],
+    "source": "left.addEventListener('click', event => {"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 159,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener('DOMContentLoaded', refreshJumps, { once: true });"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 163,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('edupath:progress-updated', () => { refresh(); refreshJumps(); });"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 164,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('pageshow', () => { refresh(); refreshJumps(); });"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 165,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('storage', refresh);"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 166,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('focus', refresh);"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 167,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('hashchange', () => { refresh(); refreshJumps(); });"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 169,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathHomeLayout = Object.freeze({ refresh, ids: ['epHomeLeftSidebar', 'epHomeRightSidebar', 'epHomeBottomSidebar', 'epHomeFooter'] });"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 144,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('resize', syncHeaderOffset, {passive: true});"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 145,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('pageshow', () => {syncHeaderOffset(); refresh();});"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 146,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('hashchange', refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 147,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('focus', refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 148,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('storage', refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 149,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('edupath:progress-updated', refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 150,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('edupath:roadmap-updated', refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 153,
+    "types": [
+      "observer"
+    ],
+    "source": "const watcher = new MutationObserver(refresh);"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 160,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathHomeStickySummary = Object.freeze({refresh, version:'1I_LAYOUT_A'});"
+  },
+  {
+    "file": "js/eaut_home_sticky_boundary_v1.js",
+    "line": 42,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathHomeStickyBoundary = Object.freeze({ version: '1I_LAYOUT_A2' });"
+  },
+  {
+    "file": "js/eaut_home_sticky_boundary_v1.js",
+    "line": 47,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener('DOMContentLoaded', setup, { once: true });"
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 74,
+    "types": [
+      "event_listener"
+    ],
+    "source": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 77,
+    "types": [
+      "observer"
+    ],
+    "source": "if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{"
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 81,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSkillOverview=Object.freeze({refresh:schedule,getData});"
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 83,
+    "types": [
+      "event_listener"
+    ],
+    "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "line": 49,
+    "types": [
+      "event_listener"
+    ],
+    "source": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "line": 51,
+    "types": [
+      "observer"
+    ],
+    "source": "if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}"
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "line": 52,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSkillGap=Object.freeze({refresh:schedule,getData});"
+  },
+  {
+    "file": "js/eaut_skill_gap_v1.js",
+    "line": 54,
+    "types": [
+      "event_listener"
+    ],
+    "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "line": 55,
+    "types": [
+      "event_listener"
+    ],
+    "source": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "line": 57,
+    "types": [
+      "observer"
+    ],
+    "source": "if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});"
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "line": 58,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathLearningRecommendations=Object.freeze({refresh,getData});"
+  },
+  {
+    "file": "js/eaut_learning_recommendations_v1.js",
+    "line": 60,
+    "types": [
+      "event_listener"
+    ],
+    "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+  },
+  {
+    "file": "js/eaut_profile_roles_1p2.js",
+    "line": 8,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.querySelectorAll('[data-role]').forEach(b=>b.addEventListener('click',()=>{role=b.dataset.role;form.hidden=false;root.querySelector('#epRoleTitle1P2').textContent=role==='student'?'Thông tin sinh viên':'Thông tin cố vấn';root.querySelector('#epStudentFields1P2').hidden=role!=='student';id.placeholder=role==='student'?'8 chữ số':'Ví dụ: gv15082006';id.value='';status.textContent='';id.focus();}));"
+  },
+  {
+    "file": "js/eaut_profile_roles_1p2.js",
+    "line": 9,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener('submit',e=>{e.preventDefault();const value=id.value.trim();if(role==='student'){if(!/^\\d{8}$/.test(value)){status.textContent='Mã sinh viên phải có đúng 8 chữ số.';return;}if(!root.querySelector('#epRoleName1P2').value.trim()||!root.querySelector('#epRoleMajor1P2').value){status.textContent='Vui lòng nhập họ tên và chọn ngành.';return;}}else if(!/^gv\\d{8}$/i.test(value)){status.textContent='Mã cố vấn cần có dạng gv và 8 chữ số (ví dụ gv15082006).';return;}"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 77,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 84,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem(NAME_PREFIX + id)"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 116,
+    "types": [
+      "event_listener"
+    ],
+    "source": "logout.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 117,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "sessionStorage.removeItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 124,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener(\"submit\", event => {"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 155,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const previousSession = sessionStorage.getItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 156,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(SESSION, id);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 166,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "sessionStorage.removeItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 168,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(SESSION, previousSession);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 184,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "sessionStorage.removeItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 186,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(SESSION, previousSession);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 197,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 252,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", cleanup);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 253,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", cleanup);"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 258,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_account_ui_1p3e.js",
+    "line": 269,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 79,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch('/api/eaut/programs', {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 112,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "window.dispatchEvent(new Event('eaut:programs-loaded'));"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 196,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathEAUTPrograms = {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 367,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 379,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const value = localStorage.getItem(COHORT + id) || '';"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 391,
+    "types": [
+      "storage_read"
+    ],
+    "source": "try { return JSON.parse(localStorage.getItem(NAME + id) || '{}').name || 'Sinh viên'; }"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 403,
+    "types": [
+      "fetch"
+    ],
+    "source": "return fetch(API + path, {cache: 'no-store', ...options}).then(async response => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 553,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener('click', () => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 775,
+    "types": [
+      "observer"
+    ],
+    "source": "advisorGuard = new MutationObserver(enforceAdvisorView);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 871,
+    "types": [
+      "event_listener"
+    ],
+    "source": "logout.addEventListener('click', advisorLogout);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 919,
+    "types": [
+      "event_listener"
+    ],
+    "source": "logout.addEventListener('click', () => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 922,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "sessionStorage.removeItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 946,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const previous = sessionStorage.getItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 949,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(STUDENT, id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 955,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "if (previous === null) sessionStorage.removeItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 958,
+    "types": [
+      "storage_write"
+    ],
+    "source": "else sessionStorage.setItem(STUDENT, previous);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 961,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const saved = localStorage.getItem(NAME + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 973,
+    "types": [
+      "storage_read"
+    ],
+    "source": "if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1039,
+    "types": [
+      "storage_write",
+      "storage_remove"
+    ],
+    "source": "try { localStorage.setItem(probe, 'ok'); localStorage.removeItem(probe); }"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1057,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const device = localStorage.getItem(DEVICE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1078,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(DEVICE + id, token);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1081,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const previous = sessionStorage.getItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1084,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(STUDENT, id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1093,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "if (previous === null) sessionStorage.removeItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1096,
+    "types": [
+      "storage_write"
+    ],
+    "source": "else sessionStorage.setItem(STUDENT, previous);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1105,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(NAME + id, JSON.stringify({name}));"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1108,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(COHORT + id, 'K' + year);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1183,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1216,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const device = id && localStorage.getItem(DEVICE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1327,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(SHARE + id, '1');"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1333,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(SHARE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1507,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const device = localStorage.getItem(DEVICE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1564,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(SHARE + id, '1');"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1627,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const device = localStorage.getItem(DEVICE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1657,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(SHARE + id);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1781,
+    "types": [
+      "event_listener"
+    ],
+    "source": "start.addEventListener('click', async () => { await syncProgress(id, true); renderProfileExtras(); });"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1790,
+    "types": [
+      "event_listener"
+    ],
+    "source": "stop.addEventListener('click', () => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2000,
+    "types": [
+      "storage_read"
+    ],
+    "source": "message.textContent = !localStorage.getItem(DEVICE + id)"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2006,
+    "types": [
+      "storage_read"
+    ],
+    "source": ": localStorage.getItem(SHARE + id) === '1'"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2327,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2372,
+    "types": [
+      "event_listener"
+    ],
+    "source": "refresh.addEventListener('click', refreshAdvisor);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2384,
+    "types": [
+      "event_listener"
+    ],
+    "source": "reset.addEventListener('click', () => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2675,
+    "types": [
+      "event_listener"
+    ],
+    "source": "row.addEventListener('click', select);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2678,
+    "types": [
+      "event_listener"
+    ],
+    "source": "row.addEventListener('keydown', e => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2771,
+    "types": [
+      "event_listener"
+    ],
+    "source": "search.addEventListener('input', draw);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2774,
+    "types": [
+      "event_listener"
+    ],
+    "source": "filter.addEventListener('change', draw);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2777,
+    "types": [
+      "event_listener"
+    ],
+    "source": "cohortFilter.addEventListener('change', draw);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2780,
+    "types": [
+      "event_listener"
+    ],
+    "source": "majorFilter.addEventListener('change', draw);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2783,
+    "types": [
+      "event_listener"
+    ],
+    "source": "order.addEventListener('change', draw);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3305,
+    "types": [
+      "event_listener"
+    ],
+    "source": "form.addEventListener('submit', event => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3377,
+    "types": [
+      "timeout"
+    ],
+    "source": "syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3383,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('edupath:progress-updated', onProgressUpdated);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3386,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('edupath:progress-updated', renderProfileExtras);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3404,
+    "types": [
+      "storage_read"
+    ],
+    "source": "if (id && localStorage.getItem(DEVICE + id)) {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3430,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "sessionStorage.removeItem('edupath_advisor_demo_v1');"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3436,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(afterRender, 80); // K13 profile card is created by a later script."
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3439,
+    "types": [
+      "event_listener",
+      "timeout"
+    ],
+    "source": "window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3505,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('focus', syncVisibleView);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3511,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3526,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener('storage', event => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3631,
+    "types": [
+      "interval"
+    ],
+    "source": "setInterval(syncVisibleView, 30000);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3634,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener('click', () => {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3646,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(renderProfileExtras, 0);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3658,
+    "types": [
+      "event_listener"
+    ],
+    "source": "if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once: true});"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3664,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSimplePortalV1 = Object.freeze({refresh: afterRender});"
+  },
+  {
+    "file": "js/eaut_header_final_1p3h.js",
+    "line": 42,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_profile_role_visibility_1p4b.js",
+    "line": 6,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_profile_role_visibility_1p4b.js",
+    "line": 23,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_profile_role_visibility_1p4b.js",
+    "line": 30,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoleVisibility1P4B ="
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 16,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 45,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem("
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 278,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 279,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(refresh, 0);"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 280,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(refresh, 150);"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 283,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", refresh);"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 284,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", refresh);"
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 286,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProfileSession1P4F ="
+  },
+  {
+    "file": "js/eaut_profile_session_1p4f.js",
+    "line": 291,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_student_profile_route_1p4k115.js",
+    "line": 64,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_student_profile_route_1p4k115.js",
+    "line": 70,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_student_profile_route_1p4k115.js",
+    "line": 79,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathStudentProfileRoute1P4K115 ="
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 16,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 19,
+    "types": [
+      "storage_read"
+    ],
+    "source": "!sessionStorage.getItem(ADVISOR);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 54,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", sync);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 55,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", sync);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 56,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"popstate\", sync);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 58,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 59,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(sync, 0);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 60,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(sync, 150);"
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 68,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathStudentRouteFix1P4K13C2 ="
+  },
+  {
+    "file": "js/eaut_student_route_fix_1p4k13c2.js",
+    "line": 72,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_a4_navigation.js",
+    "line": 95,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_a4_navigation.js",
+    "line": 100,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver("
+  },
+  {
+    "file": "js/eaut_a4_navigation.js",
+    "line": 112,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 21,
+    "types": [
+      "storage_read"
+    ],
+    "source": "id = sessionStorage.getItem(STUDENT);"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 23,
+    "types": [
+      "storage_read"
+    ],
+    "source": "? localStorage.getItem(DEVICE + id)"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 42,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch(API, {"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 166,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout("
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 218,
+    "types": [
+      "event_listener"
+    ],
+    "source": "check.addEventListener('click', () =>"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 222,
+    "types": [
+      "event_listener"
+    ],
+    "source": "exportButton.addEventListener('click', () =>"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 233,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 245,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathA45StudentTools ="
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 249,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 22,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch(API + path, {"
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 353,
+    "types": [
+      "event_listener"
+    ],
+    "source": "select.addEventListener('change', loadQuestions);"
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 354,
+    "types": [
+      "event_listener"
+    ],
+    "source": "analyzeButton.addEventListener('click', analyze);"
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 355,
+    "types": [
+      "event_listener"
+    ],
+    "source": "roadmapButton.addEventListener('click', roadmap);"
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 363,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMultiMajorUI = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_multimajor_ui_v1.js",
+    "line": 372,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener('DOMContentLoaded', mount);"
+  },
+  {
+    "file": "js/eaut_multimajor_results_v1.js",
+    "line": 130,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMultiMajorResultsV1 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 12,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const id = sessionStorage.getItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 96,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem(k) || \"null\""
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 150,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const previousCurrent = localStorage.getItem(currentKey);"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 151,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const previousArchive = localStorage.getItem(archiveKey);"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 154,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 157,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 163,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(archiveKey);"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 165,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 171,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(currentKey);"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 173,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 188,
+    "types": [
+      "event_dispatch",
+      "custom_event"
+    ],
+    "source": "window.dispatchEvent(new CustomEvent("
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 250,
+    "types": [
+      "event_listener"
+    ],
+    "source": "checkbox.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+    "line": 288,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMultiMajorRoadmapBridge ="
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 14,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = sessionStorage.getItem(SESSION_KEY);"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 193,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(restore, 100);"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 194,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(restore, 500);"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 197,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 199,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 204,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 206,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMMAutoRestoreV1 = {"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 11,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = sessionStorage.getItem(SESSION_KEY);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 220,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 100);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 221,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 500);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 224,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 225,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 227,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 232,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"change\", event => {"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 238,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 100);"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 242,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMMProgressV1 = {"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 17,
+    "types": [
+      "storage_read"
+    ],
+    "source": "return !!sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 92,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 101,
+    "types": [
+      "observer"
+    ],
+    "source": "observer = new MutationObserver(() => {"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 121,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressUnifiedV1 = {"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 128,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 129,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 130,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 132,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"visibilitychange\", () => {"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 137,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", () => {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 12,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 67,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const data = JSON.parse(localStorage.getItem(key));"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 93,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const value = sessionStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 113,
+    "types": [
+      "storage_write"
+    ],
+    "source": "sessionStorage.setItem(key, major);"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 117,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "window.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 118,
+    "types": [
+      "custom_event"
+    ],
+    "source": "new CustomEvent(\"edupath:major-selected\", {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 179,
+    "types": [
+      "event_listener"
+    ],
+    "source": "selectElement.addEventListener(\"change\", event => {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 188,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathUnifiedMajorSelectorV2 = {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 197,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", () => {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 198,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 250);"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 201,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", () => {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 202,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 250);"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 206,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", () => {"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 207,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 300);"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 210,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(render, 300);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 23,
+    "types": [
+      "storage_read"
+    ],
+    "source": "return JSON.parse(localStorage.getItem(key) || \"null\");"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 64,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const v2Raw = localStorage.getItem(v2Key);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 272,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 282,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressControllerV2 = {"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 291,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 292,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 293,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:major-selected\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 294,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 296,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"visibilitychange\", () => {"
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 301,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 158,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 189,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapProgressSyncV21 = {"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 197,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 198,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 200,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 205,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 215,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 50,
+    "types": [
+      "storage_read"
+    ],
+    "source": "saved = JSON.parse(localStorage.getItem(key));"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 236,
+    "types": [
+      "event_listener"
+    ],
+    "source": "checkbox.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 319,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 340,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathLegacyRoadmapRendererV1 = {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 347,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 349,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:progress-updated\", () => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 390,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", event => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 400,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"visibilitychange\", () => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 404,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"focus\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 405,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 406,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:major-selected\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 407,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 410,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 253,
+    "types": [
+      "timeout"
+    ],
+    "source": "setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 259,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 260,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 261,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"focus\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 262,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:major-selected\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 263,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 264,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"edupath:progress-updated\", schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 266,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", event => {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 273,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 287,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", start, {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 294,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathLegacyRoadmapStatsV14 = {"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 158,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 172,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(name, schedule)"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 175,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", event => {"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 182,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"visibilitychange\", () => {"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 186,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathThermalLiveSyncV16 = {"
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 211,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 267,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(scheduleMount);"
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 277,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 281,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 285,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", () => {"
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 290,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAIDashboardV2348 = {"
+  },
+  {
+    "file": "js/eaut_ai_dashboard_v2348.js",
+    "line": 299,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", init, {"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 299,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", async () => {"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 308,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch(API, {"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 358,
+    "types": [
+      "observer"
+    ],
+    "source": "new MutationObserver(schedule).observe(document.body, {"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 363,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 365,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAcademicDashboardV2349 = {"
+  },
+  {
+    "file": "js/eaut_academic_dashboard_v2349.js",
+    "line": 376,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"DOMContentLoaded\", init, {"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 113,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "mmSelect.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 136,
+    "types": [
+      "event_listener"
+    ],
+    "source": "wrapper.addEventListener(\"submit\", event => {"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 146,
+    "types": [
+      "event_listener"
+    ],
+    "source": "wrapper.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 163,
+    "types": [
+      "event_listener"
+    ],
+    "source": "select.addEventListener(\"change\", () => {"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 184,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathUnifiedAssessmentV2350 = {"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 219,
+    "types": [
+      "observer"
+    ],
+    "source": "observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 226,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 232,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 380,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "document.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 381,
+    "types": [
+      "custom_event"
+    ],
+    "source": "new CustomEvent(\"edupath:skill-analysis-updated\", {"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 396,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "document.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 397,
+    "types": [
+      "custom_event"
+    ],
+    "source": "new CustomEvent(\"edupath:skill-analysis-invalidated\")"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 401,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", analyze);"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 403,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"change\", event => {"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 434,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 453,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSkillAnalyticsV2351 = {"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 470,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 484,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_skill_analytics_v2351.js",
+    "line": 490,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 517,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", analyze);"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 519,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"change\", event => {"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 528,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"input\", event => {"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 542,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(name, invalidate);"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 545,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathIntelligentAnalysisV2352 = {"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 562,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 576,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 582,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 462,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch(BASE + path, {"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 575,
+    "types": [
+      "event_listener"
+    ],
+    "source": "eautButton.addEventListener("
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 579,
+    "types": [
+      "event_listener"
+    ],
+    "source": "legacyButton.addEventListener("
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 593,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"input\", handleInput);"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 594,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"change\", handleInput);"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 596,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", () => {"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 602,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathMLIntegrationV2352 = {"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 621,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 635,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_ml_integration_v2352.js",
+    "line": 640,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 189,
+    "types": [
+      "event_listener"
+    ],
+    "source": "panel.addEventListener(\"toggle\", sync);"
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 210,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"click\", event => {"
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 241,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAdvancedAcademicV2352 = {"
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 269,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 283,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_advanced_academic_v2352.js",
+    "line": 288,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 35,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", sync);"
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 36,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"popstate\", sync);"
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 37,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", sync);"
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 39,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(sync, 200);"
+  },
+  {
+    "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+    "line": 43,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAISidebarFix = {"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 371,
+    "types": [
+      "event_listener"
+    ],
+    "source": "link.addEventListener(\"click\", () => {"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 449,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", analyze);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 460,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"input\", handleInput);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 461,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"change\", handleInput);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 469,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(name, invalidate);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 472,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", getResult);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 474,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathPersonalizedRecommendationsV2353 = {"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 490,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 504,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 510,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 376,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 410,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"input\", handleInput);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 411,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(\"change\", handleInput);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 419,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(name, handleProgress);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 422,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", handleRoute);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 423,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pageshow\", handleRoute);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 425,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(() => {"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 441,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAutoAnalysisV2353 = {"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 501,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 515,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 521,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 481,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 495,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener(name, schedule);"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 498,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", schedule);"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 500,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(() => {"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 506,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathSmartTasksV2353 = {"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 544,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 558,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt, 500);"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 564,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 233,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 414,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 418,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 422,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 426,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(sync, 1000);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 428,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAIWorkspaceV2353 = {"
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 507,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(attempt);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 521,
+    "types": [
+      "interval"
+    ],
+    "source": "timer = setInterval(attempt,500);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_v2353.js",
+    "line": 527,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 324,
+    "types": [
+      "timeout"
+    ],
+    "source": "debounce = setTimeout(refresh,500);"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 327,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 331,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 335,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",refresh);"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 336,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",refresh);"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 338,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(refresh,1000);"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 292,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 375,
+    "types": [
+      "timeout"
+    ],
+    "source": "debounce = setTimeout(refresh,350);"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 384,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener(\"change\",onChange);"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 386,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 390,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 394,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",schedule);"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 395,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",schedule);"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 397,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(refresh,1000);"
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "line": 241,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync);"
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "line": 242,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "line": 244,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(sync,1000);"
+  },
+  {
+    "file": "js/eaut_major_identity_v24.js",
+    "line": 175,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(sync);"
+  },
+  {
+    "file": "js/eaut_major_identity_v24.js",
+    "line": 183,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync);"
+  },
+  {
+    "file": "js/eaut_major_identity_v24.js",
+    "line": 184,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 413,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(apply,100);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 416,
+    "types": [
+      "event_listener"
+    ],
+    "source": "panel.addEventListener(\"input\",apply);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 417,
+    "types": [
+      "event_listener"
+    ],
+    "source": "panel.addEventListener(\"change\",apply);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 420,
+    "types": [
+      "event_listener"
+    ],
+    "source": ".addEventListener(\"click\",reset);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 422,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 426,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 430,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",schedule);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 431,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",schedule);"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 433,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(records => {"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 444,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(() => {"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 732,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(sync,100);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 757,
+    "types": [
+      "event_listener"
+    ],
+    "source": "panel.addEventListener(\"click\",event => {"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 763,
+    "types": [
+      "event_listener"
+    ],
+    "source": "sidebar.addEventListener(\"click\",event => {"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 769,
+    "types": [
+      "observer"
+    ],
+    "source": "const themeObserver = new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 776,
+    "types": [
+      "observer"
+    ],
+    "source": "const domObserver = new MutationObserver(records => {"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 788,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"scroll\",scheduleFrame,{"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 793,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"resize\",schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 794,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 795,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 797,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener(\"edupath:progress-updated\",schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 798,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 800,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(sync,1200);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 916,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(sync);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 923,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync);"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 924,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 253,
+    "types": [
+      "event_listener"
+    ],
+    "source": ".addEventListener(\"click\",event => {"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 608,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(sync,150);"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 626,
+    "types": [
+      "observer"
+    ],
+    "source": "const themeObserver = new MutationObserver(scheduleTheme);"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 633,
+    "types": [
+      "observer"
+    ],
+    "source": "const domObserver = new MutationObserver(records => {"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 658,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",schedule);"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 659,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",schedule);"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 661,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 665,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 669,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(sync,1500);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 191,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"scroll\",schedule,{"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 196,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"resize\",schedule);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 197,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",schedule);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 198,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",schedule);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 200,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 207,
+    "types": [
+      "interval"
+    ],
+    "source": "const watcher = setInterval(sync,1000);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 394,
+    "types": [
+      "timeout"
+    ],
+    "source": "timer = setTimeout(() => {"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 413,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener("
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 511,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(sync);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 518,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync,true);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 519,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 521,
+    "types": [
+      "event_listener"
+    ],
+    "source": "D.addEventListener(\"DOMContentLoaded\",sync);"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 523,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(sync,500);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 213,
+    "types": [
+      "event_listener"
+    ],
+    "source": "details.addEventListener(\"toggle\",()=>{"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 279,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"change\",onChange);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 549,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync,true);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 550,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 552,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 557,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(sync,400);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 757,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(sync,100);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 759,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"hashchange\",sync,true);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 760,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener(\"pageshow\",sync);"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 762,
+    "types": [
+      "event_listener"
+    ],
+    "source": "W.addEventListener("
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 23,
+    "types": [
+      "timeout"
+    ],
+    "source": "const timer = setTimeout("
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 49,
+    "types": [
+      "fetch"
+    ],
+    "source": "const response = await fetch("
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 207,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathUnifiedRoadmapAPIV25 = api;"
+  },
+  {
+    "file": "js/eaut_assessment_bridge_v25.js",
+    "line": 261,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAssessmentBridgeV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 197,
+    "types": [
+      "event_listener"
+    ],
+    "source": "input.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 201,
+    "types": [
+      "event_listener"
+    ],
+    "source": "duration.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 282,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver("
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 301,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 305,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 309,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapDurationV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 515,
+    "types": [
+      "event_listener"
+    ],
+    "source": "close.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 540,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 544,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapRendererV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 39,
+    "types": [
+      "storage_read"
+    ],
+    "source": "sessionStorage.getItem(\"edupath_active_student_v1\");"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 207,
+    "types": [
+      "event_dispatch",
+      "custom_event"
+    ],
+    "source": "window.dispatchEvent(new CustomEvent("
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 366,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"submit\", onSubmit, true);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 367,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"click\", onClick, true);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 368,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"input\", onInput, true);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 369,
+    "types": [
+      "event_listener"
+    ],
+    "source": "root.addEventListener(\"change\", onInput, true);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 392,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 399,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", onRoute);"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 401,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapControllerV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 42,
+    "types": [
+      "storage_read"
+    ],
+    "source": "sessionStorage.getItem("
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 295,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 304,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(EVENT, capture);"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 307,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 311,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", onRoute);"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 313,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 315,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(schedule, 500);"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 317,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapPageV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_account_isolation_v25.js",
+    "line": 65,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const raw = sessionStorage.getItem(SESSION);"
+  },
+  {
+    "file": "js/eaut_account_isolation_v25.js",
+    "line": 139,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathAccountIsolationV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 361,
+    "types": [
+      "storage_read"
+    ],
+    "source": "getItem: key => localStorage.getItem(key),"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 364,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(key, value),"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 367,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(key),"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 771,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", () => {"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 778,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 788,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 803,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", event => {"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 840,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 844,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 848,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"pagehide\", () => {"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 855,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 868,
+    "types": [
+      "interval"
+    ],
+    "source": "setInterval(observeSaveContext, 100);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 989,
+    "types": [
+      "event_dispatch",
+      "custom_event"
+    ],
+    "source": "window.dispatchEvent(new CustomEvent("
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1196,
+    "types": [
+      "event_listener"
+    ],
+    "source": "button.addEventListener(\"click\", async event => {"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1279,
+    "types": [
+      "observer"
+    ],
+    "source": "const saveObserver = new MutationObserver(scheduleSaveUI);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1286,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"hashchange\", scheduleSaveUI);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1287,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(\"storage\", scheduleSaveUI);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1289,
+    "types": [
+      "interval"
+    ],
+    "source": "setInterval(scheduleSaveUI, 500);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1297,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapStoreV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 218,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressContractV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 347,
+    "types": [
+      "storage_read"
+    ],
+    "source": "getItem: key => localStorage.getItem(key),"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 388,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressStoreV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 337,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathTaskCompletionV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 248,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressAnalyticsV25 ="
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 255,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 260,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 265,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 270,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 275,
+    "types": [
+      "event_listener"
+    ],
+    "source": "document.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 282,
+    "types": [
+      "interval"
+    ],
+    "source": "window.setInterval("
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 316,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressScopeGuardV25 ="
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 141,
+    "types": [
+      "storage_read"
+    ],
+    "source": "if (localStorage.getItem(key) !== previousRaw) {"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 151,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem(key,encoded);"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 154,
+    "types": [
+      "storage_read"
+    ],
+    "source": "const actual = localStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 177,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem(key) === encoded"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 181,
+    "types": [
+      "storage_remove"
+    ],
+    "source": "localStorage.removeItem(key);"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 183,
+    "types": [
+      "storage_write"
+    ],
+    "source": "localStorage.setItem("
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 190,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem(key) !== previousRaw"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 238,
+    "types": [
+      "storage_read"
+    ],
+    "source": "localStorage.getItem(key);"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 422,
+    "types": [
+      "event_dispatch"
+    ],
+    "source": "window.dispatchEvent("
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 423,
+    "types": [
+      "custom_event"
+    ],
+    "source": "new CustomEvent("
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 509,
+    "types": [
+      "event_listener"
+    ],
+    "source": "control.addEventListener("
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 557,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressWriterV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 515,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver("
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 536,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(event,schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 539,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(schedule,500);"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 578,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapTasksV25 ="
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 600,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener(event,schedule);"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 603,
+    "types": [
+      "observer"
+    ],
+    "source": "const observer = new MutationObserver("
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 614,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(schedule,500);"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 659,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathProgressTasksV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 239,
+    "types": [
+      "event_listener"
+    ],
+    "source": "close.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 387,
+    "types": [
+      "observer"
+    ],
+    "source": "new MutationObserver(schedule);"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 399,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 403,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 407,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 411,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 416,
+    "types": [
+      "event_listener"
+    ],
+    "source": "window.addEventListener("
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 420,
+    "types": [
+      "interval"
+    ],
+    "source": "const timer = setInterval(schedule,500);"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 422,
+    "types": [
+      "global_module"
+    ],
+    "source": "window.EduPathRoadmapRestoreV25 ="
+  }
+]

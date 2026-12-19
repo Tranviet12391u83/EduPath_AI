@@ -1,0 +1,229 @@
+/*
+ EduPath AI — Modern iOS Horizontal Navigation
+ Step 58.2B.2
+ Loaded AFTER style.css and ios_theme.css.
+*/
+
+html {
+    scroll-padding-top: 145px;
+}
+
+body {
+    background: var(--ios-bg, #f5f7fb);
+}
+
+.app-layout {
+    min-height: 100vh;
+}
+
+/* Convert existing sidebar into horizontal header */
+.sidebar {
+    position: sticky;
+    top: 12px;
+    inset: auto;
+    width: auto;
+    max-width: 1440px;
+    min-height: auto;
+    margin: 12px auto 0;
+    padding: 12px 22px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    background: rgba(255,255,255,0.97);
+    color: #172033;
+
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 8px 30px rgba(25,45,80,0.07);
+
+    z-index: 100;
+}
+
+/* Brand on the left */
+.sidebar .brand {
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.sidebar .brand-icon {
+    background: #3478f6;
+    border-radius: 15px;
+    color: white;
+}
+
+.sidebar .brand h1 {
+    color: #172033;
+    font-size: 20px;
+}
+
+.sidebar .brand span {
+    color: #718096;
+}
+
+/* Horizontal navigation */
+.sidebar .nav-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 5px;
+    min-width: 0;
+}
+
+.sidebar .nav-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    flex-shrink: 0;
+    padding: 11px 13px;
+
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #66758a;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition:
+        background 200ms ease,
+        color 200ms ease,
+        transform 200ms ease;
+}
+
+.sidebar .nav-item:hover {
+    background: #edf3ff;
+    color: #3478f6;
+}
+
+.sidebar .nav-item.active {
+    background: #e8f0ff;
+    color: #245fd3;
+}
+
+.sidebar .nav-item:focus-visible {
+    outline: 3px solid rgba(52,120,246,0.28);
+    outline-offset: 2px;
+}
+
+/* Small status area on the right */
+.sidebar .sidebar-footer {
+    margin: 0;
+    padding: 0 0 0 16px;
+    border-top: 0;
+    border-left: 1px solid #e8edf4;
+    flex-shrink: 0;
+}
+
+.sidebar .sidebar-footer span {
+    color: #172033;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sidebar .sidebar-footer small {
+    color: #718096;
+}
+
+/* Remove old sidebar offset */
+.main-content {
+    margin-left: 0;
+    max-width: 1440px;
+    margin-right: auto;
+    padding: 0 24px 60px;
+}
+
+/* Preserve existing content and API elements */
+.main-content .topbar {
+    min-height: 95px;
+}
+
+/* Tablet: allow horizontal scrolling of navigation */
+@media (max-width: 1100px) {
+    .sidebar {
+        margin-left: 12px;
+        margin-right: 12px;
+        flex-wrap: wrap;
+    }
+
+    .sidebar .nav-menu {
+        order: 3;
+        flex: 0 0 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 4px 0;
+        scrollbar-width: thin;
+    }
+
+    .sidebar .sidebar-footer {
+        margin-left: auto;
+    }
+
+    .main-content {
+        padding: 0 20px 50px;
+    }
+}
+
+/* Mobile: override old CSS hiding the sidebar */
+@media (max-width: 720px) {
+    html {
+        scroll-padding-top: 180px;
+    }
+
+    .sidebar {
+        display: flex;
+        top: 6px;
+        margin: 6px 8px 0;
+        padding: 12px;
+        gap: 10px;
+        border-radius: 20px;
+    }
+
+    .sidebar .brand h1 {
+        font-size: 17px;
+    }
+
+    .sidebar .brand span {
+        font-size: 10px;
+    }
+
+    .sidebar .brand-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .sidebar .sidebar-footer {
+        display: none;
+    }
+
+    .sidebar .nav-menu {
+        width: 100%;
+        gap: 4px;
+    }
+
+    .sidebar .nav-item {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 16px 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-item {
+        transition: none;
+    }
+}

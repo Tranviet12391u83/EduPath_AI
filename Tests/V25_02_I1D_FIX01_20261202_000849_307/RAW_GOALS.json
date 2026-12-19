@@ -1,0 +1,338 @@
+{
+  "IT": {
+    "First": {
+      "status": "success",
+      "goal_options": {
+        "IT10": [
+          "Phát triển phần mềm và Web",
+          "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "Mạng máy tính và An toàn thông tin",
+          "Cơ sở dữ liệu và Hệ thống thông tin",
+          "Kiểm thử và Công nghệ phần mềm",
+          "Chưa xác định"
+        ],
+        "IT11": [
+          "Củng cố kiến thức nền tảng",
+          "Xây dựng dự án thực hành",
+          "Nâng cao kỹ năng lập trình",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "IT12": [
+          "Lập trình",
+          "Cơ sở dữ liệu",
+          "Phát triển Web",
+          "Mạng máy tính",
+          "Trí tuệ nhân tạo",
+          "Công nghệ phần mềm"
+        ]
+      },
+      "coverage": "LEGACY_SOURCE_VERIFIED"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {
+        "IT10": [
+          "Phát triển phần mềm và Web",
+          "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "Mạng máy tính và An toàn thông tin",
+          "Cơ sở dữ liệu và Hệ thống thông tin",
+          "Kiểm thử và Công nghệ phần mềm",
+          "Chưa xác định"
+        ],
+        "IT11": [
+          "Củng cố kiến thức nền tảng",
+          "Xây dựng dự án thực hành",
+          "Nâng cao kỹ năng lập trình",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "IT12": [
+          "Lập trình",
+          "Cơ sở dữ liệu",
+          "Phát triển Web",
+          "Mạng máy tính",
+          "Trí tuệ nhân tạo",
+          "Công nghệ phần mềm"
+        ]
+      },
+      "coverage": "LEGACY_SOURCE_VERIFIED"
+    }
+  },
+  "MECH": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "AUTO": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "THERMAL": {
+    "First": {
+      "status": "success",
+      "goal_options": {
+        "T10": [
+          "Điều hòa không khí và thông gió",
+          "Hệ thống lạnh công nghiệp",
+          "Thiết kế hệ thống HVAC",
+          "Bảo trì và vận hành thiết bị",
+          "Năng lượng và tiết kiệm năng lượng",
+          "Chưa xác định"
+        ],
+        "T11": [
+          "Củng cố kiến thức cơ sở",
+          "Nâng cao kỹ năng thực hành",
+          "Học thiết kế và tính toán",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "T12": [
+          "Tính toán nhiệt",
+          "Đọc bản vẽ kỹ thuật",
+          "Thiết kế HVAC",
+          "Vận hành và bảo trì",
+          "An toàn kỹ thuật",
+          "Tiếng Anh chuyên ngành"
+        ]
+      },
+      "coverage": "LEGACY_SOURCE_VERIFIED"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {
+        "T10": [
+          "Điều hòa không khí và thông gió",
+          "Hệ thống lạnh công nghiệp",
+          "Thiết kế hệ thống HVAC",
+          "Bảo trì và vận hành thiết bị",
+          "Năng lượng và tiết kiệm năng lượng",
+          "Chưa xác định"
+        ],
+        "T11": [
+          "Củng cố kiến thức cơ sở",
+          "Nâng cao kỹ năng thực hành",
+          "Học thiết kế và tính toán",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "T12": [
+          "Tính toán nhiệt",
+          "Đọc bản vẽ kỹ thuật",
+          "Thiết kế HVAC",
+          "Vận hành và bảo trì",
+          "An toàn kỹ thuật",
+          "Tiếng Anh chuyên ngành"
+        ]
+      },
+      "coverage": "LEGACY_SOURCE_VERIFIED"
+    }
+  },
+  "CONTROL": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ELECTRIC": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "CIVIL": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD_BUSINESS": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "FOOD_NUTRITION": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "BUSINESS": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "MARKETING": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "BANKING": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ACCOUNTING": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "LAW": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "ENGLISH": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "HOTEL": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "TOURISM": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "PHARMACY": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  },
+  "NURSING": {
+    "First": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    },
+    "Second": {
+      "status": "success",
+      "goal_options": {},
+      "coverage": "NO_VERIFIED_GOAL_SOURCE"
+    }
+  }
+}

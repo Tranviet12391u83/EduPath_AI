@@ -1,0 +1,8 @@
+/* EduPath 1P2.A2 — presentation only; retain legacy DOM/data for compatibility. */
+#studentProfileSection,
+#profileUpdateActions,
+#profileUpdateSection {
+  display: none !important;
+}
+/* Role cards remain visible; do not touch roadmap/assessment sections. */
+#epRoleChooser1P2 { width: 100%; box-sizing: border-box; }

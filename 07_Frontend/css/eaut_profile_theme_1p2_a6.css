@@ -1,0 +1,38 @@
+﻿/* EduPath Profile - Theme Sync */
+
+html[data-ep-theme="light"] #epRoleChooser1P2 {
+    background: #ffffff !important;
+    color: #202a4d !important;
+    border-color: #8770ef !important;
+}
+
+html[data-ep-theme="dark"] #epRoleChooser1P2 {
+    background: #242a3b !important;
+    color: #f2f4ff !important;
+    border-color: #9581ff !important;
+}
+
+html[data-ep-theme="dark"] #epRoleChooser1P2 h2,
+html[data-ep-theme="dark"] #epRoleChooser1P2 h3,
+html[data-ep-theme="dark"] #epRoleChooser1P2 strong {
+    color: #f2f4ff !important;
+}
+
+html[data-ep-theme="dark"] #epRoleChooser1P2 .ep-role-card {
+    background: #303850 !important;
+    color: #f2f4ff !important;
+    border-color: #525d80 !important;
+}
+
+html[data-ep-theme="dark"] #epRoleChooser1P2 input,
+html[data-ep-theme="dark"] #epRoleChooser1P2 select {
+    background: #303850 !important;
+    color: #f2f4ff !important;
+    border-color: #586381 !important;
+}
+
+html[data-ep-theme="dark"] #epRoleChooser1P2 p,
+html[data-ep-theme="dark"] #epRoleChooser1P2 label,
+html[data-ep-theme="dark"] #epRoleChooser1P2 .ep-role-card span {
+    color: #c4cbe1 !important;
+}

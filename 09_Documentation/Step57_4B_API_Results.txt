@@ -1,0 +1,16 @@
+﻿===== EDUPATH AI DEMO RESULTS =====
+Date: 2026-10-09 00:31:38
+
+===== RISK PREDICTION =====
+Predicted status: Dropout
+Dropout: 0.543535
+Enrolled: 0.066149
+Graduate: 0.390316
+
+===== STUDENT CLUSTERING =====
+Cluster ID: 1
+Cluster name: Regular Academic Progress
+Support level: Standard Support
+
+Risk result file: D:\EduPath_AI\06_Demo\Risk\risk_demo_01_result.json
+Cluster result file: D:\EduPath_AI\06_Demo\Clustering\cluster_demo_01_result.json

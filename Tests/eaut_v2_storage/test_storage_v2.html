@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>EAUT V2 Storage Test</title>
+</head>
+<body>
+<h2>EAUT V2 — Isolated Storage Test</h2>
+
+<form id="epStudentAcademicDataForm">
+    <input name="semester" value="5">
+    <input name="gpa" value="3.2">
+    <input name="credits" value="85">
+
+    <fieldset id="epAcademicV2Fields">
+        <input name="academic_year" value="2026-2027">
+        <input name="credits_expected" value="80">
+        <input name="failed_courses" value="1">
+        <select name="academic_warning">
+            <option value="none" selected>None</option>
+        </select>
+        <input name="study_hours_per_week" value="15">
+        <input name="attendance_rate" value="90">
+        <select name="data_source">
+            <option value="synthetic" selected>Synthetic</option>
+        </select>
+        <select name="consent_status">
+            <option value="unknown" selected>Unknown</option>
+        </select>
+    </fieldset>
+</form>
+
+<pre id="results"></pre>
+
+<script>
+const memory = {};
+
+const fakeStorage = {
+    setItem(key, value) {
+        memory[key] = String(value);
+    },
+    getItem(key) {
+        return Object.prototype.hasOwnProperty.call(memory, key)
+            ? memory[key]
+            : null;
+    }
+};
+
+Object.defineProperty(window, "localStorage", {
+    configurable: true,
+    value: fakeStorage
+});
+
+window.EduPathStudentProfile = {
+    load() {
+        return {
+            studentId: "TEST_V2_001",
+            major: "IT"
+        };
+    }
+};
+</script>
+
+<script src="../../07_Frontend/js/eaut_academic_v2_storage.js"></script>
+
+<script>
+(async () => {
+    const results = [];
+    const form = document.getElementById(
+        "epStudentAcademicDataForm"
+    );
+    const button = document.getElementById(
+        "epAcademicV2Save"
+    );
+
+    const key = "edupath_academic_v2_TEST_V2_001_IT";
+
+    function test(name, passed) {
+        results.push({ name, passed });
+    }
+
+    test("T1 Save button created", !!button);
+
+    if (!button) {
+        document.getElementById("results").textContent =
+            "FAIL: Save button unavailable";
+        return;
+    }
+
+    button.click();
+
+    const saved = fakeStorage.getItem(key);
+    test("T2 Valid record saved", !!saved);
+
+    const data = saved ? JSON.parse(saved) : {};
+
+    const expectedFields = [
+        "student_id", "major", "semester",
+        "academic_year", "assessment_date", "gpa_4",
+        "credits_earned", "credits_expected",
+        "failed_courses", "academic_warning",
+        "study_hours_per_week", "attendance_rate",
+        "data_source", "consent_status"
+    ];
+
+    test(
+        "T3 All 14 fields present",
+        expectedFields.every(field =>
+            Object.prototype.hasOwnProperty.call(data, field)
+        )
+    );
+
+    form.elements.namedItem("gpa").value = "5.0";
+    button.click();
+
+    test(
+        "T4 Invalid GPA rejected",
+        fakeStorage.getItem(key) === saved
+    );
+
+    form.elements.namedItem("gpa").value = "3.2";
+    form.elements.namedItem("credits_expected").value = "";
+    button.click();
+
+    test(
+        "T5 Missing data rejected",
+        fakeStorage.getItem(key) === saved
+    );
+
+    test(
+        "T6 Isolated storage used",
+        window.localStorage === fakeStorage
+    );
+
+    const passed = results.filter(r => r.passed).length;
+
+    console.table(results);
+    console.log(
+        "PASS:", passed,
+        "FAIL:", results.length - passed
+    );
+
+    document.getElementById("results").textContent =
+        results.map(r =>
+            (r.passed ? "PASS: " : "FAIL: ") + r.name
+        ).join("\n") +
+        "\n\nTOTAL: " + passed + "/" + results.length;
+})();
+</script>
+</body>
+</html>

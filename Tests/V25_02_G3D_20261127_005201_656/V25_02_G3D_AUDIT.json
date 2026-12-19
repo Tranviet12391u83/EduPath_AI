@@ -1,0 +1,172 @@
+{
+  "Version": "25.02.G.3.D",
+  "Status": "PASS",
+  "Pass": 31,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 31,
+  "BridgeInstalled": true,
+  "BrowserRuntimeVerified": false,
+  "AllMajorDOMVerified": false,
+  "LegacyHandlersReplaced": false,
+  "ProgressConnected": false,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_02_G3D_20261127_005201_656",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_G3D_20261127_005201_656",
+  "Tests": [
+    {
+      "Name": "Frontend exists",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Assessment module exists",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "API Client exists",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Roadmap API ready",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTML backup verified",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Registration markers valid",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "API registration anchor exists",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No unmanaged Bridge reference",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Single Bridge reference",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "API Client loads before Bridge",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No direct storage access",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No automatic generation",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No legacy event replacement",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Bridge installed",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTML installed",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTTP /js/eaut_assessment_bridge_v25.js?v=2502G3D",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTTP /eaut.html",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/main.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_router_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_engine_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_unified_assessment_v2350.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_unified_roadmap_api_v25.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_multimajor_ui_v1.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_it_form.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_form.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_progress.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_roadmap_store.js",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    }
+  ]
+}

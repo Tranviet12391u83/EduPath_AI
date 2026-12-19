@@ -1,0 +1,120 @@
+/* EDUPATH ADVANCED ACADEMIC V2352C */
+
+#epAIAnalysisPage {
+    --ep2352c-border: rgba(128,128,128,.25);
+}
+
+html[data-ep-theme="dark"] #epAIAnalysisPage {
+    --ep2352c-surface: #252b3b;
+    --ep2352c-input: #1b2030;
+    --ep2352c-text: #edf0f7;
+    --ep2352c-muted: #aeb8ca;
+}
+
+html[data-ep-theme="light"] #epAIAnalysisPage {
+    --ep2352c-surface: #ffffff;
+    --ep2352c-input: #f8fafc;
+    --ep2352c-text: #1e293b;
+    --ep2352c-muted: #64748b;
+}
+
+#epAdvancedAcademicV2352 {
+    margin: 24px 0 16px;
+    padding: 20px;
+    border: 1px solid var(--ep2352c-border);
+    border-radius: 16px;
+    background: var(--ep2352c-surface);
+    color: var(--ep2352c-text);
+    scroll-margin-top: 125px;
+}
+
+#epAdvancedAcademicV2352 summary {
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 650;
+    line-height: 1.6;
+}
+
+#epAdvancedAcademicV2352[open] summary {
+    margin-bottom: 16px;
+}
+
+#epAdvancedAcademicV2352 .ep2352c-description {
+    color: var(--ep2352c-muted);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+#epAdvancedAcademicV2352 .ep2352c-notice {
+    border-left: 3px solid #d4a72c;
+    background: rgba(212,167,44,.08);
+    padding: 12px;
+    border-radius: 6px;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+#epAIAnalysisPage .ep2352c-collapsed {
+    display: none !important;
+}
+
+#epAIAnalysisPage #academicVietnameseForm {
+    padding: 20px;
+    margin: 16px 0;
+    background: var(--ep2352c-surface) !important;
+    color: var(--ep2352c-text) !important;
+    border: 1px solid var(--ep2352c-border);
+    border-radius: 14px;
+}
+
+#epAIAnalysisPage #academicVietnameseForm label {
+    color: var(--ep2352c-text) !important;
+}
+
+#epAIAnalysisPage #academicVietnameseForm input,
+#epAIAnalysisPage #academicVietnameseForm select,
+#epAIAnalysisPage #academicRiskInput,
+#epAIAnalysisPage #academicClusterInput {
+    background: var(--ep2352c-input) !important;
+    color: var(--ep2352c-text) !important;
+    border: 1px solid var(--ep2352c-border) !important;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+#epAIAnalysisPage #academicRiskInput,
+#epAIAnalysisPage #academicClusterInput {
+    width: 100%;
+    min-height: 180px;
+    padding: 14px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+#epAIAnalysisPage .ep2352c-result {
+    color: var(--ep2352c-text) !important;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+#epAIAnalysisPage .ep2352c-result:not(:empty) {
+    background: var(--ep2352c-surface) !important;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+#epAIAnalysisPage #academicAnalyzeButton {
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: #6258d9;
+    color: white;
+}
+
+@media(max-width:768px) {
+    #epAdvancedAcademicV2352,
+    #epAIAnalysisPage #academicVietnameseForm {
+        padding: 14px;
+    }
+}

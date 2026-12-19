@@ -1,0 +1,409 @@
+{
+  "IntegrityOK": true,
+  "TableCount": 12,
+  "ReadOnly": true,
+  "Tables": [
+    {
+      "Table": "accounts",
+      "Records": 2,
+      "Columns": [
+        {
+          "Name": "user_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "role",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "password_hash",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "is_active",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "advisor_student_assignments",
+      "Records": 1,
+      "Columns": [
+        {
+          "Name": "advisor_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "is_active",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "assigned_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "advisors",
+      "Records": 1,
+      "Columns": [
+        {
+          "Name": "advisor_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "full_name",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "auth_login_limits",
+      "Records": 1,
+      "Columns": [
+        {
+          "Name": "key_hash",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "window_start",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "attempts",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "auth_sessions",
+      "Records": 27,
+      "Columns": [
+        {
+          "Name": "token_hash",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "user_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "expires_at",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "revoked_at",
+          "Type": "INTEGER",
+          "NotNull": false,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "consultation_history",
+      "Records": 0,
+      "Columns": [
+        {
+          "Name": "note_id",
+          "Type": "INTEGER",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "advisor_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "note",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "eaut_program_catalog",
+      "Records": 20,
+      "Columns": [
+        {
+          "Name": "code",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "name_vi",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "program_type",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "ai_module",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "ai_supported",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "source_year",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "active",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "simple_student_progress",
+      "Records": 1,
+      "Columns": [
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "plan_id",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "total_tasks",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "completed_tasks",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "progress_percent",
+          "Type": "REAL",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "updated_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "simple_student_registry",
+      "Records": 2,
+      "Columns": [
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "full_name",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "major",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "cohort",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "device_token_hash",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "updated_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "sqlite_sequence",
+      "Records": 0,
+      "Columns": [
+        {
+          "Name": "name",
+          "Type": "",
+          "NotNull": false,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "seq",
+          "Type": "",
+          "NotNull": false,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "student_progress",
+      "Records": 0,
+      "Columns": [
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "progress_percent",
+          "Type": "REAL",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "updated_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    },
+    {
+      "Table": "students",
+      "Records": 1,
+      "Columns": [
+        {
+          "Name": "student_id",
+          "Type": "TEXT",
+          "NotNull": false,
+          "PrimaryKey": true
+        },
+        {
+          "Name": "full_name",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "major",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "cohort",
+          "Type": "INTEGER",
+          "NotNull": true,
+          "PrimaryKey": false
+        },
+        {
+          "Name": "created_at",
+          "Type": "TEXT",
+          "NotNull": true,
+          "PrimaryKey": false
+        }
+      ]
+    }
+  ]
+}

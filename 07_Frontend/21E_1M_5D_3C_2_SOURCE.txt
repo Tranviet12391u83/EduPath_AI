@@ -1,0 +1,327 @@
+
+===== js\eaut_student_profile.js =====
+/* EDUPATH STUDENT PROFILE V1 */
+(function () {
+    "use strict";
+
+    const KEY = "edupath_eaut_student_profile_v1";
+    const MAJORS = ["IT", "THERMAL"];
+
+    function validMajor(major) {
+        return MAJORS.includes(major);
+    }
+
+    function validStudentId(studentId) {
+        return typeof studentId === "string" &&
+            studentId.trim().length > 0 &&
+            studentId.trim().length <= 100;
+    }
+
+    function validProfile(profile) {
+        return !!(
+            profile &&
+            typeof profile === "object" &&
+            !Array.isArray(profile) &&
+            profile.version === 1 &&
+            validStudentId(profile.studentId) &&
+            validMajor(profile.major)
+        );
+    }
+
+    function load() {
+        try {
+            const raw = localStorage.getItem(KEY);
+
+            if (!raw) return null;
+
+            const profile = JSON.parse(raw);
+
+            return validProfile(profile)
+                ? profile
+                : null;
+        } catch (error) {
+            console.warn("Student profile load failed:", error);
+            return null;
+        }
+    }
+
+    function hasProfile() {
+        return load() !== null;
+    }
+
+    function create(studentId, major) {
+        if (hasProfile()) return false;
+
+        if (!validStudentId(studentId) ||
+            !validMajor(major)) {
+            return false;
+        }
+
+        const profile = {
+            version: 1,
+            studentId: studentId.trim(),
+            major: major,
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString()
+        };
+
+        try {
+            localStorage.setItem(
+                KEY,
+                JSON.stringify(profile)
+            );
+            return true;
+        } catch (error) {
+            console.warn("Student profile create failed:", error);
+            return false;
+        }
+    }
+
+    function updateMajor(newMajor) {
+        if (!validMajor(newMajor)) return false;
+
+        const profile = load();
+
+        if (!profile) return false;
+
+        const updated = {
+            ...profile,
+            major: newMajor,
+            updatedAt: new Date().toISOString()
+        };
+
+        try {
+            localStorage.setItem(
+                KEY,
+                JSON.stringify(updated)
+            );
+            return true;
+        } catch (error) {
+            console.warn("Student profile update failed:", error);
+            return false;
+        }
+    }
+
+    function getMajor() {
+        const profile = load();
+        return profile ? profile.major : null;
+    }
+
+    window.EduPathStudentProfile = Object.freeze({
+        load,
+        hasProfile,
+        create,
+        updateMajor,
+        getMajor
+    });
+})();
+
+===== js\eaut_profile_controller.js =====
+/* EDUPATH EAUT PROFILE CONTROLLER V1 */
+(function () {
+    "use strict";
+
+    function applyProfile() {
+        const manager = window.EduPathStudentProfile;
+        const select = document.getElementById("majorSelect");
+        const status = document.getElementById("statusMessage");
+
+        if (!manager || !select) {
+            return {
+                success: false,
+                reason: "DEPENDENCY_MISSING"
+            };
+        }
+
+        const profile = manager.load();
+
+        if (!profile) {
+            return {
+                success: true,
+                mode: "SETUP",
+                major: null
+            };
+        }
+
+        const option = Array.from(select.options).find(
+            item => item.value === profile.major
+        );
+
+        if (!option) {
+            return {
+                success: false,
+                reason: "MAJOR_NOT_AVAILABLE"
+            };
+        }
+
+        select.value = profile.major;
+        select.disabled = true;
+
+        select.dispatchEvent(
+            new Event("change", { bubbles: true })
+        );
+
+        if (status) {
+            status.textContent =
+                "Chuyên ngành chính: " + option.textContent.trim();
+        }
+
+        return {
+            success: true,
+            mode: "LOCKED",
+            major: profile.major
+        };
+    }
+
+    window.EduPathProfileController = Object.freeze({
+        applyProfile
+    });
+})();
+
+===== js\eaut_academic_integration.js =====
+(() => {
+    "use strict";
+
+    const page = document.getElementById("epAIAnalysisPage");
+
+    if (!page || document.getElementById("academicSection")) {
+        console.error("[Academic Integration] Invalid page state");
+        return;
+    }
+
+    const section = document.createElement("section");
+    section.id = "academicSection";
+    section.className = "ep-academic-module";
+
+    section.innerHTML = `
+        <h2>Đánh giá học thuật bằng AI</h2>
+        <p>
+            Phân tích dữ liệu học tập thực tế bằng
+            Risk Prediction và K-Means.
+        </p>
+
+        <div class="ep-academic-panel academic-box">
+            <h3>1. Dữ liệu đầu vào</h3>
+
+            <label for="academicRiskInput">
+                Risk data (JSON)
+            </label>
+            <textarea id="academicRiskInput"
+                rows="7"
+                placeholder="Nhập JSON Risk đầy đủ"></textarea>
+
+            <label for="academicClusterInput">
+                Cluster data (JSON)
+            </label>
+            <textarea id="academicClusterInput"
+                rows="5">null</textarea>
+
+            <button id="academicAnalyzeButton"
+                type="button">
+                Phân tích học thuật
+            </button>
+
+            <p id="academicError" role="alert"></p>
+        </div>
+
+        <div class="ep-academic-panel academic-box">
+            <h3>2. Risk Prediction</h3>
+            <div id="academicRiskResult">
+                Chưa có kết quả phân tích.
+            </div>
+            <div id="academicProbabilityResult"></div>
+        </div>
+
+        <div class="ep-academic-panel academic-box">
+            <h3>3. K-Means Clustering</h3>
+            <div id="academicClusterResult">
+                Chưa có kết quả phân nhóm.
+            </div>
+        </div>
+    `;
+
+    page.appendChild(section);
+
+    const style = document.createElement("style");
+    style.id = "epAcademicIntegrationStyle";
+    style.textContent = `
+        .ep-academic-module {
+            margin-top: 28px;
+        }
+        .ep-academic-panel {
+            margin-top: 20px;
+            padding: 22px;
+            border: 1px solid
+                var(--ep-border, rgba(130,140,170,.25));
+            border-radius: 18px;
+            background: rgba(130,140,170,.05);
+        }
+        .ep-academic-module label {
+            display: block;
+            margin: 14px 0 7px;
+            font-weight: 600;
+        }
+        .ep-academic-module textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #94a3b8;
+            border-radius: 10px;
+            background: var(--ep-input-bg, #fff);
+            color: var(--ep-text, #111827);
+        }
+        #academicAnalyzeButton {
+            margin-top: 15px;
+            padding: 12px 20px;
+            border: 0;
+            border-radius: 12px;
+            background: #635bdb;
+            color: white;
+            cursor: pointer;
+        }
+        #academicError {
+            color: #dc2626;
+        }
+        #academicRiskResult,
+        #academicClusterResult {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    `;
+
+    document.head.appendChild(style);
+
+    const scripts = [
+        "js/academic_form.js",
+        "js/academic.js",
+        "js/academic_risk_chart.js",
+        "js/academic_cluster_chart.js"
+    ];
+
+    async function initialize() {
+        for (const src of scripts) {
+            await new Promise((resolve, reject) => {
+                const script = document.createElement("script");
+                script.src = src;
+                script.onload = resolve;
+                script.onerror = () => reject(
+                    new Error("Cannot load " + src)
+                );
+                document.body.appendChild(script);
+            });
+        }
+
+        window.EduPathAcademicIntegration = {
+            ready: true,
+            version: "21E.1M.5D.3B.5A"
+        };
+
+        console.log("[Academic Integration] READY");
+    }
+
+    initialize().catch(error => {
+        console.error("[Academic Integration]", error);
+        document.getElementById("academicError").textContent =
+            error.message;
+    });
+})();

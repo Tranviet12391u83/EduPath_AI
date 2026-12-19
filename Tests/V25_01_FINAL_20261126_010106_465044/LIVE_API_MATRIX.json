@@ -1,0 +1,102 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Status": "FAIL"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Status": "FAIL"
+  }
+]

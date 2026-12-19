@@ -1,0 +1,1696 @@
+{
+  "Version": "RESTORE.02",
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\RESTORE_02_CURRENT_20261126_212859",
+  "BackupChecks": {
+    "07_Frontend": {
+      "Verified": true,
+      "Missing": [],
+      "Extra": [],
+      "Changed": [],
+      "Identical": 415
+    },
+    "06_Backend": {
+      "Verified": true,
+      "Missing": [],
+      "Extra": [],
+      "Changed": [],
+      "Identical": 29
+    }
+  },
+  "FrontendComparison": {
+    "Missing": [
+      "Tiếp tục dự án EduPath AI (1)_files/2mFDlmbkZmpVkOqt5ChbsLRX_2m1pRMNN-PuI3qHM6-ogAs5kJJiWI2ehAimwbmAipjfDoLw9w2dmMsXW3R57B_5r5y_OvWgQssa-DpGV5D8jCTV2tR65iedLACme16zu8848g1Ir8Ege18aglE166aN0ogd6FEgdw-TfmE6RpM0a9jkQgENnOV4WtE2_wpK"
+    ],
+    "Extra": [],
+    "Changed": [],
+    "Identical": 415
+  },
+  "ProtectedSource": [
+    {
+      "Path": "D:\\EduPath_AI\\08_Database\\edupath_k14.sqlite3",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\99_Backups\\V25_01_RELEASE_20261126_011250_250924\\V25_01_STABLE.json",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\99_Backups\\V24_20261125_174027\\V24_STABLE.json",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\01_Data\\config\\it_plan_generator.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\01_Data\\config\\thermal_plan_generator.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\06_Backend\\eaut_multimajor_engine.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\06_Backend\\eaut_unified_data_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\06_Backend\\eaut_unified_data_router_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\06_Backend\\main.py",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\js\\eaut_multimajor_ui_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+      "Status": "PASS"
+    },
+    {
+      "Path": "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+      "Status": "PASS"
+    }
+  ],
+  "HTTPAssets": [
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/020c08866986.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/04ce2dc56214.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/1d4c10d16930.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/2b7ee5a0ee66.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/31960b2594c8.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/3355941f6c3f.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/37a7fb811537.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/478a783829e7.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/4e1432e80263.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/4ef0489b2973.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/51c041988e36.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/529a43cfe077.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/578abc6809e5.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/67b4ffb90adf.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/730d6237e854.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/7a1bb0c64f7b.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/8c7875fdd98b.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/9cffba01df89.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/ae155a481a47.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/b8f401a9bb8e.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/c54f92076f8c.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/c59382fc180d.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/cebc72d84ab3.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/cf46607d6004.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/d675058e8483.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/daafaf8ccb77.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/e6d1493d7afa.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/ea76ad2a3962.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/ef46db3751d8(1).css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/ef46db3751d8.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/ef54d9c516f5.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/f6d0edce0816.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/f708b1daafd9.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "Tiếp tục dự án EduPath AI (1)_files/fffd0c970fc2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_before_progress_ui_20261102_011109.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_dark_mode_fix.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_minimal_purple.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_personal_dashboard.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_roadmap_timeline.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/eaut_ui_unified_v2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/home.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/ios_navigation.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/ios_theme.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/risk.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/risk_form.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_7_Roadmap_V3/style.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut_before_progress_ui_20261102_011109.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut_dark_mode_fix.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut_minimal_purple.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut_personal_dashboard.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/eaut_roadmap_timeline.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/home.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/ios_navigation.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/ios_theme.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/risk.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/risk_form.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1F_UI_V2/style.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1I_6/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1K_13A/eaut_it_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/21E_1K_3/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_3/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4C/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4D/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4E/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4G/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4H/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4I/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4K/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4M/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4N/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4P/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4Q/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4R/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_4S/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_5D/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/21E_1M_5D_2/eaut_spa_navigation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/21E_1M_5D_3A/eaut_spa_navigation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/eaut_spa_before_UI2C_20261110_174945.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/eaut_spa_before_fix_20261111_164700.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/eaut_theme_background_before_20261113_193103.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/eaut_transitions_before_UI2C_20261110_174957.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "backups/profile_20261104_000723_631/eaut.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/profile_connection_v3_20261104_001657_538/eaut.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "backups/profile_update_activation_20261104_003748_128/eaut.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "css/eaut.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_a45_student_tools.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_a4_navigation.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_about_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_academic_dashboard_v2349.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_advanced_academic_v2352.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_advisor_dashboard_fix_1p4k107.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ai_dashboard_v2348.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ai_reveal_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ai_sidebar_route_fix_v2352.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ai_workspace_alignment_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ai_workspace_v2353.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_auto_analysis_v2353.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_before_progress_ui_20261102_011109.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_buttons_v32.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_daily_tasks_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_dark_mode_fix.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_dark_refinement_v31.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_dashboard_theme_v233.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_header_center_1p4d.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_header_center_1p4e.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_background_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_hero_dark_v1b.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_layout_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_polish_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_sticky_boundary_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_home_sticky_summary_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_intelligent_analysis_v2352.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_learning_analytics_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_learning_details_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_learning_recommendations_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_learning_timeline_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_major_identity_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_minimal_purple.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ml_integration_v2352.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_multimajor_results_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_multimajor_ui_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_page_transitions_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_personal_dashboard.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_personalized_recommendations_v2353.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_cards_1p2_a5.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_cleanup_1p2_a2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_isolation_1p2_a4.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_page_fix_1p4i2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_role_visibility_1p4b.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_roles_1p2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_profile_theme_1p2_a6.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_progress_dashboard_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_progress_stable_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_roadmap_cleanup_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_roadmap_dashboard_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_roadmap_timeline.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_roadmap_visual_v3.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_roadmap_workspace_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_simple_portal_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_skill_analytics_v2351.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_skill_gap_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_skill_overview_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_smart_tasks_v2353.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_student_profile_route_1p4k115.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_task_filter_v24.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_theme_background_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_thermal_theme_v237.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_ui_unified_v2.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/eaut_unified_assessment_v2350.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/edupath_chart_reveal_v1.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/home.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/ios_navigation.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/ios_theme.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/risk.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/risk_form.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "css/style.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "eaut.html",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/html"
+    },
+    {
+      "File": "eaut_k14_auth_ui.css",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "text/css"
+    },
+    {
+      "File": "eaut_k14_auth_ui.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic_cluster_chart.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic_cluster_explanation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic_risk_chart.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/academic_risk_explanation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/app.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_a45_student_tools.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_a4_navigation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_about_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_dashboard_v2349.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_integration.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_student_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_v2_extension.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_v2_restore.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_academic_v2_storage.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_account_ui_1p3e.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advanced_academic_v2352.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_alerts_1p4k12.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_dashboard_1p4k10.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_dashboard_fix_1p4k107.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_demo_1p4k8.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_header_1p4k9.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_history_1p4k13.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_advisor_management_1p4k11.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ai_dashboard_v2348.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ai_reveal_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ai_sidebar_route_fix_v2352.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ai_workspace_alignment_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ai_workspace_v2353.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_auto_analysis_v2353.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_backup_20261031_211245.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_daily_tasks_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_dashboard_controller.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_dashboard_ui.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form_before_api_20261101_165520.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form_before_overall_progress_20261102_010351.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form_before_utf8_fix_20261101_165247.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form_before_vi_fix_20261101_165636.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_form_before_week_progress_20261102_010140.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_header_final_1p3h.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_home_layout_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_home_sticky_boundary_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_home_sticky_summary_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_intelligent_analysis_v2352.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_it_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_learning_analytics_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_learning_details_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_learning_recommendations_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_learning_timeline_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_legacy_roadmap_renderer_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_legacy_roadmap_stats_v14.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_major_identity_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_ml_integration_v2352.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_mm_progress_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_mm_roadmap_autorestore_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_multimajor_results_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_multimajor_roadmap_bridge_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_multimajor_ui_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_personalized_recommendations_v2353.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_controller.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_role_visibility_1p4b.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_roles_1p2.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_session_1p4f.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_ui.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_update.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_profile_update_controller.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress_dashboard_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress_multimajor_controller_v2.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress_stable_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress_summary.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_progress_unified_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_cleanup_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_dashboard_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_progress_sync.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_progress_sync_v21.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_store.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_timeline.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_timeline_auto.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_roadmap_workspace_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_simple_portal_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_skill_analytics_v2351.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_skill_gap_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_skill_overview_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_smart_tasks_v2353.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_spa_navigation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_student_cohort_1p4k13c1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_student_profile.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_student_profile_route_1p4k115.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_student_route_fix_1p4k13c2.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_task_filter_v24.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_theme.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_thermal_live_sync_v16.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_unified_assessment_v2350.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_unified_major_selector_v2.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_v2_csv_export_controller.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_v2_csv_export_ui.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/eaut_v2_csv_exporter.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/edupath_chart_reveal_v1.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/risk_form.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/risk_labels_vi.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/risk_page.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    },
+    {
+      "File": "js/skill_explanation.js",
+      "Status": "PASS",
+      "HTTP": 200,
+      "ContentType": "application/javascript"
+    }
+  ],
+  "SourceModified": false,
+  "DatabaseModified": false
+}

@@ -1,0 +1,65 @@
+/* EDUPATH BUTTON SYSTEM V3.2 */
+
+/* Shared buttons */
+html[data-ep-theme="dark"] #updateProfileButton,
+html[data-ep-theme="dark"] #continueButton,
+html[data-ep-theme="dark"] #resumeRoadmapButton,
+html[data-ep-theme="dark"] #itForm button[type="submit"],
+html[data-ep-theme="dark"] form:has(select) > div > button {
+    box-sizing: border-box !important;
+    min-height: 52px !important;
+    padding: 13px 22px !important;
+    border-radius: 14px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+    box-shadow: none !important;
+    transition: background .2s ease, border-color .2s ease !important;
+}
+
+/* Primary actions */
+html[data-ep-theme="dark"] #updateProfileButton,
+html[data-ep-theme="dark"] #continueButton,
+html[data-ep-theme="dark"] #itForm button[type="submit"],
+html[data-ep-theme="dark"] form:has(select) > div > button[type="submit"] {
+    background: #7655dc !important;
+    color: #ffffff !important;
+    border: 1px solid #8b70e6 !important;
+}
+
+/* Resume action */
+html[data-ep-theme="dark"] #resumeRoadmapButton {
+    background: #303b52 !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #7584a4 !important;
+}
+
+/* Cancel action in dynamic profile form */
+html[data-ep-theme="dark"] form:has(select) > div >
+button:not([type="submit"]):not([id]) {
+    background: #252d3e !important;
+    color: #cbd5e1 !important;
+    border: 1px solid #596579 !important;
+}
+
+/* Hover */
+html[data-ep-theme="dark"] #updateProfileButton:hover,
+html[data-ep-theme="dark"] #continueButton:hover,
+html[data-ep-theme="dark"] #itForm button[type="submit"]:hover,
+html[data-ep-theme="dark"] form:has(select) > div >
+button[type="submit"]:hover {
+    background: #8868e9 !important;
+}
+
+html[data-ep-theme="dark"] #resumeRoadmapButton:hover {
+    background: #3b4963 !important;
+}
+
+/* Focus */
+html[data-ep-theme="dark"] button:focus-visible {
+    outline: 3px solid #c4b5fd !important;
+    outline-offset: 3px !important;
+}
+
+/* END EDUPATH BUTTON SYSTEM V3.2 */

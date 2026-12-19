@@ -1,0 +1,333 @@
+[
+  {
+    "Table": "accounts",
+    "RowCount": 2,
+    "Columns": [
+      {
+        "Name": "user_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "role",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "password_hash",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "is_active",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "advisor_student_assignments",
+    "RowCount": 1,
+    "Columns": [
+      {
+        "Name": "advisor_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "is_active",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "assigned_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "advisors",
+    "RowCount": 1,
+    "Columns": [
+      {
+        "Name": "advisor_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "full_name",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "auth_login_limits",
+    "RowCount": 1,
+    "Columns": [
+      {
+        "Name": "key_hash",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "window_start",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "attempts",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "auth_sessions",
+    "RowCount": 27,
+    "Columns": [
+      {
+        "Name": "token_hash",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "user_id",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "expires_at",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "revoked_at",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "consultation_history",
+    "RowCount": 0,
+    "Columns": [
+      {
+        "Name": "note_id",
+        "Type": "INTEGER",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "advisor_id",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "note",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "RowCount": 20,
+    "Columns": [
+      {
+        "Name": "code",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "name_vi",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "program_type",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "ai_module",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "ai_supported",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "source_year",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "active",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "simple_student_progress",
+    "RowCount": 1,
+    "Columns": [
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "plan_id",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "total_tasks",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "completed_tasks",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "progress_percent",
+        "Type": "REAL",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "updated_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "simple_student_registry",
+    "RowCount": 2,
+    "Columns": [
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "full_name",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "major",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "cohort",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "device_token_hash",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "updated_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "student_progress",
+    "RowCount": 0,
+    "Columns": [
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "progress_percent",
+        "Type": "REAL",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "updated_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  },
+  {
+    "Table": "students",
+    "RowCount": 1,
+    "Columns": [
+      {
+        "Name": "student_id",
+        "Type": "TEXT",
+        "PrimaryKey": true
+      },
+      {
+        "Name": "full_name",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "major",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "cohort",
+        "Type": "INTEGER",
+        "PrimaryKey": false
+      },
+      {
+        "Name": "created_at",
+        "Type": "TEXT",
+        "PrimaryKey": false
+      }
+    ]
+  }
+]

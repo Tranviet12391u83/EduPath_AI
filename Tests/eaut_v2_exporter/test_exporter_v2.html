@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>EAUT V2 CSV Exporter Test</title>
+</head>
+<body>
+<h2>EAUT V2 — CSV Exporter Test</h2>
+<pre id="results">Running tests...</pre>
+
+<script src="../../07_Frontend/js/eaut_v2_csv_exporter.js"></script>
+
+<script>
+(() => {
+    const results = [];
+
+    function test(name, condition) {
+        results.push({
+            name,
+            passed: Boolean(condition)
+        });
+    }
+
+    const exporter = window.EduPathV2CSVExporter;
+
+    test("T1 Exporter loaded", !!exporter);
+
+    if (!exporter) {
+        document.getElementById("results").textContent =
+            "FAIL: Exporter unavailable";
+        return;
+    }
+
+    const expectedColumns = [
+        "student_id",
+        "major",
+        "semester",
+        "academic_year",
+        "assessment_date",
+        "gpa_4",
+        "credits_earned",
+        "credits_expected",
+        "failed_courses",
+        "academic_warning",
+        "study_hours_per_week",
+        "attendance_rate",
+        "data_source",
+        "consent_status"
+    ];
+
+    test(
+        "T2 Exactly 14 columns",
+        exporter.columns.length === 14
+    );
+
+    const record = {
+        student_id: "TEST_EXPORT_001",
+        major: "IT",
+        semester: 5,
+        academic_year: "2026-2027",
+        assessment_date: "2026-11-12",
+        gpa_4: 3.2,
+        credits_earned: 85,
+        credits_expected: 80,
+        failed_courses: 1,
+        academic_warning: "none",
+        study_hours_per_week: 15,
+        attendance_rate: 90,
+        data_source: "synthetic",
+        consent_status: "unknown"
+    };
+
+    const before = JSON.stringify(record);
+
+    let csv = "";
+    let exported = false;
+
+    try {
+        csv = exporter.toCSV([record]);
+        exported = csv.includes("TEST_EXPORT_001");
+    } catch (error) {
+        console.error(error);
+    }
+
+    test("T3 CSV generated", exported);
+
+    const header = csv.split(/\r?\n/)[0];
+
+    test(
+        "T4 Column order correct",
+        header === expectedColumns.join(",")
+    );
+
+    const incomplete = { ...record };
+    delete incomplete.attendance_rate;
+
+    let missingRejected = false;
+
+    try {
+        exporter.toCSV([incomplete]);
+    } catch {
+        missingRejected = true;
+    }
+
+    test(
+        "T5 Missing field rejected",
+        missingRejected
+    );
+
+    const malicious = {
+        ...record,
+        student_id: "=1+1"
+    };
+
+    let formulaRejected = false;
+
+    try {
+        exporter.toCSV([malicious]);
+    } catch {
+        formulaRejected = true;
+    }
+
+    test(
+        "T6 Formula injection rejected",
+        formulaRejected
+    );
+
+    test(
+        "T7 Input unchanged",
+        JSON.stringify(record) === before
+    );
+
+    const passed = results.filter(r => r.passed).length;
+
+    console.table(results);
+
+    console.log(
+        "PASS:", passed,
+        "FAIL:", results.length - passed
+    );
+
+    document.getElementById("results").textContent =
+        results.map(r =>
+            (r.passed ? "PASS: " : "FAIL: ") + r.name
+        ).join("\n") +
+        "\n\nTOTAL: " + passed + "/" + results.length;
+})();
+</script>
+</body>
+</html>

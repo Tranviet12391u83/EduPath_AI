@@ -1,0 +1,78 @@
+{
+  "Stage": "FINAL02B2",
+  "Status": "FAIL",
+  "Passed": 14,
+  "Failed": 2,
+  "Total": 16,
+  "RealAuthentication": true,
+  "CredentialsExported": false,
+  "TokensExported": false,
+  "StudentRecordsExported": false,
+  "PageErrorCount": 0,
+  "Checks": [
+    {
+      "Check": "Advisor ID format",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Password supplied",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Production website HTTP 200",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Modern portal ready",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Real login HTTP 200",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Server role is advisor",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Server issued session token",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Advisor mode activated",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Authenticated session HTTP 200",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Session identity matches",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Advisor dashboard synchronized",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Shared students API HTTP 200",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Login chooser hidden",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Advisor logout button visible",
+      "Status": "FAIL"
+    },
+    {
+      "Check": "Test session cleanup",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Runtime completion: RuntimeError",
+      "Status": "FAIL"
+    }
+  ]
+}

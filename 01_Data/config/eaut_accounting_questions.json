@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ACCOUNTING01",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nguyên lý kế toán ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING02",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kế toán tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING03",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kế toán quản trị ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING04",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kế toán thuế ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING05",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kiểm toán ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING06",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Báo cáo tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING07",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phần mềm kế toán ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING08",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phân tích tài chính ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ACCOUNTING09",
+    "group": "ACCOUNTING_SKILL",
+    "label": "Bạn tự đánh giá năng lực Chuẩn mực kế toán ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

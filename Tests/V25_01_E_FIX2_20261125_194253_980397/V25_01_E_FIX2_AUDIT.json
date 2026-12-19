@@ -1,0 +1,451 @@
+{
+  "Version": "25.01.E.FIX2",
+  "Status": "PASS",
+  "Pass": 107,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 107,
+  "MajorsInspected": 20,
+  "MajorsFullyValidated": 20,
+  "SourceRules": 180,
+  "UnifiedRules": 180,
+  "RuleIssues": 0,
+  "StagingComplete": true,
+  "AssessmentCrossReferenceVerified": false,
+  "RuntimeAllMajorsVerified": false,
+  "ProductionInstalled": false,
+  "SourceWriteOperations": 0,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_E_FIX2_20261125_194253_980397",
+  "Tests": [
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MultiMajor_Engine_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Generator_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Thermal_Generator_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Source_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Original_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Nonempty_List",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_All_Rules_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Inspected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Have_Valid_Rules",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Unified_Rule_UIDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Source_Records_Accounted_For",
+      "Status": "PASS"
+    },
+    {
+      "Test": "No_Rule_Issues",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Original_Record_Roundtrip",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_UNIFIED_SKILL_RULES_V25.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_SKILL_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SKILL_RULE_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CSV_20_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MultiMajor_Engine_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Generator_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Thermal_Generator_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_55_JSON_Sources_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿PASS - D:\EduPath_AI\06_Demo\Risk\risk_demo_01.json
+Top-level fields: 30
+Field names: Marital status, Application mode, Application order, Course, Daytime/evening attendance	, Previous qualification, Previous qualification (grade), Nacionality, Mother's qualification, Father's qualification, Mother's occupation, Father's occupation, Admission grade, Displaced, Educational special needs, Debtor, Tuition fees up to date, Gender, Scholarship holder, Age at enrollment, International, Curricular units 1st sem (credited), Curricular units 1st sem (enrolled), Curricular units 1st sem (evaluations), Curricular units 1st sem (approved), Curricular units 1st sem (grade), Curricular units 1st sem (without evaluations), Unemployment rate, Inflation rate, GDP
+PASS - D:\EduPath_AI\06_Demo\Clustering\cluster_demo_01.json
+Top-level fields: 8
+Field names: admission_grade, previous_qualification_grade, age_at_enrollment, sem1_enrolled, sem1_evaluations, sem1_approved, sem1_grade, sem1_without_evaluations

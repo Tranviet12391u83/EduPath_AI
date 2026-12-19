@@ -1,0 +1,62 @@
+[
+  {
+    "Test": "01 Database exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "02 SQLite query-only mode",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "03 Integrity check",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "04 Quick check",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "05 Table inventory",
+    "Status": "PASS",
+    "Detail": "Tables=11"
+  },
+  {
+    "Test": "06 Schema inspection completed",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "07 Column inspection completed",
+    "Status": "PASS",
+    "Detail": "Columns=53"
+  },
+  {
+    "Test": "08 Foreign key inspection completed",
+    "Status": "PASS",
+    "Detail": "Relations=9"
+  },
+  {
+    "Test": "09 Project catalog file scan",
+    "Status": "PASS",
+    "Detail": "Files=172"
+  },
+  {
+    "Test": "10 Diagnostic artifacts prepared",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "11 Database SHA256 unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "Test": "12 WAL and journal unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  }
+]

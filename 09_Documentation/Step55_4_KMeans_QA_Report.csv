@@ -1,0 +1,7 @@
+﻿Test,Status,Details
+55.4H Contract Files,PASS,JSON files loaded
+55.4I Model Artifacts,PASS,K=3
+55.4J Build Cluster Input,PASS,8 features
+55.4K Direct KMeans,PASS,Cluster=0
+55.4L Academic Cluster API,PASS,HTTP 200 / valid cluster response
+55.4M Cluster Response,PASS,HTTP 200 / valid cluster response

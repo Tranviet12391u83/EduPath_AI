@@ -1,0 +1,1404 @@
+{
+  "submit": {
+    "listeners": [
+      {
+        "file": "js/eaut_profile_ui.js",
+        "line": 97
+      },
+      {
+        "file": "js/eaut_profile_update.js",
+        "line": 91
+      },
+      {
+        "file": "js/eaut_form.js",
+        "line": 545
+      },
+      {
+        "file": "js/eaut_it_form.js",
+        "line": 598
+      },
+      {
+        "file": "js/eaut_academic_student_form.js",
+        "line": 199
+      },
+      {
+        "file": "js/eaut_profile_roles_1p2.js",
+        "line": 9
+      },
+      {
+        "file": "js/eaut_account_ui_1p3e.js",
+        "line": 124
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3305
+      },
+      {
+        "file": "js/eaut_unified_assessment_v2350.js",
+        "line": 136
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 366
+      }
+    ],
+    "emitters": []
+  },
+  "click": {
+    "listeners": [
+      {
+        "file": "js/eaut_profile_update.js",
+        "line": 85
+      },
+      {
+        "file": "js/eaut_profile_update_controller.js",
+        "line": 128
+      },
+      {
+        "file": "js/eaut.js",
+        "line": 122
+      },
+      {
+        "file": "js/eaut_form.js",
+        "line": 117
+      },
+      {
+        "file": "js/eaut_it_form.js",
+        "line": 213
+      },
+      {
+        "file": "js/eaut_theme.js",
+        "line": 81
+      },
+      {
+        "file": "js/eaut_spa_navigation.js",
+        "line": 243
+      },
+      {
+        "file": "js/eaut_academic_v2_storage.js",
+        "line": 98
+      },
+      {
+        "file": "js/eaut_progress_dashboard_v1.js",
+        "line": 204
+      },
+      {
+        "file": "js/eaut_v2_csv_export_ui.js",
+        "line": 28
+      },
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 173
+      },
+      {
+        "file": "js/eaut_learning_analytics_v1.js",
+        "line": 320
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 148
+      },
+      {
+        "file": "js/eaut_profile_roles_1p2.js",
+        "line": 8
+      },
+      {
+        "file": "js/eaut_account_ui_1p3e.js",
+        "line": 116
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 553
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 871
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 919
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 1781
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 1790
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2372
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2384
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2675
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3634
+      },
+      {
+        "file": "js/eaut_profile_session_1p4f.js",
+        "line": 278
+      },
+      {
+        "file": "js/eaut_student_route_fix_1p4k13c2.js",
+        "line": 58
+      },
+      {
+        "file": "js/eaut_a45_student_tools.js",
+        "line": 218
+      },
+      {
+        "file": "js/eaut_a45_student_tools.js",
+        "line": 222
+      },
+      {
+        "file": "js/eaut_multimajor_ui_v1.js",
+        "line": 354
+      },
+      {
+        "file": "js/eaut_multimajor_ui_v1.js",
+        "line": 355
+      },
+      {
+        "file": "js/eaut_ai_dashboard_v2348.js",
+        "line": 211
+      },
+      {
+        "file": "js/eaut_academic_dashboard_v2349.js",
+        "line": 299
+      },
+      {
+        "file": "js/eaut_unified_assessment_v2350.js",
+        "line": 146
+      },
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 401
+      },
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 434
+      },
+      {
+        "file": "js/eaut_intelligent_analysis_v2352.js",
+        "line": 517
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 575
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 579
+      },
+      {
+        "file": "js/eaut_advanced_academic_v2352.js",
+        "line": 210
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 371
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 449
+      },
+      {
+        "file": "js/eaut_ai_workspace_v2353.js",
+        "line": 233
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 292
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 420
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 757
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 763
+      },
+      {
+        "file": "js/eaut_learning_details_v24.js",
+        "line": 253
+      },
+      {
+        "file": "js/eaut_roadmap_renderer_v25.js",
+        "line": 515
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 367
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 1196
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 239
+      }
+    ],
+    "emitters": []
+  },
+  "change": {
+    "listeners": [
+      {
+        "file": "js/eaut_form.js",
+        "line": 130
+      },
+      {
+        "file": "js/eaut_form.js",
+        "line": 451
+      },
+      {
+        "file": "js/eaut_it_form.js",
+        "line": 235
+      },
+      {
+        "file": "js/eaut_it_form.js",
+        "line": 513
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2774
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2777
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2780
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2783
+      },
+      {
+        "file": "js/eaut_multimajor_ui_v1.js",
+        "line": 353
+      },
+      {
+        "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+        "line": 250
+      },
+      {
+        "file": "js/eaut_mm_progress_v1.js",
+        "line": 232
+      },
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 179
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 236
+      },
+      {
+        "file": "js/eaut_unified_assessment_v2350.js",
+        "line": 163
+      },
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 403
+      },
+      {
+        "file": "js/eaut_intelligent_analysis_v2352.js",
+        "line": 519
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 594
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 461
+      },
+      {
+        "file": "js/eaut_auto_analysis_v2353.js",
+        "line": 411
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 384
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 417
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 279
+      },
+      {
+        "file": "js/eaut_roadmap_duration_ui_v25.js",
+        "line": 201
+      },
+      {
+        "file": "js/eaut_roadmap_duration_ui_v25.js",
+        "line": 301
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 369
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 844
+      },
+      {
+        "file": "js/eaut_progress_writer_v25.js",
+        "line": 509
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_profile_controller.js",
+        "line": 42
+      },
+      {
+        "file": "js/eaut_unified_assessment_v2350.js",
+        "line": 114
+      }
+    ]
+  },
+  "DOMContentLoaded": {
+    "listeners": [
+      {
+        "file": "js/eaut.js",
+        "line": 2
+      },
+      {
+        "file": "js/eaut_form.js",
+        "line": 2
+      },
+      {
+        "file": "js/eaut_it_form.js",
+        "line": 1
+      },
+      {
+        "file": "js/eaut_dashboard_ui.js",
+        "line": 216
+      },
+      {
+        "file": "js/eaut_theme.js",
+        "line": 102
+      },
+      {
+        "file": "js/eaut_roadmap_timeline_auto.js",
+        "line": 85
+      },
+      {
+        "file": "js/eaut_academic_v2_storage.js",
+        "line": 209
+      },
+      {
+        "file": "js/eaut_academic_v2_restore.js",
+        "line": 162
+      },
+      {
+        "file": "js/eaut_ai_reveal_v1.js",
+        "line": 64
+      },
+      {
+        "file": "js/eaut_progress_dashboard_v1.js",
+        "line": 212
+      },
+      {
+        "file": "js/eaut_about_v1.js",
+        "line": 134
+      },
+      {
+        "file": "js/eaut_v2_csv_export_ui.js",
+        "line": 61
+      },
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 181
+      },
+      {
+        "file": "js/eaut_learning_analytics_v1.js",
+        "line": 327
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 159
+      },
+      {
+        "file": "js/eaut_home_sticky_boundary_v1.js",
+        "line": 47
+      },
+      {
+        "file": "js/eaut_skill_overview_v1.js",
+        "line": 83
+      },
+      {
+        "file": "js/eaut_skill_gap_v1.js",
+        "line": 54
+      },
+      {
+        "file": "js/eaut_learning_recommendations_v1.js",
+        "line": 60
+      },
+      {
+        "file": "js/eaut_account_ui_1p3e.js",
+        "line": 269
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3658
+      },
+      {
+        "file": "js/eaut_header_final_1p3h.js",
+        "line": 42
+      },
+      {
+        "file": "js/eaut_profile_role_visibility_1p4b.js",
+        "line": 23
+      },
+      {
+        "file": "js/eaut_profile_session_1p4f.js",
+        "line": 291
+      },
+      {
+        "file": "js/eaut_student_profile_route_1p4k115.js",
+        "line": 70
+      },
+      {
+        "file": "js/eaut_student_route_fix_1p4k13c2.js",
+        "line": 72
+      },
+      {
+        "file": "js/eaut_a4_navigation.js",
+        "line": 112
+      },
+      {
+        "file": "js/eaut_a45_student_tools.js",
+        "line": 249
+      },
+      {
+        "file": "js/eaut_multimajor_ui_v1.js",
+        "line": 372
+      },
+      {
+        "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+        "line": 199
+      },
+      {
+        "file": "js/eaut_mm_progress_v1.js",
+        "line": 227
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 137
+      },
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 206
+      },
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 301
+      },
+      {
+        "file": "js/eaut_roadmap_progress_sync_v21.js",
+        "line": 215
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 410
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 287
+      },
+      {
+        "file": "js/eaut_ai_dashboard_v2348.js",
+        "line": 299
+      },
+      {
+        "file": "js/eaut_academic_dashboard_v2349.js",
+        "line": 376
+      },
+      {
+        "file": "js/eaut_unified_assessment_v2350.js",
+        "line": 232
+      },
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 490
+      },
+      {
+        "file": "js/eaut_intelligent_analysis_v2352.js",
+        "line": 582
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 640
+      },
+      {
+        "file": "js/eaut_advanced_academic_v2352.js",
+        "line": 288
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 510
+      },
+      {
+        "file": "js/eaut_auto_analysis_v2353.js",
+        "line": 521
+      },
+      {
+        "file": "js/eaut_smart_tasks_v2353.js",
+        "line": 564
+      },
+      {
+        "file": "js/eaut_ai_workspace_v2353.js",
+        "line": 527
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 521
+      }
+    ],
+    "emitters": []
+  },
+  "edupath:progress-updated": {
+    "listeners": [
+      {
+        "file": "js/eaut_dashboard_ui.js",
+        "line": 147
+      },
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 166
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 163
+      },
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 149
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3383
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3386
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 130
+      },
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 294
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 349
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 264
+      },
+      {
+        "file": "js/eaut_ai_dashboard_v2348.js",
+        "line": 277
+      },
+      {
+        "file": "js/eaut_roadmap_dashboard_v24.js",
+        "line": 327
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 386
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 422
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 797
+      },
+      {
+        "file": "js/eaut_learning_details_v24.js",
+        "line": 661
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 552
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 762
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_progress.js",
+        "line": 112
+      }
+    ]
+  },
+  "popstate": {
+    "listeners": [
+      {
+        "file": "js/eaut_spa_navigation.js",
+        "line": 252
+      },
+      {
+        "file": "js/eaut_student_route_fix_1p4k13c2.js",
+        "line": 56
+      },
+      {
+        "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+        "line": 36
+      }
+    ],
+    "emitters": []
+  },
+  "hashchange": {
+    "listeners": [
+      {
+        "file": "js/eaut_spa_navigation.js",
+        "line": 256
+      },
+      {
+        "file": "js/eaut_academic_v2_storage.js",
+        "line": 203
+      },
+      {
+        "file": "js/eaut_academic_v2_restore.js",
+        "line": 156
+      },
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 167
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 167
+      },
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 146
+      },
+      {
+        "file": "js/eaut_account_ui_1p3e.js",
+        "line": 253
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3439
+      },
+      {
+        "file": "js/eaut_profile_session_1p4f.js",
+        "line": 283
+      },
+      {
+        "file": "js/eaut_student_profile_route_1p4k115.js",
+        "line": 64
+      },
+      {
+        "file": "js/eaut_student_route_fix_1p4k13c2.js",
+        "line": 54
+      },
+      {
+        "file": "js/eaut_a4_navigation.js",
+        "line": 95
+      },
+      {
+        "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+        "line": 197
+      },
+      {
+        "file": "js/eaut_mm_progress_v1.js",
+        "line": 224
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 128
+      },
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 197
+      },
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 291
+      },
+      {
+        "file": "js/eaut_roadmap_progress_sync_v21.js",
+        "line": 197
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 347
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 259
+      },
+      {
+        "file": "js/eaut_ai_dashboard_v2348.js",
+        "line": 285
+      },
+      {
+        "file": "js/eaut_academic_dashboard_v2349.js",
+        "line": 363
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 596
+      },
+      {
+        "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+        "line": 35
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 472
+      },
+      {
+        "file": "js/eaut_auto_analysis_v2353.js",
+        "line": 422
+      },
+      {
+        "file": "js/eaut_smart_tasks_v2353.js",
+        "line": 498
+      },
+      {
+        "file": "js/eaut_ai_workspace_v2353.js",
+        "line": 422
+      },
+      {
+        "file": "js/eaut_roadmap_dashboard_v24.js",
+        "line": 335
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 394
+      },
+      {
+        "file": "js/eaut_roadmap_cleanup_v24.js",
+        "line": 241
+      },
+      {
+        "file": "js/eaut_major_identity_v24.js",
+        "line": 183
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 430
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 794
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 923
+      },
+      {
+        "file": "js/eaut_learning_details_v24.js",
+        "line": 658
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 197
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 413
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 518
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 549
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 759
+      },
+      {
+        "file": "js/eaut_roadmap_duration_ui_v25.js",
+        "line": 305
+      },
+      {
+        "file": "js/eaut_roadmap_renderer_v25.js",
+        "line": 540
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 399
+      },
+      {
+        "file": "js/eaut_roadmap_page_v25.js",
+        "line": 311
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 771
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 1286
+      },
+      {
+        "file": "js/eaut_progress_scope_guard_v25.js",
+        "line": 255
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 399
+      }
+    ],
+    "emitters": []
+  },
+  "storage": {
+    "listeners": [
+      {
+        "file": "js/eaut_progress_dashboard_v1.js",
+        "line": 208
+      },
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 170
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 165
+      },
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 148
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3526
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 390
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 266
+      },
+      {
+        "file": "js/eaut_thermal_live_sync_v16.js",
+        "line": 175
+      },
+      {
+        "file": "js/eaut_roadmap_page_v25.js",
+        "line": 313
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 803
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 1287
+      },
+      {
+        "file": "js/eaut_progress_scope_guard_v25.js",
+        "line": 265
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 411
+      }
+    ],
+    "emitters": []
+  },
+  "pageshow": {
+    "listeners": [
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 168
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 164
+      },
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 145
+      },
+      {
+        "file": "js/eaut_account_ui_1p3e.js",
+        "line": 252
+      },
+      {
+        "file": "js/eaut_profile_session_1p4f.js",
+        "line": 284
+      },
+      {
+        "file": "js/eaut_student_route_fix_1p4k13c2.js",
+        "line": 55
+      },
+      {
+        "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+        "line": 204
+      },
+      {
+        "file": "js/eaut_mm_progress_v1.js",
+        "line": 225
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 129
+      },
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 201
+      },
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 292
+      },
+      {
+        "file": "js/eaut_roadmap_progress_sync_v21.js",
+        "line": 198
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 405
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 260
+      },
+      {
+        "file": "js/eaut_ai_sidebar_route_fix_v2352.js",
+        "line": 37
+      },
+      {
+        "file": "js/eaut_auto_analysis_v2353.js",
+        "line": 423
+      },
+      {
+        "file": "js/eaut_roadmap_dashboard_v24.js",
+        "line": 336
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 395
+      },
+      {
+        "file": "js/eaut_roadmap_cleanup_v24.js",
+        "line": 242
+      },
+      {
+        "file": "js/eaut_major_identity_v24.js",
+        "line": 184
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 431
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 795
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 924
+      },
+      {
+        "file": "js/eaut_learning_details_v24.js",
+        "line": 659
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 198
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 519
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 550
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 760
+      }
+    ],
+    "emitters": []
+  },
+  "focus": {
+    "listeners": [
+      {
+        "file": "js/eaut_daily_tasks_v1.js",
+        "line": 169
+      },
+      {
+        "file": "js/eaut_home_layout_v1.js",
+        "line": 166
+      },
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 147
+      },
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3505
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 404
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 261
+      }
+    ],
+    "emitters": []
+  },
+  "resize": {
+    "listeners": [
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 144
+      },
+      {
+        "file": "js/eaut_ai_workspace_v2353.js",
+        "line": 418
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 793
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 196
+      }
+    ],
+    "emitters": []
+  },
+  "edupath:roadmap-updated": {
+    "listeners": [
+      {
+        "file": "js/eaut_home_sticky_summary_v1.js",
+        "line": 150
+      },
+      {
+        "file": "js/eaut_roadmap_progress_sync_v21.js",
+        "line": 200
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 407
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 263
+      }
+    ],
+    "emitters": []
+  },
+  "eaut:programs-loaded": {
+    "listeners": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2327
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 112
+      }
+    ]
+  },
+  "keydown": {
+    "listeners": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2678
+      }
+    ],
+    "emitters": []
+  },
+  "input": {
+    "listeners": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 2771
+      },
+      {
+        "file": "js/eaut_intelligent_analysis_v2352.js",
+        "line": 528
+      },
+      {
+        "file": "js/eaut_ml_integration_v2352.js",
+        "line": 593
+      },
+      {
+        "file": "js/eaut_personalized_recommendations_v2353.js",
+        "line": 460
+      },
+      {
+        "file": "js/eaut_auto_analysis_v2353.js",
+        "line": 410
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 416
+      },
+      {
+        "file": "js/eaut_roadmap_duration_ui_v25.js",
+        "line": 197
+      },
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 368
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 840
+      }
+    ],
+    "emitters": []
+  },
+  "visibilitychange": {
+    "listeners": [
+      {
+        "file": "js/eaut_simple_portal_v1.js",
+        "line": 3511
+      },
+      {
+        "file": "js/eaut_progress_unified_v1.js",
+        "line": 132
+      },
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 296
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 400
+      },
+      {
+        "file": "js/eaut_thermal_live_sync_v16.js",
+        "line": 182
+      },
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 855
+      },
+      {
+        "file": "js/eaut_progress_scope_guard_v25.js",
+        "line": 275
+      }
+    ],
+    "emitters": []
+  },
+  "edupath:mm-roadmap-saved": {
+    "listeners": [
+      {
+        "file": "js/eaut_ai_dashboard_v2348.js",
+        "line": 281
+      },
+      {
+        "file": "js/eaut_roadmap_dashboard_v24.js",
+        "line": 331
+      },
+      {
+        "file": "js/eaut_learning_timeline_v24.js",
+        "line": 390
+      },
+      {
+        "file": "js/eaut_task_filter_v24.js",
+        "line": 426
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 798
+      },
+      {
+        "file": "js/eaut_learning_details_v24.js",
+        "line": 665
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+        "line": 188
+      }
+    ]
+  },
+  "edupath:major-selected": {
+    "listeners": [
+      {
+        "file": "js/eaut_progress_multimajor_controller_v2.js",
+        "line": 293
+      },
+      {
+        "file": "js/eaut_roadmap_progress_sync_v21.js",
+        "line": 205
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+        "line": 406
+      },
+      {
+        "file": "js/eaut_legacy_roadmap_stats_v14.js",
+        "line": 262
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_unified_major_selector_v2.js",
+        "line": 118
+      }
+    ]
+  },
+  "edupath:skill-analysis-updated": {
+    "listeners": [],
+    "emitters": [
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 381
+      }
+    ]
+  },
+  "edupath:skill-analysis-invalidated": {
+    "listeners": [],
+    "emitters": [
+      {
+        "file": "js/eaut_skill_analytics_v2351.js",
+        "line": 397
+      }
+    ]
+  },
+  "toggle": {
+    "listeners": [
+      {
+        "file": "js/eaut_advanced_academic_v2352.js",
+        "line": 189
+      },
+      {
+        "file": "js/eaut_progress_stable_v24.js",
+        "line": 213
+      }
+    ],
+    "emitters": []
+  },
+  "scroll": {
+    "listeners": [
+      {
+        "file": "js/eaut_ai_workspace_v2353.js",
+        "line": 414
+      },
+      {
+        "file": "js/eaut_roadmap_workspace_v24.js",
+        "line": 788
+      },
+      {
+        "file": "js/eaut_ai_workspace_alignment_v24.js",
+        "line": 191
+      }
+    ],
+    "emitters": []
+  },
+  "edupath:v25:roadmap-generated": {
+    "listeners": [
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 778
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 407
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_roadmap_controller_v25.js",
+        "line": 207
+      }
+    ]
+  },
+  "edupath:v25:roadmap-saved": {
+    "listeners": [
+      {
+        "file": "js/eaut_roadmap_page_v25.js",
+        "line": 307
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 416
+      }
+    ],
+    "emitters": [
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 989
+      }
+    ]
+  },
+  "edupath:profile-updated": {
+    "listeners": [
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 788
+      },
+      {
+        "file": "js/eaut_progress_scope_guard_v25.js",
+        "line": 260
+      },
+      {
+        "file": "js/eaut_roadmap_restore_v25.js",
+        "line": 403
+      }
+    ],
+    "emitters": []
+  },
+  "pagehide": {
+    "listeners": [
+      {
+        "file": "js/eaut_roadmap_store_v25.js",
+        "line": 848
+      },
+      {
+        "file": "js/eaut_progress_scope_guard_v25.js",
+        "line": 270
+      }
+    ],
+    "emitters": []
+  },
+  "edupath:v25:progress-updated": {
+    "listeners": [],
+    "emitters": [
+      {
+        "file": "js/eaut_progress_writer_v25.js",
+        "line": 423
+      }
+    ]
+  }
+}

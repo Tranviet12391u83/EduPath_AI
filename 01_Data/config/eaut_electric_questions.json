@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ELECTRIC01",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Mạch điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC02",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điện tử tương tự ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC03",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điện tử số ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC04",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Máy điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC05",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hệ thống cung cấp điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC06",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vi điều khiển ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC07",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thiết kế mạch điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC08",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đo lường điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "ELECTRIC09",
+    "group": "ELECTRIC_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn điện ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

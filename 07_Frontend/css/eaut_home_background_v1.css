@@ -1,0 +1,63 @@
+/* EduPath AI — Global background image (behind all page content/cards) */
+
+/* Keep the document transparent so the fixed background remains visible. */
+html {
+    min-height: 100%;
+    background: #061b3c;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+    isolation: isolate;
+    background: transparent !important;
+}
+
+/* Fixed full-viewport image layer, behind navigation, cards and content. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: #061b3c;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(3, 17, 43, 0.58) 0%,
+            rgba(4, 24, 57, 0.66) 48%,
+            rgba(3, 16, 39, 0.76) 100%
+        ),
+        url("../assets/edupath-home-bg.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* Keep the hero section on the same page background instead of showing
+   a separate image panel. Its text remains readable above the background. */
+#home.hero {
+    background: rgba(5, 22, 52, 0.30) !important;
+    border: 1px solid rgba(139, 184, 255, 0.22);
+    color: #f8faff;
+    box-shadow: 0 18px 54px rgba(0, 8, 28, 0.16);
+}
+
+#home.hero .eyebrow {
+    color: #d8e8ff;
+}
+
+#home.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 3px 24px rgba(0, 0, 0, 0.34);
+}
+
+#home.hero p {
+    color: rgba(239, 246, 255, 0.92);
+}
+
+@media (max-width: 700px) {
+    body::before {
+        background-position: 54% center;
+    }
+}

@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>EduPath AI Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">E</div>
+
+            <div>
+                <h1>EduPath</h1>
+                <span>AI Learning Intelligence</span>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <button class="nav-item" data-target="academicSection">
+                <span>▤</span>
+                Phân tích học thuật
+            </button>
+
+            <button
+                class="nav-item active"
+                data-target="analysisSection"
+            >
+                <span>▦</span>
+                Phân tích
+            </button>
+
+            <button
+                class="nav-item"
+                data-target="skillSection"
+            >
+                <span>◉</span>
+                Kỹ năng
+            </button>
+
+            <button
+                class="nav-item"
+                data-target="roadmapSection"
+            >
+                <span>→</span>
+                Lộ trình
+            </button>
+
+            <button
+                class="nav-item"
+                data-target="aboutSection"
+            >
+                <span>ⓘ</span>
+                Giới thiệu
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <span>EduPath AI</span>
+            <small>Prototype V2</small>
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="eyebrow">
+                    AI LEARNING INTELLIGENCE
+                </p>
+
+                <h2>
+                    Student Dashboard
+                </h2>
+            </div>
+
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                EduPath Core Online
+            </div>
+
+        </header>
+
+
+        <section
+            id="analysisSection"
+            class="page-section"
+        >
+
+            <div class="hero">
+
+                <div>
+                    <p class="eyebrow">
+                        PERSONALIZED LEARNING
+                    </p>
+
+                    <h2>
+                        Phân tích năng lực và
+                        xây dựng lộ trình học tập
+                    </h2>
+
+                    <p>
+                        EduPath sử dụng dữ liệu kỹ năng,
+                        mục tiêu nghề nghiệp và hệ thống
+                        hỗ trợ ra quyết định để xác định
+                        những năng lực cần ưu tiên.
+                    </p>
+                </div>
+
+                <div class="hero-badge">
+                    AI
+                </div>
+
+            </div>
+
+
+            <div class="analysis-grid">
+
+                <section class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <span class="panel-number">01</span>
+                            <h3>Thông tin sinh viên</h3>
+                        </div>
+                    </div>
+
+                    <div class="field">
+
+                        <label for="studentId">
+                            Mã sinh viên
+                        </label>
+
+                        <input
+                            id="studentId"
+                            type="text"
+                            value="STU_WEB_001"
+                        >
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="careerGoal">
+                            Mục tiêu nghề nghiệp
+                        </label>
+
+                        <select id="careerGoal">
+
+                            <option value="Data Analyst">
+                                Chuyên viên phân tích dữ liệu
+                            </option>
+
+                            <option value="Data Scientist">
+                                Nhà khoa học dữ liệu
+                            </option>
+
+                            <option value="Business Analyst">
+                                Chuyên viên phân tích nghiệp vụ
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </section>
+
+
+                <section class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-number">02</span>
+                            <h3>Đánh giá kỹ năng</h3>
+                        </div>
+
+                        <span class="scale-badge">
+                            0 – 100
+                        </span>
+
+                    </div>
+
+                    <div
+                        id="skillsContainer"
+                        class="skills-grid"
+                    ></div>
+
+                </section>
+
+            </div>
+
+
+            <div class="action-area">
+
+                <button
+                    id="analyzeButton"
+                    class="primary-button"
+                >
+                    <span>✦</span>
+                    Phân tích với EduPath AI
+                </button>
+
+                <p
+                    id="errorMessage"
+                    class="error-message"
+                ></p>
+
+            </div>
+
+        </section>
+
+
+        <section
+            id="resultsSection"
+            class="hidden"
+        >
+
+            <section class="result-header">
+
+                <div>
+                    <p class="eyebrow">
+                        ANALYSIS COMPLETE
+                    </p>
+
+                    <h2>
+                        Kết quả phân tích cá nhân
+                    </h2>
+                </div>
+
+                <div class="result-student">
+                    <span>Sinh viên</span>
+                    <strong id="resultStudentId">
+                        -
+                    </strong>
+                </div>
+
+            </section>
+
+
+            <div class="metric-grid">
+
+                <article class="metric-card">
+
+                    <span class="metric-label">
+                        Mục tiêu nghề nghiệp
+                    </span>
+
+                    <strong id="resultCareer">
+                        -
+                    </strong>
+
+                </article>
+
+
+                <article class="metric-card">
+
+                    <span class="metric-label">
+                        Mức độ cần hỗ trợ
+                    </span>
+
+                    <strong id="resultUrgency">
+                        -
+                    </strong>
+
+                </article>
+
+
+                <article class="metric-card">
+
+                    <span class="metric-label">
+                        Kỹ năng ưu tiên #1
+                    </span>
+
+                    <strong id="resultPrioritySkill">
+                        -
+                    </strong>
+
+                </article>
+
+
+                <article class="metric-card">
+
+                    <span class="metric-label">
+                        Skill Gap lớn nhất
+                    </span>
+
+                    <strong id="resultLargestGap">
+                        -
+                    </strong>
+
+                </article>
+
+            </div>
+
+
+            <section
+                id="skillSection"
+                class="dashboard-grid"
+            >
+
+                <article class="chart-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <span>SKILL PROFILE</span>
+                            <h3>Năng lực hiện tại & yêu cầu</h3>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+
+                </article>
+
+
+                <article class="chart-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <span>GAP ANALYSIS</span>
+                            <h3>Khoảng cách kỹ năng</h3>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="gapChart"></canvas>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <section class="table-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <span>DETAILS</span>
+                        <h3>Bảng phân tích kỹ năng</h3>
+                    </div>
+
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Kỹ năng</th>
+                                <th>Hiện tại</th>
+                                <th>Yêu cầu</th>
+                                <th>Gap</th>
+                                <th>Mức ưu tiên</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="skillGapBody">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <section
+                id="roadmapSection"
+                class="roadmap-card"
+            >
+
+                <div class="card-heading">
+
+                    <div>
+                        <span>PERSONALIZED ROADMAP</span>
+                        <h3>
+                            Lộ trình học tập được đề xuất
+                        </h3>
+                    </div>
+
+                </div>
+
+                <div
+                    id="learningPath"
+                    class="roadmap"
+                ></div>
+
+            </section>
+
+        </section>
+
+
+        <section
+            id="aboutSection"
+            class="about-card"
+        >
+
+            <p class="eyebrow">
+                ABOUT EDUPATH
+            </p>
+
+            <h2>
+                Hệ thống hỗ trợ ra quyết định học tập
+            </h2>
+
+            <p>
+                EduPath AI kết hợp phân tích dữ liệu,
+                Machine Learning, Skill Gap Analysis
+                và Recommendation Engine nhằm hỗ trợ
+                sinh viên nhận diện năng lực hiện tại
+                và xây dựng lộ trình phát triển phù hợp
+                với mục tiêu nghề nghiệp.
+            </p>
+
+        </section>
+
+    <section id="academicSection" class="academic-panel">
+    <p class="eyebrow">ACADEMIC INTELLIGENCE</p>
+    <h2>Phân tích học thuật</h2>
+    <p>
+        Phân tích rủi ro học tập bằng Logistic Regression
+        và phân nhóm sinh viên bằng K-Means.
+    </p>
+
+    <div class="academic-box">
+        <h3>1. Dữ liệu đầu vào học thuật</h3>
+        <p>
+            Nhập dữ liệu JSON theo hợp đồng đầu vào của mô hình.
+            Có thể để cluster_data là null nếu chỉ kiểm tra Risk Prediction.
+        </p>
+
+        <label for="academicRiskInput">Risk data (JSON)</label>
+        <textarea id="academicRiskInput" rows="9"
+            placeholder='{"feature_name": 1}'></textarea>
+
+        <label for="academicClusterInput">Cluster data (JSON, tùy chọn)</label>
+        <textarea id="academicClusterInput" rows="5"
+            placeholder="null">null</textarea>
+
+        <button id="academicAnalyzeButton" type="button">
+            Phân tích học thuật
+        </button>
+
+        <p id="academicError" role="alert"></p>
+    </div>
+
+    <div class="academic-box">
+        <h3>2. Kết quả Risk Prediction</h3>
+        <div id="academicRiskResult">
+            Chưa có kết quả phân tích.
+        </div>
+        <div id="academicProbabilityResult"></div>
+    </div>
+
+    <div class="academic-box">
+        <h3>3. Kết quả Student Clustering</h3>
+        <div id="academicClusterResult">
+            Chưa có kết quả phân nhóm.
+        </div>
+    </div>
+</section>
+</main>
+
+</div>
+
+
+<script src="js/app.js"></script>
+<script src="js/academic.js"></script>
+
+</body>
+</html>

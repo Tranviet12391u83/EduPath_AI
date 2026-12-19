@@ -1,0 +1,134 @@
+html[data-ep-theme="light"] {
+    --ep25-task-bg:#f8fafc;
+    --ep25-task-border:#dbe3ee;
+    --ep25-task-text:#1e293b;
+    --ep25-task-muted:#64748b;
+    --ep25-task-track:#e2e8f0;
+    --ep25-task-success:#15803d;
+}
+
+html[data-ep-theme="dark"] {
+    --ep25-task-bg:#1e293b;
+    --ep25-task-border:#334155;
+    --ep25-task-text:#e2e8f0;
+    --ep25-task-muted:#94a3b8;
+    --ep25-task-track:#334155;
+    --ep25-task-success:#4ade80;
+}
+
+#epRoadmapRendererV25 .ep25-progress-summary {
+    padding:20px;
+    margin:0 0 18px;
+    border:1px solid var(--ep25-task-border,#dbe3ee);
+    border-radius:14px;
+    background:var(--ep25-task-bg,#f8fafc);
+    color:var(--ep25-task-text,#1e293b);
+}
+
+#epRoadmapRendererV25 .ep25-progress-summary h3 {
+    margin:0 0 14px;
+    font-size:17px;
+    color:inherit;
+}
+
+#epRoadmapRendererV25 .ep25-progress-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:10px;
+}
+
+#epRoadmapRendererV25 .ep25-progress-count {
+    font-size:18px;
+}
+
+#epRoadmapRendererV25 .ep25-progress-percent {
+    font-size:20px;
+    font-weight:700;
+    color:var(--ep25-task-success,#15803d);
+}
+
+#epRoadmapRendererV25 .ep25-progress-track {
+    height:9px;
+    border-radius:20px;
+    overflow:hidden;
+    background:var(--ep25-task-track,#e2e8f0);
+}
+
+#epRoadmapRendererV25 .ep25-progress-fill {
+    height:100%;
+    width:0;
+    border-radius:20px;
+    background:#22c55e;
+    transition:width .25s ease;
+}
+
+#epRoadmapRendererV25 .ep25-progress-hours,
+#epRoadmapRendererV25 .ep25-progress-notice {
+    margin-top:10px;
+    font-size:13px;
+    color:var(--ep25-task-muted,#64748b);
+}
+
+#epRoadmapRendererV25 .ep25-task-completion {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-height:44px;
+    padding:10px 14px;
+    margin-top:12px;
+    border:1px solid var(--ep25-task-border,#dbe3ee);
+    border-radius:10px;
+    background:var(--ep25-task-bg,#f8fafc);
+    color:var(--ep25-task-text,#1e293b);
+    cursor:pointer;
+    box-sizing:border-box;
+}
+
+#epRoadmapRendererV25 .ep25-task-checkbox {
+    width:20px;
+    height:20px;
+    flex-shrink:0;
+    accent-color:#16a34a;
+    cursor:pointer;
+}
+
+#epRoadmapRendererV25 .ep25-task-checkbox:focus-visible {
+    outline:2px solid #3b82f6;
+    outline-offset:3px;
+}
+
+#epRoadmapRendererV25 .ep25-task-checkbox:disabled {
+    opacity:.5;
+    cursor:wait;
+}
+
+#epRoadmapRendererV25 .ep25-task-done {
+    border-color:var(--ep25-task-success,#15803d);
+}
+
+#epRoadmapRendererV25 .ep25-task-done .ep25-task-state {
+    color:var(--ep25-task-success,#15803d);
+    font-weight:600;
+}
+
+@media(max-width:600px) {
+    #epRoadmapRendererV25 .ep25-progress-summary {
+        padding:14px;
+    }
+
+    #epRoadmapRendererV25 .ep25-progress-count {
+        font-size:15px;
+    }
+
+    #epRoadmapRendererV25 .ep25-task-completion {
+        width:100%;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    #epRoadmapRendererV25 .ep25-progress-fill {
+        transition:none;
+    }
+}

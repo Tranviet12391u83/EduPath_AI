@@ -1,0 +1,706 @@
+[
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 197,
+    "modules": [
+      "EduPathUnifiedRoadmapAPIV25"
+    ],
+    "source": "window.EduPathUnifiedRoadmapAPIV25"
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 198,
+    "modules": [
+      "EduPathUnifiedRoadmapAPIV25"
+    ],
+    "source": "&& window.EduPathUnifiedRoadmapAPIV25.version"
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 207,
+    "modules": [
+      "EduPathUnifiedRoadmapAPIV25"
+    ],
+    "source": "window.EduPathUnifiedRoadmapAPIV25 = api;"
+  },
+  {
+    "file": "js/eaut_assessment_bridge_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathUnifiedRoadmapAPIV25"
+    ],
+    "source": "const api = window.EduPathUnifiedRoadmapAPIV25;"
+  },
+  {
+    "file": "js/eaut_assessment_bridge_v25.js",
+    "line": 261,
+    "modules": [
+      "EduPathAssessmentBridgeV25"
+    ],
+    "source": "window.EduPathAssessmentBridgeV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 12,
+    "modules": [
+      "EduPathAssessmentBridgeV25"
+    ],
+    "source": "window.EduPathAssessmentBridgeV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 21,
+    "modules": [
+      "EduPathRoadmapDurationV25"
+    ],
+    "source": "window.EduPathRoadmapDurationV25?.destroy();"
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 309,
+    "modules": [
+      "EduPathRoadmapDurationV25"
+    ],
+    "source": "window.EduPathRoadmapDurationV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_duration_ui_v25.js",
+    "line": 408,
+    "modules": [
+      "EduPathRoadmapDurationV25"
+    ],
+    "source": "delete window.EduPathRoadmapDurationV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "window.EduPathRoadmapRendererV25?.destroy();"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 544,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "window.EduPathRoadmapRendererV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 603,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "delete window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 11,
+    "modules": [
+      "EduPathRoadmapControllerPreviewV25"
+    ],
+    "source": "window.EduPathRoadmapControllerPreviewV25?.destroy?.();"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 12,
+    "modules": [
+      "EduPathRoadmapControllerV25"
+    ],
+    "source": "window.EduPathRoadmapControllerV25?.destroy?.();"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 42,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 105,
+    "modules": [
+      "EduPathUnifiedRoadmapAPIV25"
+    ],
+    "source": "const api = window.EduPathUnifiedRoadmapAPIV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 106,
+    "modules": [
+      "EduPathRoadmapDurationV25"
+    ],
+    "source": "const duration = window.EduPathRoadmapDurationV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 401,
+    "modules": [
+      "EduPathRoadmapControllerV25"
+    ],
+    "source": "window.EduPathRoadmapControllerV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 430,
+    "modules": [
+      "EduPathRoadmapControllerV25"
+    ],
+    "source": "delete window.EduPathRoadmapControllerV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 13,
+    "modules": [
+      "EduPathRoadmapPagePreviewV25"
+    ],
+    "source": "window.EduPathRoadmapPagePreviewV25?.destroy?.();"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 15,
+    "modules": [
+      "EduPathRoadmapPreviewStateV25"
+    ],
+    "source": "window.EduPathRoadmapPreviewStateV25?.destroy?.();"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 17,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "window.EduPathRoadmapPageV25?.destroy?.();"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 36,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 39,
+    "modules": [
+      "EduPathRoadmapControllerV25"
+    ],
+    "source": "window.EduPathRoadmapControllerV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 317,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "window.EduPathRoadmapPageV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 376,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "delete window.EduPathRoadmapPageV25;"
+  },
+  {
+    "file": "js/eaut_account_isolation_v25.js",
+    "line": 139,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "window.EduPathAccountIsolationV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "const R = window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 764,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "window.EduPathRoadmapPageV25"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 798,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "window.EduPathRoadmapPageV25"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 836,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "window.EduPathRoadmapPageV25"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 890,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "const P = window.EduPathRoadmapPageV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1297,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "window.EduPathRoadmapStoreV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "const R = window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 218,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "window.EduPathProgressContractV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_store_v25.js",
+    "line": 388,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "window.EduPathProgressStoreV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 337,
+    "modules": [
+      "EduPathTaskCompletionV25"
+    ],
+    "source": "window.EduPathTaskCompletionV25 = Object.freeze({"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathTaskCompletionV25"
+    ],
+    "source": "const T = window.EduPathTaskCompletionV25;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 248,
+    "modules": [
+      "EduPathProgressAnalyticsV25"
+    ],
+    "source": "window.EduPathProgressAnalyticsV25 ="
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathTaskCompletionV25"
+    ],
+    "source": "const T = window.EduPathTaskCompletionV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 11,
+    "modules": [
+      "EduPathProgressAnalyticsV25"
+    ],
+    "source": "const A = window.EduPathProgressAnalyticsV25;"
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 316,
+    "modules": [
+      "EduPathProgressScopeGuardV25"
+    ],
+    "source": "window.EduPathProgressScopeGuardV25 ="
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathTaskCompletionV25"
+    ],
+    "source": "const T = window.EduPathTaskCompletionV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 11,
+    "modules": [
+      "EduPathProgressAnalyticsV25"
+    ],
+    "source": "const A = window.EduPathProgressAnalyticsV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 12,
+    "modules": [
+      "EduPathProgressScopeGuardV25"
+    ],
+    "source": "const G = window.EduPathProgressScopeGuardV25;"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 557,
+    "modules": [
+      "EduPathProgressWriterV25"
+    ],
+    "source": "window.EduPathProgressWriterV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathProgressWriterV25"
+    ],
+    "source": "const W = window.EduPathProgressWriterV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 578,
+    "modules": [
+      "EduPathRoadmapTasksV25"
+    ],
+    "source": "window.EduPathRoadmapTasksV25 ="
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 7,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 8,
+    "modules": [
+      "EduPathProgressContractV25"
+    ],
+    "source": "const C = window.EduPathProgressContractV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathProgressStoreV25"
+    ],
+    "source": "const P = window.EduPathProgressStoreV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathProgressAnalyticsV25"
+    ],
+    "source": "const A = window.EduPathProgressAnalyticsV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 11,
+    "modules": [
+      "EduPathProgressWriterV25"
+    ],
+    "source": "const W = window.EduPathProgressWriterV25;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 659,
+    "modules": [
+      "EduPathProgressTasksV25"
+    ],
+    "source": "window.EduPathProgressTasksV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 6,
+    "modules": [
+      "EduPathRoadmapRestoreV25"
+    ],
+    "source": "window.EduPathRoadmapRestoreV25"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 9,
+    "modules": [
+      "EduPathAccountIsolationV25"
+    ],
+    "source": "const I = window.EduPathAccountIsolationV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 10,
+    "modules": [
+      "EduPathRoadmapStoreV25"
+    ],
+    "source": "const S = window.EduPathRoadmapStoreV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 11,
+    "modules": [
+      "EduPathRoadmapRendererV25"
+    ],
+    "source": "const R = window.EduPathRoadmapRendererV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 12,
+    "modules": [
+      "EduPathRoadmapPageV25"
+    ],
+    "source": "const P = window.EduPathRoadmapPageV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 13,
+    "modules": [
+      "EduPathRoadmapTasksV25"
+    ],
+    "source": "const U = window.EduPathRoadmapTasksV25;"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 422,
+    "modules": [
+      "EduPathRoadmapRestoreV25"
+    ],
+    "source": "window.EduPathRoadmapRestoreV25 ="
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 501,
+    "modules": [
+      "EduPathRoadmapRestoreV25"
+    ],
+    "source": "delete window.EduPathRoadmapRestoreV25;"
+  }
+]

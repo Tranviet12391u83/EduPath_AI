@@ -1,0 +1,68 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B2A",
+    "Status":  "PASS",
+    "Passed":  13,
+    "Failed":  0,
+    "Event":  "edupath:v25:profile-changed",
+    "ModifiedFiles":  2,
+    "JavaScriptSyntaxVerified":  false,
+    "RuntimeVerified":  false,
+    "LifecycleControllerInstalled":  false,
+    "SQLiteUnchanged":  true,
+    "Backup":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2A_20261208_135120_261",
+    "Report":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2A_20261208_135120_261",
+    "Checks":  [
+                   {
+                       "Check":  "Required files available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Profile lifecycle patch not installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Profile create anchor unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Create success anchor unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Update success anchor unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Lifecycle event installed in candidate",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTML profile script reference unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source backups verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Profile source installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "HTML cache version updated",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Existing profile API preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Account storage scope preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   }
+               ]
+}

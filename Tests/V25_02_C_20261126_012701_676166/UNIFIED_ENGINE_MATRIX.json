@@ -1,0 +1,162 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "Engine": "LEGACY",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Engine": "LEGACY",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Engine": "MULTI_MAJOR",
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "Status": "PASS"
+  }
+]

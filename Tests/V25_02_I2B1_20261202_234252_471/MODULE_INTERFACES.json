@@ -1,0 +1,458 @@
+{
+  "eaut_unified_roadmap_api_v25.js": {
+    "lines": 209,
+    "script_positions": [
+      81
+    ],
+    "sha256": "8EC7399B10E0FA0C051A3E896129DFEAEEB3850000462A4CE114FD51D980A7A7",
+    "interface_matches": [
+      {
+        "line": 19,
+        "source": "async function request(path, method, payload) {"
+      },
+      {
+        "line": 49,
+        "source": "const response = await fetch("
+      },
+      {
+        "line": 197,
+        "source": "window.EduPathUnifiedRoadmapAPIV25"
+      },
+      {
+        "line": 198,
+        "source": "&& window.EduPathUnifiedRoadmapAPIV25.version"
+      },
+      {
+        "line": 207,
+        "source": "window.EduPathUnifiedRoadmapAPIV25 = api;"
+      }
+    ]
+  },
+  "eaut_assessment_bridge_v25.js": {
+    "lines": 297,
+    "script_positions": [
+      82
+    ],
+    "sha256": "5F1A9885479DABB8E79B6ACD4AAFE7730D3A587B488AE25A71F10A495227B67F",
+    "interface_matches": [
+      {
+        "line": 7,
+        "source": "const api = window.EduPathUnifiedRoadmapAPIV25;"
+      },
+      {
+        "line": 76,
+        "source": "async function getDefinition(major) {"
+      },
+      {
+        "line": 81,
+        "source": "api.getContract(major),"
+      },
+      {
+        "line": 83,
+        "source": "api.getGoals(major)"
+      },
+      {
+        "line": 93,
+        "source": "contract.contract.required_score_ids"
+      },
+      {
+        "line": 100,
+        "source": "goals: goals.goal_options"
+      },
+      {
+        "line": 123,
+        "source": "definition.contract.required_score_ids"
+      },
+      {
+        "line": 201,
+        "source": "goal_choices: goalChoices"
+      },
+      {
+        "line": 205,
+        "source": "async function collectCurrent(settings = {}) {"
+      },
+      {
+        "line": 261,
+        "source": "window.EduPathAssessmentBridgeV25 ="
+      },
+      {
+        "line": 277,
+        "source": "return api.validate(payload);"
+      }
+    ]
+  },
+  "eaut_roadmap_duration_ui_v25.js": {
+    "lines": 414,
+    "script_positions": [
+      83
+    ],
+    "sha256": "5A98C7852BD95E90884E3B1AE4A0C83EEFB5A7467CA180BD34F11EB005F2AFB4",
+    "interface_matches": [
+      {
+        "line": 12,
+        "source": "window.EduPathAssessmentBridgeV25;"
+      },
+      {
+        "line": 21,
+        "source": "window.EduPathRoadmapDurationV25?.destroy();"
+      },
+      {
+        "line": 305,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 309,
+        "source": "window.EduPathRoadmapDurationV25 ="
+      },
+      {
+        "line": 400,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 408,
+        "source": "delete window.EduPathRoadmapDurationV25;"
+      }
+    ]
+  },
+  "eaut_roadmap_renderer_v25.js": {
+    "lines": 607,
+    "script_positions": [
+      84
+    ],
+    "sha256": "9687CF4FCDCAA8E3924D3E1889DD34288C1E1555F872FBFE6E342709E13872B1",
+    "interface_matches": [
+      {
+        "line": 8,
+        "source": "window.EduPathRoadmapRendererV25?.destroy();"
+      },
+      {
+        "line": 540,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 544,
+        "source": "window.EduPathRoadmapRendererV25 ="
+      },
+      {
+        "line": 597,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 603,
+        "source": "delete window.EduPathRoadmapRendererV25;"
+      }
+    ]
+  },
+  "eaut_roadmap_controller_v25.js": {
+    "lines": 438,
+    "script_positions": [
+      85
+    ],
+    "sha256": "80F651EDA3C971798640DAE494CF0593CACCBA5324EBD73DD71A52DF66679674",
+    "interface_matches": [
+      {
+        "line": 11,
+        "source": "window.EduPathRoadmapControllerPreviewV25?.destroy?.();"
+      },
+      {
+        "line": 12,
+        "source": "window.EduPathRoadmapControllerV25?.destroy?.();"
+      },
+      {
+        "line": 36,
+        "source": "window.EduPathStudentProfile?.load?.()?.major;"
+      },
+      {
+        "line": 42,
+        "source": "window.EduPathRoadmapRendererV25;"
+      },
+      {
+        "line": 81,
+        "source": "async function generate() {"
+      },
+      {
+        "line": 105,
+        "source": "const api = window.EduPathUnifiedRoadmapAPIV25;"
+      },
+      {
+        "line": 106,
+        "source": "const duration = window.EduPathRoadmapDurationV25;"
+      },
+      {
+        "line": 156,
+        "source": "const validation = await api.validate(payload);"
+      },
+      {
+        "line": 170,
+        "source": "const result = await api.generate(payload);"
+      },
+      {
+        "line": 207,
+        "source": "window.dispatchEvent(new CustomEvent("
+      },
+      {
+        "line": 399,
+        "source": "window.addEventListener(\"hashchange\", onRoute);"
+      },
+      {
+        "line": 401,
+        "source": "window.EduPathRoadmapControllerV25 = Object.freeze({"
+      },
+      {
+        "line": 426,
+        "source": "window.removeEventListener(\"hashchange\", onRoute);"
+      },
+      {
+        "line": 430,
+        "source": "delete window.EduPathRoadmapControllerV25;"
+      }
+    ]
+  },
+  "eaut_roadmap_page_v25.js": {
+    "lines": 377,
+    "script_positions": [
+      86
+    ],
+    "sha256": "4589B78978091773739A479CF400A18C22E7AABB159552D4DE0E41E7B42624B1",
+    "interface_matches": [
+      {
+        "line": 13,
+        "source": "window.EduPathRoadmapPagePreviewV25?.destroy?.();"
+      },
+      {
+        "line": 15,
+        "source": "window.EduPathRoadmapPreviewStateV25?.destroy?.();"
+      },
+      {
+        "line": 17,
+        "source": "window.EduPathRoadmapPageV25?.destroy?.();"
+      },
+      {
+        "line": 36,
+        "source": "window.EduPathRoadmapRendererV25;"
+      },
+      {
+        "line": 39,
+        "source": "window.EduPathRoadmapControllerV25;"
+      },
+      {
+        "line": 47,
+        "source": "window.EduPathStudentProfile?.load?.()?.major;"
+      },
+      {
+        "line": 304,
+        "source": "window.addEventListener(EVENT, capture);"
+      },
+      {
+        "line": 306,
+        "source": "window.addEventListener(\"hashchange\", onRoute);"
+      },
+      {
+        "line": 308,
+        "source": "window.addEventListener(\"storage\", schedule);"
+      },
+      {
+        "line": 312,
+        "source": "window.EduPathRoadmapPageV25 = Object.freeze({"
+      },
+      {
+        "line": 355,
+        "source": "window.removeEventListener(EVENT, capture);"
+      },
+      {
+        "line": 357,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 361,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 367,
+        "source": "delete window.EduPathRoadmapPageV25;"
+      }
+    ]
+  },
+  "eaut_roadmap_store_v25.js": {
+    "lines": 1321,
+    "script_positions": [
+      88
+    ],
+    "sha256": "F2EA49F6281CC9A4F39730665AFCF9D456AFFB24F1BC1C8B60B803EA03C35AED",
+    "interface_matches": [
+      {
+        "line": 6,
+        "source": "const I = window.EduPathAccountIsolationV25;"
+      },
+      {
+        "line": 7,
+        "source": "const R = window.EduPathRoadmapRendererV25;"
+      },
+      {
+        "line": 393,
+        "source": "SupportedMajors: I.getMajors().length,"
+      },
+      {
+        "line": 514,
+        "source": "async function withWriteLock("
+      },
+      {
+        "line": 591,
+        "source": "async function saveWithLock("
+      },
+      {
+        "line": 604,
+        "source": "async function restoreWithLock("
+      },
+      {
+        "line": 634,
+        "source": "async function runLocked(operation) {"
+      },
+      {
+        "line": 654,
+        "source": "async function save(plan) {"
+      },
+      {
+        "line": 662,
+        "source": "async function restore(planId) {"
+      },
+      {
+        "line": 668,
+        "source": "async function holdLock(operation) {"
+      },
+      {
+        "line": 764,
+        "source": "window.EduPathRoadmapPageV25"
+      },
+      {
+        "line": 771,
+        "source": "window.addEventListener(\"hashchange\", () => {"
+      },
+      {
+        "line": 778,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 788,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 798,
+        "source": "window.EduPathRoadmapPageV25"
+      },
+      {
+        "line": 803,
+        "source": "window.addEventListener(\"storage\", event => {"
+      },
+      {
+        "line": 836,
+        "source": "window.EduPathRoadmapPageV25"
+      },
+      {
+        "line": 848,
+        "source": "window.addEventListener(\"pagehide\", () => {"
+      },
+      {
+        "line": 890,
+        "source": "const P = window.EduPathRoadmapPageV25;"
+      },
+      {
+        "line": 916,
+        "source": "async function confirmAndSave(event) {"
+      },
+      {
+        "line": 941,
+        "source": "const accepted = window.confirm("
+      },
+      {
+        "line": 1281,
+        "source": "window.addEventListener(\"hashchange\", scheduleSaveUI);"
+      },
+      {
+        "line": 1282,
+        "source": "window.addEventListener(\"storage\", scheduleSaveUI);"
+      },
+      {
+        "line": 1292,
+        "source": "window.EduPathRoadmapStoreV25 = Object.freeze({"
+      }
+    ]
+  },
+  "eaut_roadmap_restore_v25.js": {
+    "lines": 503,
+    "script_positions": [
+      97
+    ],
+    "sha256": "0B6430856A6C7E9D77FF9BC6CAA5B5F59D92C509FC3C85CD5EE94C6739E107B8",
+    "interface_matches": [
+      {
+        "line": 6,
+        "source": "window.EduPathRoadmapRestoreV25"
+      },
+      {
+        "line": 9,
+        "source": "const I = window.EduPathAccountIsolationV25;"
+      },
+      {
+        "line": 10,
+        "source": "const S = window.EduPathRoadmapStoreV25;"
+      },
+      {
+        "line": 11,
+        "source": "const R = window.EduPathRoadmapRendererV25;"
+      },
+      {
+        "line": 12,
+        "source": "const P = window.EduPathRoadmapPageV25;"
+      },
+      {
+        "line": 13,
+        "source": "const U = window.EduPathRoadmapTasksV25;"
+      },
+      {
+        "line": 399,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 403,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 407,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 411,
+        "source": "window.addEventListener("
+      },
+      {
+        "line": 417,
+        "source": "window.EduPathRoadmapRestoreV25 ="
+      },
+      {
+        "line": 446,
+        "source": "I.getMajors().length,"
+      },
+      {
+        "line": 474,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 478,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 482,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 486,
+        "source": "window.removeEventListener("
+      },
+      {
+        "line": 492,
+        "source": "delete window.EduPathRoadmapRestoreV25;"
+      }
+    ]
+  }
+}

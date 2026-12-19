@@ -1,0 +1,27 @@
+{
+  "stage": "V25.02.I.1.D.2.C",
+  "status": "PASS",
+  "majors": 20,
+  "roadmaps_expected": 60,
+  "roadmaps_audited": 60,
+  "roadmaps_pass": 60,
+  "checks_expected": 2110,
+  "checks_total": 2110,
+  "checks_pass": 2110,
+  "checks_fail": 0,
+  "sqlite_unchanged": true,
+  "sqlite_before": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "sqlite_after": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "api_calls": 0,
+  "source_modified": false
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "MECH01",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vẽ kỹ thuật cơ khí ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH02",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Cơ học kỹ thuật ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH03",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vật liệu cơ khí ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH04",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Gia công cơ khí ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH05",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Công nghệ CNC ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH06",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực CAD/CAM ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH07",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đo lường cơ khí ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH08",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thiết kế chi tiết máy ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "MECH09",
+    "group": "MECH_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn sản xuất ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

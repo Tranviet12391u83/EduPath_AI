@@ -1,0 +1,56 @@
+
+#epRoadmapControllerStatusV25 {
+    padding: 12px 16px;
+    margin: 14px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#epRoadmapControllerStatusV25[data-state="success"] {
+    border-color: #86efac;
+    color: #166534;
+    background: #f0fdf4;
+}
+
+#epRoadmapControllerStatusV25[data-state="error"] {
+    border-color: #fca5a5;
+    color: #991b1b;
+    background: #fef2f2;
+}
+
+#epRoadmapControllerStatusV25[data-state="busy"] {
+    border-color: #93c5fd;
+    color: #1d4ed8;
+    background: #eff6ff;
+}
+
+html[data-ep-theme="dark"] #epRoadmapControllerStatusV25 {
+    background: #172033;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+html[data-ep-theme="dark"]
+#epRoadmapControllerStatusV25[data-state="success"] {
+    background: #10291f;
+    color: #86efac;
+    border-color: #166534;
+}
+
+html[data-ep-theme="dark"]
+#epRoadmapControllerStatusV25[data-state="error"] {
+    background: #321b24;
+    color: #fca5a5;
+    border-color: #991b1b;
+}
+
+html[data-ep-theme="dark"]
+#epRoadmapControllerStatusV25[data-state="busy"] {
+    background: #172b48;
+    color: #93c5fd;
+    border-color: #1d4ed8;
+}

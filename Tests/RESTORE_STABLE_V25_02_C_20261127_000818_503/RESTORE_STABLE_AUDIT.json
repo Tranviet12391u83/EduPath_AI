@@ -1,0 +1,158 @@
+{
+  "Checkpoint": "V25.02.C",
+  "Launcher": "V6",
+  "CreatedAt": "2026-11-26T17:08:33.949542+00:00",
+  "Status": "FAIL",
+  "Pass": 26,
+  "Fail": 2,
+  "Total": 28,
+  "VerifiedFiles": 662,
+  "VerifiedBytes": 17910396,
+  "SourceFilesModified": false,
+  "DatabaseOpenedReadOnly": true,
+  "BrowserStorageIncluded": false,
+  "VirtualEnvironmentIncluded": false,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\RESTORE_STABLE_V25_02_C_20261127_000818_503",
+  "Tests": [
+    {
+      "Name": "Python version",
+      "Status": "PASS",
+      "Detail": "3.11.7"
+    },
+    {
+      "Name": "Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "06_Backend/main.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "06_Backend/edupath_launcher_v2.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "06_Backend/eaut_unified_data_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "06_Backend/eaut_roadmap_input_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "06_Backend/eaut_unified_roadmap_engine_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "07_Frontend/eaut.html",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "08_Database/edupath_k14.sqlite3",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Launcher V6",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backup 00_Project_Definition",
+      "Status": "PASS",
+      "Detail": "1 verified files"
+    },
+    {
+      "Name": "Backup 01_Data",
+      "Status": "PASS",
+      "Detail": "179 verified files"
+    },
+    {
+      "Name": "Backup 02_Data_Analysis",
+      "Status": "PASS",
+      "Detail": "1 verified files"
+    },
+    {
+      "Name": "Backup 03_Machine_Learning",
+      "Status": "PASS",
+      "Detail": "9 verified files"
+    },
+    {
+      "Name": "Backup 03_Src",
+      "Status": "PASS",
+      "Detail": "9 verified files"
+    },
+    {
+      "Name": "Backup 04_Models",
+      "Status": "PASS",
+      "Detail": "10 verified files"
+    },
+    {
+      "Name": "Backup 04_Skill_Gap",
+      "Status": "FAIL",
+      "Detail": "0 verified files"
+    },
+    {
+      "Name": "Backup 05_Recommendation",
+      "Status": "FAIL",
+      "Detail": "0 verified files"
+    },
+    {
+      "Name": "Backup 06_Backend",
+      "Status": "PASS",
+      "Detail": "29 verified files"
+    },
+    {
+      "Name": "Backup 07_Frontend",
+      "Status": "PASS",
+      "Detail": "415 verified files"
+    },
+    {
+      "Name": "Backup 08_Deployment",
+      "Status": "PASS",
+      "Detail": "7 verified files"
+    },
+    {
+      "Name": "Backup Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Python environment inventory",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "SQLite snapshot integrity",
+      "Status": "PASS",
+      "Detail": "[('ok',)]"
+    },
+    {
+      "Name": "Backend API inventory",
+      "Status": "PASS",
+      "Detail": "32"
+    },
+    {
+      "Name": "V25 unified data",
+      "Status": "PASS",
+      "Detail": "20 majors / 180 rules / 34 careers"
+    },
+    {
+      "Name": "Live frontend matches source",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Backup SHA256 verification",
+      "Status": "PASS",
+      "Detail": "662 files / 0 errors"
+    }
+  ]
+}

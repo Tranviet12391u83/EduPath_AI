@@ -1,0 +1,55 @@
+#epMultiMajorPanel {
+  padding: 20px;
+  border: 1px solid var(--ep-border, #64748b);
+  border-radius: 16px;
+  background: var(--ep-card-bg, transparent);
+  color: inherit;
+}
+
+#epMultiMajorPanel select,
+#epMultiMajorPanel button {
+  padding: 10px 12px;
+  margin: 8px 8px 8px 0;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+#epMultiMajorPanel .ep-mm-question {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#epMultiMajorPanel .ep-mm-output {
+  margin-top: 16px;
+}
+
+#epMultiMajorPanel .ep-mm-json {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 480px;
+  overflow: auto;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(100, 116, 139, 0.1);
+}
+
+#epMultiMajorStatus[data-error="true"] {
+  color: #dc2626;
+}
+
+html[data-ep-theme="dark"] #epMultiMajorPanel select,
+html[data-ep-theme="dark"] #epMultiMajorPanel button {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #64748b;
+}
+
+html[data-ep-theme="light"] #epMultiMajorPanel select,
+html[data-ep-theme="light"] #epMultiMajorPanel button {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #94a3b8;
+}

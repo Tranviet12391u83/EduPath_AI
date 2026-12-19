@@ -1,0 +1,202 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "SkillRules": 9,
+    "CareerOptions": 17,
+    "Roadmaps": 60,
+    "Tasks": 1344,
+    "SourceType": "LEGACY",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "SkillRules": 9,
+    "CareerOptions": 17,
+    "Roadmaps": 60,
+    "Tasks": 1344,
+    "SourceType": "LEGACY",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "SkillRules": 9,
+    "CareerOptions": 0,
+    "Roadmaps": 3,
+    "Tasks": 72,
+    "SourceType": "MULTI_MAJOR",
+    "Status": "PASS"
+  }
+]

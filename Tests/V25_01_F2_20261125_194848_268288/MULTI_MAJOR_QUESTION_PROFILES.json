@@ -1,0 +1,236 @@
+[
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "File": "01_Data/config/eaut_mech_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "File": "01_Data/config/eaut_auto_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "File": "01_Data/config/eaut_control_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "File": "01_Data/config/eaut_electric_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "File": "01_Data/config/eaut_civil_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "File": "01_Data/config/eaut_food_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "File": "01_Data/config/eaut_food_business_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "File": "01_Data/config/eaut_food_nutrition_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "File": "01_Data/config/eaut_business_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "File": "01_Data/config/eaut_marketing_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "File": "01_Data/config/eaut_banking_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "File": "01_Data/config/eaut_accounting_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "File": "01_Data/config/eaut_law_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "File": "01_Data/config/eaut_english_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "File": "01_Data/config/eaut_hotel_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "File": "01_Data/config/eaut_tourism_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "File": "01_Data/config/eaut_pharmacy_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "File": "01_Data/config/eaut_nursing_questions.json",
+    "Questions": 9,
+    "QuestionTypes": {
+      "rating": 9
+    },
+    "QuestionIdsValid": true,
+    "QuestionIdsUnique": true,
+    "NonRatingQuestions": [],
+    "Status": "STRUCTURE_VALID"
+  }
+]

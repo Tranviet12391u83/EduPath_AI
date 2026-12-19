@@ -1,0 +1,98 @@
+/* EduPath AI Workspace Alignment 24.06.UI.C */
+
+html body #ep-ai-shortcuts-v2348.ep24-ai-aligned {
+    position:fixed!important;
+    left:var(--ep-ai-left)!important;
+    top:var(--ep-ai-top)!important;
+    right:auto!important;
+    bottom:auto!important;
+
+    width:var(--ep-ai-width)!important;
+    min-width:0!important;
+    max-width:var(--ep-ai-width)!important;
+
+    height:auto!important;
+    max-height:var(--ep-ai-height)!important;
+
+    padding:16px!important;
+    margin:0!important;
+    border-radius:16px!important;
+
+    box-sizing:border-box!important;
+    overflow-y:auto!important;
+    overflow-x:hidden!important;
+
+    transform:none!important;
+    z-index:80!important;
+}
+
+#ep-ai-shortcuts-v2348.ep24-ai-aligned
+#ep2353c-navigation {
+    width:100%!important;
+    max-width:100%!important;
+    box-sizing:border-box!important;
+}
+
+#ep-ai-shortcuts-v2348.ep24-ai-aligned
+button[data-target] {
+    width:100%!important;
+    box-sizing:border-box!important;
+    min-height:44px!important;
+    padding:12px 10px!important;
+    border-radius:10px!important;
+}
+
+html body #ep-ai-shortcuts-v2348
+.ep24-ai-workspace-title {
+    font-size:15px!important;
+    font-weight:700!important;
+}
+
+html[data-ep-theme="dark"]
+body #ep-ai-shortcuts-v2348
+.ep24-ai-workspace-title {
+    color:#b4a7ff!important;
+}
+
+html[data-ep-theme="light"]
+body #ep-ai-shortcuts-v2348
+.ep24-ai-workspace-title {
+    color:#7164dc!important;
+}
+
+/* EP_WORKSPACE_SMOOTH_BEGIN */
+
+html[data-ep-ws-active="analysis"]
+#epRoadmapWorkspaceV24,
+
+html[data-ep-ws-active="roadmap"]
+#ep-ai-shortcuts-v2348,
+
+html[data-ep-ws-active="other"]
+#ep-ai-shortcuts-v2348,
+
+html[data-ep-ws-active="other"]
+#epRoadmapWorkspaceV24 {
+    visibility:hidden!important;
+    pointer-events:none!important;
+}
+
+#ep-ai-shortcuts-v2348.ep24-ws-smooth,
+#epRoadmapWorkspaceV24.ep24-ws-smooth {
+    animation:ep24WorkspaceSmooth
+        150ms ease-out!important;
+}
+
+@keyframes ep24WorkspaceSmooth {
+    from { opacity:0.65; }
+    to { opacity:1; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    #ep-ai-shortcuts-v2348.ep24-ws-smooth,
+    #epRoadmapWorkspaceV24.ep24-ws-smooth {
+        animation:none!important;
+    }
+}
+
+/* EP_WORKSPACE_SMOOTH_END */

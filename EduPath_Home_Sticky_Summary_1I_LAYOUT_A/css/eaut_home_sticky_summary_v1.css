@@ -1,0 +1,102 @@
+/* ===== EDUPATH_HOME_STICKY_SUMMARY_V1 =====
+ * Add-on for six-zone Home layout only. Does not redefine colors or theme.
+ * Keeps the existing Header, Hero, Dashboard, Daily Tasks and Analytics intact.
+ */
+@media (min-width: 1221px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeLeftSidebar,
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeRightSidebar {
+    position: sticky !important;
+    top: var(--ep-hls-top, 94px) !important;
+    align-self: start;
+    max-height: calc(100vh - var(--ep-hls-top, 94px) - 12px);
+    max-height: calc(100dvh - var(--ep-hls-top, 94px) - 12px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    overscroll-behavior: contain;
+    z-index: 2;
+  }
+}
+/* At tablet/mobile widths the sidebars join the document flow, unchanged. */
+@media (max-width: 1220px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeLeftSidebar,
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeRightSidebar {
+    position: relative !important;
+    top: auto !important;
+    max-height: none;
+    overflow: hidden;
+  }
+}
+html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeBottomSidebar.ep-hls-ready {
+  display: grid !important;
+  grid-template-columns: minmax(170px, 245px) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px 26px;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  min-width: 0;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-metric {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  padding: 15px 16px;
+  border: 1px solid var(--hl-border);
+  background: var(--hl-soft);
+  border-radius: 16px;
+  color: var(--hl-text);
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-label {
+  color: var(--hl-muted);
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-value {
+  margin: 0;
+  font-size: clamp(17px, 1.6vw, 23px);
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-detail {
+  font-size: 11px;
+  color: var(--hl-muted);
+  line-height: 1.45;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-heading {margin: 0;}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 11px;
+  color: var(--hl-muted);
+  line-height: 1.6;
+}
+html[data-ep-theme] main.ep-home-six-zone .ep-hls-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 1350px) {
+  html[data-ep-theme] main.ep-home-six-zone[data-ep-active-page="home"] > #epHomeBottomSidebar.ep-hls-ready {grid-template-columns: 1fr;}
+}
+@media (max-width: 900px) {
+  html[data-ep-theme] main.ep-home-six-zone .ep-hls-metrics {grid-template-columns: repeat(2,minmax(0,1fr));}
+}
+@media (max-width: 480px) {
+  html[data-ep-theme] main.ep-home-six-zone .ep-hls-metrics {grid-template-columns: 1fr;}
+  html[data-ep-theme] main.ep-home-six-zone .ep-hls-metric {padding: 13px 14px;}
+}
+/* ===== END EDUPATH_HOME_STICKY_SUMMARY_V1 ===== */

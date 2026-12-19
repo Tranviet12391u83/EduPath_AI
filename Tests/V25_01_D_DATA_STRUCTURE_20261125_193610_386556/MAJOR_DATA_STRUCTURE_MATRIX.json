@@ -1,0 +1,1073 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "Name": "Công nghệ thông tin",
+    "ArchitectureExpected": "LEGACY",
+    "SQLiteAIFlag": 1,
+    "ExplicitFileCount": 3,
+    "CandidateFileCount": 6,
+    "ExplicitFiles": [
+      "01_Data/config/eaut_it_goal_mapping.json",
+      "01_Data/config/eaut_it_learning_assessments.json",
+      "01_Data/config/eaut_it_roadmaps_4_8_12.json"
+    ],
+    "CandidateFiles": [
+      "01_Data/config/eaut_it_goal_mapping.json",
+      "01_Data/config/eaut_it_learning_assessments.json",
+      "01_Data/config/eaut_it_questions.json",
+      "01_Data/config/eaut_it_roadmaps_4_8_12.json",
+      "01_Data/config/eaut_it_skill_rules.json",
+      "07_Frontend/data/eaut_it_questions.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_it_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_it_learning_assessments.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_it_learning_assessments.json",
+          "01_Data/config/eaut_it_questions.json",
+          "07_Frontend/data/eaut_it_questions.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_it_roadmaps_4_8_12.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_it_roadmaps_4_8_12.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_it_goal_mapping.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_it_goal_mapping.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "Name": "Công nghệ Chế tạo máy",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_mech_questions.json",
+      "01_Data/config/eaut_mech_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_mech_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_mech_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Name": "Công nghệ Kỹ thuật Ô tô",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_auto_questions.json",
+      "01_Data/config/eaut_auto_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_auto_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_auto_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Name": "Công nghệ Kỹ thuật Nhiệt (Nhiệt - Điện lạnh)",
+    "ArchitectureExpected": "LEGACY",
+    "SQLiteAIFlag": 1,
+    "ExplicitFileCount": 5,
+    "CandidateFileCount": 8,
+    "ExplicitFiles": [
+      "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+      "01_Data/config/eaut_thermal_goal_mapping.json",
+      "01_Data/config/eaut_thermal_learning_assessments.json",
+      "01_Data/config/eaut_thermal_roadmap_templates.json",
+      "01_Data/config/eaut_thermal_roadmaps_4_8_12.json"
+    ],
+    "CandidateFiles": [
+      "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+      "01_Data/config/eaut_thermal_goal_mapping.json",
+      "01_Data/config/eaut_thermal_learning_assessments.json",
+      "01_Data/config/eaut_thermal_questions.json",
+      "01_Data/config/eaut_thermal_roadmap_templates.json",
+      "01_Data/config/eaut_thermal_roadmaps_4_8_12.json",
+      "01_Data/config/eaut_thermal_skill_rules.json",
+      "07_Frontend/data/eaut_thermal_questions.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_thermal_all_skill_roadmaps.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+          "01_Data/config/eaut_thermal_skill_rules.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_thermal_learning_assessments.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_thermal_learning_assessments.json",
+          "01_Data/config/eaut_thermal_questions.json",
+          "07_Frontend/data/eaut_thermal_questions.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+          "01_Data/config/eaut_thermal_roadmap_templates.json",
+          "01_Data/config/eaut_thermal_roadmaps_4_8_12.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+          "01_Data/config/eaut_thermal_roadmap_templates.json",
+          "01_Data/config/eaut_thermal_roadmaps_4_8_12.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [
+          "01_Data/config/eaut_thermal_goal_mapping.json"
+        ],
+        "CandidateFiles": [
+          "01_Data/config/eaut_thermal_goal_mapping.json"
+        ],
+        "Status": "EXPLICIT_EVIDENCE"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Name": "Công nghệ Kỹ thuật Điều khiển - Tự động hóa",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_control_questions.json",
+      "01_Data/config/eaut_control_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_control_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_control_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Name": "Công nghệ Kỹ thuật Điện - Điện tử",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_electric_questions.json",
+      "01_Data/config/eaut_electric_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_electric_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_electric_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Name": "Kỹ thuật Xây dựng",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_civil_questions.json",
+      "01_Data/config/eaut_civil_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_civil_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_civil_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Name": "Công nghệ Thực phẩm",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_food_questions.json",
+      "01_Data/config/eaut_food_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Name": "Chuyên ngành Công nghệ & Kinh doanh Thực phẩm",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_food_business_questions.json",
+      "01_Data/config/eaut_food_business_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_business_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_business_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Name": "Chuyên ngành Khoa học Thực phẩm & Dinh dưỡng",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_food_nutrition_questions.json",
+      "01_Data/config/eaut_food_nutrition_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_nutrition_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_food_nutrition_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Name": "Quản trị Kinh doanh",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_business_questions.json",
+      "01_Data/config/eaut_business_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_business_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_business_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Name": "Chuyên ngành Marketing",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_marketing_questions.json",
+      "01_Data/config/eaut_marketing_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_marketing_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_marketing_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Name": "Tài chính Ngân hàng",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_banking_questions.json",
+      "01_Data/config/eaut_banking_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_banking_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_banking_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Name": "Kế toán",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_accounting_questions.json",
+      "01_Data/config/eaut_accounting_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_accounting_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_accounting_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "Name": "Luật",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_law_questions.json",
+      "01_Data/config/eaut_law_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_law_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_law_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Name": "Ngôn ngữ Anh",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_english_questions.json",
+      "01_Data/config/eaut_english_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_english_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_english_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Name": "Quản trị Khách sạn",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_hotel_questions.json",
+      "01_Data/config/eaut_hotel_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_hotel_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_hotel_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Name": "Quản trị Dịch vụ Du lịch & Lữ hành",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_tourism_questions.json",
+      "01_Data/config/eaut_tourism_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_tourism_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_tourism_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Name": "Dược học",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_pharmacy_questions.json",
+      "01_Data/config/eaut_pharmacy_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_pharmacy_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_pharmacy_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Name": "Điều dưỡng",
+    "ArchitectureExpected": "MULTI_MAJOR_EXPECTED",
+    "SQLiteAIFlag": 0,
+    "ExplicitFileCount": 0,
+    "CandidateFileCount": 2,
+    "ExplicitFiles": [],
+    "CandidateFiles": [
+      "01_Data/config/eaut_nursing_questions.json",
+      "01_Data/config/eaut_nursing_skill_rules.json"
+    ],
+    "Categories": {
+      "SKILLS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_nursing_skill_rules.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "CAREERS": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "ASSESSMENT": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [
+          "01_Data/config/eaut_nursing_questions.json"
+        ],
+        "Status": "CANDIDATE_ONLY"
+      },
+      "ROADMAP": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "GOAL_MAPPING": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      },
+      "CATALOG": {
+        "ExplicitFiles": [],
+        "CandidateFiles": [],
+        "Status": "NOT_DISCOVERED"
+      }
+    },
+    "RuntimeVerified": false
+  }
+]

@@ -1,0 +1,270 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B3A1_FIX01",
+    "Status":  "PASS",
+    "Passed":  63,
+    "Failed":  0,
+    "Total":  63,
+    "ManifestEntries":  9,
+    "ManifestArrayFixed":  true,
+    "SourceFiles":  9,
+    "References":  47,
+    "StableCheckpoint":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B2D2F_20261209_131833_629\\CHECKPOINT.json",
+    "SourceModified":  false,
+    "SQLiteModified":  false,
+    "DraftProtectionImplemented":  false,
+    "SourceReport":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B3A1_FIX01_20261209_132049_386\\DRAFT_PROTECTION_SOURCE.txt",
+    "Checks":  [
+                   {
+                       "Check":  "Sandbox exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Checkpoint directory found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Checkpoint metadata exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Stable checkpoint accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox runtime accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Twenty majors accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Six stale scenarios accepted",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest SHA256 matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest flattened successfully",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest file count matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All paths are scalar strings",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Manifest paths unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: index.html",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_profile_catalog_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Safe path: js\\sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "File exists: js\\sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SHA256 matched: js\\sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox file count matched",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_profile_update_controller.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source exists: eaut_simple_portal_v1.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source audit exported",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Draft lifecycle references found",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_academic_lifecycle_controller_v25.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_academic_student_form.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_academic_v2_storage.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_academic_v2_restore.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_academic_v2_extension.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: sandbox_bootstrap.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_student_profile.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_profile_update_controller.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Source unchanged: eaut_simple_portal_v1.js",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   }
+               ]
+}

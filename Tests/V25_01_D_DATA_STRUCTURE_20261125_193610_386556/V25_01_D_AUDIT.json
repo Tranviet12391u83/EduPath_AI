@@ -1,0 +1,227 @@
+{
+  "Version": "25.01.D",
+  "Status": "WARN",
+  "Pass": 42,
+  "Warn": 2,
+  "Fail": 0,
+  "Total": 44,
+  "RegistryMajors": 20,
+  "LegacyMajorsExpected": 2,
+  "MultiMajorExpected": 18,
+  "JSONFilesDiscovered": 55,
+  "JSONFilesParsed": 55,
+  "JSONParseErrors": 0,
+  "EmptyRoots": 0,
+  "NonContainerRoots": 0,
+  "MixedFieldTypeObservations": 4,
+  "MajorEvidenceRecords": 58,
+  "CategoryCoverage": {
+    "SKILLS": {
+      "CANDIDATE_ONLY": 19,
+      "EXPLICIT_EVIDENCE": 1
+    },
+    "CAREERS": {
+      "NOT_DISCOVERED": 20
+    },
+    "ASSESSMENT": {
+      "EXPLICIT_EVIDENCE": 2,
+      "CANDIDATE_ONLY": 18
+    },
+    "ROADMAP": {
+      "EXPLICIT_EVIDENCE": 2,
+      "NOT_DISCOVERED": 18
+    },
+    "GOAL_MAPPING": {
+      "EXPLICIT_EVIDENCE": 2,
+      "NOT_DISCOVERED": 18
+    },
+    "CATALOG": {
+      "NOT_DISCOVERED": 20
+    }
+  },
+  "InspectedJSONUnchanged": true,
+  "SQLiteUnchanged": true,
+  "V24MarkerUnchanged": true,
+  "ProductionSchemaInstalled": false,
+  "RuntimeAllMajorsVerified": false,
+  "SourceWriteOperations": 0,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_D_DATA_STRUCTURE_20261125_193610_386556",
+  "Tests": [
+    {
+      "Test": "Data_Directory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Directory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Directory_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_FIX3_PASS_96",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Verified_Staging",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_20_Unique_Majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Data_Files_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Structures_Inspected",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Discovered_Files_Accounted_For",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Parse_Errors_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Empty_JSON_Roots_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Non_Container_Roots_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Matrix_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Matrix_Complete_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Legacy_Classification_2",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MultiMajor_Expected_18",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SKILLS_All_Majors_Evidence_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CAREERS_All_Majors_Evidence_Found",
+      "Status": "WARN"
+    },
+    {
+      "Test": "ASSESSMENT_All_Majors_Evidence_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ROADMAP_All_Majors_Evidence_Found",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Export_DATA_STRUCTURE_INVENTORY.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_DATA_STRUCTURE_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_DATA_EVIDENCE.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_FIELD_SCHEMA_PROFILES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_CATEGORY_COVERAGE.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_DATA_STRUCTURE_ISSUES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Matrix_CSV_20_Rows",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Registry_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Audit_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "JSON_Source_File_Set_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_Inspected_JSON_SHA256_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

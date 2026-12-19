@@ -1,0 +1,301 @@
+/* EduPath AI - Personal Dashboard */
+/* Modern AI Dashboard - iOS Minimal */
+
+#personalDashboardSection {
+    --dash-blue: #2563eb;
+    --dash-text: #0f172a;
+    --dash-muted: #64748b;
+
+    display: block;
+    padding: 28px;
+    margin-bottom: 24px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+
+    box-shadow:
+        0 12px 36px rgba(15, 23, 42, 0.05);
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    color: var(--dash-text);
+}
+
+#personalDashboardSection *,
+#personalDashboardSection *::before,
+#personalDashboardSection *::after {
+    box-sizing: border-box;
+}
+
+#personalDashboardSection .eaut-dashboard-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+#personalDashboardSection .eaut-dashboard-eyebrow {
+    margin: 0 0 8px;
+    color: var(--dash-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+#personalDashboardTitle {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+}
+
+#dashboardMajorBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    min-width: 56px;
+    padding: 9px 16px;
+
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#personalDashboardSection .eaut-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+#personalDashboardSection .eaut-dashboard-stat {
+    min-width: 0;
+    padding: 20px;
+
+    background: #f8fafc;
+    border: 1px solid #eef2f7;
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#personalDashboardSection .eaut-dashboard-stat:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+#personalDashboardSection .eaut-dashboard-stat p {
+    margin: 0 0 12px;
+    color: var(--dash-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#personalDashboardSection .eaut-dashboard-stat strong {
+    display: block;
+    color: var(--dash-text);
+    font-size: 27px;
+    font-weight: 750;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+#personalDashboardSection .eaut-dashboard-progress {
+    height: 10px;
+    overflow: hidden;
+
+    background: #e2e8f0;
+    border-radius: 999px;
+}
+
+#dashboardProgressBar {
+    width: 0%;
+    height: 100%;
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #60a5fa
+    );
+
+    transition: width 0.4s ease;
+}
+
+#dashboardStatusMessage {
+    margin: 14px 0 0;
+    color: var(--dash-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    #personalDashboardSection .eaut-dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    #personalDashboardSection {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    #personalDashboardTitle {
+        font-size: 21px;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stats {
+        gap: 10px;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stat {
+        padding: 14px;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stat strong {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #personalDashboardSection .eaut-dashboard-stat,
+    #dashboardProgressBar {
+        transition: none;
+    }
+}
+
+/* EDUPATH_STAT_CARDS_UPGRADE_V1 */
+
+/* Refined statistic cards */
+#personalDashboardSection .eaut-dashboard-stat {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    padding: 22px 24px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #f8faff 100%
+    );
+    box-shadow:
+        0 4px 14px rgba(15, 23, 42, 0.025),
+        0 1px 3px rgba(15, 23, 42, 0.025);
+    transition:
+        transform 220ms ease,
+        box-shadow 220ms ease,
+        border-color 220ms ease;
+}
+
+#personalDashboardSection .eaut-dashboard-stat:hover {
+    transform: translateY(-3px);
+    border-color: rgba(71, 121, 233, 0.28);
+    box-shadow:
+        0 12px 28px rgba(15, 23, 42, 0.07),
+        0 3px 8px rgba(15, 23, 42, 0.035);
+}
+
+/* Statistic labels */
+#personalDashboardSection .eaut-dashboard-stat p {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+}
+
+/* Statistic values */
+#personalDashboardSection .eaut-dashboard-stat strong {
+    display: block;
+    color: #172554;
+    font-size: clamp(25px, 2.5vw, 34px);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Soft accent for each statistic */
+#personalDashboardSection .eaut-dashboard-stat:nth-child(1) {
+    border-top: 3px solid #4779e9;
+}
+
+#personalDashboardSection .eaut-dashboard-stat:nth-child(2) {
+    border-top: 3px solid #16a34a;
+}
+
+#personalDashboardSection .eaut-dashboard-stat:nth-child(3) {
+    border-top: 3px solid #8b5cf6;
+}
+
+#personalDashboardSection .eaut-dashboard-stat:nth-child(4) {
+    border-top: 3px solid #f59e0b;
+}
+
+/* Mobile spacing */
+@media (max-width: 600px) {
+    #personalDashboardSection .eaut-dashboard-stat {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stat p {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stat strong {
+        font-size: clamp(22px, 5vw, 28px);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #personalDashboardSection .eaut-dashboard-stat {
+        transition: none;
+    }
+
+    #personalDashboardSection .eaut-dashboard-stat:hover {
+        transform: none;
+    }
+}
+
+/* EDUPATH_STAT_BORDER_FIX_V1 */
+
+#personalDashboardSection .eaut-dashboard-stats
+.eaut-dashboard-stat:nth-child(1) {
+    border-top: 3px solid #4779e9;
+}
+
+#personalDashboardSection .eaut-dashboard-stats
+.eaut-dashboard-stat:nth-child(2) {
+    border-top: 3px solid #16a34a;
+}
+
+#personalDashboardSection .eaut-dashboard-stats
+.eaut-dashboard-stat:nth-child(3) {
+    border-top: 3px solid #8b5cf6;
+}
+
+#personalDashboardSection .eaut-dashboard-stats
+.eaut-dashboard-stat:nth-child(4) {
+    border-top: 3px solid #f59e0b;
+}

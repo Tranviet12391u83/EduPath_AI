@@ -1,0 +1,552 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.eaut-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 6%;
+    background: white;
+    border-bottom: 1px solid #e7eaf0;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.eaut-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    margin-bottom: 36px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    letter-spacing: -1.5px;
+}
+
+.hero p {
+    color: #667085;
+    line-height: 1.7;
+}
+
+.eaut-card {
+    background: white;
+    border: 1px solid #e7eaf0;
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.04);
+}
+
+label {
+    display: block;
+    margin: 20px 0 10px;
+}
+
+select, button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+select {
+    border: 1px solid #d0d5dd;
+    background: white;
+}
+
+button {
+    margin-top: 20px;
+    border: 0;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#statusMessage {
+    color: #667085;
+}
+
+/* EAUT ASSESSMENT UI V1 */
+
+.thermal-week-card {
+    background: #ffffff;
+    border: 1px solid #e6eaf0 !important;
+    border-radius: 22px !important;
+    padding: 24px !important;
+    margin-top: 20px !important;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.thermal-week-card > h3 {
+    color: #0f172a;
+    font-size: 1.25rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+}
+
+.thermal-week-card > div {
+    padding: 18px;
+    border: 1px solid #edf0f4;
+    border-radius: 18px;
+    background: #fcfdff;
+    margin-top: 16px;
+}
+
+.thermal-week-card > div > h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 12px;
+}
+
+.thermal-week-card > div > p {
+    color: #475569;
+    line-height: 1.65;
+    margin: 9px 0;
+}
+
+.thermal-assessment-box {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    background: #f8fafc !important;
+    border: 1px solid #e7ecf3 !important;
+    border-radius: 16px !important;
+    padding: 16px !important;
+    margin-top: 16px !important;
+}
+
+.thermal-assessment-detail {
+    background: #ffffff;
+    border: 1px solid #edf0f4;
+    border-radius: 13px;
+    padding: 16px;
+    margin: 0 !important;
+    min-width: 0;
+}
+
+.thermal-assessment-detail strong {
+    color: #0f172a;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.thermal-assessment-detail p {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.65 !important;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+    .thermal-week-card {
+        padding: 16px !important;
+    }
+
+    .thermal-week-card > div {
+        padding: 14px;
+    }
+
+    .thermal-assessment-box {
+        grid-template-columns: 1fr;
+        padding: 12px !important;
+    }
+
+    .thermal-assessment-detail {
+        padding: 14px;
+    }
+}
+
+
+/* EDUPATH EAUT PROGRESS UI V2 */
+
+/* Overall progress card */
+.thermal-overall-progress {
+    position: relative;
+    overflow: hidden;
+    padding: 24px !important;
+    margin: 24px 0 !important;
+    border: 1px solid #dbeafe !important;
+    border-radius: 24px !important;
+    background: linear-gradient(
+        135deg,
+        #f8fbff 0%,
+        #eff6ff 100%
+    ) !important;
+    box-shadow: 0 10px 32px rgba(37, 99, 235, 0.06);
+}
+
+.thermal-overall-progress > h3 {
+    color: #0f172a;
+    font-size: 1.3rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    margin: 0 0 18px;
+}
+
+.thermal-overall-progress > div:nth-of-type(1) {
+    color: #475569;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.thermal-overall-progress > div:nth-of-type(1) strong {
+    color: #2563eb;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+/* Week progress */
+.thermal-week-card > .thermal-week-progress {
+    padding: 18px !important;
+    margin: 16px 0 22px !important;
+    background: #f1f7ff !important;
+    border: 1px solid #dbeafe !important;
+    border-radius: 16px !important;
+}
+
+.thermal-week-progress > div:first-child {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.thermal-week-progress > div:first-child strong {
+    color: #2563eb;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+/* Completion checkbox */
+.thermal-progress-label {
+    display: flex;
+    align-items: center;
+    gap: 12px !important;
+    padding: 14px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #f8fafc;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.thermal-progress-label:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.thermal-progress-checkbox {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.thermal-progress-label span {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.thermal-progress-label:has(
+    .thermal-progress-checkbox:checked
+) {
+    background: #effaf4;
+    border-color: #bbf7d0;
+}
+
+.thermal-progress-label:has(
+    .thermal-progress-checkbox:checked
+) span {
+    color: #166534;
+}
+
+.thermal-progress-label:focus-within {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .thermal-overall-progress {
+        padding: 18px !important;
+        border-radius: 18px !important;
+    }
+
+    .thermal-overall-progress > h3 {
+        font-size: 1.15rem;
+    }
+
+    .thermal-week-card > .thermal-week-progress {
+        padding: 14px !important;
+    }
+
+    .thermal-progress-label {
+        padding: 12px;
+    }
+}
+
+/* EDUPATH IT PROGRESS UI V1 */
+
+/* Overall IT progress */
+.it-overall-progress {
+    position: relative;
+    overflow: hidden;
+    padding: 24px !important;
+    margin: 24px 0 !important;
+    border: 1px solid #dbeafe !important;
+    border-radius: 24px !important;
+    background: linear-gradient(
+        135deg,
+        #f8fbff 0%,
+        #eff6ff 100%
+    ) !important;
+    box-shadow: 0 10px 32px rgba(37, 99, 235, 0.06);
+}
+
+.it-overall-progress > h3 {
+    color: #0f172a;
+    font-size: 1.3rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    margin: 0 0 16px;
+}
+
+.it-overall-progress > p {
+    color: #475569;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Week progress */
+.it-week-progress {
+    padding: 18px !important;
+    margin: 16px 0 22px !important;
+    background: #f1f7ff;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+}
+
+.it-week-progress > p {
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Native progress indicators */
+.it-overall-progress progress,
+.it-week-progress progress {
+    display: block;
+    width: 100%;
+    height: 12px;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    border-radius: 999px;
+    overflow: hidden;
+    background: #dbeafe;
+    accent-color: #2563eb;
+}
+
+.it-overall-progress progress::-webkit-progress-bar,
+.it-week-progress progress::-webkit-progress-bar {
+    background: #dbeafe;
+    border-radius: 999px;
+}
+
+.it-overall-progress progress::-webkit-progress-value,
+.it-week-progress progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    border-radius: 999px;
+}
+
+.it-overall-progress progress::-moz-progress-bar,
+.it-week-progress progress::-moz-progress-bar {
+    background: #2563eb;
+    border-radius: 999px;
+}
+
+/* Completion controls */
+.it-progress-label {
+    display: flex;
+    align-items: center;
+    gap: 12px !important;
+    padding: 14px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #f8fafc;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.it-progress-label:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.it-progress-checkbox {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.it-progress-label span {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.it-progress-label:has(.it-progress-checkbox:checked) {
+    background: #effaf4;
+    border-color: #bbf7d0;
+}
+
+.it-progress-label:has(.it-progress-checkbox:checked) span {
+    color: #166534;
+}
+
+.it-progress-label:focus-within {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .it-overall-progress {
+        padding: 18px !important;
+        border-radius: 18px !important;
+    }
+
+    .it-overall-progress > h3 {
+        font-size: 1.15rem;
+    }
+
+    .it-week-progress {
+        padding: 14px !important;
+    }
+
+    .it-progress-label {
+        padding: 12px;
+    }
+}
+
+
+/* EAUT RESUME BUTTON UI START */
+
+.eaut-action-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.eaut-action-group > button {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    margin: 0;
+    border-radius: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.eaut-action-group #continueButton {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.15);
+}
+
+.eaut-action-group #continueButton:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+}
+
+.eaut-action-group #resumeRoadmapButton {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    box-shadow: none;
+}
+
+.eaut-action-group #resumeRoadmapButton:hover:not(:disabled) {
+    background: #dbeafe;
+    border-color: #93c5fd;
+    transform: translateY(-2px);
+}
+
+.eaut-action-group > button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+.eaut-action-group > button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.eaut-action-group > button[hidden] {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .eaut-action-group {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .eaut-action-group > button {
+        min-height: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .eaut-action-group > button {
+        transition: none;
+    }
+}
+
+/* EAUT RESUME BUTTON UI END */

@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Path":  "js\\eaut_roadmap_store_v25.js",
+        "Size":  33419,
+        "SHA256":  "6B1037435E2E71CFB57978254E431ED03D7618223C444DF4190A88504D35E760",
+        "Verified":  true
+    },
+    {
+        "Path":  "js\\eaut_roadmap_page_v25.js",
+        "Size":  8679,
+        "SHA256":  "904B2B0CE9C94C68BB6A9594099F5BC669CE2F231652C0E8EF1E0B5CE2133585",
+        "Verified":  true
+    },
+    {
+        "Path":  "js\\eaut_roadmap_restore_v25.js",
+        "Size":  10393,
+        "SHA256":  "BD41DC247BB3D1C5E7AA13FFB8CE24DE93AAC53591DA5EFE1CC456B4685F13C3",
+        "Verified":  true
+    },
+    {
+        "Path":  "js\\eaut_roadmap_tasks_v25.js",
+        "Size":  12845,
+        "SHA256":  "AA711021883E8E729FD7FD6B13BCCF941B04C697DA955643E0FAE3F389172AD3",
+        "Verified":  true
+    },
+    {
+        "Path":  "eaut.html",
+        "Size":  38071,
+        "SHA256":  "05E56EC6592C5BE6D4A02E0FBDB8B69040AC9609A169F529516CC0647F6AE9A8",
+        "Verified":  true
+    }
+]

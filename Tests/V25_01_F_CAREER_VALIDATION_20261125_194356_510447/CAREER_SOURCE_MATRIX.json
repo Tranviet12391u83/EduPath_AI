@@ -1,0 +1,148 @@
+[
+  {
+    "MajorId": "ACCOUNTING",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "AUTO",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "BANKING",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "BUSINESS",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "CIVIL",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "CONTROL",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "ENGLISH",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "FOOD",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "HOTEL",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "IT",
+    "CandidateSources": [
+      "01_Data/config/eaut_it_goal_mapping.json",
+      "01_Data/config/eaut_it_questions.json",
+      "07_Frontend/data/eaut_it_questions.json"
+    ],
+    "CandidateCount": 3,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "LAW",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "MARKETING",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "MECH",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "NURSING",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "PHARMACY",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "THERMAL",
+    "CandidateSources": [
+      "01_Data/config/eaut_thermal_goal_mapping.json"
+    ],
+    "CandidateCount": 1,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  },
+  {
+    "MajorId": "TOURISM",
+    "CandidateSources": [],
+    "CandidateCount": 0,
+    "SkillRules": 9,
+    "CareerSchemaVerified": false
+  }
+]

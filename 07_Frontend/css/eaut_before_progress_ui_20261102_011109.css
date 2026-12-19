@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.eaut-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 6%;
+    background: white;
+    border-bottom: 1px solid #e7eaf0;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.eaut-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    margin-bottom: 36px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    letter-spacing: -1.5px;
+}
+
+.hero p {
+    color: #667085;
+    line-height: 1.7;
+}
+
+.eaut-card {
+    background: white;
+    border: 1px solid #e7eaf0;
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.04);
+}
+
+label {
+    display: block;
+    margin: 20px 0 10px;
+}
+
+select, button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+select {
+    border: 1px solid #d0d5dd;
+    background: white;
+}
+
+button {
+    margin-top: 20px;
+    border: 0;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#statusMessage {
+    color: #667085;
+}
+
+/* EAUT ASSESSMENT UI V1 */
+
+.thermal-week-card {
+    background: #ffffff;
+    border: 1px solid #e6eaf0 !important;
+    border-radius: 22px !important;
+    padding: 24px !important;
+    margin-top: 20px !important;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.thermal-week-card > h3 {
+    color: #0f172a;
+    font-size: 1.25rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+}
+
+.thermal-week-card > div {
+    padding: 18px;
+    border: 1px solid #edf0f4;
+    border-radius: 18px;
+    background: #fcfdff;
+    margin-top: 16px;
+}
+
+.thermal-week-card > div > h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 12px;
+}
+
+.thermal-week-card > div > p {
+    color: #475569;
+    line-height: 1.65;
+    margin: 9px 0;
+}
+
+.thermal-assessment-box {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    background: #f8fafc !important;
+    border: 1px solid #e7ecf3 !important;
+    border-radius: 16px !important;
+    padding: 16px !important;
+    margin-top: 16px !important;
+}
+
+.thermal-assessment-detail {
+    background: #ffffff;
+    border: 1px solid #edf0f4;
+    border-radius: 13px;
+    padding: 16px;
+    margin: 0 !important;
+    min-width: 0;
+}
+
+.thermal-assessment-detail strong {
+    color: #0f172a;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.thermal-assessment-detail p {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.65 !important;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+    .thermal-week-card {
+        padding: 16px !important;
+    }
+
+    .thermal-week-card > div {
+        padding: 14px;
+    }
+
+    .thermal-assessment-box {
+        grid-template-columns: 1fr;
+        padding: 12px !important;
+    }
+
+    .thermal-assessment-detail {
+        padding: 14px;
+    }
+}

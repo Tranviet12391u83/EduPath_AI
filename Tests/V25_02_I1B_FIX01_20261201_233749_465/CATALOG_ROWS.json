@@ -1,0 +1,123 @@
+[
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT001"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT002"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT003"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT004"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT005"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT006"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT007"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT008"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT009"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT010"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT011"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT012",
+      "name_vi": "MARKETING"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT013"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT014"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT015"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT016"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT017"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT018"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT019"
+    }
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Values": {
+      "code": "EAUT020"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "THERMAL": {
+    "ProgramCode": "EAUT004",
+    "JSONName": "Công nghệ Kỹ thuật Nhiệt (Nhiệt - Điện lạnh)",
+    "SQLiteName": "Công nghệ Kỹ thuật Nhiệt",
+    "ProgramType": "major",
+    "Reason": "SHORT_NAME_AND_AI_MODULE"
+  },
+  "FOOD_BUSINESS": {
+    "ProgramCode": "EAUT009",
+    "JSONName": "Chuyên ngành Công nghệ & Kinh doanh Thực phẩm",
+    "SQLiteName": "Công nghệ và Kinh doanh Thực phẩm",
+    "ProgramType": "specialization",
+    "Reason": "EXPLICIT_NAME_VARIANT"
+  },
+  "FOOD_NUTRITION": {
+    "ProgramCode": "EAUT010",
+    "JSONName": "Chuyên ngành Khoa học Thực phẩm & Dinh dưỡng",
+    "SQLiteName": "Khoa học Thực phẩm và Dinh dưỡng",
+    "ProgramType": "specialization",
+    "Reason": "EXPLICIT_NAME_VARIANT"
+  },
+  "MARKETING": {
+    "ProgramCode": "EAUT012",
+    "JSONName": "Chuyên ngành Marketing",
+    "SQLiteName": "Marketing",
+    "ProgramType": "specialization",
+    "Reason": "EXPLICIT_NAME_VARIANT"
+  },
+  "TOURISM": {
+    "ProgramCode": "EAUT018",
+    "JSONName": "Quản trị Dịch vụ Du lịch & Lữ hành",
+    "SQLiteName": "Quản trị Dịch vụ Du lịch và Lữ hành",
+    "ProgramType": "major",
+    "Reason": "EXPLICIT_NAME_VARIANT"
+  }
+}

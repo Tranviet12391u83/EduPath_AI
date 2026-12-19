@@ -1,0 +1,56 @@
+[
+  {
+    "Table": "advisor_student_assignments",
+    "FromColumn": "student_id",
+    "TargetTable": "students",
+    "TargetColumn": "student_id"
+  },
+  {
+    "Table": "advisor_student_assignments",
+    "FromColumn": "advisor_id",
+    "TargetTable": "advisors",
+    "TargetColumn": "advisor_id"
+  },
+  {
+    "Table": "advisors",
+    "FromColumn": "advisor_id",
+    "TargetTable": "accounts",
+    "TargetColumn": "user_id"
+  },
+  {
+    "Table": "auth_sessions",
+    "FromColumn": "user_id",
+    "TargetTable": "accounts",
+    "TargetColumn": "user_id"
+  },
+  {
+    "Table": "consultation_history",
+    "FromColumn": "advisor_id",
+    "TargetTable": "advisor_student_assignments",
+    "TargetColumn": "advisor_id"
+  },
+  {
+    "Table": "consultation_history",
+    "FromColumn": "student_id",
+    "TargetTable": "advisor_student_assignments",
+    "TargetColumn": "student_id"
+  },
+  {
+    "Table": "simple_student_progress",
+    "FromColumn": "student_id",
+    "TargetTable": "simple_student_registry",
+    "TargetColumn": "student_id"
+  },
+  {
+    "Table": "student_progress",
+    "FromColumn": "student_id",
+    "TargetTable": "students",
+    "TargetColumn": "student_id"
+  },
+  {
+    "Table": "students",
+    "FromColumn": "student_id",
+    "TargetTable": "accounts",
+    "TargetColumn": "user_id"
+  }
+]

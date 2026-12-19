@@ -1,0 +1,116 @@
+﻿{
+    "Stage":  "05.C.5.B.2.D.1.FIX04.A",
+    "Status":  "FAIL",
+    "Passed":  20,
+    "Failed":  4,
+    "Total":  24,
+    "ServerURL":  "http://127.0.0.1:5501",
+    "Processes":  [
+                      {
+                          "ProcessId":  27936,
+                          "Name":  "python.exe",
+                          "ExecutablePath":  "D:\\odoo space\\python\\python.exe",
+                          "CommandLine":  "\"D:\\odoo space\\python\\python.exe\" -u \"D:\\EduPath_AI\\06_Backend\\edupath_launcher_v2.py\" --proxy",
+                          "ParentProcessId":  27896
+                      }
+                  ],
+    "HTTPStatus":  200,
+    "HTTPError":  null,
+    "ServerHeaders":  {
+                          "Content-Length":  "42633",
+                          "Content-Type":  "text/html",
+                          "Date":  "Wed, 09 Dec 2026 05:36:31 GMT",
+                          "Last-Modified":  "Wed, 09 Dec 2026 05:30:33 GMT",
+                          "Server":  "SimpleHTTP/0.6 Python/3.11.7"
+                      },
+    "LocalHTMLLength":  42297,
+    "ServerHTMLLength":  42633,
+    "HTMLMatched":  false,
+    "LocalScriptCount":  101,
+    "ServerScriptCount":  101,
+    "LocalBrokenReferences":  0,
+    "ServerBrokenReferences":  0,
+    "Modules":  [
+                    {
+                        "Module":  "eaut_academic_student_form.js",
+                        "LocalReferences":  1,
+                        "ServerReferences":  1,
+                        "LocalTags":  [
+                                          "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                      ],
+                        "ServerTags":  [
+                                           "\u003cscript src=\"js/eaut_academic_student_form.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                       ],
+                        "HTTP":  200,
+                        "SourceMatched":  false,
+                        "SourceLength":  14937,
+                        "Error":  null
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_extension.js",
+                        "LocalReferences":  1,
+                        "ServerReferences":  1,
+                        "LocalTags":  [
+                                          "\u003cscript src=\"js/eaut_academic_v2_extension.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                      ],
+                        "ServerTags":  [
+                                           "\u003cscript src=\"js/eaut_academic_v2_extension.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                       ],
+                        "HTTP":  200,
+                        "SourceMatched":  false,
+                        "SourceLength":  3548,
+                        "Error":  null
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_storage.js",
+                        "LocalReferences":  1,
+                        "ServerReferences":  1,
+                        "LocalTags":  [
+                                          "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                      ],
+                        "ServerTags":  [
+                                           "\u003cscript src=\"js/eaut_academic_v2_storage.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                       ],
+                        "HTTP":  200,
+                        "SourceMatched":  false,
+                        "SourceLength":  11319,
+                        "Error":  null
+                    },
+                    {
+                        "Module":  "eaut_academic_v2_restore.js",
+                        "LocalReferences":  1,
+                        "ServerReferences":  1,
+                        "LocalTags":  [
+                                          "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                      ],
+                        "ServerTags":  [
+                                           "\u003cscript src=\"js/eaut_academic_v2_restore.js?v=2502AUDIT05C5B2D1FIX03\"\u003e"
+                                       ],
+                        "HTTP":  200,
+                        "SourceMatched":  true,
+                        "SourceLength":  7624,
+                        "Error":  null
+                    }
+                ],
+    "SourceModified":  false,
+    "ServerRestarted":  false,
+    "FailedChecks":  [
+                         {
+                             "Check":  "Local and server HTML identical",
+                             "Status":  "FAIL"
+                         },
+                         {
+                             "Check":  "JavaScript source matched: eaut_academic_student_form.js",
+                             "Status":  "FAIL"
+                         },
+                         {
+                             "Check":  "JavaScript source matched: eaut_academic_v2_extension.js",
+                             "Status":  "FAIL"
+                         },
+                         {
+                             "Check":  "JavaScript source matched: eaut_academic_v2_storage.js",
+                             "Status":  "FAIL"
+                         }
+                     ],
+    "Report":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D1_FIX04A_20261209_123630_802"
+}

@@ -1,0 +1,273 @@
+===== EDUPATH SPA NAVIGATION DEBUG =====
+MODE: READ ONLY
+SOURCE: js\eaut_spa_navigation.js
+TOTAL LINES: 268
+
+L1: (() => {
+L2:     "use strict";
+L3: 
+L4:     if (window.EduPathSPA) return;
+L5: 
+L6:     const main = document.querySelector("main.eaut-container");
+L7:     const nav = document.getElementById("epMainNav");
+L8: 
+L9:     if (!main || !nav) {
+L10:         console.error("[EduPath SPA] Main or nav missing");
+L11:         return;
+L12:     }
+L13: 
+L14:     const pages = [
+L15:         "home", "profile", "analysis",
+L16:         "roadmap", "progress", "about"
+L17:     ];
+L18: 
+L19:     const byId = id => document.getElementById(id);
+L20:     const children = [...main.children];
+L21: 
+L22:     // Keep existing DOM positions and hidden states.
+L23:     const groups = {
+L24:         home: [
+L25:             byId("home"),
+L26:             byId("personalDashboardSection")
+L27:         ],
+L28:         profile: [
+L29:             byId("studentProfileSection"),
+L30:             byId("profileUpdateActions"),
+L31:             byId("profileUpdateSection")
+L32:         ],
+L33:         analysis: [
+L34:             children.find(el =>
+L35:                 !el.id &&
+L36:                 el.tagName === "SECTION" &&
+L37:                 el.querySelector("h1,h2,h3")?.textContent
+L38:                     .includes("Chọn ngành học")
+L39:             ),
+L40:             byId("thermalAssessment"),
+L41:             byId("itAssessment")
+L42:         ],
+L43:         roadmap: [
+L44:             byId("thermalRoadmapResult"),
+L45:             byId("itRoadmapResult")
+L46:         ]
+L47:     };
+L48: 
+L49:     // 21E.1M.5D.2: Move existing assessments to Roadmap.
+L50:     // Analysis AI becomes a separate page for future AI modules.
+L51:     groups.roadmap = [
+L52:         ...groups.analysis,
+L53:         ...groups.roadmap
+L54:     ];
+L55:     groups.analysis = [];
+L56: 
+L57:     // 21E.1M.5D.3A - New AI Analysis page
+L58:     const aiSection = document.createElement("section");
+L59:     aiSection.id = "epAIAnalysisPage";
+L60:     aiSection.className = "eaut-card";
+L61:     aiSection.dataset.epPage = "analysis";
+L62: 
+L63:     aiSection.innerHTML = `
+L64:         <div style="margin-bottom:24px">
+L65:             <h2>Phân tích năng lực học tập</h2>
+L66:             <p>
+L67:                 Đánh giá học thuật, dự báo AI,
+L68:                 phân tích kỹ năng và đề xuất cải thiện.
+L69:             </p>
+L70:         </div>
+L71: 
+L72:         <div class="ep-ai-feature-grid">
+L73:             <article class="ep-ai-feature-card">
+L74:                 <h3>Đánh giá sinh viên</h3>
+L75:                 <p>
+L76:                     Phân tích thông tin học tập,
+L77:                     điểm số và kết quả học thuật.
+L78:                 </p>
+L79:             </article>
+L80: 
+L81:             <article class="ep-ai-feature-card">
+L82:                 <h3>Dự báo khả năng học tập</h3>
+L83:                 <p>
+L84:                     Risk Prediction và
+L85:                     K-Means Student Clustering.
+L86:                 </p>
+L87:             </article>
+L88: 
+L89:             <article class="ep-ai-feature-card">
+L90:                 <h3>Skill Gap Analysis</h3>
+L91:                 <p>
+L92:                     Xác định kiến thức và kỹ năng
+L93:                     cần cải thiện.
+L94:                 </p>
+L95:             </article>
+L96: 
+L97:             <article class="ep-ai-feature-card">
+L98:                 <h3>Đề xuất cá nhân hóa</h3>
+L99:                 <p>
+L100:                     Decision Engine hỗ trợ
+L101:                     xây dựng kế hoạch cải thiện.
+L102:                 </p>
+L103:             </article>
+L104:         </div>
+L105:     `;
+L106: 
+L107:     const aiStyle = document.createElement("style");
+L108:     aiStyle.id = "epAIAnalysisStyle";
+L109:     aiStyle.textContent = `
+L110:         .ep-ai-feature-grid {
+L111:             display: grid;
+L112:             grid-template-columns:
+L113:                 repeat(2, minmax(0, 1fr));
+L114:             gap: 16px;
+L115:         }
+L116: 
+L117:         .ep-ai-feature-card {
+L118:             border: 1px solid
+L119:                 var(--ep-border, rgba(130,140,170,.25));
+L120:             border-radius: 18px;
+L121:             padding: 22px;
+L122:             background: rgba(130,140,170,.06);
+L123:         }
+L124: 
+L125:         .ep-ai-feature-card h3 {
+L126:             margin: 0 0 12px;
+L127:             font-size: 17px;
+L128:         }
+L129: 
+L130:         .ep-ai-feature-card p {
+L131:             margin: 0;
+L132:             line-height: 1.65;
+L133:         }
+L134: 
+L135:         @media (max-width: 700px) {
+L136:             .ep-ai-feature-grid {
+L137:                 grid-template-columns: 1fr;
+L138:             }
+L139:         }
+L140:     `;
+L141: 
+L142:     document.head.appendChild(aiStyle);
+L143:     main.appendChild(aiSection);
+L144:     const owned = new Map();
+L145: 
+L146:     for (const [page, elements] of Object.entries(groups)) {
+L147:         for (const el of elements) {
+L148:             if (el) owned.set(el, page);
+L149:         }
+L150:     }
+L151: 
+L152:     if (owned.size !== 10) {
+L153:         console.error(
+L154:             "[EduPath SPA] Unexpected section mapping:",
+L155:             owned.size
+L156:         );
+L157:         return;
+L158:     }
+L159: 
+L160:     // CSS hides pages without touching HTML hidden attributes.
+L161:     for (const [el, page] of owned) {
+L162:         el.dataset.epPage = page;
+L163:     }
+L164: 
+L165:     // Placeholder pages; can be replaced with real content later.
+L166:     const placeholders = {
+L167:         progress: {
+L168:             title: "Tiến độ học tập",
+L169:             description: "Trang Tiến độ đang được hoàn thiện."
+L170:         },
+L171:         about: {
+L172:             title: "Giới thiệu EduPath AI",
+L173:             description: "Trang Giới thiệu đang được hoàn thiện."
+L174:         }
+L175:     };
+L176: 
+L177:     for (const [page, content] of Object.entries(placeholders)) {
+L178:         const section = document.createElement("section");
+L179:         section.className = "eaut-card ep-spa-placeholder";
+L180:         section.dataset.epPage = page;
+L181: 
+L182:         const heading = document.createElement("h2");
+L183:         heading.textContent = content.title;
+L184: 
+L185:         const description = document.createElement("p");
+L186:         description.textContent = content.description;
+L187: 
+L188:         section.append(heading, description);
+L189:         main.appendChild(section);
+L190:     }
+L191: 
+L192:     // EP_UI_2C_PAGE_EXIT
+L193:     let epTransitionTimer = null;
+L194: 
+L195:     function epSwitchPage(page) {
+L196:         const current = main.dataset.epActivePage;
+L197: 
+L198:         if (epTransitionTimer !== null) {
+L199:             clearTimeout(epTransitionTimer);
+L200:             epTransitionTimer = null;
+L201:         }
+L202: 
+L203:         const reducedMotion = window.matchMedia(
+L204:             "(prefers-reduced-motion: reduce)"
+L205:         ).matches;
+L206: 
+L207:         if (!current || current === page || reducedMotion) {
+L208:             main.classList.remove("ep-page-exiting");
+L209:             epSwitchPage(page);
+L210:             return;
+L211:         }
+L212: 
+L213:         main.classList.add("ep-page-exiting");
+L214: 
+L215:         epTransitionTimer = setTimeout(() => {
+L216:             epSwitchPage(page);
+L217:             main.classList.remove("ep-page-exiting");
+L218:             epTransitionTimer = null;
+L219:         }, 120);
+L220:     }
+L221:     function navigate(page, updateHistory = true) {
+L222:         if (!pages.includes(page)) page = "home";
+L223: 
+L224:         epSwitchPage(page);
+L225: 
+L226:         nav.querySelectorAll("a[data-page]").forEach(link => {
+L227:             if (link.dataset.page === page) {
+L228:                 link.setAttribute("aria-current", "page");
+L229:             } else {
+L230:                 link.removeAttribute("aria-current");
+L231:             }
+L232:         });
+L233: 
+L234:         if (updateHistory && location.hash !== "#" + page) {
+L235:             history.pushState(null, "", "#" + page);
+L236:         }
+L237: 
+L238:         window.scrollTo(0, 0);
+L239:         return page;
+L240:     }
+L241: 
+L242:     nav.addEventListener("click", event => {
+L243:         const link = event.target.closest("a[data-page]");
+L244: 
+L245:         if (!link || !nav.contains(link)) return;
+L246: 
+L247:         event.preventDefault();
+L248:         navigate(link.dataset.page);
+L249:     });
+L250: 
+L251:     window.addEventListener("popstate", () => {
+L252:         navigate(location.hash.slice(1), false);
+L253:     });
+L254: 
+L255:     window.addEventListener("hashchange", () => {
+L256:         navigate(location.hash.slice(1), false);
+L257:     });
+L258: 
+L259:     window.EduPathSPA = {
+L260:         navigate,
+L261:         getCurrentPage: () => main.dataset.epActivePage,
+L262:         pages: [...pages]
+L263:     };
+L264: 
+L265:     navigate(location.hash.slice(1), false);
+L266: 
+L267:     console.log("[EduPath SPA] READY: 6 pages");
+L268: })();

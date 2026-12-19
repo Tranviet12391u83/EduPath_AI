@@ -1,0 +1,274 @@
+{
+  "Version": "25.02.I.1.D",
+  "Status": "FAIL",
+  "Pass": 141,
+  "Warn": 0,
+  "Fail": 41,
+  "Skipped": 0,
+  "Total": 182,
+  "MajorsTested": 20,
+  "MajorChecksPassed": 0,
+  "LegacyMajors": 2,
+  "MultiMajorMajors": 18,
+  "StableResponses": 20,
+  "DatabaseUnchanged": true,
+  "SourceUnchanged": true,
+  "DatabaseWriteRequested": false,
+  "ProductionSourceWriteRequested": false,
+  "BrowserStorageAccessed": false,
+  "RoadmapGenerationRequested": false,
+  "GoalPOSTValidationTested": false,
+  "GoalOptionSemanticsVerified": false,
+  "FrontendGoalUITested": false,
+  "Errors": [],
+  "FailedTests": [
+    {
+      "No": 15,
+      "Test": "IT 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 16,
+      "Test": "IT 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 23,
+      "Test": "MECH 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 24,
+      "Test": "MECH 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 31,
+      "Test": "AUTO 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 32,
+      "Test": "AUTO 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 39,
+      "Test": "THERMAL 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 40,
+      "Test": "THERMAL 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 47,
+      "Test": "CONTROL 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 48,
+      "Test": "CONTROL 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 55,
+      "Test": "ELECTRIC 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 56,
+      "Test": "ELECTRIC 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 63,
+      "Test": "CIVIL 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 64,
+      "Test": "CIVIL 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 71,
+      "Test": "FOOD 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 72,
+      "Test": "FOOD 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 79,
+      "Test": "FOOD_BUSINESS 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 80,
+      "Test": "FOOD_BUSINESS 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 87,
+      "Test": "FOOD_NUTRITION 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 88,
+      "Test": "FOOD_NUTRITION 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 95,
+      "Test": "BUSINESS 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 96,
+      "Test": "BUSINESS 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 103,
+      "Test": "MARKETING 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 104,
+      "Test": "MARKETING 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 111,
+      "Test": "BANKING 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 112,
+      "Test": "BANKING 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 119,
+      "Test": "ACCOUNTING 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 120,
+      "Test": "ACCOUNTING 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 127,
+      "Test": "LAW 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 128,
+      "Test": "LAW 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 135,
+      "Test": "ENGLISH 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 136,
+      "Test": "ENGLISH 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 143,
+      "Test": "HOTEL 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 144,
+      "Test": "HOTEL 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 151,
+      "Test": "TOURISM 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 152,
+      "Test": "TOURISM 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 159,
+      "Test": "PHARMACY 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 160,
+      "Test": "PHARMACY 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 167,
+      "Test": "NURSING 07 Goal major identity",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 168,
+      "Test": "NURSING 08 Goal policy alignment",
+      "Status": "FAIL",
+      "Detail": "[]"
+    },
+    {
+      "No": 174,
+      "Test": "C06 All major checks passed",
+      "Status": "FAIL",
+      "Detail": ""
+    }
+  ],
+  "Output": "D:\\EduPath_AI\\Tests\\V25_02_I1D_20261202_000500_156",
+  "ReadyForGoalBehaviorTests": false
+}

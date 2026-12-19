@@ -1,0 +1,541 @@
+:is(
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epRoadmapWorkspaceV24,
+    #epLegacyRoadmapRendererV1 .tl-navigation
+) {
+    --rw-bg:#ffffff;
+    --rw-card:#f8fafc;
+    --rw-border:#e2e8f0;
+    --rw-text:#1e293b;
+    --rw-muted:#64748b;
+    --rw-accent:#7164dc;
+    --rw-active:#ede9fe;
+    --rw-high:#a65b16;
+}
+
+html[data-ep-theme="dark"] :is(
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epRoadmapWorkspaceV24,
+    #epLegacyRoadmapRendererV1 .tl-navigation
+) {
+    --rw-bg:#202534;
+    --rw-card:#292f40;
+    --rw-border:#3b4356;
+    --rw-text:#edf0f7;
+    --rw-muted:#aab5c9;
+    --rw-accent:#b4a7ff;
+    --rw-active:#40365e;
+    --rw-high:#f1b878;
+}
+
+#epPriorityTasksV24,
+#epTaskFilterV24,
+#epLegacyRoadmapRendererV1 .tl-navigation {
+    box-sizing:border-box;
+    padding:20px!important;
+    margin:0 0 20px!important;
+    border:1px solid var(--rw-border)!important;
+    border-radius:18px!important;
+    background:var(--rw-bg)!important;
+    color:var(--rw-text);
+    animation:none!important;
+    transition:none!important;
+    overflow-anchor:none;
+    scroll-margin-top:135px;
+}
+
+#epRoadmapDashboardV24 {
+    scroll-margin-top:135px;
+}
+
+#epPriorityTasksV24[hidden],
+#epRoadmapWorkspaceV24[hidden] {
+    display:none!important;
+}
+
+#epPriorityTasksV24 .pt-header {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+#epPriorityTasksV24 .pt-icon {
+    width:44px;
+    height:44px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    border-radius:12px;
+    color:var(--rw-accent);
+}
+
+#epPriorityTasksV24 .pt-icon svg {
+    width:24px;
+    height:24px;
+}
+
+#epPriorityTasksV24 h3 {
+    margin:0 0 5px;
+    font-size:18px;
+    color:var(--rw-text);
+}
+
+#epPriorityTasksV24 h4 {
+    margin:0;
+    font-size:14px;
+    line-height:1.5;
+}
+
+#epPriorityTasksV24 p {
+    margin:0;
+    font-size:13px;
+    line-height:1.6;
+}
+
+#epPriorityTasksV24 :is(.pt-metrics,.pt-list) {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+}
+
+#epPriorityTasksV24 :is(.pt-task,.pt-metric) {
+    min-width:0;
+    padding:15px;
+    border:1px solid var(--rw-border);
+    border-radius:12px;
+    background:var(--rw-card);
+}
+
+#epPriorityTasksV24 .pt-metric strong {
+    display:block;
+    margin-bottom:4px;
+    font-size:25px;
+    color:var(--rw-accent);
+}
+
+#epPriorityTasksV24 .pt-list {
+    margin-top:14px;
+}
+
+#epPriorityTasksV24 .pt-task {
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#epPriorityTasksV24 .pt-task-head {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:6px;
+}
+
+#epPriorityTasksV24 .pt-rank {
+    font-size:18px;
+    font-weight:700;
+    color:var(--rw-accent);
+}
+
+#epPriorityTasksV24 .pt-level {
+    font-size:11px;
+    font-weight:600;
+    color:var(--rw-accent);
+}
+
+#epPriorityTasksV24 .pt-high {
+    color:var(--rw-high);
+}
+
+#epPriorityTasksV24 .pt-meta {
+    font-size:12px;
+    line-height:1.7;
+}
+
+#epPriorityTasksV24 button {
+    margin-top:auto;
+    padding:10px;
+    border:1px solid var(--rw-border);
+    border-radius:10px;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+#epPriorityTasksV24 .pt-note {
+    margin-top:14px;
+    font-size:11px;
+}
+
+#epPriorityTasksV24 .pt-empty {
+    grid-column:1/-1;
+    padding:18px;
+    text-align:center;
+}
+
+#epTaskFilterV24 .tf-footer {
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    flex-wrap:wrap!important;
+    gap:12px!important;
+}
+
+html body #epTFReset {
+    width:auto!important;
+    min-width:120px!important;
+    flex:0 0 auto!important;
+    margin:0!important;
+    padding:9px 16px!important;
+}
+
+html body #epTFCount {
+    width:auto!important;
+    flex:1 1 160px!important;
+}
+
+#epRoadmapWorkspaceV24 {
+    position:fixed;
+    z-index:80;
+    box-sizing:border-box;
+    padding:16px;
+    border:1px solid var(--rw-border);
+    border-radius:16px;
+    background:var(--rw-bg);
+    color:var(--rw-text);
+    overflow-y:auto;
+    scrollbar-width:thin;
+    animation:none!important;
+    transition:none!important;
+}
+
+#epRoadmapWorkspaceV24 div {
+    background:transparent!important;
+}
+
+#epRoadmapWorkspaceV24 .rw-title {
+    font-size:15px;
+    font-weight:750;
+    color:var(--rw-accent);
+    margin-bottom:5px;
+}
+
+#epRoadmapWorkspaceV24 .rw-subtitle {
+    font-size:11px;
+    color:var(--rw-muted);
+    line-height:1.6;
+}
+
+#epRoadmapWorkspaceV24 .rw-group {
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.7px;
+    color:var(--rw-muted);
+    margin:20px 0 8px;
+}
+
+#epRoadmapWorkspaceV24 button {
+    display:flex!important;
+    align-items:center;
+    gap:10px;
+    width:100%!important;
+    padding:12px 10px!important;
+    margin:4px 0!important;
+    border:1px solid transparent!important;
+    border-radius:10px!important;
+    background:transparent!important;
+    color:var(--rw-text)!important;
+    font-size:12px!important;
+    font-weight:600;
+    text-align:left;
+    cursor:pointer;
+    box-shadow:none!important;
+}
+
+#epRoadmapWorkspaceV24 button svg {
+    width:18px;
+    height:18px;
+    flex-shrink:0;
+    color:var(--rw-accent);
+}
+
+#epRoadmapWorkspaceV24 button:hover,
+#epRoadmapWorkspaceV24 button[data-active="true"] {
+    background:var(--rw-active)!important;
+    color:var(--rw-accent)!important;
+}
+
+#epRoadmapWorkspaceV24 .rw-footer {
+    margin-top:18px;
+    padding:12px;
+    border:1px solid var(--rw-border);
+    border-radius:10px;
+    background:var(--rw-card)!important;
+    font-size:11px;
+    line-height:1.8;
+}
+
+#epRoadmapWorkspaceV24 .rw-footer strong {
+    display:block;
+    font-size:12px;
+    color:var(--rw-text);
+}
+
+#epRoadmapWorkspaceV24[data-compact="true"] {
+    position:static!important;
+    width:100%!important;
+    max-height:none!important;
+    margin-bottom:16px;
+}
+
+@media(max-width:900px) {
+    #epPriorityTasksV24 .pt-list {
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:550px) {
+    #epPriorityTasksV24 .pt-metrics {
+        grid-template-columns:1fr;
+    }
+}
+
+/* EP_ROADMAP_COMPACT_BEGIN */
+
+#epRoadmapWorkspaceV24
+button[data-rw-key="progress"],
+
+#epRoadmapWorkspaceV24
+.ep24-hide-progress-group {
+    display:none!important;
+}
+
+/* EP_ROADMAP_COMPACT_END */
+
+/* EP_ROADMAP_POLISH_UX_BEGIN */
+/* EduPath AI - V24.09.E */
+
+/* ROADMAP POLISH */
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1 .tl-navigation
+) {
+    box-sizing: border-box;
+    border-radius: 20px;
+    overflow-anchor: none;
+}
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24
+) > :is(h2,h3) {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    line-height: 1.4;
+    letter-spacing: -0.25px;
+}
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24
+) > p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#epRoadmapDashboardV24 .rd-metrics {
+    gap: 12px;
+}
+
+#epRoadmapDashboardV24 .rd-metrics > * {
+    border-radius: 12px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#epTaskFilterV24 :is(input,select,button) {
+    min-width: 0;
+    min-height: 38px;
+    font-size: 13px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#epLegacyRoadmapRendererV1 details > summary {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+#epLegacyRoadmapRendererV1 li[data-activity-id] {
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+#epLegacyRoadmapRendererV1 .ep24-learning-details {
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+#epLegacyRoadmapRendererV1
+.ep24-learning-details .ld-title {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#epLegacyRoadmapRendererV1
+.ep24-learning-details .ld-text {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+#epLegacyRoadmapRendererV1
+.ep24-learning-details .ld-item {
+    border-radius: 12px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#epRoadmapWorkspaceV24 .rw-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#epRoadmapWorkspaceV24 .rw-subtitle {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#epRoadmapWorkspaceV24 button[data-rw-key] {
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: 10px;
+}
+
+#epRoadmapWorkspaceV24 .rw-footer {
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ROADMAP UX */
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1,
+    #epRoadmapWorkspaceV24
+) {
+    --ep-ux-focus: #7164dc;
+}
+
+html[data-ep-theme="dark"] :is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1,
+    #epRoadmapWorkspaceV24
+) {
+    --ep-ux-focus: #b4a7ff;
+}
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1,
+    #epRoadmapWorkspaceV24
+) button:not(:disabled) {
+    cursor: pointer;
+    transition:
+        filter 120ms ease,
+        box-shadow 120ms ease;
+}
+
+@media (hover:hover) and (pointer:fine) {
+
+    :is(
+        #epRoadmapDashboardV24,
+        #epPriorityTasksV24,
+        #epTaskFilterV24,
+        #epLegacyRoadmapRendererV1,
+        #epRoadmapWorkspaceV24
+    ) button:not(:disabled):hover {
+        filter: brightness(1.08);
+    }
+}
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1,
+    #epRoadmapWorkspaceV24
+) :is(
+    button,input,select,summary,a[href]
+):focus-visible {
+    outline: 2px solid var(--ep-ux-focus) !important;
+    outline-offset: 3px;
+}
+
+#epLegacyRoadmapRendererV1 details > summary {
+    cursor: pointer;
+}
+
+#epLegacyRoadmapRendererV1
+input[type="checkbox"]:not(:disabled) {
+    cursor: pointer;
+}
+
+#epTaskFilterV24 select:not(:disabled) {
+    cursor: pointer;
+}
+
+#epTaskFilterV24 input:not(:disabled) {
+    cursor: text;
+}
+
+:is(
+    #epRoadmapDashboardV24,
+    #epPriorityTasksV24,
+    #epTaskFilterV24,
+    #epLegacyRoadmapRendererV1,
+    #epRoadmapWorkspaceV24
+) :is(button,input,select):disabled {
+    cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    :is(
+        #epRoadmapDashboardV24,
+        #epPriorityTasksV24,
+        #epTaskFilterV24,
+        #epLegacyRoadmapRendererV1,
+        #epRoadmapWorkspaceV24
+    ),
+    :is(
+        #epRoadmapDashboardV24,
+        #epPriorityTasksV24,
+        #epTaskFilterV24,
+        #epLegacyRoadmapRendererV1,
+        #epRoadmapWorkspaceV24
+    ) * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* EP_ROADMAP_POLISH_UX_END */

@@ -1,0 +1,35 @@
+/* ===== EDUPATH_HOME_HERO_DARK_1I1B =====
+   Dark-mode-only visual adjustment for the existing Home hero.
+   No layout changes, no changes to Light Mode, data, JS or background image.
+*/
+
+html[data-ep-theme="dark"] main.eaut-container #home.hero {
+    /* Opaque enough to feel like the Overview card, with a restrained purple tint. */
+    background:
+        linear-gradient(125deg,
+            rgba(112, 83, 182, 0.14) 0%,
+            rgba(66, 65, 112, 0.08) 48%,
+            rgba(38, 48, 78, 0.06) 100%),
+        rgba(36, 42, 59, 0.96) !important;
+    border-color: rgba(166, 149, 217, 0.35) !important;
+    box-shadow:
+        0 20px 50px rgba(0, 8, 28, 0.26),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+    -webkit-backdrop-filter: blur(9px);
+    backdrop-filter: blur(9px);
+}
+
+html[data-ep-theme="dark"] main.eaut-container #home.hero .eyebrow {
+    color: #c7b6ff !important;
+}
+
+html[data-ep-theme="dark"] main.eaut-container #home.hero h1 {
+    color: #f7f8ff !important;
+    text-shadow: none !important;
+}
+
+html[data-ep-theme="dark"] main.eaut-container #home.hero p {
+    color: #d1dbef !important;
+}
+
+/* ===== END EDUPATH_HOME_HERO_DARK_1I1B ===== */

@@ -1,0 +1,137 @@
+
+/* EP_SAVE_THEME_V25_BEGIN */
+
+#epSaveRoadmapActionsV25 {
+    --ep-save-bg: #f8fafc;
+    --ep-save-border: #dbe4ef;
+    --ep-save-text: #1e293b;
+    --ep-save-muted: #64748b;
+    --ep-save-primary: #2563eb;
+    --ep-save-hover: #1d4ed8;
+    --ep-save-badge-bg: #e2e8f0;
+    --ep-save-badge-text: #475569;
+    --ep-save-success-bg: #dcfce7;
+    --ep-save-success: #166534;
+    --ep-save-error: #b91c1c;
+
+    display: grid;
+    gap: 12px;
+    padding: 18px;
+    margin: 0 0 20px;
+    border: 1px solid var(--ep-save-border);
+    border-radius: 14px;
+    background: var(--ep-save-bg);
+    color: var(--ep-save-text);
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+}
+
+html[data-ep-theme="light"] #epSaveRoadmapActionsV25 {
+    --ep-save-bg: #f8fafc;
+    --ep-save-text: #1e293b;
+}
+
+html[data-ep-theme="dark"] #epSaveRoadmapActionsV25 {
+    --ep-save-bg: #1e293b;
+    --ep-save-border: #334155;
+    --ep-save-text: #e2e8f0;
+    --ep-save-muted: #94a3b8;
+    --ep-save-primary: #2563eb;
+    --ep-save-hover: #3b82f6;
+    --ep-save-badge-bg: #334155;
+    --ep-save-badge-text: #cbd5e1;
+    --ep-save-success-bg: #14532d;
+    --ep-save-success: #bbf7d0;
+    --ep-save-error: #fca5a5;
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#epSaveRoadmapActionsV25 strong {
+    font-size: 16px;
+    font-weight: 650;
+    color: var(--ep-save-text);
+}
+
+#epSaveRoadmapActionsV25 p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ep-save-muted);
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-badge {
+    display: inline-flex;
+    padding: 5px 10px;
+    border-radius: 7px;
+    background: var(--ep-save-badge-bg);
+    color: var(--ep-save-badge-text);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-button {
+    width: fit-content;
+    max-width: 100%;
+    min-height: 42px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--ep-save-primary);
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    white-space: normal;
+    cursor: pointer;
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-button:hover:not(:disabled) {
+    background: var(--ep-save-hover);
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+#epSaveRoadmapActionsV25 .ep25-save-button:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+#epSaveRoadmapActionsV25[data-state="saved"] .ep25-save-badge,
+#epSaveRoadmapActionsV25[data-state="saved"] .ep25-save-button {
+    background: var(--ep-save-success-bg);
+    color: var(--ep-save-success);
+    opacity: 1;
+}
+
+#epSaveRoadmapActionsV25[data-state="saved"] .ep25-save-status {
+    color: var(--ep-save-success);
+}
+
+#epSaveRoadmapActionsV25[data-state="error"] .ep25-save-status,
+#epSaveRoadmapActionsV25[data-state="blocked"] .ep25-save-status {
+    color: var(--ep-save-error);
+}
+
+@media (max-width: 600px) {
+
+    #epSaveRoadmapActionsV25 {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    #epSaveRoadmapActionsV25 .ep25-save-button {
+        width: 100%;
+    }
+}
+
+/* EP_SAVE_THEME_V25_END */

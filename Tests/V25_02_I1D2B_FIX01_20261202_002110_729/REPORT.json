@@ -1,0 +1,47 @@
+{
+  "stage": "V25.02.I.1.D.2.B.FIX01",
+  "status": "PASS",
+  "http_tests": 144,
+  "http_pass": 144,
+  "majors_covered": 20,
+  "duration_coverage": {
+    "4": {
+      "records": 20,
+      "unique_majors": 20
+    },
+    "8": {
+      "records": 20,
+      "unique_majors": 20
+    },
+    "12": {
+      "records": 20,
+      "unique_majors": 20
+    }
+  },
+  "duration_responses": 60,
+  "verification_pass": 12,
+  "verification_total": 12,
+  "checks": {
+    "Previous report PASS": true,
+    "Actual record count 144": true,
+    "All HTTP tests PASS": true,
+    "Previous counters consistent": true,
+    "Major coverage 20/20": true,
+    "Correct Generate endpoint": true,
+    "Exact test matrix without duplicates": true,
+    "Goal behavior policy consistent": true,
+    "4-week HTTP coverage 20/20": true,
+    "8-week HTTP coverage 20/20": true,
+    "12-week HTTP coverage 20/20": true,
+    "SQLite and sidecar files unchanged": true
+  },
+  "sqlite_current": {
+    "edupath_k14.sqlite3": "EF56505F573CCB80F8AB3DBEB105E02599CD4749AF56D7CD97C2C1DC28B3D790",
+    "edupath_k14.sqlite3-wal": null,
+    "edupath_k14.sqlite3-shm": null,
+    "edupath_k14.sqlite3-journal": null
+  },
+  "api_calls": 0,
+  "source_modified": false,
+  "output_content_validated": false
+}

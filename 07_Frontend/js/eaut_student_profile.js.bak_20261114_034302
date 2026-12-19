@@ -1,0 +1,115 @@
+/* EDUPATH STUDENT PROFILE V1 */
+(function () {
+    "use strict";
+
+    const KEY = "edupath_eaut_student_profile_v1";
+    const MAJORS = ["IT", "THERMAL"];
+
+    function validMajor(major) {
+        return MAJORS.includes(major);
+    }
+
+    function validStudentId(studentId) {
+        return typeof studentId === "string" &&
+            studentId.trim().length > 0 &&
+            studentId.trim().length <= 100;
+    }
+
+    function validProfile(profile) {
+        return !!(
+            profile &&
+            typeof profile === "object" &&
+            !Array.isArray(profile) &&
+            profile.version === 1 &&
+            validStudentId(profile.studentId) &&
+            validMajor(profile.major)
+        );
+    }
+
+    function load() {
+        try {
+            const raw = localStorage.getItem(KEY);
+
+            if (!raw) return null;
+
+            const profile = JSON.parse(raw);
+
+            return validProfile(profile)
+                ? profile
+                : null;
+        } catch (error) {
+            console.warn("Student profile load failed:", error);
+            return null;
+        }
+    }
+
+    function hasProfile() {
+        return load() !== null;
+    }
+
+    function create(studentId, major) {
+        if (hasProfile()) return false;
+
+        if (!validStudentId(studentId) ||
+            !validMajor(major)) {
+            return false;
+        }
+
+        const profile = {
+            version: 1,
+            studentId: studentId.trim(),
+            major: major,
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString()
+        };
+
+        try {
+            localStorage.setItem(
+                KEY,
+                JSON.stringify(profile)
+            );
+            return true;
+        } catch (error) {
+            console.warn("Student profile create failed:", error);
+            return false;
+        }
+    }
+
+    function updateMajor(newMajor) {
+        if (!validMajor(newMajor)) return false;
+
+        const profile = load();
+
+        if (!profile) return false;
+
+        const updated = {
+            ...profile,
+            major: newMajor,
+            updatedAt: new Date().toISOString()
+        };
+
+        try {
+            localStorage.setItem(
+                KEY,
+                JSON.stringify(updated)
+            );
+            return true;
+        } catch (error) {
+            console.warn("Student profile update failed:", error);
+            return false;
+        }
+    }
+
+    function getMajor() {
+        const profile = load();
+        return profile ? profile.major : null;
+    }
+
+    window.EduPathStudentProfile = Object.freeze({
+        load,
+        hasProfile,
+        create,
+        updateMajor,
+        getMajor
+    });
+})();

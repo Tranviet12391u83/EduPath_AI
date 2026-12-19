@@ -1,0 +1,62 @@
+/* EDUPATH HEADER 1P4E - APPROVED GRID */
+
+.eaut-header {
+    display: grid !important;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, auto)
+        minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.eaut-header #epBrandAccountGroup {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-self: start !important;
+    position: static !important;
+    margin: 0 !important;
+    order: initial !important;
+}
+
+.eaut-header #epMainNav {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: center !important;
+    position: static !important;
+    transform: none !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+    width: max-content !important;
+    order: initial !important;
+}
+
+.eaut-header #epThemeToggle {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    position: static !important;
+    margin: 0 !important;
+    order: initial !important;
+}
+
+#epHeaderSpacer1P4C {
+    display: none !important;
+}
+
+@media (max-width: 1050px) {
+    .eaut-header {
+        grid-template-columns: 1fr auto !important;
+    }
+
+    .eaut-header #epMainNav {
+        grid-column: 1 / -1 !important;
+        grid-row: 2 !important;
+        justify-self: center !important;
+    }
+
+    .eaut-header #epThemeToggle {
+        grid-column: 2 !important;
+    }
+}

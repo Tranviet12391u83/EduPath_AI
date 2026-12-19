@@ -1,0 +1,9 @@
+/* EduPath 1P2.A4 — isolate the role chooser on Profile only. */
+main.eaut-container > #epRoleChooser1P2 { display: none !important; }
+main.eaut-container[data-ep-active-page="profile"] > #epRoleChooser1P2 { display: block !important; }
+/* Other pages must not show the profile chooser, regardless of SPA CSS order. */
+main.eaut-container[data-ep-active-page="home"] > #epRoleChooser1P2,
+main.eaut-container[data-ep-active-page="analysis"] > #epRoleChooser1P2,
+main.eaut-container[data-ep-active-page="roadmap"] > #epRoleChooser1P2,
+main.eaut-container[data-ep-active-page="progress"] > #epRoleChooser1P2,
+main.eaut-container[data-ep-active-page="about"] > #epRoleChooser1P2 { display: none !important; }

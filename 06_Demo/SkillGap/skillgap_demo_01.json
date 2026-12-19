@@ -1,0 +1,15 @@
+{
+    "student_id":  "DEMO-SKILL-001",
+    "career_goal":  "Data Analyst",
+    "current_skills":  {
+                           "python":  45,
+                           "sql":  70,
+                           "statistics":  40,
+                           "data_visualization":  35,
+                           "power_bi":  30,
+                           "machine_learning":  20,
+                           "english":  65,
+                           "communication":  60,
+                           "problem_solving":  55
+                       }
+}

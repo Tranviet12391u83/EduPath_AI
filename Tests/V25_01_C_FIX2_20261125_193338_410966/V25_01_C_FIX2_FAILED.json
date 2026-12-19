@@ -1,0 +1,155 @@
+{
+  "Version": "25.01.C.FIX2",
+  "Status": "FAIL",
+  "Error": "Alias_THERMAL_Names",
+  "Tests": [
+    {
+      "Test": "Data_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Version_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_15_Verified_Mappings",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_5_Unresolved_Mappings",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_IDs_Match_Unresolved",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_Codes_Match_Unmatched_SQLite",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalogs_Identical",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_IDs_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_All_Active",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Query_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Snapshot_Current",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_20_Active_Programs",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_IT",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_MECH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_AUTO",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_CONTROL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ELECTRIC",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_CIVIL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_FOOD",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_BANKING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ACCOUNTING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_LAW",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_ENGLISH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_HOTEL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_PHARMACY",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_NURSING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Exact_15_Preserved",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Alias_THERMAL_Names",
+      "Status": "FAIL"
+    }
+  ]
+}

@@ -1,0 +1,5067 @@
+{
+  "edupath:progress-updated": [
+    {
+      "file": "js/eaut_progress.js",
+      "line": 112,
+      "source": "new CustomEvent(\"edupath:progress-updated\", {",
+      "context": [
+        {
+          "line": 107,
+          "source": ""
+        },
+        {
+          "line": 108,
+          "source": "        // EDUPATH_PROGRESS_EVENT_V1"
+        },
+        {
+          "line": 109,
+          "source": "        if (saved) {"
+        },
+        {
+          "line": 110,
+          "source": "            try {"
+        },
+        {
+          "line": 111,
+          "source": "                window.dispatchEvent("
+        },
+        {
+          "line": 112,
+          "source": "                    new CustomEvent(\"edupath:progress-updated\", {"
+        },
+        {
+          "line": 113,
+          "source": "                        detail: {"
+        },
+        {
+          "line": 114,
+          "source": "                            planId: planId,"
+        },
+        {
+          "line": 115,
+          "source": "                            activityId: activityId,"
+        },
+        {
+          "line": 116,
+          "source": "                            completed: completed === true"
+        },
+        {
+          "line": 117,
+          "source": "                        }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_dashboard_ui.js",
+      "line": 148,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 143,
+          "source": ""
+        },
+        {
+          "line": 144,
+          "source": "    window.EduPathDashboardUI = UI;"
+        },
+        {
+          "line": 145,
+          "source": ""
+        },
+        {
+          "line": 146,
+          "source": "    // EDUPATH_DASHBOARD_PROGRESS_SYNC_V1"
+        },
+        {
+          "line": 147,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 148,
+          "source": "        \"edupath:progress-updated\","
+        },
+        {
+          "line": 149,
+          "source": "        function (event) {"
+        },
+        {
+          "line": 150,
+          "source": "            try {"
+        },
+        {
+          "line": 151,
+          "source": "                const controller ="
+        },
+        {
+          "line": 152,
+          "source": "                    window.EduPathDashboardController;"
+        },
+        {
+          "line": 153,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_progress_sync.js",
+      "line": 5,
+      "source": "const EVENT_NAME = \"edupath:progress-updated\";",
+      "context": [
+        {
+          "line": 1,
+          "source": "/* ===== EDUPATH_TIMELINE_PROGRESS_SYNC_V1 ===== */"
+        },
+        {
+          "line": 2,
+          "source": "(() => {"
+        },
+        {
+          "line": 3,
+          "source": "    \"use strict\";"
+        },
+        {
+          "line": 4,
+          "source": ""
+        },
+        {
+          "line": 5,
+          "source": "    const EVENT_NAME = \"edupath:progress-updated\";"
+        },
+        {
+          "line": 6,
+          "source": "    const MAJORS = [\"IT\", \"THERMAL\"];"
+        },
+        {
+          "line": 7,
+          "source": ""
+        },
+        {
+          "line": 8,
+          "source": "    let listening = false;"
+        },
+        {
+          "line": 9,
+          "source": ""
+        },
+        {
+          "line": 10,
+          "source": "    function findMajor(planId) {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_daily_tasks_v1.js",
+      "line": 166,
+      "source": "window.addEventListener(\"edupath:progress-updated\", render);",
+      "context": [
+        {
+          "line": 161,
+          "source": "    function start() {"
+        },
+        {
+          "line": 162,
+          "source": "        if (initialized) return;"
+        },
+        {
+          "line": 163,
+          "source": "        initialized = true;"
+        },
+        {
+          "line": 164,
+          "source": "        render();"
+        },
+        {
+          "line": 165,
+          "source": ""
+        },
+        {
+          "line": 166,
+          "source": "        window.addEventListener(\"edupath:progress-updated\", render);"
+        },
+        {
+          "line": 167,
+          "source": "        window.addEventListener(\"hashchange\", render);"
+        },
+        {
+          "line": 168,
+          "source": "        window.addEventListener(\"pageshow\", render);"
+        },
+        {
+          "line": 169,
+          "source": "        window.addEventListener(\"focus\", render);"
+        },
+        {
+          "line": 170,
+          "source": "        window.addEventListener(\"storage\", render);"
+        },
+        {
+          "line": 171,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_analytics_v1.js",
+      "line": 317,
+      "source": "for (const eventName of [\"edupath:progress-updated\", \"hashchange\", \"pageshow\", \"focus\", \"storage\"]) {",
+      "context": [
+        {
+          "line": 312,
+          "source": "    let started = false;"
+        },
+        {
+          "line": 313,
+          "source": "    function init() {"
+        },
+        {
+          "line": 314,
+          "source": "        if (started) return;"
+        },
+        {
+          "line": 315,
+          "source": "        started = true;"
+        },
+        {
+          "line": 316,
+          "source": "        render();"
+        },
+        {
+          "line": 317,
+          "source": "        for (const eventName of [\"edupath:progress-updated\", \"hashchange\", \"pageshow\", \"focus\", \"storage\"]) {"
+        },
+        {
+          "line": 318,
+          "source": "            window.addEventListener(eventName, render);"
+        },
+        {
+          "line": 319,
+          "source": "        }"
+        },
+        {
+          "line": 320,
+          "source": "        document.getElementById(\"epMainNav\")?.addEventListener(\"click\", event => {"
+        },
+        {
+          "line": 321,
+          "source": "            if (event.target.closest?.('a[data-page=\"home\"]')) render();"
+        },
+        {
+          "line": 322,
+          "source": "        });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_home_layout_v1.js",
+      "line": 163,
+      "source": "window.addEventListener('edupath:progress-updated', () => { refresh(); refreshJumps(); });",
+      "context": [
+        {
+          "line": 158,
+          "source": "  if (document.readyState === 'loading') {"
+        },
+        {
+          "line": 159,
+          "source": "    document.addEventListener('DOMContentLoaded', refreshJumps, { once: true });"
+        },
+        {
+          "line": 160,
+          "source": "  } else {"
+        },
+        {
+          "line": 161,
+          "source": "    refreshJumps();"
+        },
+        {
+          "line": 162,
+          "source": "  }"
+        },
+        {
+          "line": 163,
+          "source": "  window.addEventListener('edupath:progress-updated', () => { refresh(); refreshJumps(); });"
+        },
+        {
+          "line": 164,
+          "source": "  window.addEventListener('pageshow', () => { refresh(); refreshJumps(); });"
+        },
+        {
+          "line": 165,
+          "source": "  window.addEventListener('storage', refresh);"
+        },
+        {
+          "line": 166,
+          "source": "  window.addEventListener('focus', refresh);"
+        },
+        {
+          "line": 167,
+          "source": "  window.addEventListener('hashchange', () => { refresh(); refreshJumps(); });"
+        },
+        {
+          "line": 168,
+          "source": "  refresh();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_home_sticky_summary_v1.js",
+      "line": 149,
+      "source": "window.addEventListener('edupath:progress-updated', refresh);",
+      "context": [
+        {
+          "line": 144,
+          "source": "  window.addEventListener('resize', syncHeaderOffset, {passive: true});"
+        },
+        {
+          "line": 145,
+          "source": "  window.addEventListener('pageshow', () => {syncHeaderOffset(); refresh();});"
+        },
+        {
+          "line": 146,
+          "source": "  window.addEventListener('hashchange', refresh);"
+        },
+        {
+          "line": 147,
+          "source": "  window.addEventListener('focus', refresh);"
+        },
+        {
+          "line": 148,
+          "source": "  window.addEventListener('storage', refresh);"
+        },
+        {
+          "line": 149,
+          "source": "  window.addEventListener('edupath:progress-updated', refresh);"
+        },
+        {
+          "line": 150,
+          "source": "  window.addEventListener('edupath:roadmap-updated', refresh);"
+        },
+        {
+          "line": 151,
+          "source": ""
+        },
+        {
+          "line": 152,
+          "source": "  // Dashboard rerenders after profile/roadmap updates; observe only the four numbers."
+        },
+        {
+          "line": 153,
+          "source": "  const watcher = new MutationObserver(refresh);"
+        },
+        {
+          "line": 154,
+          "source": "  for (const id of ['dashboardMajorBadge','dashboardTotalTasks','dashboardCompletedTasks','dashboardNextWeek']) {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_skill_overview_v1.js",
+      "line": 74,
+      "source": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));",
+      "context": [
+        {
+          "line": 69,
+          "source": " }"
+        },
+        {
+          "line": 70,
+          "source": " let scheduled=false;"
+        },
+        {
+          "line": 71,
+          "source": " function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;render()})}"
+        },
+        {
+          "line": 72,
+          "source": " function init(){"
+        },
+        {
+          "line": 73,
+          "source": "   render();"
+        },
+        {
+          "line": 74,
+          "source": "   [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+        },
+        {
+          "line": 75,
+          "source": "   // Existing modules may mutate the dashboard without emitting an event."
+        },
+        {
+          "line": 76,
+          "source": "   const dashboard=document.getElementById(\"personalDashboardSection\");"
+        },
+        {
+          "line": 77,
+          "source": "   if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{"
+        },
+        {
+          "line": 78,
+          "source": "     const current=[document.getElementById(\"dashboardCompletedTasks\")?.textContent,document.getElementById(\"dashboardMajorBadge\")?.textContent].join(\"|\");"
+        },
+        {
+          "line": 79,
+          "source": "     if(current!==previous){previous=current;schedule()}"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_skill_gap_v1.js",
+      "line": 49,
+      "source": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);",
+      "context": [
+        {
+          "line": 44,
+          "source": "}"
+        },
+        {
+          "line": 45,
+          "source": "let queued=false;"
+        },
+        {
+          "line": 46,
+          "source": "function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;render()})}"
+        },
+        {
+          "line": 47,
+          "source": "function init(){"
+        },
+        {
+          "line": 48,
+          "source": " render();"
+        },
+        {
+          "line": 49,
+          "source": " for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+        },
+        {
+          "line": 50,
+          "source": " const skill=document.getElementById(\"epSkillOverview\");"
+        },
+        {
+          "line": 51,
+          "source": " if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}"
+        },
+        {
+          "line": 52,
+          "source": " window.EduPathSkillGap=Object.freeze({refresh:schedule,getData});"
+        },
+        {
+          "line": 53,
+          "source": "}"
+        },
+        {
+          "line": 54,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_recommendations_v1.js",
+      "line": 55,
+      "source": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);",
+      "context": [
+        {
+          "line": 50,
+          "source": "}"
+        },
+        {
+          "line": 51,
+          "source": "let pending=false;"
+        },
+        {
+          "line": 52,
+          "source": "function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;render()})}"
+        },
+        {
+          "line": 53,
+          "source": "function init(){"
+        },
+        {
+          "line": 54,
+          "source": " render();"
+        },
+        {
+          "line": 55,
+          "source": " for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+        },
+        {
+          "line": 56,
+          "source": " const gap=document.getElementById(\"epSkillGap\");"
+        },
+        {
+          "line": 57,
+          "source": " if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});"
+        },
+        {
+          "line": 58,
+          "source": " window.EduPathLearningRecommendations=Object.freeze({refresh,getData});"
+        },
+        {
+          "line": 59,
+          "source": "}"
+        },
+        {
+          "line": 60,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_simple_portal_v1.js",
+      "line": 3383,
+      "source": "window.addEventListener('edupath:progress-updated', onProgressUpdated);",
+      "context": [
+        {
+          "line": 3378,
+          "source": ""
+        },
+        {
+          "line": 3379,
+          "source": ""
+        },
+        {
+          "line": 3380,
+          "source": "  }"
+        },
+        {
+          "line": 3381,
+          "source": ""
+        },
+        {
+          "line": 3382,
+          "source": ""
+        },
+        {
+          "line": 3383,
+          "source": "  window.addEventListener('edupath:progress-updated', onProgressUpdated);"
+        },
+        {
+          "line": 3384,
+          "source": ""
+        },
+        {
+          "line": 3385,
+          "source": ""
+        },
+        {
+          "line": 3386,
+          "source": "  window.addEventListener('edupath:progress-updated', renderProfileExtras);"
+        },
+        {
+          "line": 3387,
+          "source": ""
+        },
+        {
+          "line": 3388,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_simple_portal_v1.js",
+      "line": 3386,
+      "source": "window.addEventListener('edupath:progress-updated', renderProfileExtras);",
+      "context": [
+        {
+          "line": 3381,
+          "source": ""
+        },
+        {
+          "line": 3382,
+          "source": ""
+        },
+        {
+          "line": 3383,
+          "source": "  window.addEventListener('edupath:progress-updated', onProgressUpdated);"
+        },
+        {
+          "line": 3384,
+          "source": ""
+        },
+        {
+          "line": 3385,
+          "source": ""
+        },
+        {
+          "line": 3386,
+          "source": "  window.addEventListener('edupath:progress-updated', renderProfileExtras);"
+        },
+        {
+          "line": 3387,
+          "source": ""
+        },
+        {
+          "line": 3388,
+          "source": ""
+        },
+        {
+          "line": 3389,
+          "source": "  function afterRender() {"
+        },
+        {
+          "line": 3390,
+          "source": ""
+        },
+        {
+          "line": 3391,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_unified_v1.js",
+      "line": 130,
+      "source": "window.addEventListener(\"edupath:progress-updated\", schedule);",
+      "context": [
+        {
+          "line": 125,
+          "source": "        schedule"
+        },
+        {
+          "line": 126,
+          "source": "    };"
+        },
+        {
+          "line": 127,
+          "source": ""
+        },
+        {
+          "line": 128,
+          "source": "    window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 129,
+          "source": "    window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 130,
+          "source": "    window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 131,
+          "source": ""
+        },
+        {
+          "line": 132,
+          "source": "    document.addEventListener(\"visibilitychange\", () => {"
+        },
+        {
+          "line": 133,
+          "source": "        if (!document.hidden) schedule();"
+        },
+        {
+          "line": 134,
+          "source": "    });"
+        },
+        {
+          "line": 135,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_multimajor_controller_v2.js",
+      "line": 294,
+      "source": "window.addEventListener(\"edupath:progress-updated\", schedule);",
+      "context": [
+        {
+          "line": 289,
+          "source": "  };"
+        },
+        {
+          "line": 290,
+          "source": ""
+        },
+        {
+          "line": 291,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 292,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 293,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 294,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 295,
+          "source": ""
+        },
+        {
+          "line": 296,
+          "source": "  document.addEventListener(\"visibilitychange\", () => {"
+        },
+        {
+          "line": 297,
+          "source": "    if (!document.hidden) schedule();"
+        },
+        {
+          "line": 298,
+          "source": "  });"
+        },
+        {
+          "line": 299,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+      "line": 349,
+      "source": "window.addEventListener(\"edupath:progress-updated\", () => {",
+      "context": [
+        {
+          "line": 344,
+          "source": "    schedule"
+        },
+        {
+          "line": 345,
+          "source": "  };"
+        },
+        {
+          "line": 346,
+          "source": ""
+        },
+        {
+          "line": 347,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 348,
+          "source": ""
+        },
+        {
+          "line": 349,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", () => {"
+        },
+        {
+          "line": 350,
+          "source": "    // Progress changes are handled by the checkbox and stats modules."
+        },
+        {
+          "line": 351,
+          "source": "    // Preserve existing checkbox DOM, focus and scroll position."
+        },
+        {
+          "line": 352,
+          "source": "    const host = document.getElementById(HOST_ID);"
+        },
+        {
+          "line": 353,
+          "source": "    const data = load();"
+        },
+        {
+          "line": 354,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_stats_v14.js",
+      "line": 264,
+      "source": "window.addEventListener(\"edupath:progress-updated\", schedule);",
+      "context": [
+        {
+          "line": 259,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 260,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 261,
+          "source": "  window.addEventListener(\"focus\", schedule);"
+        },
+        {
+          "line": 262,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 263,
+          "source": "  window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+        },
+        {
+          "line": 264,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 265,
+          "source": ""
+        },
+        {
+          "line": 266,
+          "source": "  window.addEventListener(\"storage\", event => {"
+        },
+        {
+          "line": 267,
+          "source": "    if ("
+        },
+        {
+          "line": 268,
+          "source": "      event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+        },
+        {
+          "line": 269,
+          "source": "      event.key?.startsWith(\"edupath_active_student\")"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_thermal_live_sync_v16.js",
+      "line": 170,
+      "source": "\"edupath:progress-updated\"",
+      "context": [
+        {
+          "line": 165,
+          "source": "    \"hashchange\","
+        },
+        {
+          "line": 166,
+          "source": "    \"pageshow\","
+        },
+        {
+          "line": 167,
+          "source": "    \"focus\","
+        },
+        {
+          "line": 168,
+          "source": "    \"edupath:major-selected\","
+        },
+        {
+          "line": 169,
+          "source": "    \"edupath:roadmap-updated\","
+        },
+        {
+          "line": 170,
+          "source": "    \"edupath:progress-updated\""
+        },
+        {
+          "line": 171,
+          "source": "  ].forEach(name =>"
+        },
+        {
+          "line": 172,
+          "source": "    window.addEventListener(name, schedule)"
+        },
+        {
+          "line": 173,
+          "source": "  );"
+        },
+        {
+          "line": 174,
+          "source": ""
+        },
+        {
+          "line": 175,
+          "source": "  window.addEventListener(\"storage\", event => {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_ai_dashboard_v2348.js",
+      "line": 278,
+      "source": "\"edupath:progress-updated\", renderStats",
+      "context": [
+        {
+          "line": 273,
+          "source": "      childList: true,"
+        },
+        {
+          "line": 274,
+          "source": "      subtree: true"
+        },
+        {
+          "line": 275,
+          "source": "    });"
+        },
+        {
+          "line": 276,
+          "source": ""
+        },
+        {
+          "line": 277,
+          "source": "    document.addEventListener("
+        },
+        {
+          "line": 278,
+          "source": "      \"edupath:progress-updated\", renderStats"
+        },
+        {
+          "line": 279,
+          "source": "    );"
+        },
+        {
+          "line": 280,
+          "source": ""
+        },
+        {
+          "line": 281,
+          "source": "    document.addEventListener("
+        },
+        {
+          "line": 282,
+          "source": "      \"edupath:mm-roadmap-saved\", renderStats"
+        },
+        {
+          "line": 283,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_intelligent_analysis_v2352.js",
+      "line": 539,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 534,
+          "source": "        });"
+        },
+        {
+          "line": 535,
+          "source": ""
+        },
+        {
+          "line": 536,
+          "source": "        ["
+        },
+        {
+          "line": 537,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 538,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 539,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 540,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 541,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 542,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 543,
+          "source": "        });"
+        },
+        {
+          "line": 544,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_personalized_recommendations_v2353.js",
+      "line": 466,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 461,
+          "source": "        document.addEventListener(\"change\", handleInput);"
+        },
+        {
+          "line": 462,
+          "source": ""
+        },
+        {
+          "line": 463,
+          "source": "        ["
+        },
+        {
+          "line": 464,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 465,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 466,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 467,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 468,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 469,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 470,
+          "source": "        });"
+        },
+        {
+          "line": 471,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_auto_analysis_v2353.js",
+      "line": 414,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 409,
+          "source": ""
+        },
+        {
+          "line": 410,
+          "source": "        document.addEventListener(\"input\", handleInput);"
+        },
+        {
+          "line": 411,
+          "source": "        document.addEventListener(\"change\", handleInput);"
+        },
+        {
+          "line": 412,
+          "source": ""
+        },
+        {
+          "line": 413,
+          "source": "        const events = ["
+        },
+        {
+          "line": 414,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 415,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 416,
+          "source": "        ];"
+        },
+        {
+          "line": 417,
+          "source": ""
+        },
+        {
+          "line": 418,
+          "source": "        events.forEach(name => {"
+        },
+        {
+          "line": 419,
+          "source": "            document.addEventListener(name, handleProgress);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_smart_tasks_v2353.js",
+      "line": 490,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 485,
+          "source": "        }"
+        },
+        {
+          "line": 486,
+          "source": ""
+        },
+        {
+          "line": 487,
+          "source": "        const events = ["
+        },
+        {
+          "line": 488,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 489,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 490,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 491,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 492,
+          "source": "        ];"
+        },
+        {
+          "line": 493,
+          "source": ""
+        },
+        {
+          "line": 494,
+          "source": "        events.forEach(name => {"
+        },
+        {
+          "line": 495,
+          "source": "            document.addEventListener(name, schedule);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_dashboard_v24.js",
+      "line": 328,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 323,
+          "source": "        clearTimeout(debounce);"
+        },
+        {
+          "line": 324,
+          "source": "        debounce = setTimeout(refresh,500);"
+        },
+        {
+          "line": 325,
+          "source": "    }"
+        },
+        {
+          "line": 326,
+          "source": ""
+        },
+        {
+          "line": 327,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 328,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 329,
+          "source": "    );"
+        },
+        {
+          "line": 330,
+          "source": ""
+        },
+        {
+          "line": 331,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 332,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 333,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_dashboard_v24.js",
+      "line": 352,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 347,
+          "source": "        destroy() {"
+        },
+        {
+          "line": 348,
+          "source": "            clearInterval(timer);"
+        },
+        {
+          "line": 349,
+          "source": "            clearTimeout(debounce);"
+        },
+        {
+          "line": 350,
+          "source": ""
+        },
+        {
+          "line": 351,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 352,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 353,
+          "source": "            );"
+        },
+        {
+          "line": 354,
+          "source": ""
+        },
+        {
+          "line": 355,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 356,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 357,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_timeline_v24.js",
+      "line": 387,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 382,
+          "source": "    }"
+        },
+        {
+          "line": 383,
+          "source": ""
+        },
+        {
+          "line": 384,
+          "source": "    D.addEventListener(\"change\",onChange);"
+        },
+        {
+          "line": 385,
+          "source": ""
+        },
+        {
+          "line": 386,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 387,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 388,
+          "source": "    );"
+        },
+        {
+          "line": 389,
+          "source": ""
+        },
+        {
+          "line": 390,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 391,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 392,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_timeline_v24.js",
+      "line": 414,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 409,
+          "source": "            clearTimeout(debounce);"
+        },
+        {
+          "line": 410,
+          "source": ""
+        },
+        {
+          "line": 411,
+          "source": "            D.removeEventListener(\"change\",onChange);"
+        },
+        {
+          "line": 412,
+          "source": ""
+        },
+        {
+          "line": 413,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 414,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 415,
+          "source": "            );"
+        },
+        {
+          "line": 416,
+          "source": ""
+        },
+        {
+          "line": 417,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 418,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 419,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_task_filter_v24.js",
+      "line": 423,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 418,
+          "source": ""
+        },
+        {
+          "line": 419,
+          "source": "    panel.querySelector(\"#epTFReset\")"
+        },
+        {
+          "line": 420,
+          "source": "        .addEventListener(\"click\",reset);"
+        },
+        {
+          "line": 421,
+          "source": ""
+        },
+        {
+          "line": 422,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 423,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 424,
+          "source": "    );"
+        },
+        {
+          "line": 425,
+          "source": ""
+        },
+        {
+          "line": 426,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 427,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 428,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_task_filter_v24.js",
+      "line": 474,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 469,
+          "source": ""
+        },
+        {
+          "line": 470,
+          "source": "            clearTimeout(timer);"
+        },
+        {
+          "line": 471,
+          "source": "            clearInterval(watcher);"
+        },
+        {
+          "line": 472,
+          "source": ""
+        },
+        {
+          "line": 473,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 474,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 475,
+          "source": "            );"
+        },
+        {
+          "line": 476,
+          "source": ""
+        },
+        {
+          "line": 477,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 478,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 479,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_workspace_v24.js",
+      "line": 797,
+      "source": "D.addEventListener(\"edupath:progress-updated\",schedule);",
+      "context": [
+        {
+          "line": 792,
+          "source": ""
+        },
+        {
+          "line": 793,
+          "source": "    W.addEventListener(\"resize\",schedule);"
+        },
+        {
+          "line": 794,
+          "source": "    W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 795,
+          "source": "    W.addEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 796,
+          "source": ""
+        },
+        {
+          "line": 797,
+          "source": "    D.addEventListener(\"edupath:progress-updated\",schedule);"
+        },
+        {
+          "line": 798,
+          "source": "    D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "line": 799,
+          "source": ""
+        },
+        {
+          "line": 800,
+          "source": "    const watcher = setInterval(sync,1200);"
+        },
+        {
+          "line": 801,
+          "source": ""
+        },
+        {
+          "line": 802,
+          "source": "    W.EduPathPriorityTasksV24 = {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_workspace_v24.js",
+      "line": 867,
+      "source": "D.removeEventListener(\"edupath:progress-updated\",schedule);",
+      "context": [
+        {
+          "line": 862,
+          "source": "            W.removeEventListener(\"scroll\",scheduleFrame,true);"
+        },
+        {
+          "line": 863,
+          "source": "            W.removeEventListener(\"resize\",schedule);"
+        },
+        {
+          "line": 864,
+          "source": "            W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 865,
+          "source": "            W.removeEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 866,
+          "source": ""
+        },
+        {
+          "line": 867,
+          "source": "            D.removeEventListener(\"edupath:progress-updated\",schedule);"
+        },
+        {
+          "line": 868,
+          "source": "            D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "line": 869,
+          "source": ""
+        },
+        {
+          "line": 870,
+          "source": "            restorePaint();"
+        },
+        {
+          "line": 871,
+          "source": ""
+        },
+        {
+          "line": 872,
+          "source": "            panel.remove();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_details_v24.js",
+      "line": 662,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 657,
+          "source": ""
+        },
+        {
+          "line": 658,
+          "source": "    W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 659,
+          "source": "    W.addEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 660,
+          "source": ""
+        },
+        {
+          "line": 661,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 662,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 663,
+          "source": "    );"
+        },
+        {
+          "line": 664,
+          "source": ""
+        },
+        {
+          "line": 665,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 666,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 667,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_details_v24.js",
+      "line": 717,
+      "source": "\"edupath:progress-updated\",schedule",
+      "context": [
+        {
+          "line": 712,
+          "source": ""
+        },
+        {
+          "line": 713,
+          "source": "            W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 714,
+          "source": "            W.removeEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 715,
+          "source": ""
+        },
+        {
+          "line": 716,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 717,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 718,
+          "source": "            );"
+        },
+        {
+          "line": 719,
+          "source": ""
+        },
+        {
+          "line": 720,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 721,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 722,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_stable_v24.js",
+      "line": 553,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 548,
+          "source": ""
+        },
+        {
+          "line": 549,
+          "source": "    W.addEventListener(\"hashchange\",sync,true);"
+        },
+        {
+          "line": 550,
+          "source": "    W.addEventListener(\"pageshow\",sync);"
+        },
+        {
+          "line": 551,
+          "source": ""
+        },
+        {
+          "line": 552,
+          "source": "    W.addEventListener("
+        },
+        {
+          "line": 553,
+          "source": "        \"edupath:progress-updated\","
+        },
+        {
+          "line": 554,
+          "source": "        onProgress"
+        },
+        {
+          "line": 555,
+          "source": "    );"
+        },
+        {
+          "line": 556,
+          "source": ""
+        },
+        {
+          "line": 557,
+          "source": "    const timer = setInterval(sync,400);"
+        },
+        {
+          "line": 558,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_stable_v24.js",
+      "line": 622,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 617,
+          "source": "            W.removeEventListener("
+        },
+        {
+          "line": 618,
+          "source": "                \"pageshow\",sync"
+        },
+        {
+          "line": 619,
+          "source": "            );"
+        },
+        {
+          "line": 620,
+          "source": ""
+        },
+        {
+          "line": 621,
+          "source": "            W.removeEventListener("
+        },
+        {
+          "line": 622,
+          "source": "                \"edupath:progress-updated\","
+        },
+        {
+          "line": 623,
+          "source": "                onProgress"
+        },
+        {
+          "line": 624,
+          "source": "            );"
+        },
+        {
+          "line": 625,
+          "source": ""
+        },
+        {
+          "line": 626,
+          "source": "            panel?.remove();"
+        },
+        {
+          "line": 627,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_stable_v24.js",
+      "line": 763,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 758,
+          "source": ""
+        },
+        {
+          "line": 759,
+          "source": "    W.addEventListener(\"hashchange\",sync,true);"
+        },
+        {
+          "line": 760,
+          "source": "    W.addEventListener(\"pageshow\",sync);"
+        },
+        {
+          "line": 761,
+          "source": ""
+        },
+        {
+          "line": 762,
+          "source": "    W.addEventListener("
+        },
+        {
+          "line": 763,
+          "source": "        \"edupath:progress-updated\","
+        },
+        {
+          "line": 764,
+          "source": "        sync"
+        },
+        {
+          "line": 765,
+          "source": "    );"
+        },
+        {
+          "line": 766,
+          "source": ""
+        },
+        {
+          "line": 767,
+          "source": "    W.EduPathProgressGuardV24 = {"
+        },
+        {
+          "line": 768,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_stable_v24.js",
+      "line": 812,
+      "source": "\"edupath:progress-updated\",",
+      "context": [
+        {
+          "line": 807,
+          "source": "            );"
+        },
+        {
+          "line": 808,
+          "source": ""
+        },
+        {
+          "line": 809,
+          "source": "            W.removeEventListener(\"pageshow\",sync);"
+        },
+        {
+          "line": 810,
+          "source": ""
+        },
+        {
+          "line": 811,
+          "source": "            W.removeEventListener("
+        },
+        {
+          "line": 812,
+          "source": "                \"edupath:progress-updated\","
+        },
+        {
+          "line": 813,
+          "source": "                sync"
+        },
+        {
+          "line": 814,
+          "source": "            );"
+        },
+        {
+          "line": 815,
+          "source": ""
+        },
+        {
+          "line": 816,
+          "source": "            D.documentElement.removeAttribute(ATTR);"
+        },
+        {
+          "line": 817,
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "edupath:roadmap-updated": [
+    {
+      "file": "js/eaut_home_sticky_summary_v1.js",
+      "line": 150,
+      "source": "window.addEventListener('edupath:roadmap-updated', refresh);",
+      "context": [
+        {
+          "line": 145,
+          "source": "  window.addEventListener('pageshow', () => {syncHeaderOffset(); refresh();});"
+        },
+        {
+          "line": 146,
+          "source": "  window.addEventListener('hashchange', refresh);"
+        },
+        {
+          "line": 147,
+          "source": "  window.addEventListener('focus', refresh);"
+        },
+        {
+          "line": 148,
+          "source": "  window.addEventListener('storage', refresh);"
+        },
+        {
+          "line": 149,
+          "source": "  window.addEventListener('edupath:progress-updated', refresh);"
+        },
+        {
+          "line": 150,
+          "source": "  window.addEventListener('edupath:roadmap-updated', refresh);"
+        },
+        {
+          "line": 151,
+          "source": ""
+        },
+        {
+          "line": 152,
+          "source": "  // Dashboard rerenders after profile/roadmap updates; observe only the four numbers."
+        },
+        {
+          "line": 153,
+          "source": "  const watcher = new MutationObserver(refresh);"
+        },
+        {
+          "line": 154,
+          "source": "  for (const id of ['dashboardMajorBadge','dashboardTotalTasks','dashboardCompletedTasks','dashboardNextWeek']) {"
+        },
+        {
+          "line": 155,
+          "source": "    const target = document.getElementById(id);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_skill_overview_v1.js",
+      "line": 74,
+      "source": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));",
+      "context": [
+        {
+          "line": 69,
+          "source": " }"
+        },
+        {
+          "line": 70,
+          "source": " let scheduled=false;"
+        },
+        {
+          "line": 71,
+          "source": " function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;render()})}"
+        },
+        {
+          "line": 72,
+          "source": " function init(){"
+        },
+        {
+          "line": 73,
+          "source": "   render();"
+        },
+        {
+          "line": 74,
+          "source": "   [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+        },
+        {
+          "line": 75,
+          "source": "   // Existing modules may mutate the dashboard without emitting an event."
+        },
+        {
+          "line": 76,
+          "source": "   const dashboard=document.getElementById(\"personalDashboardSection\");"
+        },
+        {
+          "line": 77,
+          "source": "   if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{"
+        },
+        {
+          "line": 78,
+          "source": "     const current=[document.getElementById(\"dashboardCompletedTasks\")?.textContent,document.getElementById(\"dashboardMajorBadge\")?.textContent].join(\"|\");"
+        },
+        {
+          "line": 79,
+          "source": "     if(current!==previous){previous=current;schedule()}"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_skill_gap_v1.js",
+      "line": 49,
+      "source": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);",
+      "context": [
+        {
+          "line": 44,
+          "source": "}"
+        },
+        {
+          "line": 45,
+          "source": "let queued=false;"
+        },
+        {
+          "line": 46,
+          "source": "function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;render()})}"
+        },
+        {
+          "line": 47,
+          "source": "function init(){"
+        },
+        {
+          "line": 48,
+          "source": " render();"
+        },
+        {
+          "line": 49,
+          "source": " for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+        },
+        {
+          "line": 50,
+          "source": " const skill=document.getElementById(\"epSkillOverview\");"
+        },
+        {
+          "line": 51,
+          "source": " if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}"
+        },
+        {
+          "line": 52,
+          "source": " window.EduPathSkillGap=Object.freeze({refresh:schedule,getData});"
+        },
+        {
+          "line": 53,
+          "source": "}"
+        },
+        {
+          "line": 54,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_recommendations_v1.js",
+      "line": 55,
+      "source": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);",
+      "context": [
+        {
+          "line": 50,
+          "source": "}"
+        },
+        {
+          "line": 51,
+          "source": "let pending=false;"
+        },
+        {
+          "line": 52,
+          "source": "function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;render()})}"
+        },
+        {
+          "line": 53,
+          "source": "function init(){"
+        },
+        {
+          "line": 54,
+          "source": " render();"
+        },
+        {
+          "line": 55,
+          "source": " for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+        },
+        {
+          "line": 56,
+          "source": " const gap=document.getElementById(\"epSkillGap\");"
+        },
+        {
+          "line": 57,
+          "source": " if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});"
+        },
+        {
+          "line": 58,
+          "source": " window.EduPathLearningRecommendations=Object.freeze({refresh,getData});"
+        },
+        {
+          "line": 59,
+          "source": "}"
+        },
+        {
+          "line": 60,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_progress_sync_v21.js",
+      "line": 201,
+      "source": "\"edupath:roadmap-updated\",",
+      "context": [
+        {
+          "line": 196,
+          "source": ""
+        },
+        {
+          "line": 197,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 198,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 199,
+          "source": ""
+        },
+        {
+          "line": 200,
+          "source": "  window.addEventListener("
+        },
+        {
+          "line": 201,
+          "source": "    \"edupath:roadmap-updated\","
+        },
+        {
+          "line": 202,
+          "source": "    schedule"
+        },
+        {
+          "line": 203,
+          "source": "  );"
+        },
+        {
+          "line": 204,
+          "source": ""
+        },
+        {
+          "line": 205,
+          "source": "  window.addEventListener("
+        },
+        {
+          "line": 206,
+          "source": "    \"edupath:major-selected\","
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+      "line": 407,
+      "source": "window.addEventListener(\"edupath:roadmap-updated\", schedule);",
+      "context": [
+        {
+          "line": 402,
+          "source": "  });"
+        },
+        {
+          "line": 403,
+          "source": ""
+        },
+        {
+          "line": 404,
+          "source": "  window.addEventListener(\"focus\", schedule);"
+        },
+        {
+          "line": 405,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 406,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 407,
+          "source": "  window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+        },
+        {
+          "line": 408,
+          "source": ""
+        },
+        {
+          "line": 409,
+          "source": "  if (document.readyState === \"loading\") {"
+        },
+        {
+          "line": 410,
+          "source": "    document.addEventListener(\"DOMContentLoaded\", schedule);"
+        },
+        {
+          "line": 411,
+          "source": "  } else {"
+        },
+        {
+          "line": 412,
+          "source": "    schedule();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_stats_v14.js",
+      "line": 263,
+      "source": "window.addEventListener(\"edupath:roadmap-updated\", schedule);",
+      "context": [
+        {
+          "line": 258,
+          "source": ""
+        },
+        {
+          "line": 259,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 260,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 261,
+          "source": "  window.addEventListener(\"focus\", schedule);"
+        },
+        {
+          "line": 262,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 263,
+          "source": "  window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+        },
+        {
+          "line": 264,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 265,
+          "source": ""
+        },
+        {
+          "line": 266,
+          "source": "  window.addEventListener(\"storage\", event => {"
+        },
+        {
+          "line": 267,
+          "source": "    if ("
+        },
+        {
+          "line": 268,
+          "source": "      event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_thermal_live_sync_v16.js",
+      "line": 169,
+      "source": "\"edupath:roadmap-updated\",",
+      "context": [
+        {
+          "line": 164,
+          "source": "  ["
+        },
+        {
+          "line": 165,
+          "source": "    \"hashchange\","
+        },
+        {
+          "line": 166,
+          "source": "    \"pageshow\","
+        },
+        {
+          "line": 167,
+          "source": "    \"focus\","
+        },
+        {
+          "line": 168,
+          "source": "    \"edupath:major-selected\","
+        },
+        {
+          "line": 169,
+          "source": "    \"edupath:roadmap-updated\","
+        },
+        {
+          "line": 170,
+          "source": "    \"edupath:progress-updated\""
+        },
+        {
+          "line": 171,
+          "source": "  ].forEach(name =>"
+        },
+        {
+          "line": 172,
+          "source": "    window.addEventListener(name, schedule)"
+        },
+        {
+          "line": 173,
+          "source": "  );"
+        },
+        {
+          "line": 174,
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "edupath:profile-updated": [
+    {
+      "file": "js/eaut_skill_overview_v1.js",
+      "line": 74,
+      "source": "[\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));",
+      "context": [
+        {
+          "line": 69,
+          "source": " }"
+        },
+        {
+          "line": 70,
+          "source": " let scheduled=false;"
+        },
+        {
+          "line": 71,
+          "source": " function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;render()})}"
+        },
+        {
+          "line": 72,
+          "source": " function init(){"
+        },
+        {
+          "line": 73,
+          "source": "   render();"
+        },
+        {
+          "line": 74,
+          "source": "   [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=>window.addEventListener(name,schedule));"
+        },
+        {
+          "line": 75,
+          "source": "   // Existing modules may mutate the dashboard without emitting an event."
+        },
+        {
+          "line": 76,
+          "source": "   const dashboard=document.getElementById(\"personalDashboardSection\");"
+        },
+        {
+          "line": 77,
+          "source": "   if(dashboard){let previous=\"\";const obs=new MutationObserver(()=>{"
+        },
+        {
+          "line": 78,
+          "source": "     const current=[document.getElementById(\"dashboardCompletedTasks\")?.textContent,document.getElementById(\"dashboardMajorBadge\")?.textContent].join(\"|\");"
+        },
+        {
+          "line": 79,
+          "source": "     if(current!==previous){previous=current;schedule()}"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_skill_gap_v1.js",
+      "line": 49,
+      "source": "for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);",
+      "context": [
+        {
+          "line": 44,
+          "source": "}"
+        },
+        {
+          "line": 45,
+          "source": "let queued=false;"
+        },
+        {
+          "line": 46,
+          "source": "function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;render()})}"
+        },
+        {
+          "line": 47,
+          "source": "function init(){"
+        },
+        {
+          "line": 48,
+          "source": " render();"
+        },
+        {
+          "line": 49,
+          "source": " for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+        },
+        {
+          "line": 50,
+          "source": " const skill=document.getElementById(\"epSkillOverview\");"
+        },
+        {
+          "line": 51,
+          "source": " if(skill){const observer=new MutationObserver(schedule);observer.observe(skill,{childList:true,subtree:true,characterData:true});}"
+        },
+        {
+          "line": 52,
+          "source": " window.EduPathSkillGap=Object.freeze({refresh:schedule,getData});"
+        },
+        {
+          "line": 53,
+          "source": "}"
+        },
+        {
+          "line": 54,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_recommendations_v1.js",
+      "line": 55,
+      "source": "for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);",
+      "context": [
+        {
+          "line": 50,
+          "source": "}"
+        },
+        {
+          "line": 51,
+          "source": "let pending=false;"
+        },
+        {
+          "line": 52,
+          "source": "function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;render()})}"
+        },
+        {
+          "line": 53,
+          "source": "function init(){"
+        },
+        {
+          "line": 54,
+          "source": " render();"
+        },
+        {
+          "line": 55,
+          "source": " for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+        },
+        {
+          "line": 56,
+          "source": " const gap=document.getElementById(\"epSkillGap\");"
+        },
+        {
+          "line": 57,
+          "source": " if(gap)new MutationObserver(refresh).observe(gap,{childList:true,subtree:true,characterData:true});"
+        },
+        {
+          "line": 58,
+          "source": " window.EduPathLearningRecommendations=Object.freeze({refresh,getData});"
+        },
+        {
+          "line": 59,
+          "source": "}"
+        },
+        {
+          "line": 60,
+          "source": "if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_store_v25.js",
+      "line": 789,
+      "source": "\"edupath:profile-updated\",",
+      "context": [
+        {
+          "line": 784,
+          "source": "            saveRevision.invalidate(\"PREVIEW\");"
+        },
+        {
+          "line": 785,
+          "source": "        }"
+        },
+        {
+          "line": 786,
+          "source": "    );"
+        },
+        {
+          "line": 787,
+          "source": ""
+        },
+        {
+          "line": 788,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 789,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 790,
+          "source": "        () => {"
+        },
+        {
+          "line": 791,
+          "source": ""
+        },
+        {
+          "line": 792,
+          "source": "            protectionStats.ProfileEvents++;"
+        },
+        {
+          "line": 793,
+          "source": ""
+        },
+        {
+          "line": 794,
+          "source": "            saveRevision.invalidate(\"PROFILE\");"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_scope_guard_v25.js",
+      "line": 261,
+      "source": "\"edupath:profile-updated\",",
+      "context": [
+        {
+          "line": 256,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 257,
+          "source": "        handleRoute"
+        },
+        {
+          "line": 258,
+          "source": "    );"
+        },
+        {
+          "line": 259,
+          "source": ""
+        },
+        {
+          "line": 260,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 261,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 262,
+          "source": "        handleProfile"
+        },
+        {
+          "line": 263,
+          "source": "    );"
+        },
+        {
+          "line": 264,
+          "source": ""
+        },
+        {
+          "line": 265,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 266,
+          "source": "        \"storage\","
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_tasks_v25.js",
+      "line": 529,
+      "source": "\"edupath:profile-updated\",",
+      "context": [
+        {
+          "line": 524,
+          "source": "    });"
+        },
+        {
+          "line": 525,
+          "source": ""
+        },
+        {
+          "line": 526,
+          "source": "    const events = ["
+        },
+        {
+          "line": 527,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 528,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 529,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 530,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 531,
+          "source": "        \"edupath:v25:roadmap-saved\", // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 532,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 533,
+          "source": "    ];"
+        },
+        {
+          "line": 534,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_tasks_v25.js",
+      "line": 594,
+      "source": "\"edupath:profile-updated\",",
+      "context": [
+        {
+          "line": 589,
+          "source": "    }"
+        },
+        {
+          "line": 590,
+          "source": ""
+        },
+        {
+          "line": 591,
+          "source": "    const events = ["
+        },
+        {
+          "line": 592,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 593,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 594,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 595,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 596,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 597,
+          "source": "    ];"
+        },
+        {
+          "line": 598,
+          "source": ""
+        },
+        {
+          "line": 599,
+          "source": "    for (const event of events) {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 404,
+      "source": "\"edupath:profile-updated\",onProfile",
+      "context": [
+        {
+          "line": 399,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 400,
+          "source": "        \"hashchange\",onRoute"
+        },
+        {
+          "line": 401,
+          "source": "    );"
+        },
+        {
+          "line": 402,
+          "source": ""
+        },
+        {
+          "line": 403,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 404,
+          "source": "        \"edupath:profile-updated\",onProfile"
+        },
+        {
+          "line": 405,
+          "source": "    );"
+        },
+        {
+          "line": 406,
+          "source": ""
+        },
+        {
+          "line": 407,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 408,
+          "source": "        \"edupath:v25:roadmap-generated\",schedule"
+        },
+        {
+          "line": 409,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 488,
+      "source": "\"edupath:profile-updated\",onProfile",
+      "context": [
+        {
+          "line": 483,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 484,
+          "source": "                    \"hashchange\",onRoute"
+        },
+        {
+          "line": 485,
+          "source": "                );"
+        },
+        {
+          "line": 486,
+          "source": ""
+        },
+        {
+          "line": 487,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 488,
+          "source": "                    \"edupath:profile-updated\",onProfile"
+        },
+        {
+          "line": 489,
+          "source": "                );"
+        },
+        {
+          "line": 490,
+          "source": ""
+        },
+        {
+          "line": 491,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 492,
+          "source": "                    \"edupath:v25:roadmap-generated\",schedule"
+        },
+        {
+          "line": 493,
+          "source": "                );"
+        }
+      ]
+    }
+  ],
+  "edupath:mm-roadmap-saved": [
+    {
+      "file": "js/eaut_multimajor_roadmap_bridge_v1.js",
+      "line": 189,
+      "source": "\"edupath:mm-roadmap-saved\",",
+      "context": [
+        {
+          "line": 184,
+          "source": "      throw error;"
+        },
+        {
+          "line": 185,
+          "source": "    }"
+        },
+        {
+          "line": 186,
+          "source": ""
+        },
+        {
+          "line": 187,
+          "source": "    decorate(record, host);"
+        },
+        {
+          "line": 188,
+          "source": "    window.dispatchEvent(new CustomEvent("
+        },
+        {
+          "line": 189,
+          "source": "      \"edupath:mm-roadmap-saved\","
+        },
+        {
+          "line": 190,
+          "source": "      { detail: { major, planId: newPlanId } }"
+        },
+        {
+          "line": 191,
+          "source": "    ));"
+        },
+        {
+          "line": 192,
+          "source": ""
+        },
+        {
+          "line": 193,
+          "source": "    return record;"
+        },
+        {
+          "line": 194,
+          "source": "  }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_ai_dashboard_v2348.js",
+      "line": 282,
+      "source": "\"edupath:mm-roadmap-saved\", renderStats",
+      "context": [
+        {
+          "line": 277,
+          "source": "    document.addEventListener("
+        },
+        {
+          "line": 278,
+          "source": "      \"edupath:progress-updated\", renderStats"
+        },
+        {
+          "line": 279,
+          "source": "    );"
+        },
+        {
+          "line": 280,
+          "source": ""
+        },
+        {
+          "line": 281,
+          "source": "    document.addEventListener("
+        },
+        {
+          "line": 282,
+          "source": "      \"edupath:mm-roadmap-saved\", renderStats"
+        },
+        {
+          "line": 283,
+          "source": "    );"
+        },
+        {
+          "line": 284,
+          "source": ""
+        },
+        {
+          "line": 285,
+          "source": "    window.addEventListener(\"hashchange\", () => {"
+        },
+        {
+          "line": 286,
+          "source": "      scheduleMount();"
+        },
+        {
+          "line": 287,
+          "source": "      renderStats();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_intelligent_analysis_v2352.js",
+      "line": 540,
+      "source": "\"edupath:mm-roadmap-saved\"",
+      "context": [
+        {
+          "line": 535,
+          "source": ""
+        },
+        {
+          "line": 536,
+          "source": "        ["
+        },
+        {
+          "line": 537,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 538,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 539,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 540,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 541,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 542,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 543,
+          "source": "        });"
+        },
+        {
+          "line": 544,
+          "source": ""
+        },
+        {
+          "line": 545,
+          "source": "        window.EduPathIntelligentAnalysisV2352 = {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_personalized_recommendations_v2353.js",
+      "line": 467,
+      "source": "\"edupath:mm-roadmap-saved\"",
+      "context": [
+        {
+          "line": 462,
+          "source": ""
+        },
+        {
+          "line": 463,
+          "source": "        ["
+        },
+        {
+          "line": 464,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 465,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 466,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 467,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 468,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 469,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 470,
+          "source": "        });"
+        },
+        {
+          "line": 471,
+          "source": ""
+        },
+        {
+          "line": 472,
+          "source": "        window.addEventListener(\"hashchange\", getResult);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_auto_analysis_v2353.js",
+      "line": 415,
+      "source": "\"edupath:mm-roadmap-saved\"",
+      "context": [
+        {
+          "line": 410,
+          "source": "        document.addEventListener(\"input\", handleInput);"
+        },
+        {
+          "line": 411,
+          "source": "        document.addEventListener(\"change\", handleInput);"
+        },
+        {
+          "line": 412,
+          "source": ""
+        },
+        {
+          "line": 413,
+          "source": "        const events = ["
+        },
+        {
+          "line": 414,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 415,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 416,
+          "source": "        ];"
+        },
+        {
+          "line": 417,
+          "source": ""
+        },
+        {
+          "line": 418,
+          "source": "        events.forEach(name => {"
+        },
+        {
+          "line": 419,
+          "source": "            document.addEventListener(name, handleProgress);"
+        },
+        {
+          "line": 420,
+          "source": "        });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_smart_tasks_v2353.js",
+      "line": 491,
+      "source": "\"edupath:mm-roadmap-saved\"",
+      "context": [
+        {
+          "line": 486,
+          "source": ""
+        },
+        {
+          "line": 487,
+          "source": "        const events = ["
+        },
+        {
+          "line": 488,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 489,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 490,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 491,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 492,
+          "source": "        ];"
+        },
+        {
+          "line": 493,
+          "source": ""
+        },
+        {
+          "line": 494,
+          "source": "        events.forEach(name => {"
+        },
+        {
+          "line": 495,
+          "source": "            document.addEventListener(name, schedule);"
+        },
+        {
+          "line": 496,
+          "source": "        });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_dashboard_v24.js",
+      "line": 332,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 327,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 328,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 329,
+          "source": "    );"
+        },
+        {
+          "line": 330,
+          "source": ""
+        },
+        {
+          "line": 331,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 332,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 333,
+          "source": "    );"
+        },
+        {
+          "line": 334,
+          "source": ""
+        },
+        {
+          "line": 335,
+          "source": "    W.addEventListener(\"hashchange\",refresh);"
+        },
+        {
+          "line": 336,
+          "source": "    W.addEventListener(\"pageshow\",refresh);"
+        },
+        {
+          "line": 337,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_dashboard_v24.js",
+      "line": 356,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 351,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 352,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 353,
+          "source": "            );"
+        },
+        {
+          "line": 354,
+          "source": ""
+        },
+        {
+          "line": 355,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 356,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 357,
+          "source": "            );"
+        },
+        {
+          "line": 358,
+          "source": ""
+        },
+        {
+          "line": 359,
+          "source": "            W.removeEventListener("
+        },
+        {
+          "line": 360,
+          "source": "                \"hashchange\",refresh"
+        },
+        {
+          "line": 361,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_timeline_v24.js",
+      "line": 391,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 386,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 387,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 388,
+          "source": "    );"
+        },
+        {
+          "line": 389,
+          "source": ""
+        },
+        {
+          "line": 390,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 391,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 392,
+          "source": "    );"
+        },
+        {
+          "line": 393,
+          "source": ""
+        },
+        {
+          "line": 394,
+          "source": "    W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 395,
+          "source": "    W.addEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 396,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_timeline_v24.js",
+      "line": 418,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 413,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 414,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 415,
+          "source": "            );"
+        },
+        {
+          "line": 416,
+          "source": ""
+        },
+        {
+          "line": 417,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 418,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 419,
+          "source": "            );"
+        },
+        {
+          "line": 420,
+          "source": ""
+        },
+        {
+          "line": 421,
+          "source": "            W.removeEventListener("
+        },
+        {
+          "line": 422,
+          "source": "                \"hashchange\",schedule"
+        },
+        {
+          "line": 423,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_task_filter_v24.js",
+      "line": 427,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 422,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 423,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 424,
+          "source": "    );"
+        },
+        {
+          "line": 425,
+          "source": ""
+        },
+        {
+          "line": 426,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 427,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 428,
+          "source": "    );"
+        },
+        {
+          "line": 429,
+          "source": ""
+        },
+        {
+          "line": 430,
+          "source": "    W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 431,
+          "source": "    W.addEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 432,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_task_filter_v24.js",
+      "line": 478,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 473,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 474,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 475,
+          "source": "            );"
+        },
+        {
+          "line": 476,
+          "source": ""
+        },
+        {
+          "line": 477,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 478,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 479,
+          "source": "            );"
+        },
+        {
+          "line": 480,
+          "source": ""
+        },
+        {
+          "line": 481,
+          "source": "            W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 482,
+          "source": "            W.removeEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 483,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_workspace_v24.js",
+      "line": 798,
+      "source": "D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);",
+      "context": [
+        {
+          "line": 793,
+          "source": "    W.addEventListener(\"resize\",schedule);"
+        },
+        {
+          "line": 794,
+          "source": "    W.addEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 795,
+          "source": "    W.addEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 796,
+          "source": ""
+        },
+        {
+          "line": 797,
+          "source": "    D.addEventListener(\"edupath:progress-updated\",schedule);"
+        },
+        {
+          "line": 798,
+          "source": "    D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "line": 799,
+          "source": ""
+        },
+        {
+          "line": 800,
+          "source": "    const watcher = setInterval(sync,1200);"
+        },
+        {
+          "line": 801,
+          "source": ""
+        },
+        {
+          "line": 802,
+          "source": "    W.EduPathPriorityTasksV24 = {"
+        },
+        {
+          "line": 803,
+          "source": "        version:\"24.05.C2\","
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_workspace_v24.js",
+      "line": 868,
+      "source": "D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);",
+      "context": [
+        {
+          "line": 863,
+          "source": "            W.removeEventListener(\"resize\",schedule);"
+        },
+        {
+          "line": 864,
+          "source": "            W.removeEventListener(\"hashchange\",schedule);"
+        },
+        {
+          "line": 865,
+          "source": "            W.removeEventListener(\"pageshow\",schedule);"
+        },
+        {
+          "line": 866,
+          "source": ""
+        },
+        {
+          "line": 867,
+          "source": "            D.removeEventListener(\"edupath:progress-updated\",schedule);"
+        },
+        {
+          "line": 868,
+          "source": "            D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+        },
+        {
+          "line": 869,
+          "source": ""
+        },
+        {
+          "line": 870,
+          "source": "            restorePaint();"
+        },
+        {
+          "line": 871,
+          "source": ""
+        },
+        {
+          "line": 872,
+          "source": "            panel.remove();"
+        },
+        {
+          "line": 873,
+          "source": "            sidebar.remove();"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_details_v24.js",
+      "line": 666,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 661,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 662,
+          "source": "        \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 663,
+          "source": "    );"
+        },
+        {
+          "line": 664,
+          "source": ""
+        },
+        {
+          "line": 665,
+          "source": "    D.addEventListener("
+        },
+        {
+          "line": 666,
+          "source": "        \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 667,
+          "source": "    );"
+        },
+        {
+          "line": 668,
+          "source": ""
+        },
+        {
+          "line": 669,
+          "source": "    const watcher = setInterval(sync,1500);"
+        },
+        {
+          "line": 670,
+          "source": ""
+        },
+        {
+          "line": 671,
+          "source": "    W.EduPathLearningDetailsV24 = {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_learning_details_v24.js",
+      "line": 721,
+      "source": "\"edupath:mm-roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 716,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 717,
+          "source": "                \"edupath:progress-updated\",schedule"
+        },
+        {
+          "line": 718,
+          "source": "            );"
+        },
+        {
+          "line": 719,
+          "source": ""
+        },
+        {
+          "line": 720,
+          "source": "            D.removeEventListener("
+        },
+        {
+          "line": 721,
+          "source": "                \"edupath:mm-roadmap-saved\",schedule"
+        },
+        {
+          "line": 722,
+          "source": "            );"
+        },
+        {
+          "line": 723,
+          "source": ""
+        },
+        {
+          "line": 724,
+          "source": "            restoreTheme();"
+        },
+        {
+          "line": 725,
+          "source": "            removeDetails();"
+        },
+        {
+          "line": 726,
+          "source": "            expanded.clear();"
+        }
+      ]
+    }
+  ],
+  "edupath:major-selected": [
+    {
+      "file": "js/eaut_unified_major_selector_v2.js",
+      "line": 118,
+      "source": "new CustomEvent(\"edupath:major-selected\", {",
+      "context": [
+        {
+          "line": 113,
+          "source": "    sessionStorage.setItem(key, major);"
+        },
+        {
+          "line": 114,
+          "source": ""
+        },
+        {
+          "line": 115,
+          "source": "    render();"
+        },
+        {
+          "line": 116,
+          "source": ""
+        },
+        {
+          "line": 117,
+          "source": "    window.dispatchEvent("
+        },
+        {
+          "line": 118,
+          "source": "      new CustomEvent(\"edupath:major-selected\", {"
+        },
+        {
+          "line": 119,
+          "source": "        detail: {"
+        },
+        {
+          "line": 120,
+          "source": "          major: record.major,"
+        },
+        {
+          "line": 121,
+          "source": "          type: record.type,"
+        },
+        {
+          "line": 122,
+          "source": "          planId: record.planId"
+        },
+        {
+          "line": 123,
+          "source": "        }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_multimajor_controller_v2.js",
+      "line": 293,
+      "source": "window.addEventListener(\"edupath:major-selected\", schedule);",
+      "context": [
+        {
+          "line": 288,
+          "source": "    schedule"
+        },
+        {
+          "line": 289,
+          "source": "  };"
+        },
+        {
+          "line": 290,
+          "source": ""
+        },
+        {
+          "line": 291,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 292,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 293,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 294,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 295,
+          "source": ""
+        },
+        {
+          "line": 296,
+          "source": "  document.addEventListener(\"visibilitychange\", () => {"
+        },
+        {
+          "line": 297,
+          "source": "    if (!document.hidden) schedule();"
+        },
+        {
+          "line": 298,
+          "source": "  });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_progress_sync_v21.js",
+      "line": 206,
+      "source": "\"edupath:major-selected\",",
+      "context": [
+        {
+          "line": 201,
+          "source": "    \"edupath:roadmap-updated\","
+        },
+        {
+          "line": 202,
+          "source": "    schedule"
+        },
+        {
+          "line": 203,
+          "source": "  );"
+        },
+        {
+          "line": 204,
+          "source": ""
+        },
+        {
+          "line": 205,
+          "source": "  window.addEventListener("
+        },
+        {
+          "line": 206,
+          "source": "    \"edupath:major-selected\","
+        },
+        {
+          "line": 207,
+          "source": "    () => {"
+        },
+        {
+          "line": 208,
+          "source": "      if (location.hash === \"#roadmap\") {"
+        },
+        {
+          "line": 209,
+          "source": "        schedule();"
+        },
+        {
+          "line": 210,
+          "source": "      }"
+        },
+        {
+          "line": 211,
+          "source": "    }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+      "line": 406,
+      "source": "window.addEventListener(\"edupath:major-selected\", schedule);",
+      "context": [
+        {
+          "line": 401,
+          "source": "    if (!document.hidden) schedule();"
+        },
+        {
+          "line": 402,
+          "source": "  });"
+        },
+        {
+          "line": 403,
+          "source": ""
+        },
+        {
+          "line": 404,
+          "source": "  window.addEventListener(\"focus\", schedule);"
+        },
+        {
+          "line": 405,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 406,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 407,
+          "source": "  window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+        },
+        {
+          "line": 408,
+          "source": ""
+        },
+        {
+          "line": 409,
+          "source": "  if (document.readyState === \"loading\") {"
+        },
+        {
+          "line": 410,
+          "source": "    document.addEventListener(\"DOMContentLoaded\", schedule);"
+        },
+        {
+          "line": 411,
+          "source": "  } else {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_legacy_roadmap_stats_v14.js",
+      "line": 262,
+      "source": "window.addEventListener(\"edupath:major-selected\", schedule);",
+      "context": [
+        {
+          "line": 257,
+          "source": "  }"
+        },
+        {
+          "line": 258,
+          "source": ""
+        },
+        {
+          "line": 259,
+          "source": "  window.addEventListener(\"hashchange\", schedule);"
+        },
+        {
+          "line": 260,
+          "source": "  window.addEventListener(\"pageshow\", schedule);"
+        },
+        {
+          "line": 261,
+          "source": "  window.addEventListener(\"focus\", schedule);"
+        },
+        {
+          "line": 262,
+          "source": "  window.addEventListener(\"edupath:major-selected\", schedule);"
+        },
+        {
+          "line": 263,
+          "source": "  window.addEventListener(\"edupath:roadmap-updated\", schedule);"
+        },
+        {
+          "line": 264,
+          "source": "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+        },
+        {
+          "line": 265,
+          "source": ""
+        },
+        {
+          "line": 266,
+          "source": "  window.addEventListener(\"storage\", event => {"
+        },
+        {
+          "line": 267,
+          "source": "    if ("
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_thermal_live_sync_v16.js",
+      "line": 168,
+      "source": "\"edupath:major-selected\",",
+      "context": [
+        {
+          "line": 163,
+          "source": ""
+        },
+        {
+          "line": 164,
+          "source": "  ["
+        },
+        {
+          "line": 165,
+          "source": "    \"hashchange\","
+        },
+        {
+          "line": 166,
+          "source": "    \"pageshow\","
+        },
+        {
+          "line": 167,
+          "source": "    \"focus\","
+        },
+        {
+          "line": 168,
+          "source": "    \"edupath:major-selected\","
+        },
+        {
+          "line": 169,
+          "source": "    \"edupath:roadmap-updated\","
+        },
+        {
+          "line": 170,
+          "source": "    \"edupath:progress-updated\""
+        },
+        {
+          "line": 171,
+          "source": "  ].forEach(name =>"
+        },
+        {
+          "line": 172,
+          "source": "    window.addEventListener(name, schedule)"
+        },
+        {
+          "line": 173,
+          "source": "  );"
+        }
+      ]
+    }
+  ],
+  "edupath:skill-analysis-updated": [
+    {
+      "file": "js/eaut_skill_analytics_v2351.js",
+      "line": 381,
+      "source": "new CustomEvent(\"edupath:skill-analysis-updated\", {",
+      "context": [
+        {
+          "line": 376,
+          "source": "                \"Đã phân tích \" + answered.length +"
+        },
+        {
+          "line": 377,
+          "source": "                \" kỹ năng - \" +"
+        },
+        {
+          "line": 378,
+          "source": "                selector.selectedOptions[0].textContent;"
+        },
+        {
+          "line": 379,
+          "source": ""
+        },
+        {
+          "line": 380,
+          "source": "            document.dispatchEvent("
+        },
+        {
+          "line": 381,
+          "source": "                new CustomEvent(\"edupath:skill-analysis-updated\", {"
+        },
+        {
+          "line": 382,
+          "source": "                    detail: { major: result.major }"
+        },
+        {
+          "line": 383,
+          "source": "                })"
+        },
+        {
+          "line": 384,
+          "source": "            );"
+        },
+        {
+          "line": 385,
+          "source": ""
+        },
+        {
+          "line": 386,
+          "source": "            return result;"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_intelligent_analysis_v2352.js",
+      "line": 537,
+      "source": "\"edupath:skill-analysis-updated\",",
+      "context": [
+        {
+          "line": 532,
+          "source": "                invalidate();"
+        },
+        {
+          "line": 533,
+          "source": "            }"
+        },
+        {
+          "line": 534,
+          "source": "        });"
+        },
+        {
+          "line": 535,
+          "source": ""
+        },
+        {
+          "line": 536,
+          "source": "        ["
+        },
+        {
+          "line": 537,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 538,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 539,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 540,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 541,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 542,
+          "source": "            document.addEventListener(name, invalidate);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_personalized_recommendations_v2353.js",
+      "line": 464,
+      "source": "\"edupath:skill-analysis-updated\",",
+      "context": [
+        {
+          "line": 459,
+          "source": ""
+        },
+        {
+          "line": 460,
+          "source": "        document.addEventListener(\"input\", handleInput);"
+        },
+        {
+          "line": 461,
+          "source": "        document.addEventListener(\"change\", handleInput);"
+        },
+        {
+          "line": 462,
+          "source": ""
+        },
+        {
+          "line": 463,
+          "source": "        ["
+        },
+        {
+          "line": 464,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 465,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 466,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 467,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 468,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 469,
+          "source": "            document.addEventListener(name, invalidate);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_smart_tasks_v2353.js",
+      "line": 488,
+      "source": "\"edupath:skill-analysis-updated\",",
+      "context": [
+        {
+          "line": 483,
+          "source": "                refresh();"
+        },
+        {
+          "line": 484,
+          "source": "            }, 850);"
+        },
+        {
+          "line": 485,
+          "source": "        }"
+        },
+        {
+          "line": 486,
+          "source": ""
+        },
+        {
+          "line": 487,
+          "source": "        const events = ["
+        },
+        {
+          "line": 488,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 489,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 490,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 491,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 492,
+          "source": "        ];"
+        },
+        {
+          "line": 493,
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "edupath:skill-analysis-invalidated": [
+    {
+      "file": "js/eaut_skill_analytics_v2351.js",
+      "line": 397,
+      "source": "new CustomEvent(\"edupath:skill-analysis-invalidated\")",
+      "context": [
+        {
+          "line": 392,
+          "source": ""
+        },
+        {
+          "line": 393,
+          "source": "            status.textContent ="
+        },
+        {
+          "line": 394,
+          "source": "                \"Dữ liệu đã thay đổi. Hãy phân tích lại.\";"
+        },
+        {
+          "line": 395,
+          "source": ""
+        },
+        {
+          "line": 396,
+          "source": "            document.dispatchEvent("
+        },
+        {
+          "line": 397,
+          "source": "                new CustomEvent(\"edupath:skill-analysis-invalidated\")"
+        },
+        {
+          "line": 398,
+          "source": "            );"
+        },
+        {
+          "line": 399,
+          "source": "        }"
+        },
+        {
+          "line": 400,
+          "source": ""
+        },
+        {
+          "line": 401,
+          "source": "        button.addEventListener(\"click\", analyze);"
+        },
+        {
+          "line": 402,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_intelligent_analysis_v2352.js",
+      "line": 538,
+      "source": "\"edupath:skill-analysis-invalidated\",",
+      "context": [
+        {
+          "line": 533,
+          "source": "            }"
+        },
+        {
+          "line": 534,
+          "source": "        });"
+        },
+        {
+          "line": 535,
+          "source": ""
+        },
+        {
+          "line": 536,
+          "source": "        ["
+        },
+        {
+          "line": 537,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 538,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 539,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 540,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 541,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 542,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 543,
+          "source": "        });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_personalized_recommendations_v2353.js",
+      "line": 465,
+      "source": "\"edupath:skill-analysis-invalidated\",",
+      "context": [
+        {
+          "line": 460,
+          "source": "        document.addEventListener(\"input\", handleInput);"
+        },
+        {
+          "line": 461,
+          "source": "        document.addEventListener(\"change\", handleInput);"
+        },
+        {
+          "line": 462,
+          "source": ""
+        },
+        {
+          "line": 463,
+          "source": "        ["
+        },
+        {
+          "line": 464,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 465,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 466,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 467,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 468,
+          "source": "        ].forEach(name => {"
+        },
+        {
+          "line": 469,
+          "source": "            document.addEventListener(name, invalidate);"
+        },
+        {
+          "line": 470,
+          "source": "        });"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_smart_tasks_v2353.js",
+      "line": 489,
+      "source": "\"edupath:skill-analysis-invalidated\",",
+      "context": [
+        {
+          "line": 484,
+          "source": "            }, 850);"
+        },
+        {
+          "line": 485,
+          "source": "        }"
+        },
+        {
+          "line": 486,
+          "source": ""
+        },
+        {
+          "line": 487,
+          "source": "        const events = ["
+        },
+        {
+          "line": 488,
+          "source": "            \"edupath:skill-analysis-updated\","
+        },
+        {
+          "line": 489,
+          "source": "            \"edupath:skill-analysis-invalidated\","
+        },
+        {
+          "line": 490,
+          "source": "            \"edupath:progress-updated\","
+        },
+        {
+          "line": 491,
+          "source": "            \"edupath:mm-roadmap-saved\""
+        },
+        {
+          "line": 492,
+          "source": "        ];"
+        },
+        {
+          "line": 493,
+          "source": ""
+        },
+        {
+          "line": 494,
+          "source": "        events.forEach(name => {"
+        }
+      ]
+    }
+  ],
+  "edupath:v25:roadmap-generated": [
+    {
+      "file": "js/eaut_roadmap_controller_v25.js",
+      "line": 208,
+      "source": "\"edupath:v25:roadmap-generated\",",
+      "context": [
+        {
+          "line": 203,
+          "source": "                StudentDataSaved: false"
+        },
+        {
+          "line": 204,
+          "source": "            };"
+        },
+        {
+          "line": 205,
+          "source": ""
+        },
+        {
+          "line": 206,
+          "source": "            // EP_ROADMAP_PAGE_EVENT_V25_BEGIN"
+        },
+        {
+          "line": 207,
+          "source": "            window.dispatchEvent(new CustomEvent("
+        },
+        {
+          "line": 208,
+          "source": "                \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 209,
+          "source": "                {"
+        },
+        {
+          "line": 210,
+          "source": "                    detail: {"
+        },
+        {
+          "line": 211,
+          "source": "                        fingerprint: plan.roadmap_fingerprint"
+        },
+        {
+          "line": 212,
+          "source": "                    }"
+        },
+        {
+          "line": 213,
+          "source": "                }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_page_v25.js",
+      "line": 7,
+      "source": "const EVENT = \"edupath:v25:roadmap-generated\";",
+      "context": [
+        {
+          "line": 2,
+          "source": "(() => {"
+        },
+        {
+          "line": 3,
+          "source": "    \"use strict\";"
+        },
+        {
+          "line": 4,
+          "source": ""
+        },
+        {
+          "line": 5,
+          "source": "    const VERSION = \"25.02.G.5.E4\";"
+        },
+        {
+          "line": 6,
+          "source": ""
+        },
+        {
+          "line": 7,
+          "source": "    const EVENT = \"edupath:v25:roadmap-generated\";"
+        },
+        {
+          "line": 8,
+          "source": ""
+        },
+        {
+          "line": 9,
+          "source": "    const ANCHOR_ID = \"epRoadmapPageAnchorV25\";"
+        },
+        {
+          "line": 10,
+          "source": ""
+        },
+        {
+          "line": 11,
+          "source": "    const PANEL_ID = \"epRoadmapRendererV25\";"
+        },
+        {
+          "line": 12,
+          "source": ""
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_store_v25.js",
+      "line": 779,
+      "source": "\"edupath:v25:roadmap-generated\",",
+      "context": [
+        {
+          "line": 774,
+          "source": ""
+        },
+        {
+          "line": 775,
+          "source": "        saveRevision.invalidate(\"ROUTE\");"
+        },
+        {
+          "line": 776,
+          "source": "    });"
+        },
+        {
+          "line": 777,
+          "source": ""
+        },
+        {
+          "line": 778,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 779,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 780,
+          "source": "        () => {"
+        },
+        {
+          "line": 781,
+          "source": ""
+        },
+        {
+          "line": 782,
+          "source": "            protectionStats.PreviewChanges++;"
+        },
+        {
+          "line": 783,
+          "source": ""
+        },
+        {
+          "line": 784,
+          "source": "            saveRevision.invalidate(\"PREVIEW\");"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_tasks_v25.js",
+      "line": 530,
+      "source": "\"edupath:v25:roadmap-generated\",",
+      "context": [
+        {
+          "line": 525,
+          "source": ""
+        },
+        {
+          "line": 526,
+          "source": "    const events = ["
+        },
+        {
+          "line": 527,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 528,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 529,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 530,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 531,
+          "source": "        \"edupath:v25:roadmap-saved\", // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 532,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 533,
+          "source": "    ];"
+        },
+        {
+          "line": 534,
+          "source": ""
+        },
+        {
+          "line": 535,
+          "source": "    for (const event of events) {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_tasks_v25.js",
+      "line": 595,
+      "source": "\"edupath:v25:roadmap-generated\",",
+      "context": [
+        {
+          "line": 590,
+          "source": ""
+        },
+        {
+          "line": 591,
+          "source": "    const events = ["
+        },
+        {
+          "line": 592,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 593,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 594,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 595,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 596,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 597,
+          "source": "    ];"
+        },
+        {
+          "line": 598,
+          "source": ""
+        },
+        {
+          "line": 599,
+          "source": "    for (const event of events) {"
+        },
+        {
+          "line": 600,
+          "source": "        window.addEventListener(event,schedule);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 408,
+      "source": "\"edupath:v25:roadmap-generated\",schedule",
+      "context": [
+        {
+          "line": 403,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 404,
+          "source": "        \"edupath:profile-updated\",onProfile"
+        },
+        {
+          "line": 405,
+          "source": "    );"
+        },
+        {
+          "line": 406,
+          "source": ""
+        },
+        {
+          "line": 407,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 408,
+          "source": "        \"edupath:v25:roadmap-generated\",schedule"
+        },
+        {
+          "line": 409,
+          "source": "    );"
+        },
+        {
+          "line": 410,
+          "source": ""
+        },
+        {
+          "line": 411,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 412,
+          "source": "        \"storage\",onStorage"
+        },
+        {
+          "line": 413,
+          "source": "    );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 492,
+      "source": "\"edupath:v25:roadmap-generated\",schedule",
+      "context": [
+        {
+          "line": 487,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 488,
+          "source": "                    \"edupath:profile-updated\",onProfile"
+        },
+        {
+          "line": 489,
+          "source": "                );"
+        },
+        {
+          "line": 490,
+          "source": ""
+        },
+        {
+          "line": 491,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 492,
+          "source": "                    \"edupath:v25:roadmap-generated\",schedule"
+        },
+        {
+          "line": 493,
+          "source": "                );"
+        },
+        {
+          "line": 494,
+          "source": ""
+        },
+        {
+          "line": 495,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 496,
+          "source": "                    \"storage\",onStorage"
+        },
+        {
+          "line": 497,
+          "source": "                );"
+        }
+      ]
+    }
+  ],
+  "edupath:v25:roadmap-saved": [
+    {
+      "file": "js/eaut_roadmap_page_v25.js",
+      "line": 308,
+      "source": "\"edupath:v25:roadmap-saved\", schedule",
+      "context": [
+        {
+          "line": 303,
+          "source": ""
+        },
+        {
+          "line": 304,
+          "source": "    window.addEventListener(EVENT, capture);"
+        },
+        {
+          "line": 305,
+          "source": ""
+        },
+        {
+          "line": 306,
+          "source": "    // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 307,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 308,
+          "source": "        \"edupath:v25:roadmap-saved\", schedule"
+        },
+        {
+          "line": 309,
+          "source": "    );"
+        },
+        {
+          "line": 310,
+          "source": ""
+        },
+        {
+          "line": 311,
+          "source": "    window.addEventListener(\"hashchange\", onRoute);"
+        },
+        {
+          "line": 312,
+          "source": ""
+        },
+        {
+          "line": 313,
+          "source": "    window.addEventListener(\"storage\", schedule);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_page_v25.js",
+      "line": 363,
+      "source": "\"edupath:v25:roadmap-saved\", schedule",
+      "context": [
+        {
+          "line": 358,
+          "source": "            clearInterval(timer);"
+        },
+        {
+          "line": 359,
+          "source": ""
+        },
+        {
+          "line": 360,
+          "source": "            window.removeEventListener(EVENT, capture);"
+        },
+        {
+          "line": 361,
+          "source": ""
+        },
+        {
+          "line": 362,
+          "source": "            window.removeEventListener("
+        },
+        {
+          "line": 363,
+          "source": "                \"edupath:v25:roadmap-saved\", schedule"
+        },
+        {
+          "line": 364,
+          "source": "            );"
+        },
+        {
+          "line": 365,
+          "source": ""
+        },
+        {
+          "line": 366,
+          "source": "            window.removeEventListener("
+        },
+        {
+          "line": 367,
+          "source": "                \"hashchange\", onRoute"
+        },
+        {
+          "line": 368,
+          "source": "            );"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_store_v25.js",
+      "line": 990,
+      "source": "\"edupath:v25:roadmap-saved\"",
+      "context": [
+        {
+          "line": 985,
+          "source": ""
+        },
+        {
+          "line": 986,
+          "source": "            if (result.changed) saveCount++;"
+        },
+        {
+          "line": 987,
+          "source": ""
+        },
+        {
+          "line": 988,
+          "source": "            // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 989,
+          "source": "            window.dispatchEvent(new CustomEvent("
+        },
+        {
+          "line": 990,
+          "source": "                \"edupath:v25:roadmap-saved\""
+        },
+        {
+          "line": 991,
+          "source": "            ));"
+        },
+        {
+          "line": 992,
+          "source": ""
+        },
+        {
+          "line": 993,
+          "source": "            return result;"
+        },
+        {
+          "line": 994,
+          "source": ""
+        },
+        {
+          "line": 995,
+          "source": "        } finally {"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_tasks_v25.js",
+      "line": 531,
+      "source": "\"edupath:v25:roadmap-saved\", // EP_PERSONAL_FIX01C1",
+      "context": [
+        {
+          "line": 526,
+          "source": "    const events = ["
+        },
+        {
+          "line": 527,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 528,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 529,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 530,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 531,
+          "source": "        \"edupath:v25:roadmap-saved\", // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 532,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 533,
+          "source": "    ];"
+        },
+        {
+          "line": 534,
+          "source": ""
+        },
+        {
+          "line": 535,
+          "source": "    for (const event of events) {"
+        },
+        {
+          "line": 536,
+          "source": "        window.addEventListener(event,schedule);"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 417,
+      "source": "\"edupath:v25:roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 412,
+          "source": "        \"storage\",onStorage"
+        },
+        {
+          "line": 413,
+          "source": "    );"
+        },
+        {
+          "line": 414,
+          "source": ""
+        },
+        {
+          "line": 415,
+          "source": "    // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 416,
+          "source": "    window.addEventListener("
+        },
+        {
+          "line": 417,
+          "source": "        \"edupath:v25:roadmap-saved\",schedule"
+        },
+        {
+          "line": 418,
+          "source": "    );"
+        },
+        {
+          "line": 419,
+          "source": ""
+        },
+        {
+          "line": 420,
+          "source": "    const timer = setInterval(schedule,500);"
+        },
+        {
+          "line": 421,
+          "source": ""
+        },
+        {
+          "line": 422,
+          "source": "    window.EduPathRoadmapRestoreV25 ="
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_restore_v25.js",
+      "line": 480,
+      "source": "\"edupath:v25:roadmap-saved\",schedule",
+      "context": [
+        {
+          "line": 475,
+          "source": "                observer.disconnect();"
+        },
+        {
+          "line": 476,
+          "source": ""
+        },
+        {
+          "line": 477,
+          "source": "                clearInterval(timer);"
+        },
+        {
+          "line": 478,
+          "source": ""
+        },
+        {
+          "line": 479,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 480,
+          "source": "                    \"edupath:v25:roadmap-saved\",schedule"
+        },
+        {
+          "line": 481,
+          "source": "                );"
+        },
+        {
+          "line": 482,
+          "source": ""
+        },
+        {
+          "line": 483,
+          "source": "                window.removeEventListener("
+        },
+        {
+          "line": 484,
+          "source": "                    \"hashchange\",onRoute"
+        },
+        {
+          "line": 485,
+          "source": "                );"
+        }
+      ]
+    }
+  ],
+  "edupath:v25:progress-updated": [
+    {
+      "file": "js/eaut_progress_writer_v25.js",
+      "line": 424,
+      "source": "\"edupath:v25:progress-updated\",",
+      "context": [
+        {
+          "line": 419,
+          "source": ""
+        },
+        {
+          "line": 420,
+          "source": "        if (result?.changed) {"
+        },
+        {
+          "line": 421,
+          "source": ""
+        },
+        {
+          "line": 422,
+          "source": "            window.dispatchEvent("
+        },
+        {
+          "line": 423,
+          "source": "                new CustomEvent("
+        },
+        {
+          "line": 424,
+          "source": "                    \"edupath:v25:progress-updated\","
+        },
+        {
+          "line": 425,
+          "source": "                    {"
+        },
+        {
+          "line": 426,
+          "source": "                        detail:{"
+        },
+        {
+          "line": 427,
+          "source": "                            planId:binding.scope.PlanId,"
+        },
+        {
+          "line": 428,
+          "source": "                            taskUid:binding.taskUid,"
+        },
+        {
+          "line": 429,
+          "source": "                            completed:result.completed"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_roadmap_tasks_v25.js",
+      "line": 532,
+      "source": "\"edupath:v25:progress-updated\"",
+      "context": [
+        {
+          "line": 527,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 528,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 529,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 530,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 531,
+          "source": "        \"edupath:v25:roadmap-saved\", // EP_PERSONAL_FIX01C1"
+        },
+        {
+          "line": 532,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 533,
+          "source": "    ];"
+        },
+        {
+          "line": 534,
+          "source": ""
+        },
+        {
+          "line": 535,
+          "source": "    for (const event of events) {"
+        },
+        {
+          "line": 536,
+          "source": "        window.addEventListener(event,schedule);"
+        },
+        {
+          "line": 537,
+          "source": "    }"
+        }
+      ]
+    },
+    {
+      "file": "js/eaut_progress_tasks_v25.js",
+      "line": 596,
+      "source": "\"edupath:v25:progress-updated\"",
+      "context": [
+        {
+          "line": 591,
+          "source": "    const events = ["
+        },
+        {
+          "line": 592,
+          "source": "        \"hashchange\","
+        },
+        {
+          "line": 593,
+          "source": "        \"storage\","
+        },
+        {
+          "line": 594,
+          "source": "        \"edupath:profile-updated\","
+        },
+        {
+          "line": 595,
+          "source": "        \"edupath:v25:roadmap-generated\","
+        },
+        {
+          "line": 596,
+          "source": "        \"edupath:v25:progress-updated\""
+        },
+        {
+          "line": 597,
+          "source": "    ];"
+        },
+        {
+          "line": 598,
+          "source": ""
+        },
+        {
+          "line": 599,
+          "source": "    for (const event of events) {"
+        },
+        {
+          "line": 600,
+          "source": "        window.addEventListener(event,schedule);"
+        },
+        {
+          "line": 601,
+          "source": "    }"
+        }
+      ]
+    }
+  ]
+}

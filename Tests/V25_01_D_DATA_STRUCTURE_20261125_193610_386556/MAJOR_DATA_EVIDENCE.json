@@ -1,0 +1,526 @@
+[
+  {
+    "MajorId": "ACCOUNTING",
+    "File": "01_Data/config/eaut_accounting_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "File": "01_Data/config/eaut_accounting_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "AUTO",
+    "File": "01_Data/config/eaut_auto_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "AUTO",
+    "File": "01_Data/config/eaut_auto_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "BANKING",
+    "File": "01_Data/config/eaut_banking_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "BANKING",
+    "File": "01_Data/config/eaut_banking_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "BUSINESS",
+    "File": "01_Data/config/eaut_business_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "BUSINESS",
+    "File": "01_Data/config/eaut_business_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "CIVIL",
+    "File": "01_Data/config/eaut_civil_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "CIVIL",
+    "File": "01_Data/config/eaut_civil_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "CONTROL",
+    "File": "01_Data/config/eaut_control_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "CONTROL",
+    "File": "01_Data/config/eaut_control_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "File": "01_Data/config/eaut_electric_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "File": "01_Data/config/eaut_electric_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "ENGLISH",
+    "File": "01_Data/config/eaut_english_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "ENGLISH",
+    "File": "01_Data/config/eaut_english_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "File": "01_Data/config/eaut_food_business_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "File": "01_Data/config/eaut_food_business_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "File": "01_Data/config/eaut_food_nutrition_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "File": "01_Data/config/eaut_food_nutrition_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "FOOD",
+    "File": "01_Data/config/eaut_food_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "FOOD",
+    "File": "01_Data/config/eaut_food_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "HOTEL",
+    "File": "01_Data/config/eaut_hotel_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "HOTEL",
+    "File": "01_Data/config/eaut_hotel_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_goal_mapping.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "GOAL_MAPPING"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_goal_mapping.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "GOAL_MAPPING"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_learning_assessments.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_learning_assessments.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_roadmaps_4_8_12.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_roadmaps_4_8_12.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "LAW",
+    "File": "01_Data/config/eaut_law_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "LAW",
+    "File": "01_Data/config/eaut_law_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "MARKETING",
+    "File": "01_Data/config/eaut_marketing_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "MARKETING",
+    "File": "01_Data/config/eaut_marketing_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "MECH",
+    "File": "01_Data/config/eaut_mech_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "MECH",
+    "File": "01_Data/config/eaut_mech_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "NURSING",
+    "File": "01_Data/config/eaut_nursing_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "NURSING",
+    "File": "01_Data/config/eaut_nursing_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "PHARMACY",
+    "File": "01_Data/config/eaut_pharmacy_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "PHARMACY",
+    "File": "01_Data/config/eaut_pharmacy_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "SKILLS",
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS",
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_goal_mapping.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "GOAL_MAPPING"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_goal_mapping.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "GOAL_MAPPING"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_learning_assessments.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_learning_assessments.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_roadmap_templates.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_roadmap_templates.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_roadmaps_4_8_12.json",
+    "Method": "EXPLICIT_FIELD",
+    "Location": "$.major_id",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_roadmaps_4_8_12.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ROADMAP"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "TOURISM",
+    "File": "01_Data/config/eaut_tourism_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "TOURISM",
+    "File": "01_Data/config/eaut_tourism_skill_rules.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "SKILLS"
+    ]
+  },
+  {
+    "MajorId": "IT",
+    "File": "07_Frontend/data/eaut_it_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "07_Frontend/data/eaut_thermal_questions.json",
+    "Method": "FILENAME_CANDIDATE",
+    "Location": "",
+    "Categories": [
+      "ASSESSMENT"
+    ]
+  }
+]

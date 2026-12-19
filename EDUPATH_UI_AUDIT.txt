@@ -1,0 +1,2540 @@
+===== EDUPATH UI AUDIT =====
+Root: D:\EduPath_AI
+Files found: 267
+
+===== FILE LIST =====
+D:\EduPath_AI\07_Frontend\dashboard.html
+D:\EduPath_AI\07_Frontend\eaut.html
+D:\EduPath_AI\07_Frontend\eaut_backup_20261101_165132.html
+D:\EduPath_AI\07_Frontend\eaut_before_api_20261101_165520.html
+D:\EduPath_AI\07_Frontend\eaut_before_utf8_fix_20261101_165247.html
+D:\EduPath_AI\07_Frontend\eaut_before_vi_fix_20261101_165636.html
+D:\EduPath_AI\07_Frontend\home.html
+D:\EduPath_AI\07_Frontend\index.html
+D:\EduPath_AI\07_Frontend\risk.html
+D:\EduPath_AI\07_Frontend\css\eaut.css
+D:\EduPath_AI\07_Frontend\css\eaut_before_progress_ui_20261102_011109.css
+D:\EduPath_AI\07_Frontend\css\eaut_buttons_v32.css
+D:\EduPath_AI\07_Frontend\css\eaut_dark_mode_fix.css
+D:\EduPath_AI\07_Frontend\css\eaut_dark_refinement_v31.css
+D:\EduPath_AI\07_Frontend\css\eaut_minimal_purple.css
+D:\EduPath_AI\07_Frontend\css\eaut_personal_dashboard.css
+D:\EduPath_AI\07_Frontend\css\eaut_roadmap_timeline.css
+D:\EduPath_AI\07_Frontend\css\eaut_roadmap_visual_v3.css
+D:\EduPath_AI\07_Frontend\css\eaut_ui_unified_v2.css
+D:\EduPath_AI\07_Frontend\css\home.css
+D:\EduPath_AI\07_Frontend\css\ios_navigation.css
+D:\EduPath_AI\07_Frontend\css\ios_theme.css
+D:\EduPath_AI\07_Frontend\css\risk.css
+D:\EduPath_AI\07_Frontend\css\risk_form.css
+D:\EduPath_AI\07_Frontend\css\style.css
+D:\EduPath_AI\07_Frontend\js\academic.js
+D:\EduPath_AI\07_Frontend\js\academic_cluster_chart.js
+D:\EduPath_AI\07_Frontend\js\academic_cluster_explanation.js
+D:\EduPath_AI\07_Frontend\js\academic_form.js
+D:\EduPath_AI\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\07_Frontend\js\academic_risk_explanation.js
+D:\EduPath_AI\07_Frontend\js\app.js
+D:\EduPath_AI\07_Frontend\js\eaut.js
+D:\EduPath_AI\07_Frontend\js\eaut_academic_integration.js
+D:\EduPath_AI\07_Frontend\js\eaut_academic_student_form.js
+D:\EduPath_AI\07_Frontend\js\eaut_backup_20261031_211245.js
+D:\EduPath_AI\07_Frontend\js\eaut_dashboard_controller.js
+D:\EduPath_AI\07_Frontend\js\eaut_dashboard_ui.js
+D:\EduPath_AI\07_Frontend\js\eaut_form.js
+D:\EduPath_AI\07_Frontend\js\eaut_form_before_api_20261101_165520.js
+D:\EduPath_AI\07_Frontend\js\eaut_form_before_overall_progress_20261102_010351.js
+D:\EduPath_AI\07_Frontend\js\eaut_form_before_utf8_fix_20261101_165247.js
+D:\EduPath_AI\07_Frontend\js\eaut_form_before_vi_fix_20261101_165636.js
+D:\EduPath_AI\07_Frontend\js\eaut_form_before_week_progress_20261102_010140.js
+D:\EduPath_AI\07_Frontend\js\eaut_it_form.js
+D:\EduPath_AI\07_Frontend\js\eaut_profile_controller.js
+D:\EduPath_AI\07_Frontend\js\eaut_profile_ui.js
+D:\EduPath_AI\07_Frontend\js\eaut_profile_update.js
+D:\EduPath_AI\07_Frontend\js\eaut_profile_update_controller.js
+D:\EduPath_AI\07_Frontend\js\eaut_progress.js
+D:\EduPath_AI\07_Frontend\js\eaut_progress_summary.js
+D:\EduPath_AI\07_Frontend\js\eaut_roadmap_progress_sync.js
+D:\EduPath_AI\07_Frontend\js\eaut_roadmap_store.js
+D:\EduPath_AI\07_Frontend\js\eaut_roadmap_timeline.js
+D:\EduPath_AI\07_Frontend\js\eaut_roadmap_timeline_auto.js
+D:\EduPath_AI\07_Frontend\js\eaut_spa_navigation.js
+D:\EduPath_AI\07_Frontend\js\eaut_student_profile.js
+D:\EduPath_AI\07_Frontend\js\eaut_theme.js
+D:\EduPath_AI\07_Frontend\js\risk_form.js
+D:\EduPath_AI\07_Frontend\js\risk_labels_vi.js
+D:\EduPath_AI\07_Frontend\js\risk_page.js
+D:\EduPath_AI\07_Frontend\js\skill_explanation.js
+D:\EduPath_AI\07_Frontend_V1_Backup\index.html
+D:\EduPath_AI\07_Frontend_V1_Backup\css\style.css
+D:\EduPath_AI\07_Frontend_V1_Backup\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\dashboard.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\dashboard.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\dashboard.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\risk.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\risk.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\risk_page.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\skill_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\dashboard.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\home.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\index.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\risk.html
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\home.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\ios_navigation.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\ios_theme.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\risk.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\risk_form.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\style.css
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_cluster_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_cluster_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_risk_chart.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_risk_explanation.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\app.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\risk_form.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\risk_page.js
+D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\skill_explanation.js
+
+===== HTML REFERENCES =====
+
+FILE: D:\EduPath_AI\07_Frontend\dashboard.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="index.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\eaut.html
+Line 8: <link rel="stylesheet" href="css/eaut.css">
+Line 9: <link rel="stylesheet" href="css/eaut_personal_dashboard.css">
+Line 10: <link rel="stylesheet" href="css/eaut_minimal_purple.css">
+Line 11: <link rel="stylesheet" href="css/eaut_roadmap_timeline.css">
+Line 12: <link rel="stylesheet" href="css/eaut_dark_mode_fix.css">
+Line 13: <link rel="stylesheet" href="css/eaut_ui_unified_v2.css">
+Line 14: <link rel="stylesheet" href="css/eaut_roadmap_visual_v3.css">
+Line 15: <link rel="stylesheet" href="css/eaut_dark_refinement_v31.css">
+Line 16: <link rel="stylesheet" href="css/eaut_buttons_v32.css">
+Line 21: <a href="#home" data-page="home"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span class="ep-nav-label">Trang chủ</span></a>
+Line 22: <a href="#profile" data-page="profile"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span class="ep-nav-label">Hồ sơ</span></a>
+Line 23: <a href="#analysis" data-page="analysis"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 2 6-7"/><path d="M17 6h3v3"/></svg><span class="ep-nav-label">Phân tích AI</span></a>
+Line 24: <a href="#roadmap" data-page="roadmap"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><path d="m7.5 16.5 3-3m3-3 3-3"/></svg><span class="ep-nav-label">Lộ trình</span></a>
+Line 25: <a href="#progress" data-page="progress"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg><span class="ep-nav-label">Tiến độ</span></a>
+Line 26: <a href="#about" data-page="about"><svg class="ep-nav-icon" data-ep-nav-icon="1" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg><span class="ep-nav-label">Giới thiệu</span></a>
+Line 260: <script src="js/eaut_student_profile.js"></script>
+Line 261: <script src="js/eaut_profile_ui.js"></script>
+Line 262: <script src="js/eaut_profile_update.js"></script>
+Line 263: <script src="js/eaut_profile_update_controller.js"></script>
+Line 264: <script src="js/eaut_profile_controller.js"></script>
+Line 265: <script src="js/eaut.js"></script>
+Line 266: <script src="js/eaut_progress.js"></script>
+Line 267: <script src="js/eaut_progress_summary.js"></script>
+Line 268: <script src="js/eaut_roadmap_store.js"></script>
+Line 269: <script src="js/eaut_form.js"></script>
+Line 270: <script src="js/eaut_it_form.js"></script>
+Line 272: <script id="eaut-resume-button-handler">
+Line 325: <script src="js/eaut_dashboard_controller.js"></script>
+Line 326: <script src="js/eaut_dashboard_ui.js"></script>
+Line 327: <script src="js/eaut_theme.js" defer></script>
+Line 328: <script src="js/eaut_roadmap_timeline.js" defer></script>
+Line 329: <script src="js/eaut_roadmap_timeline_auto.js" defer></script>
+Line 330: <script src="js/eaut_roadmap_progress_sync.js" defer></script>
+Line 331: <script src="js/eaut_spa_navigation.js"></script>
+Line 332: <script src="js/eaut_academic_integration.js"></script>
+Line 333: <script src="js/eaut_academic_student_form.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\eaut_backup_20261101_165132.html
+Line 8: <link rel="stylesheet" href="css/eaut.css">
+Line 12: <a href="index.html" class="back-link">
+Line 55: <script src="js/eaut.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\eaut_before_api_20261101_165520.html
+Line 8: <link rel="stylesheet" href="css/eaut.css">
+Line 12: <a href="index.html" class="back-link">
+Line 92: <script src="js/eaut.js"></script>
+Line 93: <script src="js/eaut_form.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\eaut_before_utf8_fix_20261101_165247.html
+Line 8: <link rel="stylesheet" href="css/eaut.css">
+Line 12: <a href="index.html" class="back-link">
+Line 99: <script src="js/eaut.js"></script>
+Line 100: <script src="js/eaut_form.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\eaut_before_vi_fix_20261101_165636.html
+Line 8: <link rel="stylesheet" href="css/eaut.css">
+Line 12: <a href="index.html" class="back-link">
+Line 103: <script src="js/eaut.js"></script>
+Line 104: <script src="js/eaut_form.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend\home.html
+Line 13: <a href="index.html">index.html</a>.
+
+FILE: D:\EduPath_AI\07_Frontend\index.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="index.html">
+Line 33: href="index.html">Home</a>
+Line 35: <a href="dashboard.html#academicSection">
+Line 39: <a href="dashboard.html#academicSection">
+Line 43: <a href="dashboard.html#analysisSection">
+Line 47: <a href="dashboard.html#aboutSection">
+Line 82: href="dashboard.html">
+Line 87: href="#features">
+Line 139: <a href="dashboard.html#academicSection">
+Line 156: <a href="dashboard.html#academicSection">
+Line 173: <a href="dashboard.html#analysisSection">
+Line 189: <a href="dashboard.html">
+
+FILE: D:\EduPath_AI\07_Frontend\risk.html
+Line 7: <link rel="stylesheet" href="css/risk.css">
+Line 8: <link rel="stylesheet" href="css/risk_form.css">
+Line 13: <a class="risk-brand" href="index.html">EduPath AI</a>
+Line 15: <a href="index.html">Home</a>
+Line 16: <a href="dashboard.html">Dashboard</a>
+Line 17: <a class="selected" aria-current="page" href="risk.html">Risk Prediction</a>
+Line 18: <a href="dashboard.html#academicSection">Clustering</a>
+Line 19: <a href="dashboard.html#analysisSection">Skill Gap</a>
+Line 69: <script src="js/academic_risk_chart.js"></script>
+Line 70: <script src="js/academic_risk_explanation.js"></script>
+Line 71: <script src="js/risk_page.js"></script>
+Line 72: <script src="js/risk_form.js"></script>
+Line 73: <script src="js/risk_labels_vi.js"></script>
+
+FILE: D:\EduPath_AI\07_Frontend_V1_Backup\index.html
+Line 16: <link
+Line 18: href="css/style.css"
+Line 212: <script src="js/app.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 446: <script src="js/app.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+Line 502: <script src="js/academic_cluster_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+Line 502: <script src="js/academic_cluster_explanation.js"></script>
+Line 503: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+Line 502: <script src="js/academic_cluster_explanation.js"></script>
+Line 503: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+Line 502: <script src="js/academic_cluster_explanation.js"></script>
+Line 503: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 495: <script src="js/app.js"></script>
+Line 496: <script src="js/academic.js"></script>
+Line 498: <script src="js/academic_form.js"></script>
+Line 499: <script src="js/academic_risk_chart.js"></script>
+Line 500: <script src="js/academic_cluster_chart.js"></script>
+Line 501: <script src="js/academic_risk_explanation.js"></script>
+Line 502: <script src="js/academic_cluster_explanation.js"></script>
+Line 503: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 497: <script src="js/app.js"></script>
+Line 498: <script src="js/academic.js"></script>
+Line 500: <script src="js/academic_form.js"></script>
+Line 501: <script src="js/academic_risk_chart.js"></script>
+Line 502: <script src="js/academic_cluster_chart.js"></script>
+Line 503: <script src="js/academic_risk_explanation.js"></script>
+Line 504: <script src="js/academic_cluster_explanation.js"></script>
+Line 505: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\home.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="home.html">
+Line 33: href="home.html">Home</a>
+Line 35: <a href="index.html#academicSection">
+Line 39: <a href="index.html#academicSection">
+Line 43: <a href="index.html#analysisSection">
+Line 47: <a href="index.html#aboutSection">
+Line 82: href="index.html">
+Line 87: href="#features">
+Line 139: <a href="index.html#academicSection">
+Line 156: <a href="index.html#academicSection">
+Line 173: <a href="index.html#analysisSection">
+Line 189: <a href="index.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 497: <script src="js/app.js"></script>
+Line 498: <script src="js/academic.js"></script>
+Line 500: <script src="js/academic_form.js"></script>
+Line 501: <script src="js/academic_risk_chart.js"></script>
+Line 502: <script src="js/academic_cluster_chart.js"></script>
+Line 503: <script src="js/academic_risk_explanation.js"></script>
+Line 504: <script src="js/academic_cluster_explanation.js"></script>
+Line 505: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\home.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="home.html">
+Line 33: href="home.html">Home</a>
+Line 35: <a href="index.html#academicSection">
+Line 39: <a href="index.html#academicSection">
+Line 43: <a href="index.html#analysisSection">
+Line 47: <a href="index.html#aboutSection">
+Line 82: href="index.html">
+Line 87: href="#features">
+Line 139: <a href="index.html#academicSection">
+Line 156: <a href="index.html#academicSection">
+Line 173: <a href="index.html#analysisSection">
+Line 189: <a href="index.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\index.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="home.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\dashboard.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="index.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\home.html
+Line 13: <a href="index.html">index.html</a>.
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\index.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="index.html">
+Line 33: href="index.html">Home</a>
+Line 35: <a href="dashboard.html#academicSection">
+Line 39: <a href="dashboard.html#academicSection">
+Line 43: <a href="dashboard.html#analysisSection">
+Line 47: <a href="dashboard.html#aboutSection">
+Line 82: href="dashboard.html">
+Line 87: href="#features">
+Line 139: <a href="dashboard.html#academicSection">
+Line 156: <a href="dashboard.html#academicSection">
+Line 173: <a href="dashboard.html#analysisSection">
+Line 189: <a href="dashboard.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\dashboard.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="index.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\home.html
+Line 13: <a href="index.html">index.html</a>.
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\index.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="index.html">
+Line 33: href="index.html">Home</a>
+Line 35: <a href="dashboard.html#academicSection">
+Line 39: <a href="dashboard.html#academicSection">
+Line 43: <a href="dashboard.html#analysisSection">
+Line 47: <a href="dashboard.html#aboutSection">
+Line 82: href="dashboard.html">
+Line 87: href="#features">
+Line 139: <a href="dashboard.html#academicSection">
+Line 156: <a href="dashboard.html#academicSection">
+Line 173: <a href="dashboard.html#analysisSection">
+Line 189: <a href="dashboard.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\dashboard.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="index.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\home.html
+Line 13: <a href="index.html">index.html</a>.
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\index.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="index.html">
+Line 33: href="index.html">Home</a>
+Line 35: <a href="dashboard.html#academicSection">
+Line 39: <a href="dashboard.html#academicSection">
+Line 43: <a href="dashboard.html#analysisSection">
+Line 47: <a href="dashboard.html#aboutSection">
+Line 82: href="dashboard.html">
+Line 87: href="#features">
+Line 139: <a href="dashboard.html#academicSection">
+Line 156: <a href="dashboard.html#academicSection">
+Line 173: <a href="dashboard.html#analysisSection">
+Line 189: <a href="dashboard.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\risk.html
+Line 7: <link rel="stylesheet" href="css/risk.css">
+Line 12: <a class="risk-brand" href="index.html">EduPath AI</a>
+Line 14: <a href="index.html">Home</a>
+Line 15: <a href="dashboard.html">Dashboard</a>
+Line 16: <a class="selected" aria-current="page" href="risk.html">Risk Prediction</a>
+Line 17: <a href="dashboard.html#academicSection">Clustering</a>
+Line 18: <a href="dashboard.html#analysisSection">Skill Gap</a>
+Line 67: <script src="js/academic_risk_chart.js"></script>
+Line 68: <script src="js/academic_risk_explanation.js"></script>
+Line 69: <script src="js/risk_page.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\dashboard.html
+Line 15: <link
+Line 17: href="css/style.css"
+Line 20: <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+Line 21: <link rel="stylesheet" href="css/ios_theme.css">
+Line 22: <link rel="stylesheet" href="css/ios_navigation.css">
+Line 44: href="index.html"
+Line 507: <script src="js/app.js"></script>
+Line 508: <script src="js/academic.js"></script>
+Line 510: <script src="js/academic_form.js"></script>
+Line 511: <script src="js/academic_risk_chart.js"></script>
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 513: <script src="js/academic_risk_explanation.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+Line 515: <script src="js/skill_explanation.js"></script>
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\home.html
+Line 13: <a href="index.html">index.html</a>.
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\index.html
+Line 10: <link rel="stylesheet" href="css/ios_theme.css">
+Line 11: <link rel="stylesheet" href="css/home.css">
+Line 20: <a class="home-brand" href="index.html">
+Line 33: href="index.html">Home</a>
+Line 35: <a href="dashboard.html#academicSection">
+Line 39: <a href="dashboard.html#academicSection">
+Line 43: <a href="dashboard.html#analysisSection">
+Line 47: <a href="dashboard.html#aboutSection">
+Line 82: href="dashboard.html">
+Line 87: href="#features">
+Line 139: <a href="dashboard.html#academicSection">
+Line 156: <a href="dashboard.html#academicSection">
+Line 173: <a href="dashboard.html#analysisSection">
+Line 189: <a href="dashboard.html">
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\risk.html
+Line 7: <link rel="stylesheet" href="css/risk.css">
+Line 8: <link rel="stylesheet" href="css/risk_form.css">
+Line 13: <a class="risk-brand" href="index.html">EduPath AI</a>
+Line 15: <a href="index.html">Home</a>
+Line 16: <a href="dashboard.html">Dashboard</a>
+Line 17: <a class="selected" aria-current="page" href="risk.html">Risk Prediction</a>
+Line 18: <a href="dashboard.html#academicSection">Clustering</a>
+Line 19: <a href="dashboard.html#analysisSection">Skill Gap</a>
+Line 69: <script src="js/academic_risk_chart.js"></script>
+Line 70: <script src="js/academic_risk_explanation.js"></script>
+Line 71: <script src="js/risk_page.js"></script>
+Line 72: <script src="js/risk_form.js"></script>
+
+===== NAVIGATION AND ANIMATION =====
+
+FILE: D:\EduPath_AI\07_Frontend\eaut.html
+Line 273: document.addEventListener("DOMContentLoaded", () => {
+Line 298: button.addEventListener("click", () => {
+Line 320: majorSelect.addEventListener("change", updateResumeButton);
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut.css
+Line 25: display: flex;
+Line 125: display: block;
+Line 271: display: grid;
+Line 497: display: flex;
+Line 511: transition:
+Line 685: display: block;
+Line 717: display: flex;
+Line 724: transition:
+Line 786: display: grid;
+Line 802: transition:
+Line 847: display: none;
+Line 863: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_before_progress_ui_20261102_011109.css
+Line 13: display: flex;
+Line 63: display: block;
+Line 136: display: grid;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_buttons_v32.css
+Line 18: transition: background .2s ease, border-color .2s ease !important;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_dark_refinement_v31.css
+Line 14: transition: background .2s ease, border-color .2s ease,
+Line 117: display: block;
+Line 170: display: flex !important;
+Line 227: display: flex;
+Line 237: display: flex;
+Line 248: display: inline-flex;
+Line 259: transition:
+Line 309: display: flex;
+Line 371: display: flex;
+Line 407: display: flex;
+Line 417: display: inline-flex;
+Line 427: display: flex;
+Line 511: display: flex;
+Line 547: display: flex;
+Line 565: display: flex;
+Line 615: display: inline-flex;
+Line 626: display: block;
+Line 631: display: inline-block;
+Line 644: /* Smooth color transition */
+Line 646: transition:
+Line 682: transition:
+Line 729: transition: none !important;
+Line 740: display: inline-flex !important;
+Line 797: /* No size animation during theme changes */
+Line 799: transition:
+Line 814: display: inline-flex !important;
+Line 890: /* Only the selected page is displayed. */
+Line 893: display: none !important;
+Line 908: display: block !important;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_minimal_purple.css
+Line 58: transition:
+Line 100: transition: width 0.35s ease;
+Line 121: transition: none;
+Line 137: transition:
+Line 195: transition: none;
+Line 219: transition: color 0.2s ease;
+Line 269: transition: none;
+Line 396: display: inline-flex;
+Line 418: transition:
+Line 464: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_personal_dashboard.css
+Line 9: display: block;
+Line 36: display: flex;
+Line 60: display: inline-flex;
+Line 78: display: grid;
+Line 92: transition:
+Line 110: display: block;
+Line 137: transition: width 0.4s ease;
+Line 179: transition: none;
+Line 201: transition:
+Line 227: display: block;
+Line 273: transition: none;
+Line 307: display: flex;
+Line 335: display: inline-flex;
+Line 363: display: block;
+Line 374: transition: width 500ms ease;
+Line 403: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_roadmap_timeline.css
+Line 24: display: flex;
+Line 61: display: block;
+Line 65: transition: width .25s ease;
+Line 73: display: grid;
+Line 82: transition: border-color .2s ease, box-shadow .2s ease;
+Line 91: display: flex;
+Line 100: display: none;
+Line 109: display: flex;
+Line 123: display: grid;
+Line 146: display: grid;
+Line 164: display: flex;
+Line 181: display: grid;
+Line 290: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_roadmap_visual_v3.css
+Line 81: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend\css\eaut_ui_unified_v2.css
+Line 44: display: flex;
+Line 90: display: flex !important;
+Line 123: display: flex;
+
+FILE: D:\EduPath_AI\07_Frontend\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\07_Frontend\css\risk.css
+Line 17: display: flex;
+Line 36: display: flex;
+Line 83: display: grid;
+Line 103: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend\css\risk_form.css
+Line 29: display: grid;
+Line 35: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\07_Frontend\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 122: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_academic_integration.js
+Line 79: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_academic_student_form.js
+Line 199: form.addEventListener("submit", event => {
+Line 290: display: grid;
+Line 297: display: flex;
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_backup_20261031_211245.js
+Line 1: document.addEventListener(
+Line 16: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_dashboard_ui.js
+Line 147: window.addEventListener(
+Line 216: document.addEventListener(
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 210: overallInfo.style.display = "flex";
+Line 231: overallFill.style.transition = "width 0.2s ease";
+Line 288: progressInfo.style.display = "flex";
+Line 310: progressFill.style.transition = "width 0.2s ease";
+Line 401: heading.style.display = "block";
+Line 428: progressLabel.style.display = "flex";
+Line 451: progressCheckbox.addEventListener("change", () => {
+Line 545: form.addEventListener("submit", async event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form_before_api_20261101_165520.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 134: form.addEventListener("submit", event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form_before_overall_progress_20261102_010351.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 135: form.addEventListener("submit", async event => {
+Line 284: progressInfo.style.display = "flex";
+Line 306: progressFill.style.transition = "width 0.2s ease";
+Line 397: heading.style.display = "block";
+Line 423: progressLabel.style.display = "flex";
+Line 446: progressCheckbox.addEventListener("change", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form_before_utf8_fix_20261101_165247.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 134: form.addEventListener("submit", event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form_before_vi_fix_20261101_165636.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 135: form.addEventListener("submit", async event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_form_before_week_progress_20261102_010140.js
+Line 2: document.addEventListener("DOMContentLoaded", async () => {
+Line 117: continueButton.addEventListener("click", () => {
+Line 130: majorSelect.addEventListener("change", () => {
+Line 135: form.addEventListener("submit", async event => {
+Line 335: heading.style.display = "block";
+Line 359: progressLabel.style.display = "flex";
+Line 382: progressCheckbox.addEventListener("change", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_it_form.js
+Line 1: document.addEventListener("DOMContentLoaded", async () => {
+Line 213: continueButton.addEventListener("click", () => {
+Line 235: majorSelect.addEventListener("change", hideIT);
+Line 499: "display:flex;align-items:center;gap:10px;" +
+Line 513: checkbox.addEventListener("change", () => {
+Line 598: form.addEventListener("submit", async event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_profile_ui.js
+Line 97: form.addEventListener("submit", event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_profile_update.js
+Line 85: cancel.addEventListener("click", () => {
+Line 91: form.addEventListener("submit", event => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_profile_update_controller.js
+Line 128: button.addEventListener("click", showUpdate);
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_progress_sync.js
+Line 97: window.addEventListener(
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_roadmap_timeline_auto.js
+Line 17: return style.display !== "none" &&
+Line 85: document.addEventListener("DOMContentLoaded", start, {
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_spa_navigation.js
+Line 111: display: grid;
+Line 192: function navigate(page, updateHistory = true) {
+Line 213: nav.addEventListener("click", event => {
+Line 219: navigate(link.dataset.page);
+Line 222: window.addEventListener("popstate", () => {
+Line 223: navigate(location.hash.slice(1), false);
+Line 226: window.addEventListener("hashchange", () => {
+Line 227: navigate(location.hash.slice(1), false);
+Line 231: navigate,
+Line 236: navigate(location.hash.slice(1), false);
+
+FILE: D:\EduPath_AI\07_Frontend\js\eaut_theme.js
+Line 81: button.addEventListener("click", toggleTheme);
+Line 102: document.addEventListener("DOMContentLoaded", init, {
+
+FILE: D:\EduPath_AI\07_Frontend\js\risk_form.js
+Line 94: buildButton.addEventListener("click", () => {
+Line 142: importButton.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\07_Frontend\js\risk_page.js
+Line 20: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\07_Frontend_V1_Backup\css\style.css
+Line 65: display: block;
+Line 80: display: grid;
+Line 128: display: none;
+Line 132: display: grid;
+Line 150: display: block;
+
+FILE: D:\EduPath_AI\07_Frontend_V1_Backup\js\app.js
+Line 400: .classList
+Line 436: .addEventListener(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_20261008_185527\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_2_20261008_231638\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232236\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_3_20261008_232418\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_56_4_20261008_233017\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3A_20261009_000228\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3B_20261009_000604\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_57_3C2_20261009_001925\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step56_20261008_230828\07_Frontend\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_20261012_004249\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2A_20261012_231727\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B2_20261015_224511\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_2B_20261015_223952\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3A_20261015_234129\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3B_20261016_000839\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_3C_20261016_001551\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4A_20261016_002456\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_20261016_002729\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\risk.css
+Line 17: display: flex;
+Line 36: display: flex;
+Line 83: display: grid;
+Line 103: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_2B_20261018_155157\js\risk_page.js
+Line 20: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\home.css
+Line 30: display: flex;
+Line 42: display: flex;
+Line 51: display: grid;
+Line 63: display: flex;
+Line 78: display: flex;
+Line 92: transition: background 200ms, color 200ms;
+Line 108: display: grid;
+Line 140: display: block;
+Line 152: display: flex;
+Line 160: display: inline-flex;
+Line 181: display: grid;
+Line 188: display: grid;
+Line 210: display: grid;
+Line 265: display: grid;
+Line 279: display: grid;
+Line 306: display: flex;
+Line 354: display: none;
+Line 381: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\ios_navigation.css
+Line 30: display: flex;
+Line 70: display: flex;
+Line 80: display: inline-flex;
+Line 98: transition:
+Line 184: display: flex;
+Line 206: display: none;
+Line 227: transition: none;
+Line 236: display: inline-flex;
+Line 256: transition:
+Line 280: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\ios_theme.css
+Line 36: --ios-transition:
+Line 51: display: inline-flex;
+Line 69: transition:
+Line 70: background var(--ios-transition),
+Line 71: transform var(--ios-transition),
+Line 72: box-shadow var(--ios-transition);
+Line 88: display: flex;
+Line 103: display: flex;
+Line 110: display: inline-flex;
+Line 122: transition:
+Line 123: background var(--ios-transition),
+Line 124: color var(--ios-transition);
+Line 173: transition: none;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\risk.css
+Line 17: display: flex;
+Line 36: display: flex;
+Line 83: display: grid;
+Line 103: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\risk_form.css
+Line 29: display: grid;
+Line 35: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\css\style.css
+Line 52: display: flex;
+Line 58: display: flex;
+Line 67: display: grid;
+Line 86: display: flex;
+Line 99: display: flex;
+Line 117: display: block;
+Line 132: display: flex;
+Line 161: display: inline-block;
+Line 177: display: flex;
+Line 198: display: grid;
+Line 211: display: grid;
+Line 228: display: flex;
+Line 235: display: flex;
+Line 264: display: block;
+Line 289: display: grid;
+Line 335: display: none !important;
+Line 341: display: flex;
+Line 356: display: block;
+Line 365: display: grid;
+Line 380: display: block;
+Line 391: display: grid;
+Line 512: display: none;
+Line 534: display: none;
+Line 538: display: none;
+Line 564: display: block;
+Line 571: display: block;
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic.js
+Line 44: button.addEventListener("click", async () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_cluster_chart.js
+Line 150: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_cluster_explanation.js
+Line 130: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_form.js
+Line 61: "display:grid;" +
+Line 72: "display:block;font-weight:600;margin-bottom:6px;";
+Line 102: button.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_risk_chart.js
+Line 156: "display:flex;justify-content:space-between;" +
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\academic_risk_explanation.js
+Line 177: "display:grid;" +
+Line 202: "display:block;font-size:19px;margin-top:5px;"
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\app.js
+Line 393: new Chart(
+Line 455: new Chart(
+Line 611: .classList
+Line 646: .addEventListener(
+Line 658: button.addEventListener(
+Line 667: item.classList
+Line 674: button.classList.add(
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\risk_form.js
+Line 94: buildButton.addEventListener("click", () => {
+Line 142: importButton.addEventListener("click", () => {
+
+FILE: D:\EduPath_AI\09_Documentation\Frontend_Backup_Step58_4B_3B_20261018_155721\js\risk_page.js
+Line 20: button.addEventListener("click", async () => {

@@ -1,0 +1,115 @@
+{
+  "UnresolvedJSONMajors": [
+    {
+      "MajorId": "THERMAL",
+      "Name": "Công nghệ Kỹ thuật Nhiệt (Nhiệt - Điện lạnh)",
+      "Group": "ENGINEERING",
+      "ExactMatchCount": 0,
+      "FormatCandidates": [],
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "MajorId": "FOOD_BUSINESS",
+      "Name": "Chuyên ngành Công nghệ & Kinh doanh Thực phẩm",
+      "Group": "FOOD",
+      "ExactMatchCount": 0,
+      "FormatCandidates": [
+        {
+          "ProgramCode": "EAUT009",
+          "Name": "Công nghệ và Kinh doanh Thực phẩm",
+          "AIModule": null
+        }
+      ],
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "MajorId": "FOOD_NUTRITION",
+      "Name": "Chuyên ngành Khoa học Thực phẩm & Dinh dưỡng",
+      "Group": "FOOD",
+      "ExactMatchCount": 0,
+      "FormatCandidates": [
+        {
+          "ProgramCode": "EAUT010",
+          "Name": "Khoa học Thực phẩm và Dinh dưỡng",
+          "AIModule": null
+        }
+      ],
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "MajorId": "MARKETING",
+      "Name": "Chuyên ngành Marketing",
+      "Group": "BUSINESS",
+      "ExactMatchCount": 0,
+      "FormatCandidates": [
+        {
+          "ProgramCode": "EAUT012",
+          "Name": "Marketing",
+          "AIModule": null
+        }
+      ],
+      "Status": "REVIEW_REQUIRED"
+    },
+    {
+      "MajorId": "TOURISM",
+      "Name": "Quản trị Dịch vụ Du lịch & Lữ hành",
+      "Group": "TOURISM",
+      "ExactMatchCount": 0,
+      "FormatCandidates": [
+        {
+          "ProgramCode": "EAUT018",
+          "Name": "Quản trị Dịch vụ Du lịch và Lữ hành",
+          "AIModule": null
+        }
+      ],
+      "Status": "REVIEW_REQUIRED"
+    }
+  ],
+  "UnmatchedSQLitePrograms": [
+    {
+      "code": "EAUT004",
+      "name_vi": "Công nghệ Kỹ thuật Nhiệt",
+      "program_type": "major",
+      "ai_module": "THERMAL",
+      "ai_supported": 1,
+      "source_year": "2024-2025",
+      "active": 1
+    },
+    {
+      "code": "EAUT009",
+      "name_vi": "Công nghệ và Kinh doanh Thực phẩm",
+      "program_type": "specialization",
+      "ai_module": null,
+      "ai_supported": 0,
+      "source_year": "2024-2025",
+      "active": 1
+    },
+    {
+      "code": "EAUT010",
+      "name_vi": "Khoa học Thực phẩm và Dinh dưỡng",
+      "program_type": "specialization",
+      "ai_module": null,
+      "ai_supported": 0,
+      "source_year": "2024-2025",
+      "active": 1
+    },
+    {
+      "code": "EAUT012",
+      "name_vi": "Marketing",
+      "program_type": "specialization",
+      "ai_module": null,
+      "ai_supported": 0,
+      "source_year": "2024-2025",
+      "active": 1
+    },
+    {
+      "code": "EAUT018",
+      "name_vi": "Quản trị Dịch vụ Du lịch và Lữ hành",
+      "program_type": "major",
+      "ai_module": null,
+      "ai_supported": 0,
+      "source_year": "2024-2025",
+      "active": 1
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+[
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 868,
+    "context": "L861:                 protectionStats.LifecycleEvents++;\nL862: \nL863:                 saveRevision.invalidate(\"PAGE_HIDDEN\");\nL864:             }\nL865:         }\nL866:     );\nL867: \nL868:     setInterval(observeSaveContext, 100);\nL869: \nL870:     function getProtectionStatus() {\nL871: \nL872:         return {\nL873:             Enabled: true,\nL874:             PollIntervalMs: 100,\nL875:             ...saveRevision.getStatus(),\nL876:             ...protectionStats,\nL877:             AutoSave: false,\nL878:             ProgressConnected: false\nL879:         };\nL880:     }\nL881: \nL882:     // EP_SESSION_LOCK_GUARD_V25_END\nL883: "
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1205,
+    "context": "L1198:                 \"busy\",\nL1199:                 \"\\u0110ang x\\u1eed l\\u00fd...\"\nL1200:             );\nL1201: \nL1202:             try {\nL1203:                 const result = await confirmAndSave(event);\nL1204: \nL1205:                 view.feedbackUntil = Date.now() + 5000;\nL1206: \nL1207:                 if (result.cancelled) {\nL1208: \nL1209:                     updateSaveView(\nL1210:                         view,\nL1211:                         \"cancelled\",\nL1212:                         \"\\u0110\\u00e3 h\\u1ee7y. Ch\\u01b0a ghi d\\u1eef li\\u1ec7u.\"\nL1213:                     );\nL1214: \nL1215:                 } else {\nL1216: \nL1217:                     updateSaveView(\nL1218:                         view,\nL1219:                         \"saved\",\nL1220:                         result.changed"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1228,
+    "context": "L1221:                             ? \"\\u0110\\u00e3 l\\u01b0u l\\u1ed9 tr\\u00ecnh th\\u00e0nh c\\u00f4ng.\"\nL1222:                             : \"L\\u1ed9 tr\\u00ecnh n\\u00e0y \\u0111\\u00e3 \\u0111\\u01b0\\u1ee3c l\\u01b0u.\"\nL1223:                     );\nL1224:                 }\nL1225: \nL1226:             } catch (error) {\nL1227: \nL1228:                 view.feedbackUntil = Date.now() + 5000;\nL1229: \nL1230:                 updateSaveView(\nL1231:                     view,\nL1232:                     \"error\",\nL1233:                     \"Kh\\u00f4ng th\\u1ec3 l\\u01b0u. Vui l\\u00f2ng th\\u1eed l\\u1ea1i.\"\nL1234:                 );\nL1235: \nL1236:                 console.error(\"[EP25 Save]\", error);\nL1237: \nL1238:             } finally {\nL1239:                 scheduleSaveUI();\nL1240:             }\nL1241:         });\nL1242: \nL1243:         actions.append(heading, button, status);"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 1284,
+    "context": "L1277:         childList: true,\nL1278:         subtree: true\nL1279:     });\nL1280: \nL1281:     window.addEventListener(\"hashchange\", scheduleSaveUI);\nL1282:     window.addEventListener(\"storage\", scheduleSaveUI);\nL1283: \nL1284:     setInterval(scheduleSaveUI, 500);\nL1285: \nL1286:     scheduleSaveUI();\nL1287: \nL1288:     // EP_EXPLICIT_SAVE_V25_END\nL1289: \nL1290:     // EP_WEB_LOCKS_V25_END\nL1291: \nL1292:     window.EduPathRoadmapStoreV25 = Object.freeze({\nL1293:         version: VERSION,\nL1294: \nL1295:         load: () => store.load(),\nL1296: \nL1297:         loadHistory: planId =>\nL1298:             store.loadHistory(planId),\nL1299: "
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3377,
+    "context": "L3370: \nL3371: \nL3372: \nL3373: \nL3374:     if (syncTimer) clearTimeout(syncTimer);\nL3375: \nL3376: \nL3377:     syncTimer = setTimeout(() => { syncTimer = null; syncProgress(id, false); }, 650);\nL3378: \nL3379: \nL3380:   }\nL3381: \nL3382: \nL3383:   window.addEventListener('edupath:progress-updated', onProgressUpdated);\nL3384: \nL3385: \nL3386:   window.addEventListener('edupath:progress-updated', renderProfileExtras);\nL3387: \nL3388: \nL3389:   function afterRender() {\nL3390: \nL3391: \nL3392:     if (advisorToken) setAdvisorMode(true);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3436,
+    "context": "L3429: \nL3430:     sessionStorage.removeItem('edupath_advisor_demo_v1');\nL3431: \nL3432: \nL3433:     afterRender();\nL3434: \nL3435: \nL3436:     setTimeout(afterRender, 80); // K13 profile card is created by a later script.\nL3437: \nL3438: \nL3439:     window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));\nL3440: \nL3441: \nL3442: \nL3443: \nL3444: \nL3445:     function syncVisibleView() {\nL3446: \nL3447: \nL3448:       if (document.visibilityState !== 'visible') return;\nL3449: \nL3450: \nL3451: "
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3439,
+    "context": "L3432: \nL3433:     afterRender();\nL3434: \nL3435: \nL3436:     setTimeout(afterRender, 80); // K13 profile card is created by a later script.\nL3437: \nL3438: \nL3439:     window.addEventListener('hashchange', () => setTimeout(renderProfileExtras, 0));\nL3440: \nL3441: \nL3442: \nL3443: \nL3444: \nL3445:     function syncVisibleView() {\nL3446: \nL3447: \nL3448:       if (document.visibilityState !== 'visible') return;\nL3449: \nL3450: \nL3451: \nL3452: \nL3453: \nL3454:       if (advisorToken) {"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3631,
+    "context": "L3624: \nL3625: \nL3626: \nL3627: \nL3628:     // Other browsers cannot receive same-origin storage events.\nL3629: \nL3630: \nL3631:     setInterval(syncVisibleView, 30000);\nL3632: \nL3633: \nL3634:     document.addEventListener('click', () => {\nL3635: \nL3636: \nL3637:       if (advisorToken) {\nL3638: \nL3639: \nL3640:         enforceAdvisorView();\nL3641: \nL3642: \nL3643:       } else {\nL3644: \nL3645: \nL3646:         setTimeout(renderProfileExtras, 0);"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 3646,
+    "context": "L3639: \nL3640:         enforceAdvisorView();\nL3641: \nL3642: \nL3643:       } else {\nL3644: \nL3645: \nL3646:         setTimeout(renderProfileExtras, 0);\nL3647: \nL3648: \nL3649:       }\nL3650: \nL3651: \nL3652:     });\nL3653: \nL3654: \nL3655:   }\nL3656: \nL3657: \nL3658:   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once: true});\nL3659: \nL3660: \nL3661:   else init();"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 141,
+    "context": "L134:                 </div>\nL135:             </div>\nL136:         `;\nL137:     }\nL138: \nL139:     let lastSignature = null;\nL140:     let renderCount = 0;\nL141:     let debounce = null;\nL142: \nL143:     function refresh() {\nL144:         const renderer = D.getElementById(\nL145:             \"epLegacyRoadmapRendererV1\"\nL146:         );\nL147: \nL148:         panel.hidden =\nL149:             !activeRoute() ||\nL150:             !renderer ||\nL151:             !renderer.getClientRects().length;\nL152: \nL153:         if (panel.hidden) return;\nL154: \nL155:         if (\nL156:             panel.parentElement !== renderer.parentElement ||"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 323,
+    "context": "L316:                     </div>\nL317:                 `}\nL318:             </div>\nL319:         `;\nL320:     }\nL321: \nL322:     function schedule() {\nL323:         clearTimeout(debounce);\nL324:         debounce = setTimeout(refresh,500);\nL325:     }\nL326: \nL327:     D.addEventListener(\nL328:         \"edupath:progress-updated\",schedule\nL329:     );\nL330: \nL331:     D.addEventListener(\nL332:         \"edupath:mm-roadmap-saved\",schedule\nL333:     );\nL334: \nL335:     W.addEventListener(\"hashchange\",refresh);\nL336:     W.addEventListener(\"pageshow\",refresh);\nL337: \nL338:     const timer = setInterval(refresh,1000);"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 324,
+    "context": "L317:                 `}\nL318:             </div>\nL319:         `;\nL320:     }\nL321: \nL322:     function schedule() {\nL323:         clearTimeout(debounce);\nL324:         debounce = setTimeout(refresh,500);\nL325:     }\nL326: \nL327:     D.addEventListener(\nL328:         \"edupath:progress-updated\",schedule\nL329:     );\nL330: \nL331:     D.addEventListener(\nL332:         \"edupath:mm-roadmap-saved\",schedule\nL333:     );\nL334: \nL335:     W.addEventListener(\"hashchange\",refresh);\nL336:     W.addEventListener(\"pageshow\",refresh);\nL337: \nL338:     const timer = setInterval(refresh,1000);\nL339: "
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 338,
+    "context": "L331:     D.addEventListener(\nL332:         \"edupath:mm-roadmap-saved\",schedule\nL333:     );\nL334: \nL335:     W.addEventListener(\"hashchange\",refresh);\nL336:     W.addEventListener(\"pageshow\",refresh);\nL337: \nL338:     const timer = setInterval(refresh,1000);\nL339: \nL340:     W.EduPathRoadmapDashboardV24 = {\nL341:         version: \"24.02.B\",\nL342:         preview: false,\nL343:         collect,\nL344:         refresh,\nL345:         getRenderCount: () => renderCount,\nL346: \nL347:         destroy() {\nL348:             clearInterval(timer);\nL349:             clearTimeout(debounce);\nL350: \nL351:             D.removeEventListener(\nL352:                 \"edupath:progress-updated\",schedule\nL353:             );"
+  },
+  {
+    "file": "js/eaut_roadmap_dashboard_v24.js",
+    "line": 349,
+    "context": "L342:         preview: false,\nL343:         collect,\nL344:         refresh,\nL345:         getRenderCount: () => renderCount,\nL346: \nL347:         destroy() {\nL348:             clearInterval(timer);\nL349:             clearTimeout(debounce);\nL350: \nL351:             D.removeEventListener(\nL352:                 \"edupath:progress-updated\",schedule\nL353:             );\nL354: \nL355:             D.removeEventListener(\nL356:                 \"edupath:mm-roadmap-saved\",schedule\nL357:             );\nL358: \nL359:             W.removeEventListener(\nL360:                 \"hashchange\",refresh\nL361:             );\nL362: \nL363:             W.removeEventListener(\nL364:                 \"pageshow\",refresh"
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 106,
+    "context": "L99: \nL100:     const touched = new Set();\nL101: \nL102:     let lastRoot = null;\nL103:     let lastPlan = null;\nL104:     let signature = null;\nL105:     let renderCount = 0;\nL106:     let debounce = null;\nL107: \nL108:     function navigate(week) {\nL109:         const data = collect();\nL110: \nL111:         const item = data?.weeks.find(\nL112:             w => w.week === Number(week)\nL113:         );\nL114: \nL115:         if (!item || !active()) return false;\nL116: \nL117:         item.node.open = true;\nL118: \nL119:         item.node.scrollIntoView({\nL120:             behavior:\"smooth\",\nL121:             block:\"start\""
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 374,
+    "context": "L367:             );\nL368: \nL369:             if (current) current.node.open = true;\nL370:         }\nL371:     }\nL372: \nL373:     function schedule() {\nL374:         clearTimeout(debounce);\nL375:         debounce = setTimeout(refresh,350);\nL376:     }\nL377: \nL378:     function onChange(event) {\nL379:         if (root()?.contains(event.target)) {\nL380:             schedule();\nL381:         }\nL382:     }\nL383: \nL384:     D.addEventListener(\"change\",onChange);\nL385: \nL386:     D.addEventListener(\nL387:         \"edupath:progress-updated\",schedule\nL388:     );\nL389: "
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 375,
+    "context": "L368: \nL369:             if (current) current.node.open = true;\nL370:         }\nL371:     }\nL372: \nL373:     function schedule() {\nL374:         clearTimeout(debounce);\nL375:         debounce = setTimeout(refresh,350);\nL376:     }\nL377: \nL378:     function onChange(event) {\nL379:         if (root()?.contains(event.target)) {\nL380:             schedule();\nL381:         }\nL382:     }\nL383: \nL384:     D.addEventListener(\"change\",onChange);\nL385: \nL386:     D.addEventListener(\nL387:         \"edupath:progress-updated\",schedule\nL388:     );\nL389: \nL390:     D.addEventListener("
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 397,
+    "context": "L390:     D.addEventListener(\nL391:         \"edupath:mm-roadmap-saved\",schedule\nL392:     );\nL393: \nL394:     W.addEventListener(\"hashchange\",schedule);\nL395:     W.addEventListener(\"pageshow\",schedule);\nL396: \nL397:     const timer = setInterval(refresh,1000);\nL398: \nL399:     W.EduPathLearningTimelineV24 = {\nL400:         version:\"24.03.C\",\nL401:         preview:false,\nL402:         collect,\nL403:         navigate,\nL404:         refresh,\nL405:         getRenderCount:() => renderCount,\nL406: \nL407:         destroy() {\nL408:             clearInterval(timer);\nL409:             clearTimeout(debounce);\nL410: \nL411:             D.removeEventListener(\"change\",onChange);\nL412: "
+  },
+  {
+    "file": "js/eaut_learning_timeline_v24.js",
+    "line": 409,
+    "context": "L402:         collect,\nL403:         navigate,\nL404:         refresh,\nL405:         getRenderCount:() => renderCount,\nL406: \nL407:         destroy() {\nL408:             clearInterval(timer);\nL409:             clearTimeout(debounce);\nL410: \nL411:             D.removeEventListener(\"change\",onChange);\nL412: \nL413:             D.removeEventListener(\nL414:                 \"edupath:progress-updated\",schedule\nL415:             );\nL416: \nL417:             D.removeEventListener(\nL418:                 \"edupath:mm-roadmap-saved\",schedule\nL419:             );\nL420: \nL421:             W.removeEventListener(\nL422:                 \"hashchange\",schedule\nL423:             );\nL424: "
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 198,
+    "context": "L191:     discover,\nL192:     selected,\nL193:     select,\nL194:     render\nL195:   };\nL196: \nL197:   window.addEventListener(\"hashchange\", () => {\nL198:     setTimeout(render, 250);\nL199:   });\nL200: \nL201:   window.addEventListener(\"pageshow\", () => {\nL202:     setTimeout(render, 250);\nL203:   });\nL204: \nL205:   if (document.readyState === \"loading\") {\nL206:     document.addEventListener(\"DOMContentLoaded\", () => {\nL207:       setTimeout(render, 300);\nL208:     });\nL209:   } else {\nL210:     setTimeout(render, 300);\nL211:   }\nL212: \nL213:   console.log(\"[EduPath] Unified Major Selector V2 ready\");"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 202,
+    "context": "L195:   };\nL196: \nL197:   window.addEventListener(\"hashchange\", () => {\nL198:     setTimeout(render, 250);\nL199:   });\nL200: \nL201:   window.addEventListener(\"pageshow\", () => {\nL202:     setTimeout(render, 250);\nL203:   });\nL204: \nL205:   if (document.readyState === \"loading\") {\nL206:     document.addEventListener(\"DOMContentLoaded\", () => {\nL207:       setTimeout(render, 300);\nL208:     });\nL209:   } else {\nL210:     setTimeout(render, 300);\nL211:   }\nL212: \nL213:   console.log(\"[EduPath] Unified Major Selector V2 ready\");\nL214: })();"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 207,
+    "context": "L200: \nL201:   window.addEventListener(\"pageshow\", () => {\nL202:     setTimeout(render, 250);\nL203:   });\nL204: \nL205:   if (document.readyState === \"loading\") {\nL206:     document.addEventListener(\"DOMContentLoaded\", () => {\nL207:       setTimeout(render, 300);\nL208:     });\nL209:   } else {\nL210:     setTimeout(render, 300);\nL211:   }\nL212: \nL213:   console.log(\"[EduPath] Unified Major Selector V2 ready\");\nL214: })();"
+  },
+  {
+    "file": "js/eaut_unified_major_selector_v2.js",
+    "line": 210,
+    "context": "L203:   });\nL204: \nL205:   if (document.readyState === \"loading\") {\nL206:     document.addEventListener(\"DOMContentLoaded\", () => {\nL207:       setTimeout(render, 300);\nL208:     });\nL209:   } else {\nL210:     setTimeout(render, 300);\nL211:   }\nL212: \nL213:   console.log(\"[EduPath] Unified Major Selector V2 ready\");\nL214: })();"
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 207,
+    "context": "L200:     const observer = new MutationObserver(schedule);\nL201: \nL202:     observer.observe(D.body,{\nL203:         childList:true,\nL204:         subtree:true\nL205:     });\nL206: \nL207:     const watcher = setInterval(sync,1000);\nL208: \nL209:     W.EduPathAIWorkspaceAlignmentV24 = {\nL210: \nL211:         version:VERSION,\nL212:         preview:false,\nL213:         sync,\nL214: \nL215:         getStatus() {\nL216: \nL217:             const node = sidebar();\nL218:             const title = findTitle();\nL219: \nL220:             const s = node?.getBoundingClientRect();\nL221:             const c = host()?.getBoundingClientRect();\nL222: "
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 394,
+    "context": "L387:             if (visible(node)) {\nL388:                 node.classList.add(\nL389:                     \"ep24-ws-smooth\"\nL390:                 );\nL391: \nL392:                 animated++;\nL393: \nL394:                 timer = setTimeout(() => {\nL395:                     if (token === generation)\nL396:                         clearAnimation();\nL397:                 },180);\nL398: \nL399:                 return;\nL400:             }\nL401: \nL402:             if (performance.now()-started > 800) {\nL403:                 skipped++;\nL404:                 return;\nL405:             }\nL406: \nL407:             frame = requestAnimationFrame(check);\nL408:         }\nL409: "
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 402,
+    "context": "L395:                     if (token === generation)\nL396:                         clearAnimation();\nL397:                 },180);\nL398: \nL399:                 return;\nL400:             }\nL401: \nL402:             if (performance.now()-started > 800) {\nL403:                 skipped++;\nL404:                 return;\nL405:             }\nL406: \nL407:             frame = requestAnimationFrame(check);\nL408:         }\nL409: \nL410:         frame = requestAnimationFrame(check);\nL411:     }\nL412: \nL413:     W.addEventListener(\nL414:         \"hashchange\",transition,true\nL415:     );\nL416: \nL417:     ROOT.setAttribute("
+  },
+  {
+    "file": "js/eaut_ai_workspace_alignment_v24.js",
+    "line": 523,
+    "context": "L516:     });\nL517: \nL518:     W.addEventListener(\"hashchange\",sync,true);\nL519:     W.addEventListener(\"pageshow\",sync);\nL520: \nL521:     D.addEventListener(\"DOMContentLoaded\",sync);\nL522: \nL523:     const timer = setInterval(sync,500);\nL524: \nL525:     sync();\nL526: \nL527:     W.EduPathWorkspaceRouteFixV24 = {\nL528:         version:VERSION,\nL529:         preview:false,\nL530:         sync,\nL531: \nL532:         getStatus() {\nL533:             return {\nL534:                 version:VERSION,\nL535:                 route:route(),\nL536: \nL537:                 workspaceRoute:ROOT.getAttribute(\nL538:                     \"data-ep-ws-active\""
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 732,
+    "context": "L725:         } finally {\nL726:             running = false;\nL727:         }\nL728:     }\nL729: \nL730:     function schedule() {\nL731:         clearTimeout(timer);\nL732:         timer = setTimeout(sync,100);\nL733:     }\nL734: \nL735:     function scheduleFrame() {\nL736:         if (frame) return;\nL737: \nL738:         frame = requestAnimationFrame(() => {\nL739:             frame = 0;\nL740: \nL741:             if (!active() || sidebar.hidden) return;\nL742: \nL743:             const host = $(\"majorSelect\")?.closest(\".eaut-card\");\nL744:             const data = result;\nL745: \nL746:             if (host && data) {\nL747:                 syncSidebar({"
+  },
+  {
+    "file": "js/eaut_roadmap_workspace_v24.js",
+    "line": 800,
+    "context": "L793:     W.addEventListener(\"resize\",schedule);\nL794:     W.addEventListener(\"hashchange\",schedule);\nL795:     W.addEventListener(\"pageshow\",schedule);\nL796: \nL797:     D.addEventListener(\"edupath:progress-updated\",schedule);\nL798:     D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);\nL799: \nL800:     const watcher = setInterval(sync,1200);\nL801: \nL802:     W.EduPathPriorityTasksV24 = {\nL803:         version:\"24.05.C2\",\nL804:         preview:false,\nL805:         collect,\nL806:         render:sync,\nL807:         navigate:navigateTask,\nL808: \nL809:         getStatus() {\nL810:             return {\nL811:                 ...result,\nL812:                 visible:visible(panel),\nL813:                 renderCount\nL814:             };\nL815:         }"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 481,
+    "context": "L474:                 return null;\nL475:             }\nL476:         }\nL477: \nL478:         function schedule() {\nL479:             clearTimeout(timer);\nL480: \nL481:             timer = setTimeout(() => {\nL482:                 timer = null;\nL483:                 refresh();\nL484:             }, 850);\nL485:         }\nL486: \nL487:         const events = [\nL488:             \"edupath:skill-analysis-updated\",\nL489:             \"edupath:skill-analysis-invalidated\",\nL490:             \"edupath:progress-updated\",\nL491:             \"edupath:mm-roadmap-saved\"\nL492:         ];\nL493: \nL494:         events.forEach(name => {\nL495:             document.addEventListener(name, schedule);\nL496:         });"
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 500,
+    "context": "L493: \nL494:         events.forEach(name => {\nL495:             document.addEventListener(name, schedule);\nL496:         });\nL497: \nL498:         window.addEventListener(\"hashchange\", schedule);\nL499: \nL500:         const watcher = setInterval(() => {\nL501:             if (activeRoute() && timer === null) {\nL502:                 refresh();\nL503:             }\nL504:         }, 1500);\nL505: \nL506:         window.EduPathSmartTasksV2353 = {\nL507:             version: VERSION,\nL508:             normalize,\nL509:             rank,\nL510: \nL511:             refresh: () => refresh(true),\nL512: \nL513:             getResult: () =>\nL514:                 activeRoute() ? refresh() : null,\nL515: "
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 504,
+    "context": "L497: \nL498:         window.addEventListener(\"hashchange\", schedule);\nL499: \nL500:         const watcher = setInterval(() => {\nL501:             if (activeRoute() && timer === null) {\nL502:                 refresh();\nL503:             }\nL504:         }, 1500);\nL505: \nL506:         window.EduPathSmartTasksV2353 = {\nL507:             version: VERSION,\nL508:             normalize,\nL509:             rank,\nL510: \nL511:             refresh: () => refresh(true),\nL512: \nL513:             getResult: () =>\nL514:                 activeRoute() ? refresh() : null,\nL515: \nL516:             destroy() {\nL517:                 clearInterval(watcher);\nL518:                 clearTimeout(timer);\nL519: "
+  },
+  {
+    "file": "js/eaut_smart_tasks_v2353.js",
+    "line": 558,
+    "context": "L551:         }\nL552: \nL553:         observer.observe(document.body, {\nL554:             childList: true,\nL555:             subtree: true\nL556:         });\nL557: \nL558:         timer = setInterval(attempt, 500);\nL559: \nL560:         attempt();\nL561:     }\nL562: \nL563:     if (document.readyState === \"loading\") {\nL564:         document.addEventListener(\nL565:             \"DOMContentLoaded\", start, {once: true}\nL566:         );\nL567:     } else {\nL568:         start();\nL569:     }\nL570: })();"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 376,
+    "context": "L369:         }\nL370: \nL371:         function schedule(force = true) {\nL372:             if (running || !isAnalysisRoute()) return;\nL373: \nL374:             clearTimeout(timer);\nL375: \nL376:             timer = setTimeout(() => {\nL377:                 timer = null;\nL378:                 run(force);\nL379:             }, 650);\nL380:         }\nL381: \nL382:         function handleInput(event) {\nL383:             if (\nL384:                 !form.contains(event.target) &&\nL385:                 !unified.contains(event.target)\nL386:             ) return;\nL387: \nL388:             if (\nL389:                 event.isTrusted &&\nL390:                 skillControls().includes(event.target)\nL391:             ) {"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 425,
+    "context": "L418:         events.forEach(name => {\nL419:             document.addEventListener(name, handleProgress);\nL420:         });\nL421: \nL422:         window.addEventListener(\"hashchange\", handleRoute);\nL423:         window.addEventListener(\"pageshow\", handleRoute);\nL424: \nL425:         const watcher = setInterval(() => {\nL426:             if (\nL427:                 !isAnalysisRoute() ||\nL428:                 running ||\nL429:                 timer !== null\nL430:             ) return;\nL431: \nL432:             try {\nL433:                 if (signature() !== lastSignature) {\nL434:                     schedule(false);\nL435:                 }\nL436:             } catch (error) {\nL437:                 console.warn(\"[EP2353 AUTO]\", error.message);\nL438:             }\nL439:         }, 1000);\nL440: "
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 439,
+    "context": "L432:             try {\nL433:                 if (signature() !== lastSignature) {\nL434:                     schedule(false);\nL435:                 }\nL436:             } catch (error) {\nL437:                 console.warn(\"[EP2353 AUTO]\", error.message);\nL438:             }\nL439:         }, 1000);\nL440: \nL441:         window.EduPathAutoAnalysisV2353 = {\nL442:             version: VERSION,\nL443:             preview: false,\nL444: \nL445:             run: () => run(true),\nL446: \nL447:             getState: () => lastState,\nL448:             getRunCount: () => runCount,\nL449: \nL450:             academicReadiness,\nL451:             skillReadiness,\nL452: \nL453:             destroy() {\nL454:                 clearTimeout(timer);"
+  },
+  {
+    "file": "js/eaut_auto_analysis_v2353.js",
+    "line": 515,
+    "context": "L508:         }\nL509: \nL510:         observer.observe(document.body, {\nL511:             childList: true,\nL512:             subtree: true\nL513:         });\nL514: \nL515:         timer = setInterval(attempt, 500);\nL516: \nL517:         attempt();\nL518:     }\nL519: \nL520:     if (document.readyState === \"loading\") {\nL521:         document.addEventListener(\nL522:             \"DOMContentLoaded\", start, {once: true}\nL523:         );\nL524:     } else {\nL525:         start();\nL526:     }\nL527: })();"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 608,
+    "context": "L601:         } finally {\nL602:             running = false;\nL603:         }\nL604:     }\nL605: \nL606:     function schedule() {\nL607:         clearTimeout(timer);\nL608:         timer = setTimeout(sync,150);\nL609:     }\nL610: \nL611:     function toggle(id,open) {\nL612: \nL613:         const root = [...D.querySelectorAll(`.${CLASS}`)]\nL614:             .find(n => n.dataset.taskId === id);\nL615: \nL616:         if (!root) return false;\nL617: \nL618:         return setExpanded(\nL619:             root,\nL620:             typeof open === \"boolean\"\nL621:                 ? open\nL622:                 : root.querySelector(\".ld-body\").hidden\nL623:         );"
+  },
+  {
+    "file": "js/eaut_learning_details_v24.js",
+    "line": 669,
+    "context": "L662:         \"edupath:progress-updated\",schedule\nL663:     );\nL664: \nL665:     D.addEventListener(\nL666:         \"edupath:mm-roadmap-saved\",schedule\nL667:     );\nL668: \nL669:     const watcher = setInterval(sync,1500);\nL670: \nL671:     W.EduPathLearningDetailsV24 = {\nL672:         version:VERSION,\nL673:         preview:false,\nL674:         collect,\nL675:         sync,\nL676:         toggle,\nL677: \nL678:         getStatus() {\nL679: \nL680:             const nodes = [\nL681:                 ...D.querySelectorAll(`.${CLASS}`)\nL682:             ];\nL683: \nL684:             return {"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 413,
+    "context": "L406:         controls.status.value = \"all\";\nL407: \nL408:         return apply();\nL409:     }\nL410: \nL411:     function schedule() {\nL412:         clearTimeout(timer);\nL413:         timer = setTimeout(apply,100);\nL414:     }\nL415: \nL416:     panel.addEventListener(\"input\",apply);\nL417:     panel.addEventListener(\"change\",apply);\nL418: \nL419:     panel.querySelector(\"#epTFReset\")\nL420:         .addEventListener(\"click\",reset);\nL421: \nL422:     D.addEventListener(\nL423:         \"edupath:progress-updated\",schedule\nL424:     );\nL425: \nL426:     D.addEventListener(\nL427:         \"edupath:mm-roadmap-saved\",schedule\nL428:     );"
+  },
+  {
+    "file": "js/eaut_task_filter_v24.js",
+    "line": 444,
+    "context": "L437:     });\nL438: \nL439:     observer.observe(D.documentElement,{\nL440:         childList:true,\nL441:         subtree:true\nL442:     });\nL443: \nL444:     const watcher = setInterval(() => {\nL445:         if (active()) apply();\nL446:     },1200);\nL447: \nL448:     W.EduPathTaskFilterV24 = {\nL449:         version:\"24.04.C2\",\nL450:         preview:false,\nL451:         collect,\nL452:         matches,\nL453:         apply,\nL454:         sync:apply,\nL455:         reset,\nL456: \nL457:         getStatus() {\nL458:             return {\nL459:                 ...lastResult,"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 310,
+    "context": "L303: \nL304:     window.addEventListener(EVENT, capture);\nL305: \nL306:     window.addEventListener(\"hashchange\", onRoute);\nL307: \nL308:     window.addEventListener(\"storage\", schedule);\nL309: \nL310:     const timer = setInterval(schedule, 500);\nL311: \nL312:     window.EduPathRoadmapPageV25 = Object.freeze({\nL313:         version: VERSION,\nL314: \nL315:         sync,\nL316: \nL317:         getPlan,\nL318: \nL319:         clear,\nL320: \nL321:         getStatus() {\nL322:             const plan = getPlan();\nL323: \nL324:             const panel = document.getElementById(PANEL_ID);\nL325: "
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 220,
+    "context": "L213:       completed + \"/\" + total\nL214:     );\nL215: \nL216:     return true;\nL217:   }\nL218: \nL219:   function schedule() {\nL220:     setTimeout(render, 100);\nL221:     setTimeout(render, 500);\nL222:   }\nL223: \nL224:   window.addEventListener(\"hashchange\", schedule);\nL225:   window.addEventListener(\"pageshow\", schedule);\nL226: \nL227:   document.addEventListener(\nL228:     \"DOMContentLoaded\",\nL229:     schedule\nL230:   );\nL231: \nL232:   document.addEventListener(\"change\", event => {\nL233:     if (\nL234:       event.target?.matches?.(\nL235:         '#epMMTaskTracker input[type=\"checkbox\"]'"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 221,
+    "context": "L214:     );\nL215: \nL216:     return true;\nL217:   }\nL218: \nL219:   function schedule() {\nL220:     setTimeout(render, 100);\nL221:     setTimeout(render, 500);\nL222:   }\nL223: \nL224:   window.addEventListener(\"hashchange\", schedule);\nL225:   window.addEventListener(\"pageshow\", schedule);\nL226: \nL227:   document.addEventListener(\nL228:     \"DOMContentLoaded\",\nL229:     schedule\nL230:   );\nL231: \nL232:   document.addEventListener(\"change\", event => {\nL233:     if (\nL234:       event.target?.matches?.(\nL235:         '#epMMTaskTracker input[type=\"checkbox\"]'\nL236:       )"
+  },
+  {
+    "file": "js/eaut_mm_progress_v1.js",
+    "line": 238,
+    "context": "L231: \nL232:   document.addEventListener(\"change\", event => {\nL233:     if (\nL234:       event.target?.matches?.(\nL235:         '#epMMTaskTracker input[type=\"checkbox\"]'\nL236:       )\nL237:     ) {\nL238:       setTimeout(render, 100);\nL239:     }\nL240:   });\nL241: \nL242:   window.EduPathMMProgressV1 = {\nL243:     version: \"1.0\",\nL244:     render\nL245:   };\nL246: \nL247:   if (document.readyState !== \"loading\") {\nL248:     schedule();\nL249:   }\nL250: })();"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 193,
+    "context": "L186:       return false;\nL187:     } finally {\nL188:       busy = false;\nL189:     }\nL190:   }\nL191: \nL192:   function schedule() {\nL193:     setTimeout(restore, 100);\nL194:     setTimeout(restore, 500);\nL195:   }\nL196: \nL197:   window.addEventListener(\"hashchange\", schedule);\nL198: \nL199:   document.addEventListener(\nL200:     \"DOMContentLoaded\",\nL201:     schedule\nL202:   );\nL203: \nL204:   window.addEventListener(\"pageshow\", schedule);\nL205: \nL206:   window.EduPathMMAutoRestoreV1 = {\nL207:     version: \"1.0\",\nL208:     restore"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 194,
+    "context": "L187:     } finally {\nL188:       busy = false;\nL189:     }\nL190:   }\nL191: \nL192:   function schedule() {\nL193:     setTimeout(restore, 100);\nL194:     setTimeout(restore, 500);\nL195:   }\nL196: \nL197:   window.addEventListener(\"hashchange\", schedule);\nL198: \nL199:   document.addEventListener(\nL200:     \"DOMContentLoaded\",\nL201:     schedule\nL202:   );\nL203: \nL204:   window.addEventListener(\"pageshow\", schedule);\nL205: \nL206:   window.EduPathMMAutoRestoreV1 = {\nL207:     version: \"1.0\",\nL208:     restore\nL209:   };"
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 557,
+    "context": "L550:     W.addEventListener(\"pageshow\",sync);\nL551: \nL552:     W.addEventListener(\nL553:         \"edupath:progress-updated\",\nL554:         onProgress\nL555:     );\nL556: \nL557:     const timer = setInterval(sync,400);\nL558: \nL559:     W.EduPathProgressTasksV24 = {\nL560: \nL561:         version:VERSION,\nL562:         preview:false,\nL563:         collect,\nL564:         sync,\nL565:         events,\nL566: \nL567:         getStatus() {\nL568: \nL569:             const data = collect();\nL570: \nL571:             const legacy = D.getElementById(\nL572:                 \"epProgressDashboard\""
+  },
+  {
+    "file": "js/eaut_progress_stable_v24.js",
+    "line": 757,
+    "context": "L750:                 context = null;\nL751:             }\nL752:         }\nL753: \nL754:         return active;\nL755:     }\nL756: \nL757:     const timer = setInterval(sync,100);\nL758: \nL759:     W.addEventListener(\"hashchange\",sync,true);\nL760:     W.addEventListener(\"pageshow\",sync);\nL761: \nL762:     W.addEventListener(\nL763:         \"edupath:progress-updated\",\nL764:         sync\nL765:     );\nL766: \nL767:     W.EduPathProgressGuardV24 = {\nL768: \nL769:         version:VERSION,\nL770:         preview:false,\nL771:         sync,\nL772: "
+  },
+  {
+    "file": "js/eaut_progress_scope_guard_v25.js",
+    "line": 282,
+    "context": "L275:     document.addEventListener(\nL276:         \"visibilitychange\",\nL277:         handleVisibility\nL278:     );\nL279: \nL280:     guard.observe();\nL281: \nL282:     window.setInterval(\nL283:         () => guard.observe(),\nL284:         100\nL285:     );\nL286: \nL287:     function getStatus() {\nL288:         return {\nL289:             Version: VERSION,\nL290:             Ready: true,\nL291:             Enabled: true,\nL292: \nL293:             SupportedMajors:\nL294:                 C.getStatus().SupportedMajors,\nL295: \nL296:             PollIntervalMs: 100,\nL297:             AccountProtection: true,"
+  },
+  {
+    "file": "js/eaut_roadmap_restore_v25.js",
+    "line": 415,
+    "context": "L408:         \"edupath:v25:roadmap-generated\",schedule\nL409:     );\nL410: \nL411:     window.addEventListener(\nL412:         \"storage\",onStorage\nL413:     );\nL414: \nL415:     const timer = setInterval(schedule,500);\nL416: \nL417:     window.EduPathRoadmapRestoreV25 =\nL418:         Object.freeze({\nL419: \nL420:             version:VERSION,\nL421: \nL422:             sync,\nL423: \nL424:             reopen() {\nL425: \nL426:                 dismissed = null;\nL427: \nL428:                 return sync();\nL429:             },\nL430: "
+  },
+  {
+    "file": "js/eaut_personalized_recommendations_v2353.js",
+    "line": 504,
+    "context": "L497:         }\nL498: \nL499:         observer.observe(document.body, {\nL500:             childList: true,\nL501:             subtree: true\nL502:         });\nL503: \nL504:         timer = setInterval(attempt, 500);\nL505: \nL506:         attempt();\nL507:     }\nL508: \nL509:     if (document.readyState === \"loading\") {\nL510:         document.addEventListener(\nL511:             \"DOMContentLoaded\", start, { once: true }\nL512:         );\nL513:     } else {\nL514:         start();\nL515:     }\nL516: })();"
+  },
+  {
+    "file": "js/eaut_a45_student_tools.js",
+    "line": 166,
+    "context": "L159:         new Date().toISOString().slice(0, 10) +\nL160:         '.csv';\nL161: \nL162:       document.body.appendChild(link);\nL163:       link.click();\nL164:       link.remove();\nL165: \nL166:       setTimeout(\nL167:         () => URL.revokeObjectURL(url),\nL168:         30000\nL169:       );\nL170: \nL171:       output.textContent =\nL172:         'Đã chuẩn bị báo cáo CSV trên thiết bị. ' +\nL173:         'Không gửi dữ liệu lên máy chủ.';\nL174: \nL175:     } catch (error) {\nL176:       output.textContent =\nL177:         'Không thể xuất báo cáo: ' +\nL178:         error.message;\nL179:     }\nL180:   }\nL181: "
+  },
+  {
+    "file": "js/eaut_spa_navigation.js",
+    "line": 215,
+    "context": "L208:             main.classList.remove(\"ep-page-exiting\");\nL209:             main.dataset.epActivePage = page;\nL210:             return;\nL211:         }\nL212: \nL213:         main.classList.add(\"ep-page-exiting\");\nL214: \nL215:         epTransitionTimer = setTimeout(() => {\nL216:             main.dataset.epActivePage = page;\nL217:             main.classList.remove(\"ep-page-exiting\");\nL218:             epTransitionTimer = null;\nL219:         }, 120);\nL220:     }\nL221:     function navigate(page, updateHistory = true) {\nL222:         if (page === \"ai\") page = \"analysis\";\nL223:         if (!pages.includes(page)) page = \"home\";\nL224: \nL225:         epSwitchPage(page);\nL226: \nL227:         nav.querySelectorAll(\"a[data-page]\").forEach(link => {\nL228:             if (link.dataset.page === page) {\nL229:                 link.setAttribute(\"aria-current\", \"page\");\nL230:             } else {"
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_renderer_v1.js",
+    "line": 319,
+    "context": "L312:       activities: total\nL313:     };\nL314:   }\nL315: \nL316:   function schedule() {\nL317:     if (timer !== null) clearTimeout(timer);\nL318: \nL319:     timer = setTimeout(() => {\nL320:       timer = null;\nL321: \nL322:       try {\nL323:         const result = render();\nL324: \nL325:         if (result.status === \"WARN\") {\nL326:           console.warn(\nL327:             \"[EduPath Legacy Roadmap]\",\nL328:             result\nL329:           );\nL330:         }\nL331:       } catch (error) {\nL332:         console.error(\nL333:           \"[EduPath Legacy Roadmap]\",\nL334:           error"
+  },
+  {
+    "file": "js/eaut_intelligent_analysis_v2352.js",
+    "line": 576,
+    "context": "L569:         }\nL570: \nL571:         observer.observe(document.body, {\nL572:             childList: true,\nL573:             subtree: true\nL574:         });\nL575: \nL576:         timer = setInterval(attempt, 500);\nL577: \nL578:         attempt();\nL579:     }\nL580: \nL581:     if (document.readyState === \"loading\") {\nL582:         document.addEventListener(\nL583:             \"DOMContentLoaded\", start, { once: true }\nL584:         );\nL585:     } else {\nL586:         start();\nL587:     }\nL588: })();"
+  },
+  {
+    "file": "js/eaut_unified_roadmap_api_v25.js",
+    "line": 23,
+    "context": "L16:         }\nL17:     }\nL18: \nL19:     async function request(path, method, payload) {\nL20: \nL21:         const controller = new AbortController();\nL22: \nL23:         const timer = setTimeout(\nL24:             () => controller.abort(),\nL25:             30000\nL26:         );\nL27: \nL28:         try {\nL29: \nL30:             const options = {\nL31:                 method: method || \"GET\",\nL32:                 signal: controller.signal,\nL33:                 cache: \"no-store\",\nL34:                 credentials: \"same-origin\",\nL35:                 headers: {\nL36:                     \"Accept\": \"application/json\"\nL37:                 }\nL38:             };"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 538,
+    "context": "L531:         \"edupath:v25:progress-updated\"\nL532:     ];\nL533: \nL534:     for (const event of events) {\nL535:         window.addEventListener(event,schedule);\nL536:     }\nL537: \nL538:     const timer = setInterval(schedule,500);\nL539: \nL540:     function getStatus() {\nL541: \nL542:         return {\nL543:             Version:VERSION,\nL544:             Ready:!destroyed,\nL545:             Route:location.hash,\nL546:             Mounted:!!host,\nL547:             BoundTasks:bindings.size,\nL548:             SupportedMajors:\nL549:                 C.getStatus().SupportedMajors,\nL550: \nL551:             SavedRoadmapOnly:true,\nL552:             TrustedWriterIntegrated:true,\nL553:             AutoSave:false,"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 614,
+    "context": "L607:     observer.observe(document.body,{\nL608:         childList:true,\nL609:         subtree:true,\nL610:         attributes:true,\nL611:         attributeFilter:[\"open\",\"hidden\"]\nL612:     });\nL613: \nL614:     const timer = setInterval(schedule,500);\nL615: \nL616:     function getStatus() {\nL617: \nL618:         return {\nL619:             Version:VERSION,\nL620:             Ready:!destroyed,\nL621:             Route:location.hash,\nL622:             Mounted:!!root?.isConnected,\nL623: \nL624:             TotalControls:controls.size,\nL625: \nL626:             BoundControls:[\nL627:                 ...controls.values()\nL628:             ].filter(x => !!x.dispose).length,\nL629: "
+  },
+  {
+    "file": "js/eaut_progress_multimajor_controller_v2.js",
+    "line": 272,
+    "context": "L265: \nL266:     return false;\nL267:   }\nL268: \nL269:   function schedule() {\nL270:     if (timer !== null) clearTimeout(timer);\nL271: \nL272:     timer = setTimeout(() => {\nL273:       timer = null;\nL274:       try {\nL275:         apply();\nL276:       } catch (error) {\nL277:         console.error(\"[Unified V2] Render failed:\", error);\nL278:       }\nL279:     }, 400);\nL280:   }\nL281: \nL282:   window.EduPathProgressControllerV2 = {\nL283:     version: VERSION,\nL284:     selected,\nL285:     legacyRecord,\nL286:     progressMap,\nL287:     apply,"
+  },
+  {
+    "file": "js/eaut_roadmap_progress_sync_v21.js",
+    "line": 158,
+    "context": "L151:   }\nL152: \nL153:   function schedule() {\nL154:     if (timer !== null) {\nL155:       clearTimeout(timer);\nL156:     }\nL157: \nL158:     timer = setTimeout(() => {\nL159:       timer = null;\nL160: \nL161:       try {\nL162:         const result = sync();\nL163: \nL164:         if (result.status === \"FAIL\") {\nL165:           console.warn(\nL166:             \"[EduPath Roadmap Sync V2.1]\",\nL167:             result\nL168:           );\nL169:         }\nL170:       } catch (error) {\nL171:         console.error(\nL172:           \"[EduPath Roadmap Sync V2.1]\",\nL173:           error"
+  },
+  {
+    "file": "js/eaut_thermal_live_sync_v16.js",
+    "line": 158,
+    "context": "L151:       running = false;\nL152:     }\nL153:   }\nL154: \nL155:   function schedule() {\nL156:     if (timer !== null) clearTimeout(timer);\nL157: \nL158:     timer = setTimeout(() => {\nL159:       timer = null;\nL160:       sync();\nL161:     }, 100);\nL162:   }\nL163: \nL164:   [\nL165:     \"hashchange\",\nL166:     \"pageshow\",\nL167:     \"focus\",\nL168:     \"edupath:major-selected\",\nL169:     \"edupath:roadmap-updated\",\nL170:     \"edupath:progress-updated\"\nL171:   ].forEach(name =>\nL172:     window.addEventListener(name, schedule)\nL173:   );"
+  },
+  {
+    "file": "js/eaut_progress_unified_v1.js",
+    "line": 92,
+    "context": "L85:                 timer = null;\nL86:             }\nL87:             return;\nL88:         }\nL89: \nL90:         if (timer !== null) clearTimeout(timer);\nL91: \nL92:         timer = setTimeout(() => {\nL93:             timer = null;\nL94:             refresh();\nL95:         }, 100);\nL96:     }\nL97: \nL98:     function watchDOM() {\nL99:         if (observer) return;\nL100: \nL101:         observer = new MutationObserver(() => {\nL102:             if (!active() || refreshing) return;\nL103: \nL104:             const record = getRecord();\nL105:             const multi = document.getElementById(MULTI_ID);\nL106: \nL107:             if ("
+  },
+  {
+    "file": "js/eaut_legacy_roadmap_stats_v14.js",
+    "line": 253,
+    "context": "L246:   }\nL247: \nL248:   function schedule() {\nL249:     if (scheduled) return;\nL250: \nL251:     scheduled = true;\nL252: \nL253:     setTimeout(() => {\nL254:       scheduled = false;\nL255:       render();\nL256:     }, 60);\nL257:   }\nL258: \nL259:   window.addEventListener(\"hashchange\", schedule);\nL260:   window.addEventListener(\"pageshow\", schedule);\nL261:   window.addEventListener(\"focus\", schedule);\nL262:   window.addEventListener(\"edupath:major-selected\", schedule);\nL263:   window.addEventListener(\"edupath:roadmap-updated\", schedule);\nL264:   window.addEventListener(\"edupath:progress-updated\", schedule);\nL265: \nL266:   window.addEventListener(\"storage\", event => {\nL267:     if (\nL268:       event.key?.startsWith(\"edupath_eaut_progress_v1:\") ||"
+  },
+  {
+    "file": "js/eaut_roadmap_cleanup_v24.js",
+    "line": 244,
+    "context": "L237:                 )\nL238:         };\nL239:     }\nL240: \nL241:     W.addEventListener(\"hashchange\",sync);\nL242:     W.addEventListener(\"pageshow\",sync);\nL243: \nL244:     const timer = setInterval(sync,1000);\nL245: \nL246:     W.EduPathRoadmapCleanupV24 = {\nL247:         version:\"24.03.D2\",\nL248:         preview:false,\nL249:         sync,\nL250:         getStatus,\nL251: \nL252:         destroy() {\nL253:             clearInterval(timer);\nL254: \nL255:             W.removeEventListener(\"hashchange\",sync);\nL256:             W.removeEventListener(\"pageshow\",sync);\nL257: \nL258:             clear();\nL259: "
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 205,
+    "context": "L198:     };\nL199: \nL200:     const init = () => {\nL201:         render();\nL202: \nL203:         document.getElementById(\"epMainNav\")\nL204:             ?.addEventListener(\"click\", () => {\nL205:                 setTimeout(render, 200);\nL206:             });\nL207: \nL208:         window.addEventListener(\"storage\", render);\nL209:     };\nL210: \nL211:     if (document.readyState === \"loading\") {\nL212:         document.addEventListener(\nL213:             \"DOMContentLoaded\", init, { once: true }\nL214:         );\nL215:     } else {\nL216:         init();\nL217:     }\nL218: })();"
+  },
+  {
+    "file": "js/eaut_learning_analytics_v1.js",
+    "line": 9,
+    "context": "L2:  * Read-only Home learning analytics. No synthetic data or date inference.\nL3:  * Sources: EduPathStudentProfile, EduPathRoadmapStore, EduPathProgress.\nL4:  */\nL5: (() => {\nL6:     \"use strict\";\nL7: \nL8:     const ID = \"epLearningAnalytics\";\nL9:     const SVG_NS = \"http://www.w3.org/2000/svg\";\nL10:     const MAJORS = { IT: \"Công nghệ thông tin\", THERMAL: \"Công nghệ kỹ thuật nhiệt\" };\nL11: \nL12:     function element(tag, className, text) {\nL13:         const result = document.createElement(tag);\nL14:         if (className) result.className = className;\nL15:         if (text !== undefined) result.textContent = String(text);\nL16:         return result;\nL17:     }\nL18: \nL19:     function svgElement(tag, attrs = {}, text) {\nL20:         const node = document.createElementNS(SVG_NS, tag);\nL21:         Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, String(value)));\nL22:         if (text !== undefined) node.textContent = String(text);\nL23:         return node;\nL24:     }"
+  },
+  {
+    "file": "js/eaut_unified_assessment_v2350.js",
+    "line": 226,
+    "context": "L219:         observer = new MutationObserver(attempt);\nL220: \nL221:         observer.observe(document.body, {\nL222:             childList: true,\nL223:             subtree: true\nL224:         });\nL225: \nL226:         timer = setInterval(attempt, 500);\nL227: \nL228:         attempt();\nL229:     }\nL230: \nL231:     if (document.readyState === \"loading\") {\nL232:         document.addEventListener(\nL233:             \"DOMContentLoaded\",\nL234:             start,\nL235:             { once: true }\nL236:         );\nL237:     } else {\nL238:         start();\nL239:     }\nL240: })();"
+  },
+  {
+    "file": "js/eaut_profile_roles_1p2.js",
+    "line": 5,
+    "context": "L1: /* EduPath 1P2: role selection UI; NOT authentication. */\nL2: (()=>{'use strict';\nL3: const host=document.getElementById('studentProfileSection');if(!host||document.getElementById('epRoleChooser1P2'))return;\nL4: const root=document.createElement('section');root.id='epRoleChooser1P2';root.className='ep-role-chooser';\nL5: root.innerHTML=`<h2>Hồ sơ người dùng</h2><p>Chọn vai trò để chuẩn bị đăng nhập.</p><div class=\"ep-role-grid\"><button type=\"button\" class=\"ep-role-card\" data-role=\"student\"><span class=\"ep-role-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 10 10-5 10 5-10 5-10-5Z\"/><path d=\"M6 12v5c3.5 2.5 8.5 2.5 12 0v-5\"/><path d=\"M22 10v6\"/></svg></span><strong>Sinh viên</strong><span>Lộ trình và tiến độ học tập cá nhân</span></button><button type=\"button\" class=\"ep-role-card\" data-role=\"advisor\"><span class=\"ep-role-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v14\"/><path d=\"M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v7\"/><path d=\"M3 18h5a4 4 0 0 1 2.5 1\"/><path d=\"m16 17 2 2 4-4\"/></svg></span><strong>Cố vấn học tập</strong><span>Hỗ trợ và theo dõi sinh viên</span></button></div><form id=\"epRoleForm1P2\" hidden><h3 id=\"epRoleTitle1P2\"></h3><label for=\"epRoleId1P2\">Mã tài khoản</label><input id=\"epRoleId1P2\" autocomplete=\"off\" required /><div id=\"epStudentFields1P2\"><label for=\"epRoleName1P2\">Họ và tên</label><input id=\"epRoleName1P2\" autocomplete=\"name\" maxlength=\"100\" /><label for=\"epRoleMajor1P2\">Ngành học</label><select id=\"epRoleMajor1P2\"><option value=\"\">Chọn ngành</option><option value=\"IT\">Công nghệ thông tin</option><option value=\"THERMAL\">Công nghệ kỹ thuật nhiệt</option></select></div><button type=\"submit\">Kiểm tra thông tin</button><p id=\"epRoleStatus1P2\" role=\"status\" aria-live=\"polite\"></p></form><p class=\"ep-role-note\">Bước này chỉ kiểm tra định dạng. Chưa cấp quyền truy cập, chưa tạo phiên đăng nhập và chưa thay đổi dữ liệu học tập.</p>`;\nL6: host.parentNode.insertBefore(root,host);\nL7: let role='';const form=root.querySelector('form'),id=root.querySelector('#epRoleId1P2'),status=root.querySelector('#epRoleStatus1P2');\nL8: root.querySelectorAll('[data-role]').forEach(b=>b.addEventListener('click',()=>{role=b.dataset.role;form.hidden=false;root.querySelector('#epRoleTitle1P2').textContent=role==='student'?'Thông tin sinh viên':'Thông tin cố vấn';root.querySelector('#epStudentFields1P2').hidden=role!=='student';id.placeholder=role==='student'?'8 chữ số':'Ví dụ: gv15082006';id.value='';status.textContent='';id.focus();}));\nL9: form.addEventListener('submit',e=>{e.preventDefault();const value=id.value.trim();if(role==='student'){if(!/^\\d{8}$/.test(value)){status.textContent='Mã sinh viên phải có đúng 8 chữ số.';return;}if(!root.querySelector('#epRoleName1P2').value.trim()||!root.querySelector('#epRoleMajor1P2').value){status.textContent='Vui lòng nhập họ tên và chọn ngành.';return;}}else if(!/^gv\\d{8}$/i.test(value)){status.textContent='Mã cố vấn cần có dạng gv và 8 chữ số (ví dụ gv15082006).';return;}\nL10: status.textContent='Định dạng hợp lệ. Chưa đăng nhập: cần kết nối xác thực máy chủ và tách dữ liệu theo tài khoản trước khi kích hoạt.';});\nL11: })();"
+  }
+]

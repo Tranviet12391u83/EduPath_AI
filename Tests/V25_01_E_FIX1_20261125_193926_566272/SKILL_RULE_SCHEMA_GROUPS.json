@@ -1,0 +1,36 @@
+[
+  {
+    "GroupId": "SCHEMA_01",
+    "Majors": [
+      "IT",
+      "MECH",
+      "AUTO",
+      "THERMAL",
+      "CONTROL",
+      "ELECTRIC",
+      "CIVIL",
+      "FOOD",
+      "FOOD_BUSINESS",
+      "FOOD_NUTRITION",
+      "BUSINESS",
+      "MARKETING",
+      "BANKING",
+      "ACCOUNTING",
+      "LAW",
+      "ENGLISH",
+      "HOTEL",
+      "TOURISM",
+      "PHARMACY",
+      "NURSING"
+    ],
+    "Schema": {
+      "ItemSchemas": [
+        "{\"priority_rule\": \"dict\", \"question_id\": \"str\", \"score_range\": \"list\", \"skill\": \"str\", \"suggested_activity\": \"str\"}"
+      ],
+      "ItemTypes": [
+        "dict"
+      ],
+      "RootType": "list"
+    }
+  }
+]

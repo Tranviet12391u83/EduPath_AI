@@ -1,0 +1,253 @@
+{
+  "Version": "25.01.C",
+  "Status": "WARN",
+  "Pass": 43,
+  "Warn": 3,
+  "Fail": 0,
+  "Total": 46,
+  "DataMajors": 20,
+  "FrontendMajors": 20,
+  "MajorGroups": 8,
+  "SQLiteTotalPrograms": 20,
+  "SQLiteActivePrograms": 20,
+  "MissingCodes": [
+    "ACCOUNTING",
+    "AUTO",
+    "BANKING",
+    "BUSINESS",
+    "CIVIL",
+    "CONTROL",
+    "ELECTRIC",
+    "ENGLISH",
+    "FOOD",
+    "FOOD_BUSINESS",
+    "FOOD_NUTRITION",
+    "HOTEL",
+    "IT",
+    "LAW",
+    "MARKETING",
+    "MECH",
+    "NURSING",
+    "PHARMACY",
+    "THERMAL",
+    "TOURISM"
+  ],
+  "ExtraCodes": [
+    "EAUT001",
+    "EAUT002",
+    "EAUT003",
+    "EAUT004",
+    "EAUT005",
+    "EAUT006",
+    "EAUT007",
+    "EAUT008",
+    "EAUT009",
+    "EAUT010",
+    "EAUT011",
+    "EAUT012",
+    "EAUT013",
+    "EAUT014",
+    "EAUT015",
+    "EAUT016",
+    "EAUT017",
+    "EAUT018",
+    "EAUT019",
+    "EAUT020"
+  ],
+  "DuplicateCodes": {},
+  "NameConflicts": 0,
+  "AIFlagSupported": 0,
+  "AIFlagNotSupported": 0,
+  "AIFlagUnknown": 20,
+  "SupportedWithoutModule": [],
+  "BackendAPIStatus": "MATCHED",
+  "RuntimeAllMajorsVerified": false,
+  "SourceWriteOperations": 0,
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_C_MAJOR_CONSISTENCY_20261125_193106_030111",
+  "Tests": [
+    {
+      "Test": "Data_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Array",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Array",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Schema",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Schema",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Expected_20_Codes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Expected_20_Codes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_Content_Identical",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Catalog_SHA256_Identical",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Active",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Expected_8_Groups",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Query_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Catalog_Table_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Catalog_Required_Columns",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Catalog_Loaded",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Active_Catalog_Not_Empty",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Active_Code_Format",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Active_Codes_Unique",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Expected_Codes_Present",
+      "Status": "WARN"
+    },
+    {
+      "Test": "SQLite_No_Extra_Active_Codes",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Major_Matrix_20_Entries",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Names_Consistent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AI_Support_Status_Known",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Supported_AI_Modules_Declared",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_API_Response_Valid",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_API_Matches_SQLite",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_CONSISTENCY_MATRIX.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_CONSISTENCY_MATRIX.csv",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SQLITE_CATALOG_SCHEMA.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SQLITE_PROGRAM_CATALOG.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_CONFLICTS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_BACKEND_API_AUDIT.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Data_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Catalog_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Router_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/* EDUPATH PROFILE ROLE VISIBILITY 1P4B */
+
+html.ep-student-session #epRoleChooser1P2 {
+    display: none !important;
+}
+
+html.ep-student-session #epProfileView1P4A {
+    display: block !important;
+}

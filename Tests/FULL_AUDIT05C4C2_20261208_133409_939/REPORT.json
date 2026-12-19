@@ -1,0 +1,12 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C4C2_PREPARE",
+    "Status":  "PASS",
+    "ModulesCopied":  5,
+    "SQLiteUnchanged":  true,
+    "ProductionSourceModified":  false,
+    "SandboxPort":  5519,
+    "SandboxPID":  25716,
+    "SandboxPath":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C4C2_20261208_133409_939\\SANDBOX",
+    "ActualSaveTested":  false,
+    "ActualRestoreTested":  false
+}

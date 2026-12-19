@@ -1,0 +1,549 @@
+{
+  "stage": "FULL_AUDIT02",
+  "status": "PASS",
+  "backend": "http://127.0.0.1:8000",
+  "passed": 52,
+  "total": 52,
+  "api_operations": 38,
+  "checks": [
+    {
+      "check": "EduPath backend detected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "OpenAPI inventory",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "GET /api/eaut/v25/roadmap/status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "GET /api/eaut/v25/roadmap/majors",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "GET /api/eaut/v25/roadmap/contract/{major_id}",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "GET /api/eaut/v25/roadmap/goals/{major_id}",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "POST /api/eaut/v25/roadmap/validate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "POST /api/eaut/v25/roadmap/generate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Roadmap status HTTP 200",
+      "status": "PASS",
+      "detail": "3.35 ms"
+    },
+    {
+      "check": "Roadmap engine ready",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Major catalog HTTP 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Exact 20 major IDs",
+      "status": "PASS",
+      "detail": "20/20"
+    },
+    {
+      "check": "IT contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "IT goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MECH contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MECH goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "AUTO contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "AUTO goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "THERMAL contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "THERMAL goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "CONTROL contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "CONTROL goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ELECTRIC contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ELECTRIC goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "CIVIL contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "CIVIL goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD_BUSINESS contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD_BUSINESS goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD_NUTRITION contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "FOOD_NUTRITION goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "BUSINESS contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "BUSINESS goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MARKETING contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MARKETING goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "BANKING contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "BANKING goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ACCOUNTING contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ACCOUNTING goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "LAW contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "LAW goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ENGLISH contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ENGLISH goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "HOTEL contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "HOTEL goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "TOURISM contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "TOURISM goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "PHARMACY contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "PHARMACY goals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "NURSING contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "NURSING goals",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "warnings": [],
+  "major_results": [
+    {
+      "major": "IT",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 3.71,
+      "goals_ms": 13.9
+    },
+    {
+      "major": "MECH",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 14.35,
+      "goals_ms": 2.06
+    },
+    {
+      "major": "AUTO",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 13.15,
+      "goals_ms": 15.02
+    },
+    {
+      "major": "THERMAL",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 15.54,
+      "goals_ms": 15.92
+    },
+    {
+      "major": "CONTROL",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 14.83,
+      "goals_ms": 15.82
+    },
+    {
+      "major": "ELECTRIC",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 15.34,
+      "goals_ms": 15.82
+    },
+    {
+      "major": "CIVIL",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 14.75,
+      "goals_ms": 2.16
+    },
+    {
+      "major": "FOOD",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.45,
+      "goals_ms": 2.33
+    },
+    {
+      "major": "FOOD_BUSINESS",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.7,
+      "goals_ms": 2.42
+    },
+    {
+      "major": "FOOD_NUTRITION",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 3.01,
+      "goals_ms": 13.81
+    },
+    {
+      "major": "BUSINESS",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 3.09,
+      "goals_ms": 2.25
+    },
+    {
+      "major": "MARKETING",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 24.39,
+      "goals_ms": 14.88
+    },
+    {
+      "major": "BANKING",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.69,
+      "goals_ms": 2.34
+    },
+    {
+      "major": "ACCOUNTING",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.83,
+      "goals_ms": 2.15
+    },
+    {
+      "major": "LAW",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.61,
+      "goals_ms": 2.22
+    },
+    {
+      "major": "ENGLISH",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.42,
+      "goals_ms": 2.5
+    },
+    {
+      "major": "HOTEL",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 24.0,
+      "goals_ms": 2.44
+    },
+    {
+      "major": "TOURISM",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 12.48,
+      "goals_ms": 2.56
+    },
+    {
+      "major": "PHARMACY",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 2.71,
+      "goals_ms": 2.47
+    },
+    {
+      "major": "NURSING",
+      "contract": true,
+      "goals": true,
+      "score_count": 9,
+      "durations": [
+        4,
+        8,
+        12
+      ],
+      "contract_ms": 21.97,
+      "goals_ms": 2.36
+    }
+  ],
+  "api_groups": {
+    "Authentication": 4,
+    "Student Profile": 10,
+    "AI Analysis": 2,
+    "Roadmap": 9,
+    "Progress": 3,
+    "Advisor": 3,
+    "Major Catalog": 13,
+    "Recommendation": 2
+  },
+  "sqlite_before": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "sqlite_after": "3c4bf023e92a2ef0f01ae4d5cb9bdd428baaee794f3a3296cb1efb807d49fce9",
+  "sqlite_hash_unchanged": true,
+  "source_modified": false,
+  "write_requests_sent": false,
+  "authenticated_sync_tested": false
+}

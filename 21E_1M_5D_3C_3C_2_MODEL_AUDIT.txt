@@ -1,0 +1,24 @@
+===== EDUPATH MODEL FEATURE AUDIT =====
+Python files found: 51
+
+===== D:\EduPath_AI\01_Data\config\test_backend_regression.py =====
+24:     ("POST", "/academic/analyze"),
+74: assert "/academic/analyze" in openapi["paths"]
+
+===== D:\EduPath_AI\01_Data\config\test_thermal_main_integration.py =====
+33:     ("POST", "/academic/analyze"),
+
+===== D:\EduPath_AI\03_Machine_Learning\academic_service.py =====
+7:     risk_data=None,
+8:     cluster_data=None
+10:     if risk_data is None and cluster_data is None:
+21:     if risk_data is not None:
+23:             predict_academic_risk(risk_data)
+26:     if cluster_data is not None:
+28:             predict_student_cluster(cluster_data)
+
+===== D:\EduPath_AI\06_Backend\academic_router.py =====
+27:     risk_data: dict[str, float | int | str] | None = None
+28:     cluster_data: dict[str, float | int | str] | None = None
+35:             risk_data=request.risk_data,
+36:             cluster_data=request.cluster_data

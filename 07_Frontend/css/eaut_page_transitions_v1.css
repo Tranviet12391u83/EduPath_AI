@@ -1,0 +1,102 @@
+/*
+ EduPath AI - EAUT Page Transitions v1
+ Step 21E.UI.2A
+ Animation-only stylesheet.
+*/
+
+/* 1. Smooth page entry */
+@keyframes epPageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*
+ Only animate visible content belonging
+ to the active SPA page.
+*/
+main.eaut-container[data-ep-active-page="home"]
+    > [data-ep-page="home"],
+main.eaut-container[data-ep-active-page="profile"]
+    > [data-ep-page="profile"],
+main.eaut-container[data-ep-active-page="analysis"]
+    > [data-ep-page="analysis"],
+main.eaut-container[data-ep-active-page="roadmap"]
+    > [data-ep-page="roadmap"],
+main.eaut-container[data-ep-active-page="progress"]
+    > [data-ep-page="progress"],
+main.eaut-container[data-ep-active-page="about"]
+    > [data-ep-page="about"] {
+    animation: epPageEnter 250ms ease-out both;
+}
+
+/* 2. Navigation indicator */
+#epMainNav a[data-page] {
+    transition:
+        background-color 180ms ease,
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+/* 3. Card hover */
+@media (hover: hover) and (pointer: fine) {
+    main.eaut-container .eaut-card,
+    main.eaut-container .ep-ai-feature-card {
+        transition:
+            transform 180ms ease,
+            box-shadow 180ms ease;
+    }
+
+    main.eaut-container .eaut-card:hover,
+    main.eaut-container .ep-ai-feature-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 26px rgba(30, 40, 80, .10);
+    }
+}
+
+/* 4. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    main.eaut-container > [data-ep-page] {
+        animation: none !important;
+    }
+
+    #epMainNav a[data-page],
+    main.eaut-container .eaut-card,
+    main.eaut-container .ep-ai-feature-card {
+        transition: none !important;
+    }
+
+    main.eaut-container .eaut-card:hover,
+    main.eaut-container .ep-ai-feature-card:hover {
+        transform: none;
+    }
+}
+/* EP_UI_2C_EXIT_CSS */
+@keyframes epPageExit {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+}
+
+main.eaut-container.ep-page-exiting
+    > [data-ep-page] {
+    animation: epPageExit 120ms ease-in both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    main.eaut-container.ep-page-exiting
+        > [data-ep-page] {
+        animation: none !important;
+    }
+}

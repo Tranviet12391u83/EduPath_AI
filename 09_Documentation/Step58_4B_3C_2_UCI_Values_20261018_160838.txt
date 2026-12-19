@@ -1,0 +1,268 @@
+EDUPATH AI - UCI FEATURE VALUES
+Dataset: D:\EduPath_AI\01_Data\raw\data.csv
+Rows: 4424
+Delimiter: ;
+Risk features: 30
+
+============================================================
+1. Marital status
+Valid numeric rows: 4424
+Distinct values: 6
+Observed minimum: 1
+Observed maximum: 6
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 3, 4, 5, 6
+
+============================================================
+2. Application mode
+Valid numeric rows: 4424
+Distinct values: 18
+Observed minimum: 1
+Observed maximum: 57
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 5, 7, 10, 15, 16, 17, 18, 26, 27, 39, 42, 43, 44, 51, 53, 57
+
+============================================================
+3. Application order
+Valid numeric rows: 4424
+Distinct values: 8
+Observed minimum: 0
+Observed maximum: 9
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1, 2, 3, 4, 5, 6, 9
+
+============================================================
+4. Course
+Valid numeric rows: 4424
+Distinct values: 17
+Observed minimum: 33
+Observed maximum: 9991
+TYPE: CATEGORICAL / CODED
+Observed codes: 33, 171, 8014, 9003, 9070, 9085, 9119, 9130, 9147, 9238, 9254, 9500, 9556, 9670, 9773, 9853, 9991
+
+============================================================
+5. Daytime/evening attendance
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+6. Previous qualification
+Valid numeric rows: 4424
+Distinct values: 17
+Observed minimum: 1
+Observed maximum: 43
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 3, 4, 5, 6, 9, 10, 12, 14, 15, 19, 38, 39, 40, 42, 43
+
+============================================================
+7. Previous qualification (grade)
+Valid numeric rows: 4424
+Distinct values: 101
+Observed minimum: 95
+Observed maximum: 190
+TYPE: NUMERIC
+
+============================================================
+8. Nacionality
+Valid numeric rows: 4424
+Distinct values: 21
+Observed minimum: 1
+Observed maximum: 109
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 6, 11, 13, 14, 17, 21, 22, 24, 25, 26, 32, 41, 62, 100, 101, 103, 105, 108, 109
+
+============================================================
+9. Mother's qualification
+Valid numeric rows: 4424
+Distinct values: 29
+Observed minimum: 1
+Observed maximum: 44
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 14, 18, 19, 22, 26, 27, 29, 30, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44
+
+============================================================
+10. Father's qualification
+Valid numeric rows: 4424
+Distinct values: 34
+Observed minimum: 1
+Observed maximum: 44
+TYPE: CATEGORICAL / CODED
+Observed codes: 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 18, 19, 20, 22, 25, 26, 27, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44
+
+============================================================
+11. Mother's occupation
+Valid numeric rows: 4424
+Distinct values: 32
+Observed minimum: 0
+Observed maximum: 194
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 90, 99, 122, 123, 125, 131, 132, 134, 141, 143, 144, 151, 152, 153, 171, 173, 175, 191, 192, 193, 194
+
+============================================================
+12. Father's occupation
+Valid numeric rows: 4424
+Distinct values: 46
+Observed minimum: 0
+Observed maximum: 195
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 90, 99, 101, 102, 103, 112, 114, 121, 122, 123, 124, 131, 132, 134, 135, 141, 143, 144, 151, 152, 153, 154, 161, 163, 171, 172, 174, 175, 181, 182, 183, 192, 193, 194, 195
+
+============================================================
+13. Admission grade
+Valid numeric rows: 4424
+Distinct values: 620
+Observed minimum: 95
+Observed maximum: 190
+TYPE: NUMERIC
+
+============================================================
+14. Displaced
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+15. Educational special needs
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+16. Debtor
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+17. Tuition fees up to date
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+18. Gender
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+19. Scholarship holder
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+20. Age at enrollment
+Valid numeric rows: 4424
+Distinct values: 46
+Observed minimum: 17
+Observed maximum: 70
+TYPE: NUMERIC
+
+============================================================
+21. International
+Valid numeric rows: 4424
+Distinct values: 2
+Observed minimum: 0
+Observed maximum: 1
+TYPE: CATEGORICAL / CODED
+Observed codes: 0, 1
+
+============================================================
+22. Curricular units 1st sem (credited)
+Valid numeric rows: 4424
+Distinct values: 21
+Observed minimum: 0
+Observed maximum: 20
+TYPE: NUMERIC
+
+============================================================
+23. Curricular units 1st sem (enrolled)
+Valid numeric rows: 4424
+Distinct values: 23
+Observed minimum: 0
+Observed maximum: 26
+TYPE: NUMERIC
+
+============================================================
+24. Curricular units 1st sem (evaluations)
+Valid numeric rows: 4424
+Distinct values: 35
+Observed minimum: 0
+Observed maximum: 45
+TYPE: NUMERIC
+
+============================================================
+25. Curricular units 1st sem (approved)
+Valid numeric rows: 4424
+Distinct values: 23
+Observed minimum: 0
+Observed maximum: 26
+TYPE: NUMERIC
+
+============================================================
+26. Curricular units 1st sem (grade)
+Valid numeric rows: 4424
+Distinct values: 805
+Observed minimum: 0
+Observed maximum: 18.875
+TYPE: NUMERIC
+
+============================================================
+27. Curricular units 1st sem (without evaluations)
+Valid numeric rows: 4424
+Distinct values: 11
+Observed minimum: 0
+Observed maximum: 12
+TYPE: NUMERIC
+
+============================================================
+28. Unemployment rate
+Valid numeric rows: 4424
+Distinct values: 10
+Observed minimum: 7.6
+Observed maximum: 16.2
+TYPE: NUMERIC
+
+============================================================
+29. Inflation rate
+Valid numeric rows: 4424
+Distinct values: 9
+Observed minimum: -0.8
+Observed maximum: 3.7
+TYPE: NUMERIC
+
+============================================================
+30. GDP
+Valid numeric rows: 4424
+Distinct values: 10
+Observed minimum: -4.06
+Observed maximum: 3.51
+TYPE: NUMERIC
+
+IMPORTANT:
+Observed codes are not a complete official codebook.
+Observed min/max are not validated allowed ranges.
+No model or dataset files were modified.

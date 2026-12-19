@@ -1,0 +1,278 @@
+{
+  "major_id": "THERMAL",
+  "version": "1.0",
+  "status": "prototype",
+  "assessment_type": "self_rating",
+  "roadmaps": {
+    "T01": {
+      "skill_name": "Nhiệt động lực học",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Các đại lượng và trạng thái nhiệt động",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Các đại lượng và trạng thái nhiệt động",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Các đại lượng và trạng thái nhiệt động"
+        },
+        {
+          "week": 2,
+          "topic": "Định luật nhiệt động lực học",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Định luật nhiệt động lực học",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Định luật nhiệt động lực học"
+        },
+        {
+          "week": 3,
+          "topic": "Quá trình và chu trình nhiệt",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Quá trình và chu trình nhiệt",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Quá trình và chu trình nhiệt"
+        },
+        {
+          "week": 4,
+          "topic": "Giải bài tập tổng hợp",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Giải bài tập tổng hợp",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Giải bài tập tổng hợp"
+        }
+      ]
+    },
+    "T02": {
+      "skill_name": "Truyền nhiệt",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Dẫn nhiệt",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Dẫn nhiệt",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Dẫn nhiệt"
+        },
+        {
+          "week": 2,
+          "topic": "Đối lưu nhiệt",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Đối lưu nhiệt",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Đối lưu nhiệt"
+        },
+        {
+          "week": 3,
+          "topic": "Bức xạ nhiệt",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Bức xạ nhiệt",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Bức xạ nhiệt"
+        },
+        {
+          "week": 4,
+          "topic": "Bài toán truyền nhiệt tổng hợp",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Bài toán truyền nhiệt tổng hợp",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Bài toán truyền nhiệt tổng hợp"
+        }
+      ]
+    },
+    "T03": {
+      "skill_name": "Cơ học chất lưu",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Áp suất và tính chất chất lưu",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Áp suất và tính chất chất lưu",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Áp suất và tính chất chất lưu"
+        },
+        {
+          "week": 2,
+          "topic": "Phương trình liên tục",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phương trình liên tục",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phương trình liên tục"
+        },
+        {
+          "week": 3,
+          "topic": "Phương trình năng lượng dòng chảy",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phương trình năng lượng dòng chảy",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phương trình năng lượng dòng chảy"
+        },
+        {
+          "week": 4,
+          "topic": "Tổn thất áp suất trong đường ống",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Tổn thất áp suất trong đường ống",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Tổn thất áp suất trong đường ống"
+        }
+      ]
+    },
+    "T04": {
+      "skill_name": "Chu trình lạnh",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Các bộ phận của hệ thống lạnh",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Các bộ phận của hệ thống lạnh",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Các bộ phận của hệ thống lạnh"
+        },
+        {
+          "week": 2,
+          "topic": "Nguyên lý chu trình lạnh nén hơi",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Nguyên lý chu trình lạnh nén hơi",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Nguyên lý chu trình lạnh nén hơi"
+        },
+        {
+          "week": 3,
+          "topic": "Phân tích thông số vận hành",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phân tích thông số vận hành",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phân tích thông số vận hành"
+        },
+        {
+          "week": 4,
+          "topic": "Bài tập phân tích chu trình lạnh",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Bài tập phân tích chu trình lạnh",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Bài tập phân tích chu trình lạnh"
+        }
+      ]
+    },
+    "T05": {
+      "skill_name": "Điều hòa không khí",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Nguyên lý điều hòa không khí",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Nguyên lý điều hòa không khí",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Nguyên lý điều hòa không khí"
+        },
+        {
+          "week": 2,
+          "topic": "Các thành phần hệ thống HVAC",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Các thành phần hệ thống HVAC",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Các thành phần hệ thống HVAC"
+        },
+        {
+          "week": 3,
+          "topic": "Phân tích sơ đồ hệ thống",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phân tích sơ đồ hệ thống",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phân tích sơ đồ hệ thống"
+        },
+        {
+          "week": 4,
+          "topic": "Bài tập ứng dụng HVAC",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Bài tập ứng dụng HVAC",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Bài tập ứng dụng HVAC"
+        }
+      ]
+    },
+    "T06": {
+      "skill_name": "Thiết bị trao đổi nhiệt",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Phân loại thiết bị trao đổi nhiệt",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phân loại thiết bị trao đổi nhiệt",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phân loại thiết bị trao đổi nhiệt"
+        },
+        {
+          "week": 2,
+          "topic": "Nguyên lý hoạt động",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Nguyên lý hoạt động",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Nguyên lý hoạt động"
+        },
+        {
+          "week": 3,
+          "topic": "Các thông số đánh giá",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Các thông số đánh giá",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Các thông số đánh giá"
+        },
+        {
+          "week": 4,
+          "topic": "Bài tập lựa chọn thiết bị",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Bài tập lựa chọn thiết bị",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Bài tập lựa chọn thiết bị"
+        }
+      ]
+    },
+    "T07": {
+      "skill_name": "Đọc bản vẽ kỹ thuật",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Ký hiệu và thiết bị",
+          "activity": "Nhận biết ký hiệu các thiết bị trong hệ thống lạnh",
+          "deliverable": "Bảng ký hiệu và chức năng thiết bị"
+        },
+        {
+          "week": 2,
+          "topic": "Sơ đồ nguyên lý",
+          "activity": "Đọc sơ đồ chu trình lạnh nén hơi",
+          "deliverable": "Sơ đồ có chú thích đường đi môi chất"
+        },
+        {
+          "week": 3,
+          "topic": "Phân tích hoạt động",
+          "activity": "Giải thích chức năng và mối liên hệ giữa các thiết bị",
+          "deliverable": "Bản phân tích sơ đồ mẫu"
+        },
+        {
+          "week": 4,
+          "topic": "Đánh giá kỹ năng",
+          "activity": "Phân tích một sơ đồ mới và đối chiếu đáp án",
+          "deliverable": "Bài kiểm tra đọc sơ đồ"
+        }
+      ]
+    },
+    "T08": {
+      "skill_name": "Vận hành thiết bị lạnh",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Nhận biết thiết bị và dụng cụ",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Nhận biết thiết bị và dụng cụ",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Nhận biết thiết bị và dụng cụ"
+        },
+        {
+          "week": 2,
+          "topic": "Quy trình kiểm tra trước vận hành",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Quy trình kiểm tra trước vận hành",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Quy trình kiểm tra trước vận hành"
+        },
+        {
+          "week": 3,
+          "topic": "Giám sát thông số hoạt động",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Giám sát thông số hoạt động",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Giám sát thông số hoạt động"
+        },
+        {
+          "week": 4,
+          "topic": "Phân tích tình huống bảo trì",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Phân tích tình huống bảo trì",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Phân tích tình huống bảo trì"
+        }
+      ]
+    },
+    "T09": {
+      "skill_name": "An toàn kỹ thuật",
+      "duration_weeks": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "An toàn điện cơ bản",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: An toàn điện cơ bản",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: An toàn điện cơ bản"
+        },
+        {
+          "week": 2,
+          "topic": "An toàn môi chất lạnh",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: An toàn môi chất lạnh",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: An toàn môi chất lạnh"
+        },
+        {
+          "week": 3,
+          "topic": "Nhận diện rủi ro tại nơi làm việc",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Nhận diện rủi ro tại nơi làm việc",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Nhận diện rủi ro tại nơi làm việc"
+        },
+        {
+          "week": 4,
+          "topic": "Xử lý tình huống an toàn giả lập",
+          "activity": "Học lý thuyết, xem ví dụ và luyện tập về: Xử lý tình huống an toàn giả lập",
+          "deliverable": "Bài tóm tắt hoặc bài tập về: Xử lý tình huống an toàn giả lập"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "Version": "25.02.G.4.C",
+  "Status": "PASS",
+  "Pass": 35,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 35,
+  "DurationModuleInstalled": true,
+  "BrowserRuntimeVerified": false,
+  "LegacyHandlersReplaced": false,
+  "ProgressConnected": false,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_02_G4C_20261127_005428_412",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_G4C_20261127_005428_412",
+  "Tests": [
+    {
+      "Name": "HTML exists",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Assessment Bridge exists",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Roadmap API ready",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Backup eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Bridge registration exists",
+      "Status": "PASS"
+    },
+    {
+      "Name": "<!-- EP_DURATION_UI_V25_BEGIN --> markers",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Registration anchor </body>",
+      "Status": "PASS"
+    },
+    {
+      "Name": "<!-- EP_DURATION_CSS_V25_BEGIN --> markers",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Registration anchor </head>",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Single JS reference",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Single CSS reference",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Bridge loads before duration UI",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Both themes supported",
+      "Status": "PASS"
+    },
+    {
+      "Name": "No storage access",
+      "Status": "PASS"
+    },
+    {
+      "Name": "No automatic generation",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Installed eaut_roadmap_duration_ui_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Installed eaut_roadmap_duration_ui_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Installed eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Name": "HTTP eaut.html",
+      "Status": "PASS"
+    },
+    {
+      "Name": "HTTP eaut_roadmap_duration_ui_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "HTTP eaut_roadmap_duration_ui_v25.css",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 06_Backend/main.py",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_router_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_unified_assessment_v2350.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_assessment_bridge_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_unified_roadmap_api_v25.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_multimajor_ui_v1.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_it_form.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_form.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_progress.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 07_Frontend/js/eaut_roadmap_store.js",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS"
+    },
+    {
+      "Name": "Protected Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "FOOD_BUSINESS01",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Công nghệ chế biến ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS02",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý chất lượng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS03",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phát triển sản phẩm thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS04",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nghiên cứu thị trường ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS05",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Marketing thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS06",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý chuỗi cung ứng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS07",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Phân tích chi phí ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS08",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kinh doanh thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "FOOD_BUSINESS09",
+    "group": "FOOD_BUSINESS_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn thực phẩm ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "file": "js/eaut_form.js",
+    "line": 294,
+    "source": "const progressPercent = document.createElement(\"strong\");"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 297,
+    "source": "progressInfo.appendChild(progressPercent);"
+  },
+  {
+    "file": "js/eaut_form.js",
+    "line": 338,
+    "source": "progressPercent.textContent = percent + \"%\";"
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 24,
+    "source": "\"dashboardTotalTasks\""
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 27,
+    "source": "\"dashboardCompletedTasks\""
+  },
+  {
+    "file": "js/eaut_dashboard_ui.js",
+    "line": 30,
+    "source": "\"dashboardProgressPercent\""
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 173,
+    "source": "const completedTasks = tasks.filter("
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 177,
+    "source": "if (!completedTasks.length) {"
+  },
+  {
+    "file": "js/eaut_progress_dashboard_v1.js",
+    "line": 182,
+    "source": "completedTasks.forEach(task => {"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 112,
+    "source": "const done = Number(document.getElementById('dashboardCompletedTasks')?.textContent?.trim());"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 113,
+    "source": "const total = Number(document.getElementById('dashboardTotalTasks')?.textContent?.trim());"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 114,
+    "source": "const progressRaw = document.getElementById('dashboardProgressPercent')?.textContent?.trim();"
+  },
+  {
+    "file": "js/eaut_home_layout_v1.js",
+    "line": 135,
+    "source": "const watched = ['dashboardMajorBadge', 'dashboardCompletedTasks', 'dashboardTotalTasks', 'dashboardProgressPercent'];"
+  },
+  {
+    "file": "js/eaut_home_sticky_summary_v1.js",
+    "line": 154,
+    "source": "for (const id of ['dashboardMajorBadge','dashboardTotalTasks','dashboardCompletedTasks','dashboardNextWeek']) {"
+  },
+  {
+    "file": "js/eaut_skill_overview_v1.js",
+    "line": 78,
+    "source": "const current=[document.getElementById(\"dashboardCompletedTasks\")?.textContent,document.getElementById(\"dashboardMajorBadge\")?.textContent].join(\"|\");"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1168,
+    "source": "return {plan_id: String(summary.planId), total_tasks: total, completed_tasks: completed};"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1570,
+    "source": "if (output) output.textContent = 'Máy chủ đã nhận tiến độ lộ trình: ' + result.progress_percent + '%.';"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1877,
+    "source": "100 * summary.completed_tasks / summary.total_tasks"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1892,
+    "source": "summary.completed_tasks + '/' +"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1895,
+    "source": "summary.total_tasks +"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1913,
+    "source": "bar.max = summary.total_tasks;"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 1916,
+    "source": "bar.value = summary.completed_tasks;"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2069,
+    "source": "return student.completed_tasks + '/' + student.total_tasks + ' nhiệm vụ (' +"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2072,
+    "source": "Number(student.progress_percent).toFixed(1) + '%). ' +"
+  },
+  {
+    "file": "js/eaut_simple_portal_v1.js",
+    "line": 2642,
+    "source": "s.progress_percent === null ? '—' : Number(s.progress_percent).toFixed(1) + '%',"
+  },
+  {
+    "file": "js/eaut_multimajor_results_v1.js",
+    "line": 89,
+    "source": "<p>Tổng nhiệm vụ: ${escapeHTML(data?.total_tasks)}</p>"
+  },
+  {
+    "file": "js/eaut_mm_roadmap_autorestore_v1.js",
+    "line": 160,
+    "source": "Number(selected.record.roadmap.total_tasks)"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 134,
+    "source": "typeof task.task_uid === \"string\" &&"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 135,
+    "source": "task.task_uid &&"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 136,
+    "source": "!ids.has(task.task_uid),"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 146,
+    "source": "ids.add(task.task_uid);"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 177,
+    "source": "count === plan.total_tasks,"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 421,
+    "source": "task.task_uid;"
+  },
+  {
+    "file": "js/eaut_roadmap_renderer_v25.js",
+    "line": 577,
+    "source": "currentPlan?.total_tasks || 0,"
+  },
+  {
+    "file": "js/eaut_roadmap_controller_v25.js",
+    "line": 202,
+    "source": "Tasks: plan.total_tasks,"
+  },
+  {
+    "file": "js/eaut_roadmap_page_v25.js",
+    "line": 345,
+    "source": "Tasks: plan?.total_tasks ?? null,"
+  },
+  {
+    "file": "js/eaut_roadmap_store_v25.js",
+    "line": 945,
+    "source": "captured.plan.total_tasks +"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 45,
+    "source": "typeof task.task_uid !== \"string\" ||"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 46,
+    "source": "!task.task_uid ||"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 47,
+    "source": "map.has(task.task_uid) ||"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 54,
+    "source": "map.set(task.task_uid, task);"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 57,
+    "source": "if (tasks.length !== record.roadmap.total_tasks) {"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 82,
+    "source": "completedTasks: []"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 127,
+    "source": "if (!Array.isArray(progress.completedTasks)) {"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 128,
+    "source": "throw new Error(\"Invalid completedTasks\");"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 133,
+    "source": "for (const item of progress.completedTasks) {"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 160,
+    "source": "progress.completedTasks.map(x => x.taskUid)"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 169,
+    "source": "completed.has(task.task_uid)"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 176,
+    "source": "TotalTasks: tasks.length,"
+  },
+  {
+    "file": "js/eaut_progress_contract_v25.js",
+    "line": 177,
+    "source": "CompletedTasks: completed.size,"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 30,
+    "source": "item => item.task_uid === taskUid"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 57,
+    "source": "const exists = next.completedTasks.some("
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 79,
+    "source": "next.completedTasks.push({"
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 84,
+    "source": "next.completedTasks ="
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 85,
+    "source": "next.completedTasks.filter("
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 246,
+    "source": "return M.getProgress().completedTasks.some("
+  },
+  {
+    "file": "js/eaut_task_completion_v25.js",
+    "line": 308,
+    "source": "return progress.completedTasks.some("
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 21,
+    "source": "task => completed.has(task.task_uid)"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 24,
+    "source": "const totalTasks = tasks.length;"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 36,
+    "source": "const status = totalTasks === 0"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 40,
+    "source": ": done.length === totalTasks"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 45,
+    "source": "TotalTasks: totalTasks,"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 46,
+    "source": "CompletedTasks: done.length,"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 47,
+    "source": "RemainingTasks: totalTasks - done.length,"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 49,
+    "source": "TaskPercent: totalTasks"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 50,
+    "source": "? done.length / totalTasks * 100"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 74,
+    "source": "progress.completedTasks.map("
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 143,
+    "source": "item => !completed.has(item.task_uid)"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 149,
+    "source": "TaskUid: task.task_uid,"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 174,
+    "source": "week => week.TotalTasks > 0"
+  },
+  {
+    "file": "js/eaut_progress_analytics_v25.js",
+    "line": 178,
+    "source": "week => week.TotalTasks === 0"
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 314,
+    "source": "progress.completedTasks.some("
+  },
+  {
+    "file": "js/eaut_progress_writer_v25.js",
+    "line": 491,
+    "source": ").some(task => task.task_uid === taskUid)) {"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 254,
+    "source": "progress.completedTasks.map("
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 264,
+    "source": "totals.CompletedTasks + \"/\" +"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 265,
+    "source": "totals.TotalTasks +"
+  },
+  {
+    "file": "js/eaut_roadmap_tasks_v25.js",
+    "line": 433,
+    "source": "scope.tasks.map(t => t.task_uid)"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 248,
+    "source": "checkbox.dataset.taskUid = task.task_uid;"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 252,
+    "source": "String(task.title || task.task_uid)"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 276,
+    "source": "controls.set(task.task_uid,{"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 438,
+    "source": "progress.completedTasks.map("
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 449,
+    "source": "total.CompletedTasks + \"/\" +"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 450,
+    "source": "total.TotalTasks"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 529,
+    "source": "week.CompletedTasks + \"/\" +"
+  },
+  {
+    "file": "js/eaut_progress_tasks_v25.js",
+    "line": 530,
+    "source": "week.TotalTasks"
+  }
+]

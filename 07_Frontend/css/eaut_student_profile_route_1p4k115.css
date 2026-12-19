@@ -1,0 +1,12 @@
+/* EDUPATH STUDENT PROFILE ROUTE FIX 1P4K115 */
+
+/*
+   Student profile must only appear on #profile.
+   Do not modify Header, Advisor Dashboard or
+   other student pages.
+*/
+
+html:not(.ep-k115-profile-route)
+#epProfileView1P4A {
+    display: none !important;
+}

@@ -1,0 +1,40 @@
+{
+  "major_id": "THERMAL",
+  "version": "1.0",
+  "status": "draft",
+  "skills": {
+    "T01": {
+      "skill_name": "Nhiệt động lực học",
+      "topics": [
+        {
+          "topic": "Các đại lượng và trạng thái nhiệt động",
+          "learning_objective": "Nhận biết và sử dụng đúng các đại lượng trạng thái nhiệt động cơ bản.",
+          "learning_activity": "Ôn tập lý thuyết, lập bảng đơn vị đo và giải 5 bài tập cơ bản.",
+          "deliverable": "Bảng tổng hợp công thức và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập."
+        },
+        {
+          "topic": "Định luật nhiệt động lực học",
+          "learning_objective": "Giải thích được định luật I và định luật II nhiệt động lực học ở mức cơ bản.",
+          "learning_activity": "Ôn tập hai định luật, phân tích 2 ví dụ và giải 5 bài tập về cân bằng năng lượng.",
+          "deliverable": "Sơ đồ tổng hợp hai định luật và 5 bài tập có lời giải.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và giải thích được các bước tính."
+        },
+        {
+          "topic": "Quá trình và chu trình nhiệt",
+          "learning_objective": "Phân biệt được các quá trình nhiệt cơ bản và mô tả được một chu trình nhiệt đơn giản.",
+          "learning_activity": "So sánh các quá trình nhiệt, vẽ sơ đồ và giải 4 bài tập phân tích chu trình.",
+          "deliverable": "Bảng so sánh các quá trình, sơ đồ chu trình và 4 bài tập.",
+          "assessment_criteria": "Giải đúng ít nhất 3/4 bài tập và mô tả đúng trình tự chu trình."
+        },
+        {
+          "topic": "Giải bài tập tổng hợp",
+          "learning_objective": "Vận dụng kiến thức nhiệt động lực học để giải bài toán tổng hợp.",
+          "learning_activity": "Giải 5 bài tập tổng hợp từ cơ bản đến vận dụng và tự phân tích lỗi sai.",
+          "deliverable": "Bộ 5 bài tập có lời giải và bảng tự đánh giá kết quả.",
+          "assessment_criteria": "Giải đúng ít nhất 4/5 bài tập và xác định được lỗi cần cải thiện."
+        }
+      ]
+    }
+  }
+}

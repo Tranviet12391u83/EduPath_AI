@@ -1,0 +1,111 @@
+{
+  "Version": "25.02.G.2",
+  "Status": "PASS",
+  "Pass": 19,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 19,
+  "APIClientInstalled": true,
+  "BrowserRuntimeVerified": false,
+  "AssessmentFormConnected": false,
+  "ProgressConnected": false,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_02_G2_20261127_004340_678",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_02_G2_20261127_004340_678",
+  "Tests": [
+    {
+      "Name": "Service 8000 ready",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Service 5501 ready",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTML backup verified",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Existing JS backup verified",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Existing asset order preserved",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Single API module reference",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No automatic storage writes",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "No DOM or theme modification",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Installed JavaScript matches stage",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Installed HTML matches stage",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTTP source verification /js/eaut_unified_roadmap_api_v25.js?v=2502G2",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "HTTP source verification /eaut.html",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/main.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_router_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_unified_roadmap_engine_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_roadmap_duration_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 06_Backend/eaut_skill_task_allocation_v25.py",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected 08_Database/edupath_k14.sqlite3",
+      "Status": "PASS",
+      "Detail": ""
+    },
+    {
+      "Name": "Protected Start_EduPath_AI_EAUT.bat",
+      "Status": "PASS",
+      "Detail": ""
+    }
+  ]
+}

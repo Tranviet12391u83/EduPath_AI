@@ -1,0 +1,53 @@
+[
+  {
+    "Career": "Data Analyst",
+    "RequirementType": "dict",
+    "Requirements": {
+      "python": 70,
+      "sql": 80,
+      "statistics": 70,
+      "data_visualization": 75,
+      "power_bi": 75,
+      "machine_learning": 40,
+      "english": 60,
+      "communication": 65,
+      "problem_solving": 70
+    },
+    "MajorId": null,
+    "MajorOwnershipVerified": false
+  },
+  {
+    "Career": "Data Scientist",
+    "RequirementType": "dict",
+    "Requirements": {
+      "python": 85,
+      "sql": 70,
+      "statistics": 85,
+      "data_visualization": 70,
+      "power_bi": 50,
+      "machine_learning": 85,
+      "english": 65,
+      "communication": 60,
+      "problem_solving": 80
+    },
+    "MajorId": null,
+    "MajorOwnershipVerified": false
+  },
+  {
+    "Career": "Business Analyst",
+    "RequirementType": "dict",
+    "Requirements": {
+      "python": 40,
+      "sql": 65,
+      "statistics": 55,
+      "data_visualization": 70,
+      "power_bi": 75,
+      "machine_learning": 25,
+      "english": 70,
+      "communication": 85,
+      "problem_solving": 80
+    },
+    "MajorId": null,
+    "MajorOwnershipVerified": false
+  }
+]

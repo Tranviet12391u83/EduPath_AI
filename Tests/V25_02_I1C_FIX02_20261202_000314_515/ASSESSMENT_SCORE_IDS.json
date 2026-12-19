@@ -1,0 +1,722 @@
+[
+  {
+    "Major": "IT",
+    "ScoreId": "IT01"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT02"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT03"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT04"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT05"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT06"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT07"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT08"
+  },
+  {
+    "Major": "IT",
+    "ScoreId": "IT09"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH01"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH02"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH03"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH04"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH05"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH06"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH07"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH08"
+  },
+  {
+    "Major": "MECH",
+    "ScoreId": "MECH09"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO01"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO02"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO03"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO04"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO05"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO06"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO07"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO08"
+  },
+  {
+    "Major": "AUTO",
+    "ScoreId": "AUTO09"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T01"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T02"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T03"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T04"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T05"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T06"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T07"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T08"
+  },
+  {
+    "Major": "THERMAL",
+    "ScoreId": "T09"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL01"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL02"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL03"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL04"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL05"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL06"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL07"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL08"
+  },
+  {
+    "Major": "CONTROL",
+    "ScoreId": "CONTROL09"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC01"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC02"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC03"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC04"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC05"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC06"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC07"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC08"
+  },
+  {
+    "Major": "ELECTRIC",
+    "ScoreId": "ELECTRIC09"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL01"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL02"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL03"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL04"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL05"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL06"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL07"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL08"
+  },
+  {
+    "Major": "CIVIL",
+    "ScoreId": "CIVIL09"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD01"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD02"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD03"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD04"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD05"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD06"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD07"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD08"
+  },
+  {
+    "Major": "FOOD",
+    "ScoreId": "FOOD09"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS01"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS02"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS03"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS04"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS05"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS06"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS07"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS08"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "ScoreId": "FOOD_BUSINESS09"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION01"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION02"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION03"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION04"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION05"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION06"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION07"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION08"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "ScoreId": "FOOD_NUTRITION09"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS01"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS02"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS03"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS04"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS05"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS06"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS07"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS08"
+  },
+  {
+    "Major": "BUSINESS",
+    "ScoreId": "BUSINESS09"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING01"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING02"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING03"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING04"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING05"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING06"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING07"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING08"
+  },
+  {
+    "Major": "MARKETING",
+    "ScoreId": "MARKETING09"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING01"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING02"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING03"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING04"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING05"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING06"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING07"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING08"
+  },
+  {
+    "Major": "BANKING",
+    "ScoreId": "BANKING09"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING01"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING02"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING03"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING04"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING05"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING06"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING07"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING08"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "ScoreId": "ACCOUNTING09"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW01"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW02"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW03"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW04"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW05"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW06"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW07"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW08"
+  },
+  {
+    "Major": "LAW",
+    "ScoreId": "LAW09"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH01"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH02"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH03"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH04"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH05"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH06"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH07"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH08"
+  },
+  {
+    "Major": "ENGLISH",
+    "ScoreId": "ENGLISH09"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL01"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL02"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL03"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL04"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL05"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL06"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL07"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL08"
+  },
+  {
+    "Major": "HOTEL",
+    "ScoreId": "HOTEL09"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM01"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM02"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM03"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM04"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM05"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM06"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM07"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM08"
+  },
+  {
+    "Major": "TOURISM",
+    "ScoreId": "TOURISM09"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY01"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY02"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY03"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY04"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY05"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY06"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY07"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY08"
+  },
+  {
+    "Major": "PHARMACY",
+    "ScoreId": "PHARMACY09"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING01"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING02"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING03"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING04"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING05"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING06"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING07"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING08"
+  },
+  {
+    "Major": "NURSING",
+    "ScoreId": "NURSING09"
+  }
+]

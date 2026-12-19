@@ -1,0 +1,1382 @@
+[
+  {
+    "No": 1,
+    "Test": "A01 Project root",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 2,
+    "Test": "A02 Python environment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 3,
+    "Test": "A03 Database exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 4,
+    "Test": "A04 Registry exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 5,
+    "Test": "A05 Skill rules exist",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 6,
+    "Test": "A06 Backend router exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 7,
+    "Test": "A07 Assessment bridge exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 8,
+    "Test": "A08 Main HTML exists",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 9,
+    "Test": "A09 Backend status HTTP",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 10,
+    "Test": "A10 Expected catalog unique",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 11,
+    "Test": "IT 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 12,
+    "Test": "IT 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 13,
+    "Test": "IT 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['IT']"
+  },
+  {
+    "No": 14,
+    "Test": "IT 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT001']"
+  },
+  {
+    "No": 15,
+    "Test": "IT 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 16,
+    "Test": "IT 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 17,
+    "Test": "IT 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 18,
+    "Test": "IT 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 19,
+    "Test": "IT 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 20,
+    "Test": "IT 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 21,
+    "Test": "MECH 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 22,
+    "Test": "MECH 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 23,
+    "Test": "MECH 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['MECH']"
+  },
+  {
+    "No": 24,
+    "Test": "MECH 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT002']"
+  },
+  {
+    "No": 25,
+    "Test": "MECH 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 26,
+    "Test": "MECH 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 27,
+    "Test": "MECH 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 28,
+    "Test": "MECH 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 29,
+    "Test": "MECH 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 30,
+    "Test": "MECH 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 31,
+    "Test": "AUTO 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 32,
+    "Test": "AUTO 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 33,
+    "Test": "AUTO 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['AUTO']"
+  },
+  {
+    "No": 34,
+    "Test": "AUTO 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT003']"
+  },
+  {
+    "No": 35,
+    "Test": "AUTO 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 36,
+    "Test": "AUTO 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 37,
+    "Test": "AUTO 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 38,
+    "Test": "AUTO 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 39,
+    "Test": "AUTO 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 40,
+    "Test": "AUTO 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 41,
+    "Test": "THERMAL 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 42,
+    "Test": "THERMAL 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 43,
+    "Test": "THERMAL 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['THERMAL']"
+  },
+  {
+    "No": 44,
+    "Test": "THERMAL 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT004']"
+  },
+  {
+    "No": 45,
+    "Test": "THERMAL 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 46,
+    "Test": "THERMAL 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 47,
+    "Test": "THERMAL 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 48,
+    "Test": "THERMAL 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 49,
+    "Test": "THERMAL 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 50,
+    "Test": "THERMAL 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 51,
+    "Test": "CONTROL 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 52,
+    "Test": "CONTROL 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 53,
+    "Test": "CONTROL 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['CONTROL']"
+  },
+  {
+    "No": 54,
+    "Test": "CONTROL 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT005']"
+  },
+  {
+    "No": 55,
+    "Test": "CONTROL 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 56,
+    "Test": "CONTROL 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 57,
+    "Test": "CONTROL 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 58,
+    "Test": "CONTROL 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 59,
+    "Test": "CONTROL 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 60,
+    "Test": "CONTROL 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 61,
+    "Test": "ELECTRIC 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 62,
+    "Test": "ELECTRIC 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 63,
+    "Test": "ELECTRIC 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['ELECTRIC']"
+  },
+  {
+    "No": 64,
+    "Test": "ELECTRIC 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT006']"
+  },
+  {
+    "No": 65,
+    "Test": "ELECTRIC 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 66,
+    "Test": "ELECTRIC 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 67,
+    "Test": "ELECTRIC 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 68,
+    "Test": "ELECTRIC 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 69,
+    "Test": "ELECTRIC 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 70,
+    "Test": "ELECTRIC 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 71,
+    "Test": "CIVIL 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 72,
+    "Test": "CIVIL 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 73,
+    "Test": "CIVIL 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['CIVIL']"
+  },
+  {
+    "No": 74,
+    "Test": "CIVIL 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT007']"
+  },
+  {
+    "No": 75,
+    "Test": "CIVIL 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 76,
+    "Test": "CIVIL 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 77,
+    "Test": "CIVIL 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 78,
+    "Test": "CIVIL 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 79,
+    "Test": "CIVIL 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 80,
+    "Test": "CIVIL 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 81,
+    "Test": "FOOD 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 82,
+    "Test": "FOOD 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 83,
+    "Test": "FOOD 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['FOOD']"
+  },
+  {
+    "No": 84,
+    "Test": "FOOD 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT008']"
+  },
+  {
+    "No": 85,
+    "Test": "FOOD 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 86,
+    "Test": "FOOD 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 87,
+    "Test": "FOOD 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 88,
+    "Test": "FOOD 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 89,
+    "Test": "FOOD 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 90,
+    "Test": "FOOD 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 91,
+    "Test": "FOOD_BUSINESS 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 92,
+    "Test": "FOOD_BUSINESS 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 93,
+    "Test": "FOOD_BUSINESS 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['FOOD_BUSINESS']"
+  },
+  {
+    "No": 94,
+    "Test": "FOOD_BUSINESS 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT009']"
+  },
+  {
+    "No": 95,
+    "Test": "FOOD_BUSINESS 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 96,
+    "Test": "FOOD_BUSINESS 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 97,
+    "Test": "FOOD_BUSINESS 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 98,
+    "Test": "FOOD_BUSINESS 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 99,
+    "Test": "FOOD_BUSINESS 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 100,
+    "Test": "FOOD_BUSINESS 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 101,
+    "Test": "FOOD_NUTRITION 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 102,
+    "Test": "FOOD_NUTRITION 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 103,
+    "Test": "FOOD_NUTRITION 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['FOOD_NUTRITION']"
+  },
+  {
+    "No": 104,
+    "Test": "FOOD_NUTRITION 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT010']"
+  },
+  {
+    "No": 105,
+    "Test": "FOOD_NUTRITION 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 106,
+    "Test": "FOOD_NUTRITION 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 107,
+    "Test": "FOOD_NUTRITION 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 108,
+    "Test": "FOOD_NUTRITION 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 109,
+    "Test": "FOOD_NUTRITION 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 110,
+    "Test": "FOOD_NUTRITION 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 111,
+    "Test": "BUSINESS 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 112,
+    "Test": "BUSINESS 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 113,
+    "Test": "BUSINESS 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['BUSINESS']"
+  },
+  {
+    "No": 114,
+    "Test": "BUSINESS 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT011']"
+  },
+  {
+    "No": 115,
+    "Test": "BUSINESS 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 116,
+    "Test": "BUSINESS 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 117,
+    "Test": "BUSINESS 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 118,
+    "Test": "BUSINESS 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 119,
+    "Test": "BUSINESS 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 120,
+    "Test": "BUSINESS 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 121,
+    "Test": "MARKETING 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 122,
+    "Test": "MARKETING 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 123,
+    "Test": "MARKETING 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['MARKETING']"
+  },
+  {
+    "No": 124,
+    "Test": "MARKETING 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT012']"
+  },
+  {
+    "No": 125,
+    "Test": "MARKETING 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 126,
+    "Test": "MARKETING 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 127,
+    "Test": "MARKETING 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 128,
+    "Test": "MARKETING 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 129,
+    "Test": "MARKETING 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 130,
+    "Test": "MARKETING 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 131,
+    "Test": "BANKING 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 132,
+    "Test": "BANKING 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 133,
+    "Test": "BANKING 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['BANKING']"
+  },
+  {
+    "No": 134,
+    "Test": "BANKING 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT013']"
+  },
+  {
+    "No": 135,
+    "Test": "BANKING 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 136,
+    "Test": "BANKING 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 137,
+    "Test": "BANKING 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 138,
+    "Test": "BANKING 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 139,
+    "Test": "BANKING 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 140,
+    "Test": "BANKING 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 141,
+    "Test": "ACCOUNTING 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 142,
+    "Test": "ACCOUNTING 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 143,
+    "Test": "ACCOUNTING 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['ACCOUNTING']"
+  },
+  {
+    "No": 144,
+    "Test": "ACCOUNTING 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT014']"
+  },
+  {
+    "No": 145,
+    "Test": "ACCOUNTING 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 146,
+    "Test": "ACCOUNTING 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 147,
+    "Test": "ACCOUNTING 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 148,
+    "Test": "ACCOUNTING 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 149,
+    "Test": "ACCOUNTING 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 150,
+    "Test": "ACCOUNTING 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 151,
+    "Test": "LAW 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 152,
+    "Test": "LAW 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 153,
+    "Test": "LAW 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['LAW']"
+  },
+  {
+    "No": 154,
+    "Test": "LAW 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT015']"
+  },
+  {
+    "No": 155,
+    "Test": "LAW 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 156,
+    "Test": "LAW 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 157,
+    "Test": "LAW 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 158,
+    "Test": "LAW 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 159,
+    "Test": "LAW 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 160,
+    "Test": "LAW 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 161,
+    "Test": "ENGLISH 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 162,
+    "Test": "ENGLISH 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 163,
+    "Test": "ENGLISH 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['ENGLISH']"
+  },
+  {
+    "No": 164,
+    "Test": "ENGLISH 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT016']"
+  },
+  {
+    "No": 165,
+    "Test": "ENGLISH 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 166,
+    "Test": "ENGLISH 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 167,
+    "Test": "ENGLISH 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 168,
+    "Test": "ENGLISH 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 169,
+    "Test": "ENGLISH 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 170,
+    "Test": "ENGLISH 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 171,
+    "Test": "HOTEL 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 172,
+    "Test": "HOTEL 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 173,
+    "Test": "HOTEL 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['HOTEL']"
+  },
+  {
+    "No": 174,
+    "Test": "HOTEL 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT017']"
+  },
+  {
+    "No": 175,
+    "Test": "HOTEL 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 176,
+    "Test": "HOTEL 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 177,
+    "Test": "HOTEL 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 178,
+    "Test": "HOTEL 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 179,
+    "Test": "HOTEL 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 180,
+    "Test": "HOTEL 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 181,
+    "Test": "TOURISM 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 182,
+    "Test": "TOURISM 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 183,
+    "Test": "TOURISM 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['TOURISM']"
+  },
+  {
+    "No": 184,
+    "Test": "TOURISM 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT018']"
+  },
+  {
+    "No": 185,
+    "Test": "TOURISM 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 186,
+    "Test": "TOURISM 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 187,
+    "Test": "TOURISM 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 188,
+    "Test": "TOURISM 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 189,
+    "Test": "TOURISM 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 190,
+    "Test": "TOURISM 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 191,
+    "Test": "PHARMACY 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 192,
+    "Test": "PHARMACY 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 193,
+    "Test": "PHARMACY 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['PHARMACY']"
+  },
+  {
+    "No": 194,
+    "Test": "PHARMACY 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT019']"
+  },
+  {
+    "No": 195,
+    "Test": "PHARMACY 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 196,
+    "Test": "PHARMACY 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 197,
+    "Test": "PHARMACY 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 198,
+    "Test": "PHARMACY 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 199,
+    "Test": "PHARMACY 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 200,
+    "Test": "PHARMACY 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 201,
+    "Test": "NURSING 01 HTTP contract",
+    "Status": "PASS",
+    "Detail": "200"
+  },
+  {
+    "No": 202,
+    "Test": "NURSING 02 JSON contract",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 203,
+    "Test": "NURSING 03 Major identity",
+    "Status": "PASS",
+    "Detail": "['NURSING']"
+  },
+  {
+    "No": 204,
+    "Test": "NURSING 04 Program code",
+    "Status": "PASS",
+    "Detail": "['EAUT020']"
+  },
+  {
+    "No": 205,
+    "Test": "NURSING 05 Assessment collection",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 206,
+    "Test": "NURSING 06 Exactly nine criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 207,
+    "Test": "NURSING 07 Criterion IDs present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 208,
+    "Test": "NURSING 08 Criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 209,
+    "Test": "NURSING 09 Criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 210,
+    "Test": "NURSING 10 Rating scale 1-5",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 211,
+    "Test": "C01 All majors requested",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 212,
+    "Test": "C02 All contracts received",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 213,
+    "Test": "C03 All majors represented",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 214,
+    "Test": "C04 Exactly 180 criteria",
+    "Status": "FAIL",
+    "Detail": "0"
+  },
+  {
+    "No": 215,
+    "Test": "C05 Nine criteria per major",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 216,
+    "Test": "C06 Scoped criterion IDs unique",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 217,
+    "Test": "C07 All criterion labels present",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 218,
+    "Test": "C08 All rating scales verified",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 219,
+    "Test": "C09 Legacy IT and THERMAL valid",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 220,
+    "Test": "C10 All major contracts valid",
+    "Status": "FAIL",
+    "Detail": ""
+  },
+  {
+    "No": 221,
+    "Test": "D01 SQLite integrity",
+    "Status": "PASS",
+    "Detail": "['ok']"
+  },
+  {
+    "No": 222,
+    "Test": "D02 Database SHA256 unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 223,
+    "Test": "D03 WAL unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 224,
+    "Test": "D04 Journal unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 225,
+    "Test": "D05 Registry unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 226,
+    "Test": "D06 Rules unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 227,
+    "Test": "D07 Index unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 228,
+    "Test": "D08 Backend unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 229,
+    "Test": "D09 Frontend unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 230,
+    "Test": "D10 Launcher unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  }
+]

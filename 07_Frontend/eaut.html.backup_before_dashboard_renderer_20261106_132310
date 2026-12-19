@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>EduPath AI - EAUT Edition</title>
+    <link rel="stylesheet" href="css/eaut.css">
+    <link rel="stylesheet" href="css/eaut_personal_dashboard.css">
+</head>
+<body>
+    <header class="eaut-header">
+        <a href="index.html" class="back-link">
+            Trang chu
+        </a>
+        <span>EduPath AI | EAUT Edition</span>
+    </header>
+
+    <main class="eaut-container">
+        <section class="hero">
+            <span class="eyebrow">EAUT EDITION</span>
+            <h1>Lộ trình học tập cá nhân hóa</h1>
+            <p>
+                Chọn ngành học, đánh giá kỹ năng và
+                xây dựng lộ trình phát triển.
+            </p>
+        </section>
+
+            <!-- EduPath Personal Dashboard -->
+    <section id="personalDashboardSection"
+             class="eaut-personal-dashboard"
+             aria-labelledby="personalDashboardTitle">
+
+        <div class="eaut-dashboard-heading">
+            <div>
+                <p class="eaut-dashboard-eyebrow">
+                    EDUPATH AI - EAUT EDITION
+                </p>
+                <h2 id="personalDashboardTitle">
+                    Tong quan hoc tap
+                </h2>
+            </div>
+
+            <span id="dashboardMajorBadge">--</span>
+        </div>
+
+        <div class="eaut-dashboard-stats">
+            <article class="eaut-dashboard-stat">
+                <p>Tong nhiem vu</p>
+                <strong id="dashboardTotalTasks">--</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Da hoan thanh</p>
+                <strong id="dashboardCompletedTasks">--</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Tien do hoc tap</p>
+                <strong id="dashboardProgressPercent">--%</strong>
+            </article>
+
+            <article class="eaut-dashboard-stat">
+                <p>Tuan hoc tiep theo</p>
+                <strong id="dashboardNextWeek">--</strong>
+            </article>
+        </div>
+
+        <div class="eaut-dashboard-progress">
+            <div id="dashboardProgressBar"
+                 role="progressbar"
+                 aria-label="Tien do hoc tap"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+            </div>
+        </div>
+
+        <p id="dashboardStatusMessage"
+           role="status"
+           aria-live="polite">
+            Dang cho du lieu Dashboard...
+        </p>
+    </section>
+<section id="studentProfileSection"
+         class="eaut-card"
+         style="margin-bottom: 24px;">
+</section>
+<div id="profileUpdateActions" style="margin-top: 16px;" hidden>
+    <button id="updateProfileButton" type="button" disabled>
+        Cập nhật hồ sơ
+    </button>
+</div>
+<div id="profileUpdateSection" hidden></div>
+
+<section class="eaut-card">
+            <h2>Chọn ngành học</h2>
+
+            <label for="majorSelect">
+                Ngành đào tạo
+            </label>
+
+            <select id="majorSelect">
+                <option value="">
+                    -- Chọn ngành --
+                </option>
+                <option value="THERMAL">
+                    Cong nghe ky thuat nhiet
+                </option>
+            </select>
+
+            <div class="eaut-action-group">
+<button id="continueButton"
+                    type="button">
+                Tiếp tục
+            </button>
+<button id="resumeRoadmapButton"
+                    type="button"
+                    class="eaut-resume-button">
+                Tiếp tục học
+            </button>
+</div>
+
+            <p id="statusMessage"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+        <section id="thermalAssessment"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top: 24px;">
+            <h2>Đánh giá năng lực chuyên ngành</h2>
+            <p>Vui lòng trả lời 12 câu hỏi để xây dựng lộ trình học tập cá nhân hóa.</p>
+
+            <form id="thermalForm">
+                <div id="thermalQuestions"></div>
+
+                <label for="weeklyHours">Số giờ tự học mỗi tuần</label>
+                <input id="weeklyHours"
+                       type="number"
+                       min="1"
+                       max="40"
+                       step="0.5"
+                       value="8"
+                       required>
+
+                <label for="roadmapDuration">Thời lượng lộ trình</label>
+                <select id="roadmapDuration" required>
+                    <option value="4">4 tuần</option>
+                    <option value="8" selected>8 tuần</option>
+                    <option value="12">12 tuần</option>
+                </select>
+
+                <button type="submit">
+                    Kiểm tra dữ liệu đánh giá
+                </button>
+            </form>
+
+            <p id="thermalFormStatus"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+
+        <section id="thermalRoadmapResult"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2 id="thermalResultTitle"></h2>
+            <div id="thermalResultSummary"></div>
+            <div id="thermalSelectedSkills"></div>
+            <div id="thermalWeeks"></div>
+        </section>
+
+    
+        <!-- IT ASSESSMENT: BEGIN -->
+        <section id="itAssessment"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2>Đánh giá năng lực ngành Công nghệ thông tin</h2>
+            <p>Trả lời 12 câu hỏi để xây dựng lộ trình học tập cá nhân hóa.</p>
+
+            <form id="itForm">
+                <div id="itQuestions"></div>
+
+                <label for="itWeeklyHours">Số giờ tự học mỗi tuần</label>
+                <input id="itWeeklyHours"
+                       type="number"
+                       min="1"
+                       max="40"
+                       step="0.5"
+                       value="8"
+                       required>
+
+                <label for="itRoadmapDuration">Thời lượng lộ trình</label>
+                <select id="itRoadmapDuration" required>
+                    <option value="4">4 tuần</option>
+                    <option value="8" selected>8 tuần</option>
+                    <option value="12">12 tuần</option>
+                </select>
+
+                <button type="submit">
+                    Tạo lộ trình CNTT
+                </button>
+            </form>
+
+            <p id="itFormStatus"
+               role="status"
+               aria-live="polite"></p>
+        </section>
+
+        <section id="itRoadmapResult"
+                 class="eaut-card"
+                 hidden
+                 style="margin-top:24px;">
+            <h2 id="itResultTitle"></h2>
+            <div id="itResultSummary"></div>
+            <div id="itSelectedSkills"></div>
+            <div id="itWeeks"></div>
+        </section>
+        <!-- IT ASSESSMENT: END -->
+
+    </main>
+
+    <script src="js/eaut_student_profile.js"></script>
+<script src="js/eaut_profile_ui.js"></script>
+<script src="js/eaut_profile_update.js"></script>
+<script src="js/eaut_profile_update_controller.js"></script>
+<script src="js/eaut_profile_controller.js"></script>
+<script src="js/eaut.js"></script>
+    <script src="js/eaut_progress.js"></script>
+    <script src="js/eaut_progress_summary.js"></script>
+    <script src="js/eaut_roadmap_store.js"></script>
+<script src="js/eaut_form.js"></script>
+    <script src="js/eaut_it_form.js"></script>
+
+<script id="eaut-resume-button-handler">
+document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("resumeRoadmapButton");
+    const majorSelect = document.getElementById("majorSelect");
+    const status = document.getElementById("statusMessage");
+
+    if (!button || !majorSelect || !status) {
+        console.error("Resume button elements missing");
+        return;
+    }
+
+    function updateResumeButton() {
+        const major = majorSelect.value;
+        const store = window.EduPathRoadmapStore;
+
+        const supported = major === "IT" || major === "THERMAL";
+        const saved = supported && store && store.hasSaved(major);
+
+        button.disabled = !saved;
+        button.hidden = !supported;
+
+        button.title = saved
+            ? "Mở lộ trình đã lưu"
+            : "Chưa có lộ trình đã lưu";
+    }
+
+    button.addEventListener("click", () => {
+        const major = majorSelect.value;
+
+        const resume = major === "IT"
+            ? window.EduPathResumeIT
+            : major === "THERMAL"
+                ? window.EduPathResumeThermal
+                : null;
+
+        if (typeof resume !== "function") {
+            status.textContent =
+                "Chức năng tiếp tục học chưa sẵn sàng.";
+            return;
+        }
+
+        const result = resume();
+
+        status.textContent = result
+            ? "Đã mở lộ trình học tập đã lưu."
+            : "Không thể mở lộ trình đã lưu.";
+    });
+
+    majorSelect.addEventListener("change", updateResumeButton);
+
+    updateResumeButton();
+});
+</script>
+    <script src="js/eaut_dashboard_controller.js"></script>
+</body>
+</html>

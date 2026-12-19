@@ -1,0 +1,96 @@
+[
+  {
+    "Table": "eaut_program_catalog",
+    "Column": "code",
+    "DistinctTextCount": 20,
+    "MajorCount": 0,
+    "CodeCount": 20,
+    "EmbeddedCodeCount": 20,
+    "Majors": [],
+    "Codes": [
+      "EAUT001",
+      "EAUT002",
+      "EAUT003",
+      "EAUT004",
+      "EAUT005",
+      "EAUT006",
+      "EAUT007",
+      "EAUT008",
+      "EAUT009",
+      "EAUT010",
+      "EAUT011",
+      "EAUT012",
+      "EAUT013",
+      "EAUT014",
+      "EAUT015",
+      "EAUT016",
+      "EAUT017",
+      "EAUT018",
+      "EAUT019",
+      "EAUT020"
+    ],
+    "EmbeddedCodes": [
+      "EAUT001",
+      "EAUT002",
+      "EAUT003",
+      "EAUT004",
+      "EAUT005",
+      "EAUT006",
+      "EAUT007",
+      "EAUT008",
+      "EAUT009",
+      "EAUT010",
+      "EAUT011",
+      "EAUT012",
+      "EAUT013",
+      "EAUT014",
+      "EAUT015",
+      "EAUT016",
+      "EAUT017",
+      "EAUT018",
+      "EAUT019",
+      "EAUT020"
+    ]
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Column": "name_vi",
+    "DistinctTextCount": 20,
+    "MajorCount": 1,
+    "CodeCount": 0,
+    "EmbeddedCodeCount": 0,
+    "Majors": [
+      "MARKETING"
+    ],
+    "Codes": [],
+    "EmbeddedCodes": []
+  },
+  {
+    "Table": "eaut_program_catalog",
+    "Column": "ai_module",
+    "DistinctTextCount": 2,
+    "MajorCount": 2,
+    "CodeCount": 0,
+    "EmbeddedCodeCount": 0,
+    "Majors": [
+      "IT",
+      "THERMAL"
+    ],
+    "Codes": [],
+    "EmbeddedCodes": []
+  },
+  {
+    "Table": "simple_student_registry",
+    "Column": "major",
+    "DistinctTextCount": 2,
+    "MajorCount": 2,
+    "CodeCount": 0,
+    "EmbeddedCodeCount": 0,
+    "Majors": [
+      "IT",
+      "THERMAL"
+    ],
+    "Codes": [],
+    "EmbeddedCodes": []
+  }
+]

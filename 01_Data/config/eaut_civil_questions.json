@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CIVIL01",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Cơ học kết cấu ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL02",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Vật liệu xây dựng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL03",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Trắc địa ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL04",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Kết cấu bê tông cốt thép ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL05",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Nền móng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL06",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Đọc bản vẽ xây dựng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL07",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Dự toán công trình ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL08",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản lý thi công ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "CIVIL09",
+    "group": "CIVIL_SKILL",
+    "label": "Bạn tự đánh giá năng lực An toàn xây dựng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

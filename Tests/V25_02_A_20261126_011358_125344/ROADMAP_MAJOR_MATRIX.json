@@ -1,0 +1,242 @@
+[
+  {
+    "MajorId": "IT",
+    "ProgramCode": "EAUT001",
+    "Engine": "LEGACY",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "MECH",
+    "ProgramCode": "EAUT002",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "AUTO",
+    "ProgramCode": "EAUT003",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "THERMAL",
+    "ProgramCode": "EAUT004",
+    "Engine": "LEGACY",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "CONTROL",
+    "ProgramCode": "EAUT005",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "ProgramCode": "EAUT006",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "CIVIL",
+    "ProgramCode": "EAUT007",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD",
+    "ProgramCode": "EAUT008",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "ProgramCode": "EAUT009",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "ProgramCode": "EAUT010",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "BUSINESS",
+    "ProgramCode": "EAUT011",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "MARKETING",
+    "ProgramCode": "EAUT012",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "BANKING",
+    "ProgramCode": "EAUT013",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "ProgramCode": "EAUT014",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "LAW",
+    "ProgramCode": "EAUT015",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "ENGLISH",
+    "ProgramCode": "EAUT016",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "HOTEL",
+    "ProgramCode": "EAUT017",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "TOURISM",
+    "ProgramCode": "EAUT018",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "PHARMACY",
+    "ProgramCode": "EAUT019",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  },
+  {
+    "MajorId": "NURSING",
+    "ProgramCode": "EAUT020",
+    "Engine": "MULTI_MAJOR",
+    "SkillRules": 9,
+    "TargetDurations": [
+      4,
+      8,
+      12
+    ],
+    "UnifiedRuntimeVerified": false
+  }
+]

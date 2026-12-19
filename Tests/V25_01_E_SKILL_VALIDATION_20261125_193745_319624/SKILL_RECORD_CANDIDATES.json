@@ -1,0 +1,200 @@
+[
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T01",
+    "Container": "$.roadmaps.T01",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Nhiệt động lực học",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T02",
+    "Container": "$.roadmaps.T02",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Truyền nhiệt",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T03",
+    "Container": "$.roadmaps.T03",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Cơ học chất lưu",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T04",
+    "Container": "$.roadmaps.T04",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Chu trình lạnh",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T05",
+    "Container": "$.roadmaps.T05",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Điều hòa không khí",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T06",
+    "Container": "$.roadmaps.T06",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Thiết bị trao đổi nhiệt",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T07",
+    "Container": "$.roadmaps.T07",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Đọc bản vẽ kỹ thuật",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T08",
+    "Container": "$.roadmaps.T08",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "Vận hành thiết bị lạnh",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  },
+  {
+    "MajorId": "THERMAL",
+    "OwnershipMethod": "EXPLICIT_FIELD",
+    "File": "01_Data/config/eaut_thermal_all_skill_roadmaps.json",
+    "Location": "$.roadmaps.T09",
+    "Container": "$.roadmaps.T09",
+    "RecordRole": "SKILL_REFERENCE",
+    "SkillId": null,
+    "SkillName": "An toàn kỹ thuật",
+    "IdField": null,
+    "NameField": "skill_name",
+    "Fields": [
+      "duration_weeks",
+      "skill_name",
+      "weeks"
+    ],
+    "FieldTypes": {
+      "skill_name": "str",
+      "duration_weeks": "int",
+      "weeks": "list"
+    }
+  }
+]

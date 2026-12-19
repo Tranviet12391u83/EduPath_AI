@@ -1,0 +1,124 @@
+/* EDUPATH PERSONALIZED RECOMMENDATIONS V2353A */
+
+#epPersonalizedRecommendationsV2353 {
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 18px;
+    box-sizing: border-box;
+    scroll-margin-top: 125px;
+}
+
+html[data-ep-theme="dark"]
+#epPersonalizedRecommendationsV2353 {
+    background: #252b3b;
+    color: #edf0f7;
+}
+
+html[data-ep-theme="light"]
+#epPersonalizedRecommendationsV2353 {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-metric,
+#epPersonalizedRecommendationsV2353 .ep2353-card {
+    padding: 18px;
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 12px;
+    background: rgba(128,128,128,.06);
+    overflow-wrap: anywhere;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-metric span {
+    display: block;
+    font-size: 13px;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-metric strong {
+    display: block;
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-card {
+    margin: 14px 0;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-card[data-priority="1"] {
+    border-left: 4px solid #dc7650;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-card[data-priority="2"] {
+    border-left: 4px solid #d4a72c;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-card[data-priority="3"] {
+    border-left: 4px solid #22a06b;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-priority {
+    font-size: 12px;
+    font-weight: 650;
+    text-transform: uppercase;
+    opacity: .85;
+}
+
+#epPersonalizedRecommendationsV2353 h3 {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+#epPersonalizedRecommendationsV2353 p {
+    line-height: 1.7;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-evidence {
+    font-size: 14px;
+    opacity: .8;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-primary {
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 10px;
+    background: #6258d9;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    color: inherit;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-note {
+    font-size: 13px;
+    opacity: .85;
+}
+
+#epPersonalizedRecommendationsV2353 .ep2353-status {
+    font-size: 14px;
+}
+
+@media(max-width:768px) {
+    #epPersonalizedRecommendationsV2353 {
+        padding: 16px;
+    }
+
+    #epPersonalizedRecommendationsV2353 .ep2353-grid {
+        grid-template-columns: 1fr;
+    }
+}

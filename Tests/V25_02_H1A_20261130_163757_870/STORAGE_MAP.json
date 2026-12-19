@@ -1,0 +1,402 @@
+﻿[
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_a45_student_tools.js",
+        "LineNumber":  7,
+        "Line":  "  const STUDENT = \u0027edupath_active_student_v1\u0027;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_account_ui_1p3e.js",
+        "LineNumber":  5,
+        "Line":  "    const SESSION = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_alerts_1p4k12.js",
+        "LineNumber":  8,
+        "Line":  "  const STUDENT_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_dashboard_1p4k10.js",
+        "LineNumber":  8,
+        "Line":  "  const STUDENT = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_demo_1p4k8.js",
+        "LineNumber":  9,
+        "Line":  "  const STUDENT = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_header_1p4k9.js",
+        "LineNumber":  8,
+        "Line":  "  const STUDENT_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_history_1p4k13.js",
+        "LineNumber":  8,
+        "Line":  "  const STUDENT_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_advisor_management_1p4k11.js",
+        "LineNumber":  8,
+        "Line":  "  const STUDENT_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_ai_dashboard_v2348.js",
+        "LineNumber":  278,
+        "Line":  "      \"edupath:progress-updated\", renderStats"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_ai_dashboard_v2348.js",
+        "LineNumber":  282,
+        "Line":  "      \"edupath:mm-roadmap-saved\", renderStats"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_auto_analysis_v2353.js",
+        "LineNumber":  414,
+        "Line":  "            \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_auto_analysis_v2353.js",
+        "LineNumber":  415,
+        "Line":  "            \"edupath:mm-roadmap-saved\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_daily_tasks_v1.js",
+        "LineNumber":  166,
+        "Line":  "        window.addEventListener(\"edupath:progress-updated\", render);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_dashboard_ui.js",
+        "LineNumber":  148,
+        "Line":  "        \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_home_layout_v1.js",
+        "LineNumber":  163,
+        "Line":  "  window.addEventListener(\u0027edupath:progress-updated\u0027, () =\u003e { refresh(); refreshJumps(); });"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_home_sticky_summary_v1.js",
+        "LineNumber":  149,
+        "Line":  "  window.addEventListener(\u0027edupath:progress-updated\u0027, refresh);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_intelligent_analysis_v2352.js",
+        "LineNumber":  539,
+        "Line":  "            \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_intelligent_analysis_v2352.js",
+        "LineNumber":  540,
+        "Line":  "            \"edupath:mm-roadmap-saved\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_analytics_v1.js",
+        "LineNumber":  317,
+        "Line":  "        for (const eventName of [\"edupath:progress-updated\", \"hashchange\", \"pageshow\", \"focus\", \"storage\"]) {"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_details_v24.js",
+        "LineNumber":  662,
+        "Line":  "        \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_details_v24.js",
+        "LineNumber":  666,
+        "Line":  "        \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_details_v24.js",
+        "LineNumber":  717,
+        "Line":  "                \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_details_v24.js",
+        "LineNumber":  721,
+        "Line":  "                \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_recommendations_v1.js",
+        "LineNumber":  55,
+        "Line":  " for(const event of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"])window.addEventListener(event,refresh);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_timeline_v24.js",
+        "LineNumber":  387,
+        "Line":  "        \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_timeline_v24.js",
+        "LineNumber":  391,
+        "Line":  "        \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_timeline_v24.js",
+        "LineNumber":  414,
+        "Line":  "                \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_learning_timeline_v24.js",
+        "LineNumber":  418,
+        "Line":  "                \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+        "LineNumber":  45,
+        "Line":  "      `edupath_eaut_roadmap_v1:student:${student}:${record.major}`;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_renderer_v1.js",
+        "LineNumber":  349,
+        "Line":  "  window.addEventListener(\"edupath:progress-updated\", () =\u003e {"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_legacy_roadmap_stats_v14.js",
+        "LineNumber":  264,
+        "Line":  "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_mm_progress_v1.js",
+        "LineNumber":  6,
+        "Line":  "  const SESSION_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_mm_roadmap_autorestore_v1.js",
+        "LineNumber":  6,
+        "Line":  "  const SESSION_KEY = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+        "LineNumber":  9,
+        "Line":  "  const SESSION = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_multimajor_roadmap_bridge_v1.js",
+        "LineNumber":  189,
+        "Line":  "      \"edupath:mm-roadmap-saved\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_personalized_recommendations_v2353.js",
+        "LineNumber":  466,
+        "Line":  "            \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_personalized_recommendations_v2353.js",
+        "LineNumber":  467,
+        "Line":  "            \"edupath:mm-roadmap-saved\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_profile_role_visibility_1p4b.js",
+        "LineNumber":  7,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_profile_session_1p4f.js",
+        "LineNumber":  6,
+        "Line":  "  const SESSION = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress.js",
+        "LineNumber":  8,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress.js",
+        "LineNumber":  112,
+        "Line":  "                    new CustomEvent(\"edupath:progress-updated\", {"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_dashboard_v1.js",
+        "LineNumber":  32,
+        "Line":  "            ? readJSON(\"edupath_eaut_roadmap_v1:\" + major)"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+        "LineNumber":  37,
+        "Line":  "      `edupath_eaut_roadmap_v1:student:${id}:${record.major}`;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_multimajor_controller_v2.js",
+        "LineNumber":  294,
+        "Line":  "  window.addEventListener(\"edupath:progress-updated\", schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+        "LineNumber":  553,
+        "Line":  "        \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+        "LineNumber":  622,
+        "Line":  "                \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+        "LineNumber":  763,
+        "Line":  "        \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_stable_v24.js",
+        "LineNumber":  812,
+        "Line":  "                \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_unified_v1.js",
+        "LineNumber":  18,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_progress_unified_v1.js",
+        "LineNumber":  130,
+        "Line":  "    window.addEventListener(\"edupath:progress-updated\", schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_controller_v25.js",
+        "LineNumber":  39,
+        "Line":  "        sessionStorage.getItem(\"edupath_active_student_v1\");"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+        "LineNumber":  328,
+        "Line":  "        \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+        "LineNumber":  332,
+        "Line":  "        \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+        "LineNumber":  352,
+        "Line":  "                \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_dashboard_v24.js",
+        "LineNumber":  356,
+        "Line":  "                \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_page_v25.js",
+        "LineNumber":  43,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_progress_sync.js",
+        "LineNumber":  5,
+        "Line":  "    const EVENT_NAME = \"edupath:progress-updated\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_store.js",
+        "LineNumber":  5,
+        "Line":  "    const PREFIX = \"edupath_eaut_roadmap_v1:\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_store.js",
+        "LineNumber":  10,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+        "LineNumber":  797,
+        "Line":  "    D.addEventListener(\"edupath:progress-updated\",schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+        "LineNumber":  798,
+        "Line":  "    D.addEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+        "LineNumber":  867,
+        "Line":  "            D.removeEventListener(\"edupath:progress-updated\",schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_roadmap_workspace_v24.js",
+        "LineNumber":  868,
+        "Line":  "            D.removeEventListener(\"edupath:mm-roadmap-saved\",schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_simple_portal_v1.js",
+        "LineNumber":  25,
+        "Line":  "  const STUDENT = \u0027edupath_active_student_v1\u0027;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_simple_portal_v1.js",
+        "LineNumber":  3383,
+        "Line":  "  window.addEventListener(\u0027edupath:progress-updated\u0027, onProgressUpdated);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_simple_portal_v1.js",
+        "LineNumber":  3386,
+        "Line":  "  window.addEventListener(\u0027edupath:progress-updated\u0027, renderProfileExtras);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_skill_gap_v1.js",
+        "LineNumber":  49,
+        "Line":  " for(const evt of [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"hashchange\",\"storage\"])window.addEventListener(evt,schedule);"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_skill_overview_v1.js",
+        "LineNumber":  74,
+        "Line":  "   [\"edupath:progress-updated\",\"edupath:roadmap-updated\",\"edupath:profile-updated\",\"edupath:dashboard-updated\",\"storage\",\"hashchange\"].forEach(name=\u003ewindow.addEventListener(name,schedule));"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_smart_tasks_v2353.js",
+        "LineNumber":  490,
+        "Line":  "            \"edupath:progress-updated\","
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_smart_tasks_v2353.js",
+        "LineNumber":  491,
+        "Line":  "            \"edupath:mm-roadmap-saved\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_student_cohort_1p4k13c1.js",
+        "LineNumber":  7,
+        "Line":  "  const S = \u0027edupath_active_student_v1\u0027;"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_student_profile.js",
+        "LineNumber":  9,
+        "Line":  "            \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_student_route_fix_1p4k13c2.js",
+        "LineNumber":  11,
+        "Line":  "  const STUDENT = \"edupath_active_student_v1\";"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_task_filter_v24.js",
+        "LineNumber":  423,
+        "Line":  "        \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_task_filter_v24.js",
+        "LineNumber":  427,
+        "Line":  "        \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_task_filter_v24.js",
+        "LineNumber":  474,
+        "Line":  "                \"edupath:progress-updated\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_task_filter_v24.js",
+        "LineNumber":  478,
+        "Line":  "                \"edupath:mm-roadmap-saved\",schedule"
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_thermal_live_sync_v16.js",
+        "LineNumber":  170,
+        "Line":  "    \"edupath:progress-updated\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_unified_major_selector_v2.js",
+        "LineNumber":  13,
+        "Line":  "      \"edupath_active_student_v1\""
+    },
+    {
+        "Path":  "D:\\EduPath_AI\\07_Frontend\\js\\eaut_unified_major_selector_v2.js",
+        "LineNumber":  57,
+        "Line":  "        prefix: `edupath_eaut_roadmap_v1:student:${id}:`,"
+    }
+]

@@ -1,0 +1,55 @@
+﻿student_id,career_goal,skill,current_score,required_score,gap,priority,priority_weight,learning_rank
+STU_001,Data Analyst,data_visualization,22.86,75,52.14,Critical,5,1
+STU_001,Data Analyst,communication,22.86,65,42.14,Critical,5,2
+STU_001,Data Analyst,sql,46.66,80,33.34,Critical,5,3
+STU_001,Data Analyst,power_bi,46.66,75,28.34,High,4,4
+STU_001,Data Analyst,statistics,46.66,70,23.34,High,4,5
+STU_001,Data Analyst,python,70.48,70,0.0,No Gap,1,6
+STU_001,Data Analyst,machine_learning,70.48,40,0.0,No Gap,1,7
+STU_001,Data Analyst,english,70.48,60,0.0,No Gap,1,8
+STU_001,Data Analyst,problem_solving,70.48,70,0.0,No Gap,1,9
+STU_002,Data Analyst,python,5.71,70,64.29,Critical,5,1
+STU_002,Data Analyst,data_visualization,29.52,75,45.48,Critical,5,2
+STU_002,Data Analyst,statistics,29.52,70,40.48,Critical,5,3
+STU_002,Data Analyst,sql,53.34,80,26.66,High,4,4
+STU_002,Data Analyst,communication,53.34,65,11.66,Medium,3,5
+STU_002,Data Analyst,machine_learning,29.52,40,10.48,Medium,3,6
+STU_002,Data Analyst,power_bi,77.14,75,0.0,No Gap,1,7
+STU_002,Data Analyst,english,77.14,60,0.0,No Gap,1,8
+STU_002,Data Analyst,problem_solving,77.14,70,0.0,No Gap,1,9
+STU_003,Data Analyst,statistics,5.71,70,64.29,Critical,5,1
+STU_003,Data Analyst,sql,29.52,80,50.48,Critical,5,2
+STU_003,Data Analyst,data_visualization,29.52,75,45.48,Critical,5,3
+STU_003,Data Analyst,python,29.52,70,40.48,Critical,5,4
+STU_003,Data Analyst,power_bi,53.34,75,21.66,High,4,5
+STU_003,Data Analyst,machine_learning,29.52,40,10.48,Medium,3,6
+STU_003,Data Analyst,english,77.14,60,0.0,No Gap,1,7
+STU_003,Data Analyst,communication,77.14,65,0.0,No Gap,1,8
+STU_003,Data Analyst,problem_solving,77.14,70,0.0,No Gap,1,9
+STU_004,Business Analyst,communication,22.86,85,62.14,Critical,5,1
+STU_004,Business Analyst,english,22.86,70,47.14,Critical,5,2
+STU_004,Business Analyst,problem_solving,46.66,80,33.34,Critical,5,3
+STU_004,Business Analyst,statistics,22.86,55,32.14,Critical,5,4
+STU_004,Business Analyst,power_bi,46.66,75,28.34,High,4,5
+STU_004,Business Analyst,sql,46.66,65,18.34,Medium,3,6
+STU_004,Business Analyst,python,22.86,40,17.14,Medium,3,7
+STU_004,Business Analyst,data_visualization,70.48,70,0.0,No Gap,1,8
+STU_004,Business Analyst,machine_learning,46.66,25,0.0,No Gap,1,9
+STU_005,Data Analyst,data_visualization,35.24,75,39.76,Critical,5,1
+STU_005,Data Analyst,sql,46.66,80,33.34,Critical,5,2
+STU_005,Data Analyst,english,40.95,60,19.05,Medium,3,3
+STU_005,Data Analyst,power_bi,59.05,75,15.95,Medium,3,4
+STU_005,Data Analyst,python,64.76,70,5.24,Low,2,5
+STU_005,Data Analyst,problem_solving,64.76,70,5.24,Low,2,6
+STU_005,Data Analyst,statistics,88.57,70,0.0,No Gap,1,7
+STU_005,Data Analyst,machine_learning,46.66,40,0.0,No Gap,1,8
+STU_005,Data Analyst,communication,94.29,65,0.0,No Gap,1,9
+STU_006,Data Analyst,data_visualization,40.95,75,34.05,Critical,5,1
+STU_006,Data Analyst,power_bi,53.34,75,21.66,High,4,2
+STU_006,Data Analyst,sql,64.76,80,15.24,Medium,3,3
+STU_006,Data Analyst,python,59.05,70,10.95,Medium,3,4
+STU_006,Data Analyst,statistics,64.76,70,5.24,Low,2,5
+STU_006,Data Analyst,machine_learning,53.34,40,0.0,No Gap,1,6
+STU_006,Data Analyst,english,64.76,60,0.0,No Gap,1,7
+STU_006,Data Analyst,communication,82.86,65,0.0,No Gap,1,8
+STU_006,Data Analyst,problem_solving,94.29,70,0.0,No Gap,1,9

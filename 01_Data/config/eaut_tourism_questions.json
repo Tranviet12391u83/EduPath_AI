@@ -1,0 +1,83 @@
+[
+  {
+    "id": "TOURISM01",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Địa lý du lịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM02",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Tuyến điểm du lịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM03",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Thiết kế chương trình du lịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM04",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Điều hành tour ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM05",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Hướng dẫn du lịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM06",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Marketing du lịch ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM07",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Quản trị lữ hành ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM08",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Chăm sóc khách hàng ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  },
+  {
+    "id": "TOURISM09",
+    "group": "TOURISM_SKILL",
+    "label": "Bạn tự đánh giá năng lực Du lịch bền vững ở mức nào?",
+    "type": "rating",
+    "min": 1,
+    "max": 5,
+    "required": true
+  }
+]

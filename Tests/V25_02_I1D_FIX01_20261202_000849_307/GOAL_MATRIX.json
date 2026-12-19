@@ -1,0 +1,222 @@
+[
+  {
+    "Major": "IT",
+    "Engine": "LEGACY",
+    "Coverage": "LEGACY_SOURCE_VERIFIED",
+    "GoalGroups": 3,
+    "GoalOptions": 17,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "MECH",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "AUTO",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "THERMAL",
+    "Engine": "LEGACY",
+    "Coverage": "LEGACY_SOURCE_VERIFIED",
+    "GoalGroups": 3,
+    "GoalOptions": 17,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "CONTROL",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "ELECTRIC",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "CIVIL",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD_BUSINESS",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "FOOD_NUTRITION",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "BUSINESS",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "MARKETING",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "BANKING",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "ACCOUNTING",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "LAW",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "ENGLISH",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "HOTEL",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "TOURISM",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "PHARMACY",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  },
+  {
+    "Major": "NURSING",
+    "Engine": "MULTI_MAJOR",
+    "Coverage": "NO_VERIFIED_GOAL_SOURCE",
+    "GoalGroups": 0,
+    "GoalOptions": 0,
+    "Stable": true,
+    "Pass": 10,
+    "Total": 10,
+    "Status": "PASS"
+  }
+]

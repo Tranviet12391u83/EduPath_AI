@@ -1,0 +1,222 @@
+(() => {
+  "use strict";
+
+  if (window.EduPathProfileSession1P4F) return;
+
+  const SESSION = "edupath_active_student_v1";
+  const CHOOSER = "epRoleChooser1P2";
+  const CARD = "epProfileView1P4A";
+
+  const majors = {
+    IT: "Công nghệ thông tin",
+    THERMAL: "Công nghệ kỹ thuật nhiệt"
+  };
+
+  function student() {
+    const id = sessionStorage.getItem(SESSION);
+    if (!/^\d{8}$/.test(id || "")) return null;
+
+    const profile = window.EduPathStudentProfile?.load();
+
+    if (!profile || profile.studentId !== id) {
+      return null;
+    }
+
+    return { id, profile };
+  }
+
+  function field(label, value) {
+    const item = document.createElement("div");
+    item.className = "ep-1p4f-field";
+
+    const caption = document.createElement("span");
+    caption.textContent = label;
+
+    const text = document.createElement("strong");
+    text.textContent = String(value ?? "");
+
+    item.append(caption, text);
+    return item;
+  }
+
+  function getName(id) {
+    try {
+      const saved = JSON.parse(
+        localStorage.getItem(
+          "edupath_student_identity_v1:" + id
+        ) || "{}"
+      );
+
+      if (saved.name) return saved.name;
+    } catch {}
+
+    const headerName = document.querySelector(
+      "#epAccountHeader1P3E .ep-account-info strong"
+    );
+
+    return headerName?.textContent?.trim()
+      || "Chưa cập nhật";
+  }
+
+  function render(data, chooser) {
+    let card = document.getElementById(CARD);
+
+    if (!card) {
+      card = document.createElement("section");
+      card.id = CARD;
+    }
+
+    if (card.previousElementSibling !== chooser) {
+      chooser.insertAdjacentElement("afterend", card);
+    }
+
+    const title = document.createElement("h2");
+    title.textContent = "Hồ sơ sinh viên";
+
+    const grid = document.createElement("div");
+    grid.className = "ep-1p4f-grid";
+
+    const major = data.profile.major;
+
+    // Do not read legacy shared roadmap data here.
+    grid.append(
+      field("Họ và tên", getName(data.id)),
+      field("Mã sinh viên", data.id),
+      field(
+        "Ngành học",
+        majors[major] || major || "Chưa cập nhật"
+      )
+    );
+
+    card.replaceChildren(title, grid);
+    card.hidden = false;
+    card.style.removeProperty("display");
+  }
+
+  function refresh() {
+    const chooser = document.getElementById(CHOOSER);
+    if (!chooser) return;
+
+    const data = student();
+
+    document.documentElement.classList.toggle(
+      "ep-1p4f-student",
+      !!data
+    );
+
+    chooser.hidden = !!data;
+
+    if (data) {
+      chooser.style.setProperty(
+        "display", "none", "important"
+      );
+      render(data, chooser);
+    } else {
+      chooser.style.removeProperty("display");
+      document.getElementById(CARD)?.remove();
+    }
+  }
+
+  function installStyles() {
+    if (document.getElementById("epStyle1P4F")) return;
+
+    const style = document.createElement("style");
+    style.id = "epStyle1P4F";
+
+    style.textContent = `
+      html.ep-1p4f-student #epRoleChooser1P2 {
+        display: none !important;
+      }
+
+      html.ep-1p4f-student #studentProfileSection,
+      html.ep-1p4f-student #profileUpdateSection,
+      html.ep-1p4f-student #profileUpdateActions {
+        display: none !important;
+      }
+
+      #epProfileView1P4A {
+        box-sizing: border-box;
+        width: min(925px, calc(100% - 32px));
+        margin: 32px auto;
+        padding: 30px;
+        border: 1px solid #9581ff;
+        border-radius: 20px;
+        background: #242a3b;
+        color: #f2f4ff;
+      }
+
+      #epProfileView1P4A h2 {
+        margin: 0 0 22px;
+        color: inherit;
+      }
+
+      .ep-1p4f-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .ep-1p4f-field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding: 20px;
+        border-radius: 14px;
+        background: #303850;
+      }
+
+      .ep-1p4f-field span {
+        font-size: 13px;
+        opacity: .8;
+      }
+
+      .ep-1p4f-field strong {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+      }
+
+      html[data-ep-theme="light"] #epProfileView1P4A {
+        background: #fff;
+        color: #202a4d;
+        border-color: #ded8ff;
+      }
+
+      html[data-ep-theme="light"] .ep-1p4f-field {
+        background: #f5f3ff;
+      }
+
+      @media (max-width: 650px) {
+        .ep-1p4f-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    `;
+
+    document.head.appendChild(style);
+  }
+
+  function install() {
+    installStyles();
+    refresh();
+
+    // Recheck after login/logout interactions.
+    document.addEventListener("click", () => {
+      setTimeout(refresh, 0);
+      setTimeout(refresh, 150);
+    });
+
+    window.addEventListener("hashchange", refresh);
+    window.addEventListener("pageshow", refresh);
+
+    window.EduPathProfileSession1P4F =
+      Object.freeze({ refresh });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded", install, { once: true }
+    );
+  } else {
+    install();
+  }
+})();

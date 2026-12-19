@@ -1,0 +1,11 @@
+{
+  "stage": "FULL_AUDIT05B4B2D1",
+  "status": "FAIL",
+  "checks": {
+    "Isolated SQLite copy verified": true
+  },
+  "passed": 1,
+  "production_sqlite_unchanged": true,
+  "production_backend_unchanged": true,
+  "test_database": "D:\\EduPath_AI\\Tests\\FULL_AUDIT05B4B2D1_20261208_132005_417\\REGISTRATION_TEST.sqlite3"
+}

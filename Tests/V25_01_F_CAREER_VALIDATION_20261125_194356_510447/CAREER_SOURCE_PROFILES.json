@@ -1,0 +1,241 @@
+[
+  {
+    "File": "01_Data/config/eaut_it_goal_mapping.json",
+    "MajorHint": "IT",
+    "RootType": "dict",
+    "RootSize": 8,
+    "RootKeys": [
+      "IT10",
+      "IT11",
+      "IT12",
+      "description",
+      "major_id",
+      "status",
+      "unmapped_goals",
+      "version"
+    ],
+    "Sample": {
+      "major_id": "IT",
+      "version": "1.0",
+      "status": "draft",
+      "description": "Goal mapping for IT personalized learning paths",
+      "IT10": {
+        "Phát triển phần mềm và Web": [
+          "IT01",
+          "IT02"
+        ],
+        "Trí tuệ nhân tạo và Khoa học dữ liệu": [
+          "IT01",
+          "IT03"
+        ],
+        "Mạng máy tính và An toàn thông tin": [
+          "IT06",
+          "IT07"
+        ],
+        "Cơ sở dữ liệu và Hệ thống thông tin": [
+          "IT04",
+          "IT01"
+        ],
+        "Kiểm thử và Công nghệ phần mềm": [
+          "IT08",
+          "IT01"
+        ],
+        "Chưa xác định": []
+      },
+      "IT11": {
+        "Củng cố kiến thức nền tảng": [
+          "IT01",
+          "IT03"
+        ],
+        "Xây dựng dự án thực hành": [
+          "IT02",
+          "IT05"
+        ],
+        "Nâng cao kỹ năng lập trình": [
+          "IT01",
+          "IT02"
+        ],
+        "Chuẩn bị thực tập": [
+          "IT05",
+          "IT04"
+        ],
+        "Chuẩn bị việc làm": [
+          "IT02",
+          "IT05"
+        ]
+      },
+      "IT12": {
+        "Lập trình": [
+          "IT01",
+          "IT02"
+        ],
+        "Cơ sở dữ liệu": [
+          "IT04"
+        ],
+        "Phát triển Web": [
+          "IT05"
+        ],
+        "Mạng máy tính": [
+          "IT06"
+        ],
+        "Trí tuệ nhân tạo": [
+          "IT09"
+        ],
+        "Công nghệ phần mềm": [
+          "IT08"
+        ]
+      },
+      "unmapped_goals": {
+        "Chưa xác định": "No career bonus applied"
+      }
+    },
+    "SHA256": "91c43d55a829f3468338171d08737fa116691f3a65dc570ae0c633d29e2899ae"
+  },
+  {
+    "File": "01_Data/config/eaut_it_questions.json",
+    "MajorHint": "IT",
+    "RootType": "list",
+    "RootSize": 12,
+    "RootKeys": [],
+    "Sample": [
+      {
+        "id": "IT01",
+        "group": "IT_SKILL",
+        "label": "Bạn tự đánh giá năng lực Nền tảng lập trình ở mức nào?",
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "required": true
+      },
+      {
+        "id": "IT02",
+        "group": "IT_SKILL",
+        "label": "Bạn tự đánh giá năng lực Lập trình hướng đối tượng ở mức nào?",
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "required": true
+      }
+    ],
+    "SHA256": "ad503ae64a981f47cd642877d882055e878da5ee02374832076002c702900fed"
+  },
+  {
+    "File": "01_Data/config/eaut_thermal_goal_mapping.json",
+    "MajorHint": "THERMAL",
+    "RootType": "dict",
+    "RootSize": 8,
+    "RootKeys": [
+      "T10",
+      "T11",
+      "T12",
+      "description",
+      "major_id",
+      "status",
+      "unmapped_goals",
+      "version"
+    ],
+    "Sample": {
+      "major_id": "THERMAL",
+      "version": "1.0",
+      "status": "prototype",
+      "description": "Goal-to-skill mapping for roadmap priority",
+      "T10": {
+        "Điều hòa không khí và thông gió": [
+          "T05",
+          "T07"
+        ],
+        "Hệ thống lạnh công nghiệp": [
+          "T04",
+          "T08"
+        ],
+        "Thiết kế hệ thống HVAC": [
+          "T05",
+          "T07"
+        ],
+        "Bảo trì và vận hành thiết bị": [
+          "T08",
+          "T09"
+        ],
+        "Năng lượng và tiết kiệm năng lượng": [
+          "T01",
+          "T02"
+        ],
+        "Chưa xác định": []
+      },
+      "T11": {
+        "Củng cố kiến thức cơ sở": [
+          "T01",
+          "T02"
+        ],
+        "Nâng cao kỹ năng thực hành": [
+          "T07",
+          "T08"
+        ],
+        "Học thiết kế và tính toán": [
+          "T02",
+          "T05"
+        ],
+        "Chuẩn bị thực tập": [
+          "T07",
+          "T08"
+        ],
+        "Chuẩn bị việc làm": [
+          "T05",
+          "T08"
+        ]
+      },
+      "T12": {
+        "Tính toán nhiệt": [
+          "T01",
+          "T02"
+        ],
+        "Đọc bản vẽ kỹ thuật": [
+          "T07"
+        ],
+        "Thiết kế HVAC": [
+          "T05",
+          "T07"
+        ],
+        "Vận hành và bảo trì": [
+          "T08"
+        ],
+        "An toàn kỹ thuật": [
+          "T09"
+        ],
+        "Tiếng Anh chuyên ngành": []
+      },
+      "unmapped_goals": {
+        "Tiếng Anh chuyên ngành": "Chưa có kỹ năng tiếng Anh chuyên ngành trong bộ T01-T09"
+      }
+    },
+    "SHA256": "614e6738e834781550c5fa79ee4550a0b035e632a14077f2b92bf0045a068f41"
+  },
+  {
+    "File": "07_Frontend/data/eaut_it_questions.json",
+    "MajorHint": "IT",
+    "RootType": "list",
+    "RootSize": 12,
+    "RootKeys": [],
+    "Sample": [
+      {
+        "id": "IT01",
+        "group": "IT_SKILL",
+        "label": "Bạn tự đánh giá năng lực Nền tảng lập trình ở mức nào?",
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "required": true
+      },
+      {
+        "id": "IT02",
+        "group": "IT_SKILL",
+        "label": "Bạn tự đánh giá năng lực Lập trình hướng đối tượng ở mức nào?",
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "required": true
+      }
+    ],
+    "SHA256": "ad503ae64a981f47cd642877d882055e878da5ee02374832076002c702900fed"
+  }
+]

@@ -1,0 +1,142 @@
+﻿{
+    "Stage":  "FULL_AUDIT05C5B3A5",
+    "Status":  "PASS",
+    "Passed":  29,
+    "Failed":  0,
+    "Total":  29,
+    "Sandbox":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX",
+    "ModifiedFile":  "D:\\EduPath_AI\\Tests\\FULL_AUDIT05C5B2D2A_20261209_124519_663\\SANDBOX\\js\\eaut_academic_lifecycle_controller_v25.js",
+    "BackupFile":  "D:\\EduPath_AI\\99_Backups\\FULL_AUDIT05C5B3A5_20261209_133818_136\\eaut_academic_lifecycle_controller_v25.js",
+    "OriginalSHA256":  "DA0F6D68D5872BC9A7C316CCF906D15E479BE97165496124A1C01658904345AD",
+    "PatchedSHA256":  "6CFAF975D3A67B4F52935E3DAAD90577E4E378609DDCF5A75399B3F5BDC7872D",
+    "ProtectedFiles":  478,
+    "BeforeUnloadImplemented":  true,
+    "IndependentBaselines":  true,
+    "SaveSynchronizationPreserved":  true,
+    "TransitionGuardPreserved":  true,
+    "AutomaticSave":  false,
+    "AutomaticStorageWrites":  false,
+    "SyntaxVerified":  false,
+    "RuntimeVerified":  false,
+    "NativeDialogVerified":  false,
+    "ProductionModified":  false,
+    "SQLiteModified":  false,
+    "Checks":  [
+                   {
+                       "Check":  "Sandbox exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Controller exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite exists",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Expected controller version",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Sandbox origin guard preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Independent draft tracking available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save synchronization enabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Transition guard enabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Beforeunload not installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Backup SHA256 verified",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Beforeunload marker unique",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Beforeunload handler installed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Browser cancellation supported",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Independent draft fallback available",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Duplicate listener prevention",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Beforeunload status exported",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Protection enabled",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Save synchronization preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Transition guard preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Independent baselines preserved",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No automatic storage writes",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No automatic form submission",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "No network operations",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original source unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Candidate installed correctly",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Controller hash changed",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "All protected files unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "SQLite unchanged",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Check":  "Original backup remains valid",
+                       "Status":  "PASS"
+                   }
+               ]
+}

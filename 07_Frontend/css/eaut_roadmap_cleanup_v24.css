@@ -1,0 +1,4 @@
+html[data-ep-roadmap-cleanup="active"]
+.ep24-roadmap-redundant {
+    display:none!important;
+}

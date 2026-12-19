@@ -1,0 +1,47 @@
+{
+    "source_url":  "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+    "language":  "vi",
+    "status":  "partial_verified",
+    "labels":  {
+                   "Marital status":  {
+                                          "1":  "Độc thân",
+                                          "2":  "Đã kết hôn",
+                                          "3":  "Góa",
+                                          "4":  "Ly hôn",
+                                          "5":  "Chung sống như vợ chồng",
+                                          "6":  "Ly thân hợp pháp"
+                                      },
+                   "Daytime/evening attendance\t":  {
+                                                        "0":  "Học buổi tối",
+                                                        "1":  "Học ban ngày"
+                                                    },
+                   "Displaced":  {
+                                     "0":  "Không",
+                                     "1":  "Có"
+                                 },
+                   "Educational special needs":  {
+                                                     "0":  "Không",
+                                                     "1":  "Có"
+                                                 },
+                   "Debtor":  {
+                                  "0":  "Không",
+                                  "1":  "Có"
+                              },
+                   "Tuition fees up to date":  {
+                                                   "0":  "Không",
+                                                   "1":  "Có"
+                                               },
+                   "Gender":  {
+                                  "0":  "Nữ",
+                                  "1":  "Nam"
+                              },
+                   "Scholarship holder":  {
+                                              "0":  "Không",
+                                              "1":  "Có"
+                                          },
+                   "International":  {
+                                         "0":  "Không",
+                                         "1":  "Có"
+                                     }
+               }
+}

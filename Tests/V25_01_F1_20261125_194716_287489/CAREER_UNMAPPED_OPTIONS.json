@@ -1,0 +1,23 @@
+[
+  {
+    "MajorId": "IT",
+    "QuestionId": "IT10",
+    "Label": "Chưa xác định",
+    "Reason": "UNDECIDED_NO_CAREER_BONUS",
+    "Documented": true
+  },
+  {
+    "MajorId": "THERMAL",
+    "QuestionId": "T10",
+    "Label": "Chưa xác định",
+    "Reason": "UNDECIDED_NO_CAREER_BONUS",
+    "Documented": true
+  },
+  {
+    "MajorId": "THERMAL",
+    "QuestionId": "T12",
+    "Label": "Tiếng Anh chuyên ngành",
+    "Reason": "Chưa có kỹ năng tiếng Anh chuyên ngành trong bộ T01-T09",
+    "Documented": true
+  }
+]

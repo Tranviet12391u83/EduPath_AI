@@ -1,0 +1,230 @@
+[
+  {
+    "major": "IT",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {
+        "IT10": [
+          "Phát triển phần mềm và Web",
+          "Trí tuệ nhân tạo và Khoa học dữ liệu",
+          "Mạng máy tính và An toàn thông tin",
+          "Cơ sở dữ liệu và Hệ thống thông tin",
+          "Kiểm thử và Công nghệ phần mềm",
+          "Chưa xác định"
+        ],
+        "IT11": [
+          "Củng cố kiến thức nền tảng",
+          "Xây dựng dự án thực hành",
+          "Nâng cao kỹ năng lập trình",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "IT12": [
+          "Lập trình",
+          "Cơ sở dữ liệu",
+          "Phát triển Web",
+          "Mạng máy tính",
+          "Trí tuệ nhân tạo",
+          "Công nghệ phần mềm"
+        ]
+      }
+    }
+  },
+  {
+    "major": "MECH",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "AUTO",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "THERMAL",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {
+        "T10": [
+          "Điều hòa không khí và thông gió",
+          "Hệ thống lạnh công nghiệp",
+          "Thiết kế hệ thống HVAC",
+          "Bảo trì và vận hành thiết bị",
+          "Năng lượng và tiết kiệm năng lượng",
+          "Chưa xác định"
+        ],
+        "T11": [
+          "Củng cố kiến thức cơ sở",
+          "Nâng cao kỹ năng thực hành",
+          "Học thiết kế và tính toán",
+          "Chuẩn bị thực tập",
+          "Chuẩn bị việc làm"
+        ],
+        "T12": [
+          "Tính toán nhiệt",
+          "Đọc bản vẽ kỹ thuật",
+          "Thiết kế HVAC",
+          "Vận hành và bảo trì",
+          "An toàn kỹ thuật",
+          "Tiếng Anh chuyên ngành"
+        ]
+      }
+    }
+  },
+  {
+    "major": "CONTROL",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "ELECTRIC",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "CIVIL",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "FOOD",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "FOOD_BUSINESS",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "FOOD_NUTRITION",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "BUSINESS",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "MARKETING",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "BANKING",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "ACCOUNTING",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "LAW",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "ENGLISH",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "HOTEL",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "TOURISM",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "PHARMACY",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  },
+  {
+    "major": "NURSING",
+    "test": "E05 Goal metadata",
+    "status": "FAIL",
+    "detail": {
+      "actual": null,
+      "expected": {}
+    }
+  }
+]

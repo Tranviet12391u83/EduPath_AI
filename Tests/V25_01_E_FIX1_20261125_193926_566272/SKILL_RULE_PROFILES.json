@@ -1,0 +1,1522 @@
+[
+  {
+    "MajorId": "IT",
+    "File": "01_Data/config/eaut_it_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "IT01",
+        "skill": "Nền tảng lập trình",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Luyện tập biến, điều kiện, vòng lặp và hàm qua các bài tập lập trình."
+      },
+      {
+        "question_id": "IT02",
+        "skill": "Lập trình hướng đối tượng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Thực hành lớp, đối tượng, constructor, đóng gói, kế thừa và đa hình."
+      }
+    ],
+    "SHA256": "7bd22acfd4784cea0d1b111181b6f91d92eb4572b26817c19f757592154ec3af",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "MECH",
+    "File": "01_Data/config/eaut_mech_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "MECH01",
+        "skill": "Vẽ kỹ thuật cơ khí",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Vẽ kỹ thuật cơ khí; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "MECH02",
+        "skill": "Cơ học kỹ thuật",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Cơ học kỹ thuật; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "d923ccb90c28ee8cf5c0f306c63c6be11a1f5c41e1ded84451e0c6a70a536b48",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "AUTO",
+    "File": "01_Data/config/eaut_auto_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "AUTO01",
+        "skill": "Cấu tạo ô tô",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Cấu tạo ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "AUTO02",
+        "skill": "Động cơ ô tô",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Động cơ ô tô; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "3315f7a6f0ac36a9857d0ce5f724b81638f86b3034427d30e4b8dd13a9422627",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "THERMAL",
+    "File": "01_Data/config/eaut_thermal_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "T01",
+        "skill": "Nhiệt động lực học",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn các nguyên lý nhiệt động lực học và giải bài tập cơ bản"
+      },
+      {
+        "question_id": "T02",
+        "skill": "Truyền nhiệt",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn dẫn nhiệt, đối lưu, bức xạ và luyện bài tập"
+      }
+    ],
+    "SHA256": "2f0261ea9342500e6288dbf812ec5dd9a497f7711c6e70b56c0ddc09988e726f",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "CONTROL",
+    "File": "01_Data/config/eaut_control_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "CONTROL01",
+        "skill": "Lý thuyết điều khiển",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Lý thuyết điều khiển; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "CONTROL02",
+        "skill": "Cảm biến công nghiệp",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Cảm biến công nghiệp; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "3be4cc97a98ccaba910b7be1974bbdc9bae1b54250c684ff7c92a9095a5989cf",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "ELECTRIC",
+    "File": "01_Data/config/eaut_electric_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "ELECTRIC01",
+        "skill": "Mạch điện",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Mạch điện; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "ELECTRIC02",
+        "skill": "Điện tử tương tự",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Điện tử tương tự; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "ef05983cb2eecec990e11a83b11367552ebf83b512fd5ea194c0c22ed0e4e122",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "CIVIL",
+    "File": "01_Data/config/eaut_civil_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "CIVIL01",
+        "skill": "Cơ học kết cấu",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Cơ học kết cấu; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "CIVIL02",
+        "skill": "Vật liệu xây dựng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Vật liệu xây dựng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "18fa90582dc10751ba5d07d6066d309d80c2855d346c68d8c0d387cdfbefe7ea",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "FOOD",
+    "File": "01_Data/config/eaut_food_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "FOOD01",
+        "skill": "Hóa học thực phẩm",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Hóa học thực phẩm; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "FOOD02",
+        "skill": "Vi sinh thực phẩm",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Vi sinh thực phẩm; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "7e37462240e893776f51d49e8c98fcad40c0d56755a5f3f5ec4041d0d8743f13",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "FOOD_BUSINESS",
+    "File": "01_Data/config/eaut_food_business_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "FOOD_BUSINESS01",
+        "skill": "Công nghệ chế biến",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Công nghệ chế biến; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "FOOD_BUSINESS02",
+        "skill": "Quản lý chất lượng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Quản lý chất lượng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "1082587897a06063ce9f9279ccedbd2ccd9bf16c966ea136a1336b337bab4944",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "FOOD_NUTRITION",
+    "File": "01_Data/config/eaut_food_nutrition_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "FOOD_NUTRITION01",
+        "skill": "Hóa sinh dinh dưỡng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Hóa sinh dinh dưỡng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "FOOD_NUTRITION02",
+        "skill": "Sinh lý dinh dưỡng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Sinh lý dinh dưỡng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "00d4709ede83578baf05a6ea5859dc5a098554bb4fc28553f2c73bd9e44b316d",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "BUSINESS",
+    "File": "01_Data/config/eaut_business_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "BUSINESS01",
+        "skill": "Quản trị học",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Quản trị học; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "BUSINESS02",
+        "skill": "Marketing căn bản",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Marketing căn bản; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "86f9bca3390a6083e6cb0e8e8209c18f35a2284b07d21ffe55dd2ee4ec0953b4",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "MARKETING",
+    "File": "01_Data/config/eaut_marketing_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "MARKETING01",
+        "skill": "Nghiên cứu thị trường",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nghiên cứu thị trường; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "MARKETING02",
+        "skill": "Hành vi khách hàng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Hành vi khách hàng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "11d5c99f2458e401a90d1967374d146c3adb999f47cec52baeec1d7c78fe8813",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "BANKING",
+    "File": "01_Data/config/eaut_banking_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "BANKING01",
+        "skill": "Nguyên lý tài chính",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nguyên lý tài chính; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "BANKING02",
+        "skill": "Nghiệp vụ ngân hàng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nghiệp vụ ngân hàng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "7cb37db2671cd2068594778c5a45ec42be73193ac527113edfb022ded3c411fc",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "ACCOUNTING",
+    "File": "01_Data/config/eaut_accounting_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "ACCOUNTING01",
+        "skill": "Nguyên lý kế toán",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nguyên lý kế toán; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "ACCOUNTING02",
+        "skill": "Kế toán tài chính",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Kế toán tài chính; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "971bd63cd115918a9f2cbd0e67f3bb7605c5060cdd95048682f5ccf4cac658ad",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "LAW",
+    "File": "01_Data/config/eaut_law_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "LAW01",
+        "skill": "Lý luận nhà nước và pháp luật",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Lý luận nhà nước và pháp luật; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "LAW02",
+        "skill": "Luật hiến pháp",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Luật hiến pháp; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "450689ec9561fcd903c277a5594b7d6124ce12413134b5d73d1c259d3ab97615",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "ENGLISH",
+    "File": "01_Data/config/eaut_english_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "ENGLISH01",
+        "skill": "Ngữ âm tiếng Anh",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Ngữ âm tiếng Anh; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "ENGLISH02",
+        "skill": "Ngữ pháp tiếng Anh",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Ngữ pháp tiếng Anh; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "208c3738e59e3ebdf8223e4292c3726b147c95f7cfaf93dabc0bcfd78843910f",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "HOTEL",
+    "File": "01_Data/config/eaut_hotel_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "HOTEL01",
+        "skill": "Nghiệp vụ lễ tân",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nghiệp vụ lễ tân; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "HOTEL02",
+        "skill": "Nghiệp vụ buồng phòng",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Nghiệp vụ buồng phòng; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "3b0d58cf321a729993db5493258a4343eb91a8164361f13c1088af57c67dac52",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "TOURISM",
+    "File": "01_Data/config/eaut_tourism_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "TOURISM01",
+        "skill": "Địa lý du lịch",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Địa lý du lịch; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "TOURISM02",
+        "skill": "Tuyến điểm du lịch",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Tuyến điểm du lịch; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "dff5b1e44a58925526fc86c8c7f1540574c0ce3f5aee34a52a309b3976c50f10",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "PHARMACY",
+    "File": "01_Data/config/eaut_pharmacy_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "PHARMACY01",
+        "skill": "Hóa dược",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Hóa dược; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "PHARMACY02",
+        "skill": "Dược lý học",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Dược lý học; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "07d0850adf9b9e585cd25ab4c80d75b3415f46651166e7a8d4001790e5702df3",
+    "CanonicalSourceConfirmed": false
+  },
+  {
+    "MajorId": "NURSING",
+    "File": "01_Data/config/eaut_nursing_skill_rules.json",
+    "RootType": "list",
+    "RootSize": 9,
+    "ItemTypes": {
+      "dict": 9
+    },
+    "ObjectItems": 9,
+    "TopLevelKeys": [],
+    "FieldTypes": {
+      "question_id": {
+        "str": 9
+      },
+      "skill": {
+        "str": 9
+      },
+      "score_range": {
+        "list": 9
+      },
+      "priority_rule": {
+        "dict": 9
+      },
+      "suggested_activity": {
+        "str": 9
+      }
+    },
+    "SchemaVariants": [
+      {
+        "Fields": {
+          "priority_rule": "dict",
+          "question_id": "str",
+          "score_range": "list",
+          "skill": "str",
+          "suggested_activity": "str"
+        },
+        "Count": 9
+      }
+    ],
+    "Sample": [
+      {
+        "question_id": "NURSING01",
+        "skill": "Giải phẫu sinh lý",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Giải phẫu sinh lý; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      },
+      {
+        "question_id": "NURSING02",
+        "skill": "Điều dưỡng cơ bản",
+        "score_range": [
+          1,
+          5
+        ],
+        "priority_rule": {
+          "1": "Rất cao",
+          "2": "Cao",
+          "3": "Trung bình",
+          "4": "Thấp",
+          "5": "Duy trì và nâng cao"
+        },
+        "suggested_activity": "Ôn tập kiến thức về Điều dưỡng cơ bản; thực hành bài tập hoặc tình huống chuyên ngành và tự đánh giá kết quả."
+      }
+    ],
+    "SHA256": "d6a79f9c4f9bacc87351290f808af8d842da48f5239d4709a8ad62d4419217dc",
+    "CanonicalSourceConfirmed": false
+  }
+]

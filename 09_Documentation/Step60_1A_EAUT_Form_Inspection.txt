@@ -1,0 +1,102 @@
+EDUPATH AI - STEP 60.1A - FORM INSPECTION
+
+=== 07_Frontend\dashboard.html ===
+Line 468: Nhập dữ liệu JSON theo hợp đồng đầu vào của mô hình.
+Line 469: Có thể để cluster_data là null nếu chỉ kiểm tra Risk Prediction.
+Line 472: <label for="academicRiskInput">Risk data (JSON)</label>
+Line 473: <textarea id="academicRiskInput" rows="9"
+Line 474: placeholder='{"feature_name": 1}'></textarea>
+Line 476: <label for="academicClusterInput">Cluster data (JSON, tùy chọn)</label>
+Line 477: <textarea id="academicClusterInput" rows="5"
+Line 478: placeholder="null">null</textarea>
+Line 496: <h3>3. Kết quả Student Clustering</h3>
+Line 497: <div id="academicClusterResult">
+Line 512: <script src="js/academic_cluster_chart.js"></script>
+Line 514: <script src="js/academic_cluster_explanation.js"></script>
+
+=== 07_Frontend\risk.html ===
+Line 18: <a href="dashboard.html#academicSection">Clustering</a>
+Line 38: Nhập JSON Risk đầy đủ theo hợp đồng 30 đặc trưng
+Line 42: <label for="academicRiskInput">Risk data (JSON)</label>
+Line 43: <textarea id="academicRiskInput" rows="15"
+Line 45: placeholder='{"feature_name": 1}'></textarea>
+
+=== 07_Frontend\js\academic.js ===
+Line 4: const API = "http://127.0.0.1:8000/academic/analyze";
+Line 10: const clusterBox = document.getElementById("academicClusterResult");
+Line 28: throw new Error("Vui lòng nhập dữ liệu JSON.");
+Line 31: const value = JSON.parse(raw);
+Line 38: throw new Error("Dữ liệu phải là một JSON object.");
+Line 50: const riskData = parseInput("academicRiskInput", true);
+Line 51: const clusterData = parseInput("academicClusterInput", true);
+Line 53: if (riskData === null && clusterData === null) {
+Line 55: "Cần cung cấp risk_data hoặc cluster_data."
+Line 59: const response = await fetch(API, {
+Line 62: "Content-Type": "application/json"
+Line 64: body: JSON.stringify({
+Line 65: risk_data: riskData,
+Line 66: cluster_data: clusterData
+Line 70: const result = await response.json();
+Line 75: JSON.stringify(result.detail ?? result)
+Line 80: const cluster = result.student_cluster;
+Line 83: ? JSON.stringify(risk, null, 2)
+Line 101: clusterBox,
+Line 102: cluster
+Line 103: ? JSON.stringify(cluster, null, 2)
+
+=== 07_Frontend\js\academic_form.js ===
+Line 27: const clusterInput =
+Line 28: document.getElementById("academicClusterInput");
+Line 30: document.getElementById("academicRiskInput");
+Line 32: if (!clusterInput || !riskInput ||
+Line 55: "Có thể cập nhật các chỉ số tương ứng trong JSON Risk " +
+Line 157: makeButton("Tạo JSON K-Means", () => {
+Line 159: clusterInput.value = JSON.stringify(values, null, 2);
+Line 161: "Đã tạo JSON K-Means. Nhấn Phân tích học thuật để chạy.";
+Line 164: makeButton("Cập nhật JSON Risk hiện có", () => {
+Line 170: "Hãy dán JSON Risk đầy đủ 30 đặc trưng trước."
+Line 174: const risk = JSON.parse(raw);
+Line 178: throw new Error("Risk phải là JSON object.");
+Line 187: "JSON Risk thiếu một hoặc nhiều đặc trưng cần cập nhật."
+Line 195: riskInput.value = JSON.stringify(risk, null, 2);
+Line 198: "Đã cập nhật 8 chỉ số trong JSON Risk hiện có. " +
+Line 204: const parent = clusterInput.closest(".academic-box");
+Line 208: 'label[for="academicRiskInput"]'
+
+=== 07_Frontend\js\risk_form.js ===
+Line 26: const jsonInput = document.getElementById("academicRiskInput");
+Line 29: if (!host || !jsonInput || !predictButton) {
+Line 92: buildButton.textContent = "Tạo JSON từ biểu mẫu";
+Line 123: jsonInput.value = JSON.stringify(result, null, 2);
+Line 126: "Đã tạo JSON đủ 30 trường. Kiểm tra mã danh mục " +
+Line 129: jsonInput.scrollIntoView({
+Line 140: importButton.textContent = "Đọc JSON hiện có vào biểu mẫu";
+Line 144: const data = JSON.parse(jsonInput.value);
+Line 148: throw new Error("JSON phải là object.");
+Line 156: "JSON phải chứa chính xác 30 đặc trưng."
+Line 178: "Đã nhập 30 giá trị từ JSON vào biểu mẫu.";
+
+=== 07_Frontend\js\risk_page.js ===
+Line 4: const API = "http://127.0.0.1:8000/academic/analyze";
+Line 7: const input = document.getElementById("academicRiskInput");
+Line 29: throw new Error("Vui lòng nhập JSON Risk.");
+Line 35: riskData = JSON.parse(raw);
+Line 37: throw new Error("JSON không hợp lệ.");
+Line 43: throw new Error("Risk data phải là JSON object.");
+Line 46: const response = await fetch(API, {
+Line 49: "Content-Type": "application/json"
+Line 51: body: JSON.stringify({
+Line 52: risk_data: riskData,
+Line 53: cluster_data: null
+Line 57: const payload = await response.json();
+Line 62: JSON.stringify(payload.detail ?? payload)
+Line 74: resultBox.textContent = JSON.stringify(
+
+=== 06_Backend\academic_router.py ===
+Line 27: risk_data: dict[str, float | int | str] | None = None
+Line 28: cluster_data: dict[str, float | int | str] | None = None
+Line 35: risk_data=request.risk_data,
+Line 36: cluster_data=request.cluster_data
+
+=== 06_Backend\schemas.py ===
+

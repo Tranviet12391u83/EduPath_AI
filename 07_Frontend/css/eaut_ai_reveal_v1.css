@@ -1,0 +1,20 @@
+﻿@keyframes epAIReveal {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ep-ai-reveal-active {
+    animation: epAIReveal 400ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ep-ai-reveal-active {
+        animation: none !important;
+    }
+}

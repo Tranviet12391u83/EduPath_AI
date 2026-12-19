@@ -1,0 +1,1234 @@
+
+===========================================================================
+FILE: 07_Frontend\js\eaut_simple_portal_v1.js
+===========================================================================
+   22:   const API = 'http://127.0.0.1:8000';
+   23: 
+   24: 
+   25:   const STUDENT = 'edupath_active_student_v1';
+   26: 
+   27: 
+   28:   const NAME = 'edupath_student_identity_v1:';
+   29: 
+   30: 
+   31:   const COHORT = 'edupath_student_cohort_v1:';
+   32: 
+   33: 
+   34:   const DEVICE = 'edupath_simple_device_v1:';
+   35: 
+   36: 
+   37:   const SHARE = 'edupath_simple_share_v1:';
+   38: 
+   39: 
+   40:   const majors = {IT: 'Công nghệ thông tin', THERMAL: 'Công nghệ kỹ thuật nhiệt'};
+   41: 
+   42: 
+   43:   function advisorMajorName(code) {
+   44: 
+   45: 
+   46:     const program = eautProgramCatalog.find(
+   47: 
+   48: 
+   49:       p => p.code === code
+   50: 
+   51: 
+   52:     );
+   53: 
+   54: 
+   55:     return program?.name_vi || majors[code] || code;
+   56: 
+   57: 
+   58:   }
+   59: 
+   60: 
+   61: 
+   62: 
+   63: 
+   64:   // EAUT-08 FIX: Load catalog without changing legacy authentication.
+   65: 
+   66: 
+   67:   let eautProgramCatalog = [];
+   68: 
+   69: 
+   70: 
+   71: 
+   72: 
+   73:   async function loadEautProgramCatalog() {
+  124:         const previous = select.value;
+  125: 
+  126: 
+  127:         const existing = new Set(
+  128: 
+  129: 
+  130:           Array.from(select.options).map(o => o.value)
+  131: 
+  132: 
+  133:         );
+  134: 
+  135: 
+  136: 
+  137: 
+  138: 
+  139:         for (const program of eautProgramCatalog) {
+  140: 
+  141: 
+  142:           if (existing.has(program.code)) continue;
+  143: 
+  144: 
+  145: 
+  146: 
+  147: 
+  148:           const option = new Option(program.name_vi, program.code);
+  149: 
+  150: 
+  151:           option.disabled = true;
+  152: 
+  153: 
+  154:           option.textContent += ' (Đang phát triển)';
+  155: 
+  156: 
+  157:           select.add(option);
+  158: 
+  159: 
+  160:         }
+  161: 
+  162: 
+  163: 
+  164: 
+  165: 
+  166:         select.value = previous;
+  167: 
+  168: 
+  169:       }
+  346:     const node = document.createElement(tag);
+  347: 
+  348: 
+  349:     if (text !== undefined && text !== null) node.textContent = String(text);
+  350: 
+  351: 
+  352:     if (cls) node.className = cls;
+  353: 
+  354: 
+  355:     return node;
+  356: 
+  357: 
+  358:   }
+  359: 
+  360: 
+  361:   function showMessage(message) { status.textContent = message; }
+  362: 
+  363: 
+  364:   function currentStudent() {
+  365: 
+  366: 
+  367:     const id = sessionStorage.getItem(STUDENT);
+  368: 
+  369: 
+  370:     return /^\d{8}$/.test(id || '') ? id : null;
+  371: 
+  372: 
+  373:   }
+  374: 
+  375: 
+  376:   function cohortValue(id) {
+  377: 
+  378: 
+  379:     const value = localStorage.getItem(COHORT + id) || '';
+  380: 
+  381: 
+  382:     return /^K(?:1[3-9]|[2-4]\d|50)$/.test(value) ? value : '';
+  556:         role = button.dataset.role;
+  557: 
+  558: 
+  559:         const studentMode = role === 'student';
+  560: 
+  561: 
+  562:         if (idLabel) idLabel.textContent = studentMode ? 'Mã sinh viên' : 'Mã cố vấn';
+  563: 
+  564: 
+  565:         // Do not carry fields or autofilled values across student/advisor roles.
+  566: 
+  567: 
+  568:         idInput.value = '';
+  569: 
+  570: 
+  571:         nameInput.value = '';
+  572: 
+  573: 
+  574:         majorInput.value = '';
+  575: 
+  576: 
+  577:         cohort.value = '';
+  578: 
+  579: 
+  580:         pass.value = '';
+  581: 
+  582: 
+  583:         passwordBox.hidden = studentMode;
+  584: 
+  585: 
+  586:         pass.required = !studentMode;
+  587: 
+  588: 
+  589:         cohort.required = studentMode;
+  590: 
+  591: 
+  592:         nameInput.required = studentMode;
+  886:     if (!id) return;
+  887: 
+  888: 
+  889:     const profile = window.EduPathStudentProfile?.load();
+  890: 
+  891: 
+  892:     if (!profile || profile.studentId !== id) return;
+  893: 
+  894: 
+  895:     const info = el('div', null, 'ep-account-info');
+  896: 
+  897: 
+  898:     info.append(
+  899: 
+  900: 
+  901:       el('strong', storedName(id)),
+  902: 
+  903: 
+  904:       el('span', id + ' · ' + (majors[profile.major] || profile.major) +
+  905: 
+  906: 
+  907:         (cohortValue(id) ? ' · ' + cohortValue(id) : ''))
+  908: 
+  909: 
+  910:     );
+  911: 
+  912: 
+  913:     const logout = el('button', 'Thoát hồ sơ');
+  914: 
+  915: 
+  916:     logout.type = 'button';
+  917: 
+  918: 
+  919:     logout.addEventListener('click', () => {
+  920: 
+  921: 
+  922:       sessionStorage.removeItem(STUDENT);
+  967:     try { oldName = saved ? JSON.parse(saved).name : null; } catch {}
+  968: 
+  969: 
+  970:     if (existing && existing.major !== major) return 'Ngành học không khớp hồ sơ đã lưu trên trình duyệt.';
+  971: 
+  972: 
+  973:     if (oldName && oldName !== name && !localStorage.getItem(DEVICE + id)) return 'Họ tên không khớp hồ sơ cục bộ; hãy xác minh thiết bị trước khi thay đổi.';
+  974: 
+  975: 
+  976:     return null;
+  977: 
+  978: 
+  979:   }
+  980: 
+  981: 
+  982: 
+  983: 
+  984: 
+  985:   async function registerStudent() {
+  986: 
+  987: 
+  988:     if (advisorToken) {
+  989: 
+  990: 
+  991:       showMessage('Hãy đăng xuất cố vấn trước khi đăng ký sinh viên.');
+  992: 
+  993: 
+  994:       return;
+  995: 
+  996: 
+  997:     }
+  998: 
+  999: 
+ 1000:     const id = idInput.value.trim();
+ 1001: 
+ 1002: 
+ 1003:     const name = nameInput.value.trim().replace(/\s+/g, ' ');
+ 1004: 
+ 1005: 
+ 1006:     const major = majorInput.value;
+ 1007: 
+ 1008: 
+ 1009:     const year = Number(cohort.value);
+ 1010: 
+ 1011: 
+ 1012:     if (!/^\d{8}$/.test(id) || name.length < 2 || name.length > 100 ||
+ 1013: 
+ 1014: 
+ 1015:         !/\p{L}/u.test(name) || !eautProgramCatalog.some(p => p.code === major) ||
+ 1016: 
+ 1017: 
+ 1018:         !Number.isInteger(year) || year < 13 || year > 30) {
+ 1019: 
+ 1020: 
+ 1021:       showMessage('Nhập mã sinh viên 8 chữ số, họ tên có chữ cái, ngành học và khóa K13–K30.');
+ 1022: 
+ 1023: 
+ 1024:       return;
+ 1042:     catch { showMessage('Trình duyệt đang chặn lưu hồ sơ cục bộ.'); return; }
+ 1043: 
+ 1044: 
+ 1045:     showMessage('Đang đăng ký hồ sơ...');
+ 1046: 
+ 1047: 
+ 1048:     const button = form.querySelector('button[type="submit"]');
+ 1049: 
+ 1050: 
+ 1051:     if (button) button.disabled = true;
+ 1052: 
+ 1053: 
+ 1054:     try {
+ 1055: 
+ 1056: 
+ 1057:       const device = localStorage.getItem(DEVICE + id);
+ 1058: 
+ 1059: 
+ 1060:       const data = await jsonPost('/api/simple/students/register', {
+ 1061: 
+ 1062: 
+ 1063:         student_id: id, full_name: name, major, cohort: year,
+ 1064: 
+ 1065: 
+ 1066:         device_token: device || null
+ 1067: 
+ 1068: 
+ 1069:       });
+ 1070: 
+ 1071: 
+ 1072:       const token = data.device_token || device;
+ 1073: 
+ 1074: 
+ 1075:       if (!token) throw new Error('Không có mã thiết bị để hoàn tất đăng ký.');
+ 1076: 
+ 1077: 
+ 1078:       localStorage.setItem(DEVICE + id, token);
+ 1192:       );
+ 1193: 
+ 1194: 
+ 1195:     } catch (_) {
+ 1196: 
+ 1197: 
+ 1198:       // Storage may be disabled.
+ 1199: 
+ 1200: 
+ 1201:     }
+ 1202: 
+ 1203: 
+ 1204:   }
+ 1205: 
+ 1206: 
+ 1207: 
+ 1208: 
+ 1209: 
+ 1210:   function refreshStudentShareStatus() {
+ 1211: 
+ 1212: 
+ 1213:     const id = currentStudent();
+ 1214: 
+ 1215: 
+ 1216:     const device = id && localStorage.getItem(DEVICE + id);
+ 1217: 
+ 1218: 
+ 1219: 
+ 1220: 
+ 1221: 
+ 1222:     if (!id || !device || advisorToken || stopPending || shareTask) {
+ 1223: 
+ 1224: 
+ 1225:       return Promise.resolve(false);
+ 1226: 
+ 1227: 
+ 1228:     }
+ 2042:   }
+ 2043: 
+ 2044: 
+ 2045:   /* SIMPLIFY A1.4 */
+ 2046: 
+ 2047: 
+ 2048:   function riskName(code) {
+ 2049: 
+ 2050: 
+ 2051:     return ({high: 'Ưu tiên trao đổi', medium: 'Nên xem kế hoạch', normal: 'Đã cập nhật',
+ 2052: 
+ 2053: 
+ 2054:       no_data: 'Chưa đủ dữ liệu', stale: 'Cần cập nhật'})[code] || 'Chưa rõ';
+ 2055: 
+ 2056: 
+ 2057:   }
+ 2058: 
+ 2059: 
+ 2060:   function riskDetails(student) {
+ 2061: 
+ 2062: 
+ 2063:     if (student.risk_code === 'no_data') return 'Chưa có tiến độ được chia sẻ.';
+ 2064: 
+ 2065: 
+ 2066:     if (student.risk_code === 'stale') return 'Dữ liệu tiến độ đã quá 30 ngày.';
+ 2067: 
+ 2068: 
+ 2069:     return student.completed_tasks + '/' + student.total_tasks + ' nhiệm vụ (' +
+ 2070: 
+ 2071: 
+ 2072:       Number(student.progress_percent).toFixed(1) + '%). ' +
+ 2073: 
+ 2074: 
+ 2075:       'Chưa có thời hạn mục tiêu nên không thể kết luận tiến độ chậm hay đúng kế hoạch.';
+ 2076: 
+ 2077: 
+ 2078:   }
+ 2240:       .forEach(n => cohortFilter.append(new Option('K' + n, String(n))));
+ 2241: 
+ 2242: 
+ 2243:     if (![...cohortFilter.options].some(o => o.value === advisorCohort)) advisorCohort = 'all';
+ 2244: 
+ 2245: 
+ 2246:     cohortFilter.value = advisorCohort;
+ 2247: 
+ 2248: 
+ 2249:     const majorFilter = el('select');
+ 2250: 
+ 2251: 
+ 2252:     majorFilter.setAttribute('aria-label', 'Lọc theo ngành');
+ 2253: 
+ 2254: 
+ 2255:     [['all', 'Tất cả ngành'], ['IT', 'Công nghệ thông tin'],
+ 2256: 
+ 2257: 
+ 2258:       ['THERMAL', 'Công nghệ kỹ thuật nhiệt']]
+ 2259: 
+ 2260: 
+ 2261:       .forEach(([v, label]) => majorFilter.append(new Option(label, v)));
+ 2262: 
+ 2263: 
+ 2264:     majorFilter.value = advisorMajor;
+ 2265: 
+ 2266: 
+ 2267: 
+ 2268: 
+ 2269: 
+ 2270:     // EAUT-09-FIX: Synchronize advisor filter with EAUT catalog.
+ 2271: 
+ 2272: 
+ 2273:     const syncEautAdvisorMajors = () => {
+ 2274: 
+ 2275: 
+ 2276:       const programs = window.EduPathEAUTPrograms?.getAll?.() || [];
+
+===========================================================================
+FILE: 06_Backend\eaut_simple_router.py
+===========================================================================
+   12: import hmac
+   13: from pathlib import Path
+   14: import secrets
+   15: import sqlite3
+   16: from typing import Literal
+   17: 
+   18: from fastapi import APIRouter, Depends, HTTPException, Response
+   19: from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+   20: from pydantic import BaseModel, Field, field_validator
+   21: 
+   22: from .eaut_k14_auth_core import DATABASE_PATH
+   23: from .eaut_k14_sessions import get_session_identity
+   24: 
+   25: router = APIRouter(prefix="/api/simple", tags=["Simple Student & Advisor"])
+   26: bearer = HTTPBearer(auto_error=False)
+   27: 
+   28: 
+   29: class Registration(BaseModel):
+   30:     student_id: str = Field(pattern=r"^\d{8}$")
+   31:     full_name: str = Field(min_length=2, max_length=100)
+   32:     major: Literal["IT", "THERMAL"]
+   33:     cohort: int = Field(ge=13, le=50)
+   34:     device_token: str | None = Field(default=None, min_length=32, max_length=256)
+   35: 
+   36:     @field_validator("full_name")
+   37:     @classmethod
+   38:     def clean_name(cls, value: str) -> str:
+   39:         value = " ".join(value.split())
+   40:         if len(value) < 2:
+   41:             raise ValueError("Họ tên phải có ít nhất 2 ký tự")
+   42:         if not any(character.isalpha() for character in value):
+   43:             raise ValueError("Họ tên phải có chữ cái, không phải mã sinh viên")
+   44:         return value
+   45: 
+   46: 
+   47: class ProgressUpdate(BaseModel):
+   48:     student_id: str = Field(pattern=r"^\d{8}$")
+   49:     device_token: str = Field(min_length=32, max_length=256)
+   50:     plan_id: str = Field(min_length=1, max_length=128, pattern=r"^[A-Za-z0-9_-]+$")
+   51:     total_tasks: int = Field(ge=1, le=10000)
+   52:     completed_tasks: int = Field(ge=0, le=10000)
+   61:     return datetime.now(timezone.utc).isoformat(timespec="seconds")
+   62: 
+   63: 
+   64: def token_hash(token: str) -> str:
+   65:     return hashlib.sha256(token.encode("utf-8")).hexdigest()
+   66: 
+   67: 
+   68: def open_db() -> sqlite3.Connection:
+   69:     db_path = Path(DATABASE_PATH)
+   70:     if not db_path.is_file():
+   71:         raise HTTPException(status_code=503, detail="Database unavailable")
+   72:     conn = sqlite3.connect(str(db_path), timeout=5)
+   73:     conn.row_factory = sqlite3.Row
+   74:     conn.execute("PRAGMA foreign_keys = ON")
+   75:     conn.execute("PRAGMA busy_timeout = 5000")
+   76:     return conn
+   77: 
+   78: 
+   79: def ensure_schema(db: sqlite3.Connection) -> None:
+   80:     db.execute("""
+   81:         CREATE TABLE IF NOT EXISTS simple_student_registry (
+   82:             student_id TEXT PRIMARY KEY CHECK(length(student_id) = 8),
+   83:             full_name TEXT NOT NULL,
+   84:             major TEXT NOT NULL CHECK(major IN ('IT', 'THERMAL')),
+   85:             cohort INTEGER NOT NULL CHECK(cohort BETWEEN 13 AND 50),
+   86:             device_token_hash TEXT NOT NULL,
+   87:             created_at TEXT NOT NULL,
+   88:             updated_at TEXT NOT NULL
+   89:         )
+   90:     """)
+   91:     db.execute("""
+   92:         CREATE TABLE IF NOT EXISTS simple_student_progress (
+   93:             student_id TEXT PRIMARY KEY REFERENCES
+   94:                 simple_student_registry(student_id) ON DELETE CASCADE,
+   95:             plan_id TEXT NOT NULL,
+   96:             total_tasks INTEGER NOT NULL CHECK(total_tasks > 0),
+   97:             completed_tasks INTEGER NOT NULL CHECK(
+   98:                 completed_tasks >= 0 AND completed_tasks <= total_tasks
+   99:             ),
+  100:             progress_percent REAL NOT NULL CHECK(
+  101:                 progress_percent >= 0 AND progress_percent <= 100
+  102:             ),
+  103:             updated_at TEXT NOT NULL
+  104:         )
+  105:     """)
+  106: 
+  107: 
+  108: def verify_device(db: sqlite3.Connection, student_id: str, token: str) -> bool:
+  109:     row = db.execute(
+  110:         "SELECT device_token_hash FROM simple_student_registry WHERE student_id = ?",
+  111:         (student_id,),
+  112:     ).fetchone()
+  113:     return bool(row and hmac.compare_digest(row["device_token_hash"], token_hash(token)))
+  114: 
+  115: 
+  116: def require_advisor(
+  117:     credentials: HTTPAuthorizationCredentials | None = Depends(bearer),
+  118: ) -> str:
+  119:     if credentials is None or credentials.scheme.lower() != "bearer":
+  120:         raise HTTPException(status_code=401, detail="Authentication required")
+  121:     identity = get_session_identity(credentials.credentials)
+  122:     if identity is None or identity.role != "advisor":
+  123:         raise HTTPException(status_code=403, detail="Advisor access only")
+  124:     with closing(open_db()) as db:
+  125:         active = db.execute(
+  126:             "SELECT 1 FROM accounts WHERE user_id = ? AND role = 'advisor' AND is_active = 1",
+  127:             (identity.user_id,),
+  128:         ).fetchone()
+  129:     if active is None:
+  130:         raise HTTPException(status_code=403, detail="Advisor inactive")
+  131:     return identity.user_id
+  132: 
+  133: 
+  134: @router.post("/students/register")
+  135: def register_student(payload: Registration, response: Response):
+  136:     response.headers["Cache-Control"] = "no-store"
+  137:     with closing(open_db()) as db:
+  138:         with db:
+  139:             ensure_schema(db)
+  140:             row = db.execute(
+  141:                 "SELECT device_token_hash FROM simple_student_registry WHERE student_id = ?",
+  142:                 (payload.student_id,),
+  143:             ).fetchone()
+  144:             if row:
+  145:                 if not payload.device_token or not hmac.compare_digest(
+  146:                     row["device_token_hash"], token_hash(payload.device_token)
+  147:                 ):
+  148:                     raise HTTPException(
+  149:                         status_code=409,
+  150:                         detail="Mã sinh viên đã đăng ký trên thiết bị khác; cần xác minh để chuyển thiết bị.",
+  151:                     )
+  152:                 db.execute(
+  153:                     """UPDATE simple_student_registry
+  154:                        SET full_name = ?, major = ?, cohort = ?, updated_at = ?
+  155:                        WHERE student_id = ?""",
+  156:                     (payload.full_name, payload.major, payload.cohort, now_utc(), payload.student_id),
+  157:                 )
+  158:                 return {"status": "existing", "student_id": payload.student_id, "device_token": None}
+  159:             token = secrets.token_urlsafe(32)
+  160:             stamp = now_utc()
+  161:             db.execute(
+  162:                 """INSERT INTO simple_student_registry
+  163:                    (student_id, full_name, major, cohort, device_token_hash, created_at, updated_at)
+  164:                    VALUES (?, ?, ?, ?, ?, ?, ?)""",
+  165:                 (payload.student_id, payload.full_name, payload.major, payload.cohort,
+  166:                  token_hash(token), stamp, stamp),
+  167:             )
+  168:             return {"status": "created", "student_id": payload.student_id, "device_token": token}
+  169: 
+  170: 
+  171: @router.post("/students/progress")
+  172: def share_progress(payload: ProgressUpdate, response: Response):
+  173:     response.headers["Cache-Control"] = "no-store"
+  174:     if payload.completed_tasks > payload.total_tasks:
+  175:         raise HTTPException(status_code=422, detail="Completed tasks exceed total")
+  176:     with closing(open_db()) as db:
+  177:         with db:
+  178:             ensure_schema(db)
+  179:             if not verify_device(db, payload.student_id, payload.device_token):
+  180:                 raise HTTPException(status_code=403, detail="Invalid student device")
+  181:             percent = round(100.0 * payload.completed_tasks / payload.total_tasks, 1)
+  182:             db.execute(
+  258:     except (TypeError, ValueError, OverflowError):
+  259:         return "stale", "Cần cập nhật tiến độ"
+  260:     # Without a deadline, percentage alone cannot establish lateness.
+  261:     if value < 40:
+  262:         return "high", "Gợi ý trao đổi về mục tiêu"
+  263:     if value < 60:
+  264:         return "medium", "Nên xem lại kế hoạch"
+  265:     return "normal", "Đã cập nhật tiến độ"
+  266: 
+  267: 
+  268: @router.get("/advisors/students")
+  269: def advisor_students(response: Response, advisor_id: str = Depends(require_advisor)):
+  270:     response.headers["Cache-Control"] = "no-store"
+  271:     with closing(open_db()) as db:
+  272:         with db:
+  273:             ensure_schema(db)
+  274:             rows = db.execute("""
+  275:                 SELECT s.student_id, s.full_name, s.major, s.cohort, s.created_at,
+  276:                        p.plan_id, p.total_tasks, p.completed_tasks,
+  277:                        p.progress_percent, p.updated_at AS progress_updated_at
+  278:                 FROM simple_student_registry s
+  279:                 JOIN simple_student_progress p ON p.student_id = s.student_id
+  280:                 JOIN advisor_student_assignments a
+  281:                   ON a.student_id = s.student_id
+  282:                  AND a.advisor_id = ?
+  283:                  AND a.is_active = 1
+  284:                 ORDER BY s.created_at DESC, s.student_id
+  285:                 LIMIT 5000
+  286:             """, (advisor_id,)).fetchall()
+  287:     students = []
+  288:     counts = {"high": 0, "medium": 0, "normal": 0, "no_data": 0, "stale": 0}
+  289:     for row in rows:
+  290:         code, label = classify(row)
+  291:         counts[code] += 1
+  292:         students.append({
+  293:             "student_id": row["student_id"],
+  294:             "full_name": row["full_name"],
+  295:             "major": row["major"],
+  296:             "cohort": row["cohort"],
+  297:             "registered_at": row["created_at"],
+  298:             "plan_id": row["plan_id"],
+
+===========================================================================
+FILE: 07_Frontend\js\eaut_account_isolation_v25.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const VERSION = "25.02.H.2.B";
+    5: 
+    6:     const SESSION =
+    7:         "edupath_active_student_v1";
+    8: 
+    9:     const MAJORS = Object.freeze([
+   10:         "IT", "MECH", "AUTO", "THERMAL",
+   11:         "CONTROL", "ELECTRIC", "CIVIL",
+   12:         "FOOD", "FOOD_BUSINESS",
+   13:         "FOOD_NUTRITION", "BUSINESS",
+   14:         "MARKETING", "BANKING",
+   15:         "ACCOUNTING", "LAW", "ENGLISH",
+   16:         "HOTEL", "TOURISM",
+   17:         "PHARMACY", "NURSING"
+   18:     ]);
+   23:         progress: "edupath_v25_progress:"
+   24:     });
+   25: 
+   26:     function validStudentId(value) {
+   27:         return typeof value === "string" &&
+   28:             /^\d{8}$/.test(value);
+   29:     }
+   30: 
+   31:     function validMajor(value) {
+   32:         return MAJORS.includes(value);
+   33:     }
+   34: 
+   35:     function validPlanId(value) {
+   36:         return typeof value === "string" &&
+   37:             /^[a-f0-9]{64}$/.test(value);
+   38:     }
+   39: 
+   40:     function resolveContext(raw, profile) {
+   41:         if (!validStudentId(raw)) return null;
+   42: 
+   43:         if (!profile ||
+   44:             profile.studentId !== raw ||
+   45:             !validMajor(profile.major)) {
+   46:             return null;
+   47:         }
+   48: 
+   49:         return Object.freeze({
+   50:             studentId: raw,
+   51:             majorId: profile.major
+   52:         });
+   53:     }
+   54: 
+   55:     function validContext(context) {
+   56:         return !!(
+   57:             context &&
+   58:             validStudentId(context.studentId) &&
+   59:             validMajor(context.majorId)
+   60:         );
+   61:     }
+   62: 
+   63:     function currentContext() {
+   64:         try {
+   65:             const raw = sessionStorage.getItem(SESSION);
+   66: 
+   67:             const profile =
+   76:     function isCurrent(context) {
+   77:         if (!validContext(context)) return false;
+   78: 
+   79:         const active = currentContext();
+   80: 
+   81:         return !!(
+   82:             active &&
+   83:             active.studentId === context.studentId &&
+   84:             active.majorId === context.majorId
+   85:         );
+   86:     }
+   87: 
+   88:     function makeKey(type, context, planId) {
+   89:         if (!Object.hasOwn(PREFIX, type) ||
+   90:             !validContext(context)) {
+   91:             return null;
+   92:         }
+   93: 
+   94:         const base = PREFIX[type] +
+   95:             "student:" + context.studentId +
+   96:             ":" + context.majorId;
+   97: 
+   98:         if (type === "current") {
+   99:             return base;
+  100:         }
+  101: 
+  102:         if (!validPlanId(planId)) {
+  103:             return null;
+  104:         }
+  108: 
+  109:     function ownsRecord(context, record) {
+  110:         return !!(
+  111:             validContext(context) &&
+  112:             record &&
+  113:             record.version === 25 &&
+  114:             record.schemaVersion === 1 &&
+  115:             record.studentId === context.studentId &&
+  116:             record.majorId === context.majorId &&
+  117:             validPlanId(record.planId) &&
+  118:             record.fingerprint === record.planId
+  119:         );
+  120:     }
+  121: 
+  122:     function getStatus() {
+  123:         const active = currentContext();
+  124: 
+  125:         return {
+  126:             Version: VERSION,
+  127:             Ready: true,
+  128:             SupportedMajors: MAJORS.length,
+  129:             ActiveContext: !!active,
+  130:             Major: active?.majorId ?? null,
+  131:             Namespaces: Object.keys(PREFIX),
+  132:             ReadOnly: true,
+  133:             AutoSave: false,
+  134:             ProgressConnected: false,
+  135:             LegacyModified: false
+  136:         };
+  137:     }
+  138: 
+  139:     window.EduPathAccountIsolationV25 =
+  140:         Object.freeze({
+  141:             version: VERSION,
+  142:             validStudentId,
+  143:             validMajor,
+  144:             validPlanId,
+  145:             validContext,
+  146:             resolveContext,
+  147:             currentContext,
+  148:             isCurrent,
+  149:             makeKey,
+  150:             ownsRecord,
+  151:             getMajors: () => [...MAJORS],
+  152:             getStatus
+  153:         });
+  154: 
+  155:     console.log(
+  156:         "[EduPath] Account Isolation V25 ready"
+  157:     );
+  158: })();
+
+===========================================================================
+FILE: 07_Frontend\js\eaut_assessment_bridge_v25.js
+===========================================================================
+   13:     const configs = {
+   14: 
+   15:         IT: {
+   16:             prefix: "it_",
+   17:             hours: "itWeeklyHours",
+   18:             duration: "itRoadmapDuration"
+   19:         },
+   20: 
+   21:         THERMAL: {
+   22:             prefix: "question_",
+   23:             hours: "weeklyHours",
+   24:             duration: "roadmapDuration"
+   25:         }
+   26:     };
+   27: 
+   28:     function require(ok, message) {
+   29: 
+   43:         require(
+   44:             matches.length === 1,
+   45:             "Expected one control: " + id
+   46:         );
+   47: 
+   48:         return matches[0];
+   49:     }
+   50: 
+   51:     function findQuestion(scope, major, id) {
+   52: 
+   53:         const config = configs[major];
+   54: 
+   55:         if (config) {
+   56: 
+   57:             return findControl(
+   58:                 scope,
+   59:                 config.prefix + id
+   60:             );
+   61:         }
+   68:         require(
+   69:             control.dataset.questionId === id,
+   70:             "Question mapping mismatch: " + id
+   71:         );
+   72: 
+   73:         return control;
+   74:     }
+   75: 
+   76:     async function getDefinition(major) {
+   77: 
+   78:         const [contract, goals] =
+   79:             await Promise.all([
+   80: 
+   81:                 api.getContract(major),
+   82: 
+   83:                 api.getGoals(major)
+   84: 
+   85:             ]);
+   86: 
+   87:         require(
+   88:             contract.contract.major_id === major,
+   89:             "Major contract mismatch"
+   90:         );
+   91: 
+   92:         require(
+   93:             contract.contract.required_score_ids
+   94:                 .length === 9,
+   95:             "Expected nine skill questions"
+   96:         );
+   97: 
+   98:         return {
+   99:             contract: contract.contract,
+  100:             goals: goals.goal_options
+  101:         };
+  102:     }
+  103: 
+  104:     function collect(
+  105:         scope,
+  106:         major,
+  107:         definition,
+  108:         settings = {}
+  109:     ) {
+  110: 
+  111:         require(
+  112:             definition.contract.major_id === major,
+  113:             "Definition mismatch"
+  114:         );
+  115: 
+  116:         const config = configs[major];
+  117: 
+  118:         const scores = {};
+  119:         const goalChoices = {};
+  120: 
+  121:         for (
+  122:             const id of
+  123:             definition.contract.required_score_ids
+  124:         ) {
+  125: 
+  126:             const control = findQuestion(
+  127:                 scope, major, id
+  128:             );
+  129: 
+  130:             require(
+  131:                 /^[1-5]$/.test(control.value),
+  132:                 "Invalid skill score: " + id
+  133:             );
+  134: 
+  135:             scores[id] = Number(control.value);
+  136:         }
+  137: 
+  138:         for (
+  139:             const [id, options] of
+  140:             Object.entries(definition.goals)
+  141:         ) {
+  142: 
+  143:             const control = findQuestion(
+  144:                 scope, major, id
+  145:             );
+  146: 
+  147:             require(
+  148:                 options.includes(control.value),
+  149:                 "Invalid goal: " + id
+  150:             );
+  151: 
+  152:             goalChoices[id] = control.value;
+  153:         }
+  154: 
+  155:         const duration = Number(
+  156: 
+  157:             findControl(
+  158:                 scope,
+  159:                 config
+  160:                     ? config.duration
+  161:                     : "epMultiMajorDuration"
+  162:             ).value
+  163: 
+  164:         );
+  165: 
+  166:         const hours = config
+  167: 
+  168:             ? Number(
+  169:                 findControl(
+  185:             hours >= 1 &&
+  186:             hours <= 40 &&
+  187:             Number.isInteger(hours * 2),
+  188:             "Invalid or missing weekly hours"
+  189:         );
+  190: 
+  191:         return {
+  192: 
+  193:             major_id: major,
+  194: 
+  195:             scores,
+  196: 
+  197:             duration_weeks: duration,
+  198: 
+  199:             weekly_hours: hours,
+  200: 
+  201:             goal_choices: goalChoices
+  214:         const root = document.getElementById(
+  215:             "epUnifiedAssessmentV2350"
+  216:         );
+  217: 
+  218:         require(root, "Assessment form missing");
+  219: 
+  220:         const selector = findControl(
+  221:             root,
+  222:             "ep2350MajorSelect"
+  223:         );
+  224: 
+  225:         const major = selector.value;
+  226: 
+  227:         const definition =
+  228:             await getDefinition(major);
+  229: 
+  230:         require(
+  231:             root.isConnected &&
+  232:             selector.isConnected &&
+  233:             selector.value === major &&
+  234:             ["#analysis", "#ai"].includes(
+  235:                 location.hash
+  236:             ),
+  237:             "Assessment changed during request"
+  238:         );
+  239: 
+  240:         if (!configs[major]) {
+  241: 
+  242:             const originalSelector = findControl(
+  243:                 root,
+  244:                 "epMultiMajorSelect"
+  245:             );
+  246: 
+  247:             require(
+  248:                 originalSelector.value === major,
+  249:                 "Major selectors not synchronized"
+  250:             );
+  251:         }
+  252: 
+  253:         return collect(
+  254:             root,
+  255:             major,
+  256:             definition,
+  257:             settings
+  258:         );
+  259:     }
+  260: 
+  261:     window.EduPathAssessmentBridgeV25 =
+  262:         Object.freeze({
+  263: 
+
+===========================================================================
+FILE: 07_Frontend\js\eaut_major_identity_v24.js
+===========================================================================
+    1: (() => {
+    2:     "use strict";
+    3: 
+    4:     const W = window;
+    5:     const D = document;
+    6: 
+    7:     if (W.EduPathMajorIdentityV24) return;
+    8: 
+    9:     const version = "24.03.E2";
+   10: 
+   11:     let original = null;
+   12:     let wrapper = null;
+   13:     let name = null;
+   14:     let updateCount = 0;
+   15:     let running = false;
+   16: 
+   17:     const active = () =>
+   18:         /^#\/?roadmap(?:[/?]|$)/i.test(location.hash);
+   19: 
+   20:     const normalize = value =>
+   21:         String(value || "").trim().replace(/\s+/g," ");
+   22: 
+   23:     function clear() {
+   24:         original?.classList.remove("ep24-major-original");
+   25:         wrapper?.remove();
+   26: 
+   27:         original = null;
+   28:         wrapper = null;
+   29:         name = null;
+   30:     }
+   31: 
+   32:     function locate() {
+   33:         const card = D.getElementById("majorSelect")
+   34:             ?.closest(".eaut-card");
+   35: 
+   36:         if (!card) return null;
+   37: 
+   38:         const node = [...card.querySelectorAll("*")]
+   39:             .find(n =>
+   40:                 n.children.length === 0 &&
+   41:                 normalize(n.textContent)
+   43:             );
+   44: 
+   45:         return node || null;
+   46:     }
+   47: 
+   48:     function createCard(node) {
+   49:         wrapper = D.createElement("div");
+   50: 
+   51:         wrapper.id = "epMajorIdentityV24";
+   52:         wrapper.className = "ep24-major-identity";
+   53: 
+   54:         const icon = D.createElement("span");
+   55: 
+   56:         icon.className = "ep24-major-icon";
+   57:         icon.setAttribute("aria-hidden","true");
+   58: 
+   59:         icon.innerHTML = `
+   60:             <svg width="27" height="27"
+   61:                  viewBox="0 0 24 24"
+   62:                  fill="none"
+   63:                  stroke="currentColor"
+   64:                  stroke-width="1.7"
+   67:                 <path d="M2 10l10-5 10 5-10 5-10-5Z"/>
+   68:                 <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+   69:                 <path d="M22 10v6"/>
+   70:             </svg>
+   71:         `;
+   72: 
+   73:         const check = D.createElement("span");
+   74: 
+   75:         check.className = "ep24-major-check";
+   76:         check.setAttribute("aria-hidden","true");
+   77: 
+   78:         check.innerHTML = `
+   79:             <svg width="23" height="23"
+   80:                  viewBox="0 0 24 24"
+   81:                  fill="none"
+   82:                  stroke="currentColor"
+   83:                  stroke-width="1.7"
+   91:         name = D.createElement("span");
+   92: 
+   93:         wrapper.append(icon,name,check);
+   94: 
+   95:         original = node;
+   96: 
+   97:         node.after(wrapper);
+   98: 
+   99:         node.classList.add("ep24-major-original");
+  100:     }
+  101: 
+  102:     function sync() {
+  103:         if (running || !active()) return false;
+  104: 
+  105:         running = true;
+  106: 
+  107:         try {
+  108:             const node = locate();
+  109: 
+  110:             if (!node) {
+  111:                 clear();
+  112:                 return false;
+  113:             }
+  114: 
+  115:             const major = normalize(node.textContent)
+  116:                 .replace(/^Chuyên ngành chính:\s*/,"")
+  117:                 .trim();
+  118: 
+  119:             if (!major) {
+  120:                 clear();
+  121:                 return false;
+  122:             }
+  123: 
+  124:             if (
+  125:                 original !== node ||
+  126:                 !wrapper?.isConnected
+  127:             ) {
+  128:                 clear();
+  129:                 createCard(node);
+  130:             }
+  131: 
+  132:             if (name.textContent !== major) {
+  133:                 name.textContent = major;
+  134:                 updateCount++;
+  135:             }
+  136: 
+  137:             if (node.nextElementSibling !== wrapper) {
+  138:                 node.after(wrapper);
+  139:             }
+  140: 
+  141:             if (!node.classList.contains(
+  142:                 "ep24-major-original"
+  143:             )) {
+  144:                 node.classList.add(
+  145:                     "ep24-major-original"
+  146:                 );
+  147:             }
+  148: 
+  149:             return true;
+  150: 
+  151:         } finally {
+  152:             running = false;
+  153:         }
+  154:     }
+  155: 
+  156:     function getStatus() {
+  157:         return {
+  158:             version,
+  159:             major:name?.textContent || null,
+  160:             visible:
+  161:                 !!wrapper?.getClientRects().length &&
+  162:                 getComputedStyle(wrapper).visibility
+  163:                     === "visible",
+  164:             originalPreserved:
+  165:                 !!original?.isConnected &&
+  166:                 normalize(original.textContent)
+  167:                     .startsWith("Chuyên ngành chính:"),
+  168:             unique:D.querySelectorAll(
+  169:                 "#epMajorIdentityV24"
+  170:             ).length === 1,
+  171:             updateCount
+  172:         };
+  173:     }
+  174: 
+  175:     const observer = new MutationObserver(sync);
+  176: 
+  177:     observer.observe(D.documentElement,{
+  178:         childList:true,
+  179:         characterData:true,
+  180:         subtree:true
+  181:     });
+  182: 
+  183:     W.addEventListener("hashchange",sync);
+  184:     W.addEventListener("pageshow",sync);
+  185: 
+  186:     W.EduPathMajorIdentityV24 = {
+  187:         version,
+  188:         preview:false,
+  189:         sync,
+  190:         getStatus,
+  191: 
+  192:         destroy() {
+  193:             observer.disconnect();
+  194: 
+  195:             W.removeEventListener("hashchange",sync);
+  196:             W.removeEventListener("pageshow",sync);
+  197: 
+  198:             clear();
+  199: 
+  200:             delete W.EduPathMajorIdentityV24;
+  201:         }
+  202:     };
+  203: 
+  204:     sync();
+  205: 
+  206:     console.log(
+  207:         "PASS - Major Identity V24.03.E2 loaded"
+  208:     );
+  209: })();
+
+===========================================================================
+FILE: 07_Frontend\js\eaut_profile_session_1p4f.js
+===========================================================================
+    1: (() => {
+    2:   "use strict";
+    3: 
+    4:   if (window.EduPathProfileSession1P4F) return;
+    5: 
+    6:   const SESSION = "edupath_active_student_v1";
+    7:   const CHOOSER = "epRoleChooser1P2";
+    8:   const CARD = "epProfileView1P4A";
+    9: 
+   10:   const majors = {
+   11:     IT: "Công nghệ thông tin",
+   12:     THERMAL: "Công nghệ kỹ thuật nhiệt"
+   13:   };
+   14: 
+   15:   function student() {
+   16:     const id = sessionStorage.getItem(SESSION);
+   17:     if (!/^\d{8}$/.test(id || "")) return null;
+   18: 
+   19:     const profile = window.EduPathStudentProfile?.load();
+   20: 
+   69:     }
+   70: 
+   71:     // Only insert the card when it is not already on the page.
+   72:     // Repeated moves can cause visible layout jumps.
+   73:     if (!card.isConnected) {
+   74:       chooser.insertAdjacentElement("afterend", card);
+   75:     }
+   76: 
+   77:     const major = data.profile.major;
+   78: 
+   79:     const wanted = [
+   80:       ["Họ và tên", getName(data.id)],
+   81:       ["Mã sinh viên", data.id],
+   82:       [
+   83:         "Ngành học",
+   84:         majors[major] || major || "Chưa cập nhật"
+   85:       ]
+   86:     ];
+   87: 
+   88:     // Prevent data from a different student being retained.
+   89:     const oldGrid = card.querySelector(
+   90:       ":scope > .ep-1p4f-grid"
+   91:     );
+   92: 

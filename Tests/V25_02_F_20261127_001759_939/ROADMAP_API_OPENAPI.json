@@ -1,0 +1,198 @@
+{
+  "/api/eaut/v25/roadmap/contract/{major_id}": {
+    "get": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Contract",
+      "operationId": "contract_api_eaut_v25_roadmap_contract__major_id__get",
+      "parameters": [
+        {
+          "name": "major_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "title": "Major Id"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/api/eaut/v25/roadmap/generate": {
+    "post": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Generate",
+      "operationId": "generate_api_eaut_v25_roadmap_generate_post",
+      "requestBody": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/roadmap_router_staged__RoadmapRequest"
+            }
+          }
+        },
+        "required": true
+      },
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/api/eaut/v25/roadmap/goals/{major_id}": {
+    "get": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Goals",
+      "operationId": "goals_api_eaut_v25_roadmap_goals__major_id__get",
+      "parameters": [
+        {
+          "name": "major_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "title": "Major Id"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/api/eaut/v25/roadmap/majors": {
+    "get": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Majors",
+      "operationId": "majors_api_eaut_v25_roadmap_majors_get",
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "/api/eaut/v25/roadmap/status": {
+    "get": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Status",
+      "operationId": "status_api_eaut_v25_roadmap_status_get",
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "/api/eaut/v25/roadmap/validate": {
+    "post": {
+      "tags": [
+        "EduPath V25 Unified Roadmap"
+      ],
+      "summary": "Validate",
+      "operationId": "validate_api_eaut_v25_roadmap_validate_post",
+      "requestBody": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/roadmap_router_staged__RoadmapRequest"
+            }
+          }
+        },
+        "required": true
+      },
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

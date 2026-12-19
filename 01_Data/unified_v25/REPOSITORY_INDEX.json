@@ -1,0 +1,71 @@
+{
+  "SchemaVersion": "1.0",
+  "Version": "25.01.I.1",
+  "Status": "READY_FOR_ADAPTER",
+  "RuntimeConnected": false,
+  "ProductionInstalled": false,
+  "MajorCount": 20,
+  "SkillRuleCount": 180,
+  "CareerOptionCount": 34,
+  "CareerCoverageMajors": [
+    "IT",
+    "THERMAL"
+  ],
+  "CareerPendingMajors": [
+    "ACCOUNTING",
+    "AUTO",
+    "BANKING",
+    "BUSINESS",
+    "CIVIL",
+    "CONTROL",
+    "ELECTRIC",
+    "ENGLISH",
+    "FOOD",
+    "FOOD_BUSINESS",
+    "FOOD_NUTRITION",
+    "HOTEL",
+    "LAW",
+    "MARKETING",
+    "MECH",
+    "NURSING",
+    "PHARMACY",
+    "TOURISM"
+  ],
+  "SyntheticRoadmapsIncluded": false,
+  "MajorToProgram": {
+    "IT": "EAUT001",
+    "MECH": "EAUT002",
+    "AUTO": "EAUT003",
+    "THERMAL": "EAUT004",
+    "CONTROL": "EAUT005",
+    "ELECTRIC": "EAUT006",
+    "CIVIL": "EAUT007",
+    "FOOD": "EAUT008",
+    "FOOD_BUSINESS": "EAUT009",
+    "FOOD_NUTRITION": "EAUT010",
+    "BUSINESS": "EAUT011",
+    "MARKETING": "EAUT012",
+    "BANKING": "EAUT013",
+    "ACCOUNTING": "EAUT014",
+    "LAW": "EAUT015",
+    "ENGLISH": "EAUT016",
+    "HOTEL": "EAUT017",
+    "TOURISM": "EAUT018",
+    "PHARMACY": "EAUT019",
+    "NURSING": "EAUT020"
+  },
+  "Files": [
+    {
+      "File": "UNIFIED_MAJOR_REGISTRY_V25.json",
+      "SHA256": "913ec9d06b6c386b9682da1ebaee22d3b0232da476233a58f3e60ea8aa96b770"
+    },
+    {
+      "File": "UNIFIED_SKILL_RULES_V25.json",
+      "SHA256": "d86fe33b8dd2e947997821d282bb827b4fd0a8834564c555b5dda5976647120e"
+    },
+    {
+      "File": "UNIFIED_CAREER_REGISTRY_V25.json",
+      "SHA256": "17f1b25aa95f1021149c1288ea03b9d3c36e6b51ab8fbf67d95601b5113b9201"
+    }
+  ]
+}

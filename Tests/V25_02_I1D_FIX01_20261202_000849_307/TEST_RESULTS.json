@@ -1,0 +1,1562 @@
+[
+  {
+    "No": 1,
+    "Test": "A01 Project root",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 2,
+    "Test": "A02 SQLite database",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 3,
+    "Test": "A03 Previous goal report",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 4,
+    "Test": "A04 Previous result 141/182",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 5,
+    "Test": "A05 Previous stable responses",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 6,
+    "Test": "A06 Previous raw goals complete",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 7,
+    "Test": "A07 Contract checkpoint",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 8,
+    "Test": "A08 Contract catalog complete",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 9,
+    "Test": "A09 Previous database protection",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 10,
+    "Test": "A10 Previous source protection",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 11,
+    "Test": "IT 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 12,
+    "Test": "IT 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 13,
+    "Test": "IT 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 14,
+    "Test": "IT 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 15,
+    "Test": "IT 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 16,
+    "Test": "IT 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 17,
+    "Test": "IT 07 Coverage",
+    "Status": "PASS",
+    "Detail": "LEGACY_SOURCE_VERIFIED"
+  },
+  {
+    "No": 18,
+    "Test": "IT 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 19,
+    "Test": "IT 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "3"
+  },
+  {
+    "No": 20,
+    "Test": "IT 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=17"
+  },
+  {
+    "No": 21,
+    "Test": "MECH 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 22,
+    "Test": "MECH 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 23,
+    "Test": "MECH 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 24,
+    "Test": "MECH 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 25,
+    "Test": "MECH 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 26,
+    "Test": "MECH 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 27,
+    "Test": "MECH 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 28,
+    "Test": "MECH 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 29,
+    "Test": "MECH 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 30,
+    "Test": "MECH 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 31,
+    "Test": "AUTO 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 32,
+    "Test": "AUTO 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 33,
+    "Test": "AUTO 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 34,
+    "Test": "AUTO 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 35,
+    "Test": "AUTO 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 36,
+    "Test": "AUTO 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 37,
+    "Test": "AUTO 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 38,
+    "Test": "AUTO 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 39,
+    "Test": "AUTO 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 40,
+    "Test": "AUTO 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 41,
+    "Test": "THERMAL 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 42,
+    "Test": "THERMAL 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 43,
+    "Test": "THERMAL 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 44,
+    "Test": "THERMAL 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 45,
+    "Test": "THERMAL 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 46,
+    "Test": "THERMAL 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 47,
+    "Test": "THERMAL 07 Coverage",
+    "Status": "PASS",
+    "Detail": "LEGACY_SOURCE_VERIFIED"
+  },
+  {
+    "No": 48,
+    "Test": "THERMAL 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 49,
+    "Test": "THERMAL 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "3"
+  },
+  {
+    "No": 50,
+    "Test": "THERMAL 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=17"
+  },
+  {
+    "No": 51,
+    "Test": "CONTROL 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 52,
+    "Test": "CONTROL 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 53,
+    "Test": "CONTROL 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 54,
+    "Test": "CONTROL 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 55,
+    "Test": "CONTROL 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 56,
+    "Test": "CONTROL 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 57,
+    "Test": "CONTROL 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 58,
+    "Test": "CONTROL 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 59,
+    "Test": "CONTROL 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 60,
+    "Test": "CONTROL 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 61,
+    "Test": "ELECTRIC 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 62,
+    "Test": "ELECTRIC 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 63,
+    "Test": "ELECTRIC 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 64,
+    "Test": "ELECTRIC 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 65,
+    "Test": "ELECTRIC 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 66,
+    "Test": "ELECTRIC 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 67,
+    "Test": "ELECTRIC 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 68,
+    "Test": "ELECTRIC 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 69,
+    "Test": "ELECTRIC 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 70,
+    "Test": "ELECTRIC 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 71,
+    "Test": "CIVIL 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 72,
+    "Test": "CIVIL 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 73,
+    "Test": "CIVIL 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 74,
+    "Test": "CIVIL 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 75,
+    "Test": "CIVIL 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 76,
+    "Test": "CIVIL 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 77,
+    "Test": "CIVIL 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 78,
+    "Test": "CIVIL 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 79,
+    "Test": "CIVIL 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 80,
+    "Test": "CIVIL 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 81,
+    "Test": "FOOD 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 82,
+    "Test": "FOOD 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 83,
+    "Test": "FOOD 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 84,
+    "Test": "FOOD 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 85,
+    "Test": "FOOD 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 86,
+    "Test": "FOOD 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 87,
+    "Test": "FOOD 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 88,
+    "Test": "FOOD 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 89,
+    "Test": "FOOD 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 90,
+    "Test": "FOOD 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 91,
+    "Test": "FOOD_BUSINESS 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 92,
+    "Test": "FOOD_BUSINESS 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 93,
+    "Test": "FOOD_BUSINESS 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 94,
+    "Test": "FOOD_BUSINESS 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 95,
+    "Test": "FOOD_BUSINESS 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 96,
+    "Test": "FOOD_BUSINESS 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 97,
+    "Test": "FOOD_BUSINESS 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 98,
+    "Test": "FOOD_BUSINESS 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 99,
+    "Test": "FOOD_BUSINESS 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 100,
+    "Test": "FOOD_BUSINESS 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 101,
+    "Test": "FOOD_NUTRITION 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 102,
+    "Test": "FOOD_NUTRITION 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 103,
+    "Test": "FOOD_NUTRITION 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 104,
+    "Test": "FOOD_NUTRITION 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 105,
+    "Test": "FOOD_NUTRITION 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 106,
+    "Test": "FOOD_NUTRITION 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 107,
+    "Test": "FOOD_NUTRITION 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 108,
+    "Test": "FOOD_NUTRITION 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 109,
+    "Test": "FOOD_NUTRITION 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 110,
+    "Test": "FOOD_NUTRITION 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 111,
+    "Test": "BUSINESS 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 112,
+    "Test": "BUSINESS 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 113,
+    "Test": "BUSINESS 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 114,
+    "Test": "BUSINESS 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 115,
+    "Test": "BUSINESS 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 116,
+    "Test": "BUSINESS 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 117,
+    "Test": "BUSINESS 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 118,
+    "Test": "BUSINESS 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 119,
+    "Test": "BUSINESS 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 120,
+    "Test": "BUSINESS 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 121,
+    "Test": "MARKETING 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 122,
+    "Test": "MARKETING 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 123,
+    "Test": "MARKETING 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 124,
+    "Test": "MARKETING 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 125,
+    "Test": "MARKETING 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 126,
+    "Test": "MARKETING 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 127,
+    "Test": "MARKETING 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 128,
+    "Test": "MARKETING 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 129,
+    "Test": "MARKETING 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 130,
+    "Test": "MARKETING 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 131,
+    "Test": "BANKING 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 132,
+    "Test": "BANKING 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 133,
+    "Test": "BANKING 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 134,
+    "Test": "BANKING 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 135,
+    "Test": "BANKING 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 136,
+    "Test": "BANKING 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 137,
+    "Test": "BANKING 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 138,
+    "Test": "BANKING 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 139,
+    "Test": "BANKING 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 140,
+    "Test": "BANKING 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 141,
+    "Test": "ACCOUNTING 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 142,
+    "Test": "ACCOUNTING 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 143,
+    "Test": "ACCOUNTING 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 144,
+    "Test": "ACCOUNTING 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 145,
+    "Test": "ACCOUNTING 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 146,
+    "Test": "ACCOUNTING 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 147,
+    "Test": "ACCOUNTING 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 148,
+    "Test": "ACCOUNTING 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 149,
+    "Test": "ACCOUNTING 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 150,
+    "Test": "ACCOUNTING 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 151,
+    "Test": "LAW 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 152,
+    "Test": "LAW 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 153,
+    "Test": "LAW 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 154,
+    "Test": "LAW 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 155,
+    "Test": "LAW 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 156,
+    "Test": "LAW 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 157,
+    "Test": "LAW 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 158,
+    "Test": "LAW 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 159,
+    "Test": "LAW 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 160,
+    "Test": "LAW 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 161,
+    "Test": "ENGLISH 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 162,
+    "Test": "ENGLISH 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 163,
+    "Test": "ENGLISH 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 164,
+    "Test": "ENGLISH 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 165,
+    "Test": "ENGLISH 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 166,
+    "Test": "ENGLISH 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 167,
+    "Test": "ENGLISH 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 168,
+    "Test": "ENGLISH 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 169,
+    "Test": "ENGLISH 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 170,
+    "Test": "ENGLISH 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 171,
+    "Test": "HOTEL 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 172,
+    "Test": "HOTEL 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 173,
+    "Test": "HOTEL 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 174,
+    "Test": "HOTEL 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 175,
+    "Test": "HOTEL 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 176,
+    "Test": "HOTEL 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 177,
+    "Test": "HOTEL 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 178,
+    "Test": "HOTEL 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 179,
+    "Test": "HOTEL 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 180,
+    "Test": "HOTEL 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 181,
+    "Test": "TOURISM 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 182,
+    "Test": "TOURISM 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 183,
+    "Test": "TOURISM 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 184,
+    "Test": "TOURISM 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 185,
+    "Test": "TOURISM 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 186,
+    "Test": "TOURISM 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 187,
+    "Test": "TOURISM 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 188,
+    "Test": "TOURISM 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 189,
+    "Test": "TOURISM 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 190,
+    "Test": "TOURISM 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 191,
+    "Test": "PHARMACY 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 192,
+    "Test": "PHARMACY 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 193,
+    "Test": "PHARMACY 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 194,
+    "Test": "PHARMACY 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 195,
+    "Test": "PHARMACY 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 196,
+    "Test": "PHARMACY 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 197,
+    "Test": "PHARMACY 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 198,
+    "Test": "PHARMACY 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 199,
+    "Test": "PHARMACY 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 200,
+    "Test": "PHARMACY 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 201,
+    "Test": "NURSING 01 First HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 202,
+    "Test": "NURSING 02 Second HTTP success",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 203,
+    "Test": "NURSING 03 Success envelope",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 204,
+    "Test": "NURSING 04 Stable response",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 205,
+    "Test": "NURSING 05 Previous response preserved",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 206,
+    "Test": "NURSING 06 Goal options schema",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 207,
+    "Test": "NURSING 07 Coverage",
+    "Status": "PASS",
+    "Detail": "NO_VERIFIED_GOAL_SOURCE"
+  },
+  {
+    "No": 208,
+    "Test": "NURSING 08 Contract alignment",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 209,
+    "Test": "NURSING 09 Exact goal groups",
+    "Status": "PASS",
+    "Detail": "0"
+  },
+  {
+    "No": 210,
+    "Test": "NURSING 10 Exact goal options",
+    "Status": "PASS",
+    "Detail": "Options=0"
+  },
+  {
+    "No": 211,
+    "Test": "IT IT10 Option 1",
+    "Status": "PASS",
+    "Detail": "Phát triển phần mềm và Web"
+  },
+  {
+    "No": 212,
+    "Test": "IT IT10 Option 2",
+    "Status": "PASS",
+    "Detail": "Trí tuệ nhân tạo và Khoa học dữ liệu"
+  },
+  {
+    "No": 213,
+    "Test": "IT IT10 Option 3",
+    "Status": "PASS",
+    "Detail": "Mạng máy tính và An toàn thông tin"
+  },
+  {
+    "No": 214,
+    "Test": "IT IT10 Option 4",
+    "Status": "PASS",
+    "Detail": "Cơ sở dữ liệu và Hệ thống thông tin"
+  },
+  {
+    "No": 215,
+    "Test": "IT IT10 Option 5",
+    "Status": "PASS",
+    "Detail": "Kiểm thử và Công nghệ phần mềm"
+  },
+  {
+    "No": 216,
+    "Test": "IT IT10 Option 6",
+    "Status": "PASS",
+    "Detail": "Chưa xác định"
+  },
+  {
+    "No": 217,
+    "Test": "IT IT11 Option 1",
+    "Status": "PASS",
+    "Detail": "Củng cố kiến thức nền tảng"
+  },
+  {
+    "No": 218,
+    "Test": "IT IT11 Option 2",
+    "Status": "PASS",
+    "Detail": "Xây dựng dự án thực hành"
+  },
+  {
+    "No": 219,
+    "Test": "IT IT11 Option 3",
+    "Status": "PASS",
+    "Detail": "Nâng cao kỹ năng lập trình"
+  },
+  {
+    "No": 220,
+    "Test": "IT IT11 Option 4",
+    "Status": "PASS",
+    "Detail": "Chuẩn bị thực tập"
+  },
+  {
+    "No": 221,
+    "Test": "IT IT11 Option 5",
+    "Status": "PASS",
+    "Detail": "Chuẩn bị việc làm"
+  },
+  {
+    "No": 222,
+    "Test": "IT IT12 Option 1",
+    "Status": "PASS",
+    "Detail": "Lập trình"
+  },
+  {
+    "No": 223,
+    "Test": "IT IT12 Option 2",
+    "Status": "PASS",
+    "Detail": "Cơ sở dữ liệu"
+  },
+  {
+    "No": 224,
+    "Test": "IT IT12 Option 3",
+    "Status": "PASS",
+    "Detail": "Phát triển Web"
+  },
+  {
+    "No": 225,
+    "Test": "IT IT12 Option 4",
+    "Status": "PASS",
+    "Detail": "Mạng máy tính"
+  },
+  {
+    "No": 226,
+    "Test": "IT IT12 Option 5",
+    "Status": "PASS",
+    "Detail": "Trí tuệ nhân tạo"
+  },
+  {
+    "No": 227,
+    "Test": "IT IT12 Option 6",
+    "Status": "PASS",
+    "Detail": "Công nghệ phần mềm"
+  },
+  {
+    "No": 228,
+    "Test": "THERMAL T10 Option 1",
+    "Status": "PASS",
+    "Detail": "Điều hòa không khí và thông gió"
+  },
+  {
+    "No": 229,
+    "Test": "THERMAL T10 Option 2",
+    "Status": "PASS",
+    "Detail": "Hệ thống lạnh công nghiệp"
+  },
+  {
+    "No": 230,
+    "Test": "THERMAL T10 Option 3",
+    "Status": "PASS",
+    "Detail": "Thiết kế hệ thống HVAC"
+  },
+  {
+    "No": 231,
+    "Test": "THERMAL T10 Option 4",
+    "Status": "PASS",
+    "Detail": "Bảo trì và vận hành thiết bị"
+  },
+  {
+    "No": 232,
+    "Test": "THERMAL T10 Option 5",
+    "Status": "PASS",
+    "Detail": "Năng lượng và tiết kiệm năng lượng"
+  },
+  {
+    "No": 233,
+    "Test": "THERMAL T10 Option 6",
+    "Status": "PASS",
+    "Detail": "Chưa xác định"
+  },
+  {
+    "No": 234,
+    "Test": "THERMAL T11 Option 1",
+    "Status": "PASS",
+    "Detail": "Củng cố kiến thức cơ sở"
+  },
+  {
+    "No": 235,
+    "Test": "THERMAL T11 Option 2",
+    "Status": "PASS",
+    "Detail": "Nâng cao kỹ năng thực hành"
+  },
+  {
+    "No": 236,
+    "Test": "THERMAL T11 Option 3",
+    "Status": "PASS",
+    "Detail": "Học thiết kế và tính toán"
+  },
+  {
+    "No": 237,
+    "Test": "THERMAL T11 Option 4",
+    "Status": "PASS",
+    "Detail": "Chuẩn bị thực tập"
+  },
+  {
+    "No": 238,
+    "Test": "THERMAL T11 Option 5",
+    "Status": "PASS",
+    "Detail": "Chuẩn bị việc làm"
+  },
+  {
+    "No": 239,
+    "Test": "THERMAL T12 Option 1",
+    "Status": "PASS",
+    "Detail": "Tính toán nhiệt"
+  },
+  {
+    "No": 240,
+    "Test": "THERMAL T12 Option 2",
+    "Status": "PASS",
+    "Detail": "Đọc bản vẽ kỹ thuật"
+  },
+  {
+    "No": 241,
+    "Test": "THERMAL T12 Option 3",
+    "Status": "PASS",
+    "Detail": "Thiết kế HVAC"
+  },
+  {
+    "No": 242,
+    "Test": "THERMAL T12 Option 4",
+    "Status": "PASS",
+    "Detail": "Vận hành và bảo trì"
+  },
+  {
+    "No": 243,
+    "Test": "THERMAL T12 Option 5",
+    "Status": "PASS",
+    "Detail": "An toàn kỹ thuật"
+  },
+  {
+    "No": 244,
+    "Test": "THERMAL T12 Option 6",
+    "Status": "PASS",
+    "Detail": "Tiếng Anh chuyên ngành"
+  },
+  {
+    "No": 245,
+    "Test": "D01 All majors tested",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 246,
+    "Test": "D02 All responses stable",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 247,
+    "Test": "D03 Verified legacy coverage exact",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 248,
+    "Test": "D04 Unsupported goal coverage exact",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 249,
+    "Test": "D05 Exactly six legacy goal groups",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 250,
+    "Test": "D06 Exactly 34 verified options",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 251,
+    "Test": "D07 No unverified goal options",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 252,
+    "Test": "D08 All major validations passed",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 253,
+    "Test": "E01 SQLite integrity",
+    "Status": "PASS",
+    "Detail": "['ok']"
+  },
+  {
+    "No": 254,
+    "Test": "E02 Database SHA256 unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 255,
+    "Test": "E03 WAL unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 256,
+    "Test": "E04 Journal unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 257,
+    "Test": "E05 Backend unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 258,
+    "Test": "E06 Frontend unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 259,
+    "Test": "E07 Unified data unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  },
+  {
+    "No": 260,
+    "Test": "E08 Launcher unchanged",
+    "Status": "PASS",
+    "Detail": ""
+  }
+]

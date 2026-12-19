@@ -1,0 +1,362 @@
+[
+    {
+        "id":  "I",
+        "name":  "T",
+        "group":  null,
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "I",
+        "name":  "T",
+        "group":  null,
+        "active":  true
+    },
+    {
+        "id":  "M",
+        "name":  "E",
+        "group":  "C",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "A",
+        "name":  "U",
+        "group":  "T",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "T",
+        "name":  "H",
+        "group":  "E",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "O",
+        "group":  "N",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "L",
+        "group":  "E",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "I",
+        "group":  "V",
+        "active":  true
+    },
+    {
+        "id":  "K",
+        "name":  "ỹ",
+        "group":  " ",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "ô",
+        "group":  "n",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "h",
+        "group":  "u",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "h",
+        "group":  "u",
+        "active":  true
+    },
+    {
+        "id":  "F",
+        "name":  "O",
+        "group":  "O",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "U",
+        "group":  "S",
+        "active":  true
+    },
+    {
+        "id":  "Q",
+        "name":  "u",
+        "group":  "ả",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "U",
+        "group":  "S",
+        "active":  true
+    },
+    {
+        "id":  "M",
+        "name":  "A",
+        "group":  "R",
+        "active":  true
+    },
+    {
+        "id":  "C",
+        "name":  "h",
+        "group":  "u",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "U",
+        "group":  "S",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "A",
+        "group":  "N",
+        "active":  true
+    },
+    {
+        "id":  "T",
+        "name":  "à",
+        "group":  "i",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "U",
+        "group":  "S",
+        "active":  true
+    },
+    {
+        "id":  "A",
+        "name":  "C",
+        "group":  "C",
+        "active":  true
+    },
+    {
+        "id":  "K",
+        "name":  "ế",
+        "group":  " ",
+        "active":  true
+    },
+    {
+        "id":  "B",
+        "name":  "U",
+        "group":  "S",
+        "active":  true
+    },
+    {
+        "id":  "L",
+        "name":  "A",
+        "group":  "W",
+        "active":  true
+    },
+    {
+        "id":  "L",
+        "name":  "u",
+        "group":  "ậ",
+        "active":  true
+    },
+    {
+        "id":  "L",
+        "name":  "A",
+        "group":  "W",
+        "active":  true
+    },
+    {
+        "id":  "E",
+        "name":  "N",
+        "group":  "G",
+        "active":  true
+    },
+    {
+        "id":  "N",
+        "name":  "g",
+        "group":  "ô",
+        "active":  true
+    },
+    {
+        "id":  "L",
+        "name":  "A",
+        "group":  "N",
+        "active":  true
+    },
+    {
+        "id":  "H",
+        "name":  "O",
+        "group":  "T",
+        "active":  true
+    },
+    {
+        "id":  "Q",
+        "name":  "u",
+        "group":  "ả",
+        "active":  true
+    },
+    {
+        "id":  "T",
+        "name":  "O",
+        "group":  "U",
+        "active":  true
+    },
+    {
+        "id":  "T",
+        "name":  "O",
+        "group":  "U",
+        "active":  true
+    },
+    {
+        "id":  "Q",
+        "name":  "u",
+        "group":  "ả",
+        "active":  true
+    },
+    {
+        "id":  "T",
+        "name":  "O",
+        "group":  "U",
+        "active":  true
+    },
+    {
+        "id":  "P",
+        "name":  "H",
+        "group":  "A",
+        "active":  true
+    },
+    {
+        "id":  "D",
+        "name":  "ư",
+        "group":  "ợ",
+        "active":  true
+    },
+    {
+        "id":  "H",
+        "name":  "E",
+        "group":  "A",
+        "active":  true
+    },
+    {
+        "id":  "N",
+        "name":  "U",
+        "group":  "R",
+        "active":  true
+    },
+    {
+        "id":  "Đ",
+        "name":  "i",
+        "group":  "ề",
+        "active":  true
+    },
+    {
+        "id":  "H",
+        "name":  "E",
+        "group":  "A",
+        "active":  true
+    }
+]

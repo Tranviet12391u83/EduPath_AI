@@ -1,0 +1,1763 @@
+{
+  "Version": "25.01.FINAL.RELEASE",
+  "Status": "PASS",
+  "Pass": 436,
+  "Warn": 0,
+  "Fail": 0,
+  "Total": 436,
+  "LiveMajorsPassed": 20,
+  "LiveAPIPaths": 6,
+  "PreviousAcceptanceReports": 8,
+  "PreviousEngineTestsReexecuted": false,
+  "FrontendBrowserRuntimeVerified": false,
+  "CareerPendingMajors": 18,
+  "BackupVerified": true,
+  "BackupPath": "D:\\EduPath_AI\\99_Backups\\V25_01_RELEASE_20261126_011250_250924",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_RELEASE_20261126_011250_250924",
+  "Tests": [
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.C.FIX3_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.E.FIX2_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.G_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.G.1.FIX1_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.H_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.I.1_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.I.2_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "25.01.I.3_Previous_Acceptance",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Roadmaps_174",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Tasks_3984",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_MultiMajor_888",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Previous_Legacy_1465",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Adapter_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Router_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Main_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Majors_20",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Skills_180",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Options_34",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Career_Pending_18",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Synthetic_Data_Not_Installed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/openapi.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Total_API_Paths_32",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_API_Paths_6",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V25_Read_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Live_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Live_Catalog_20",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/IT",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/IT/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/IT/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/IT/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "IT_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT001",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT001_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT001/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT001_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT001/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT001_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT001/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT001_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MECH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MECH/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MECH/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MECH/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MECH_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT002",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT002_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT002/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT002_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT002/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT002_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT002/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT002_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/AUTO",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/AUTO/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/AUTO/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/AUTO/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "AUTO_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT003",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT003_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT003/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT003_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT003/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT003_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT003/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT003_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/THERMAL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/THERMAL/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/THERMAL/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/THERMAL/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "THERMAL_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT004",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT004_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT004/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT004_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT004/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT004_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT004/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT004_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CONTROL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CONTROL/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CONTROL/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CONTROL/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CONTROL_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT005",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT005_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT005/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT005_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT005/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT005_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT005/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT005_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ELECTRIC",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ELECTRIC/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ELECTRIC/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ELECTRIC/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ELECTRIC_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT006",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT006_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT006/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT006_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT006/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT006_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT006/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT006_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CIVIL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CIVIL/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CIVIL/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/CIVIL/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "CIVIL_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT007",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT007_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT007/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT007_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT007/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT007_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT007/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT007_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT008",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT008_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT008/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT008_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT008/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT008_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT008/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT008_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_BUSINESS/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_BUSINESS/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_BUSINESS/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_BUSINESS_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT009",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT009_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT009/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT009_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT009/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT009_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT009/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT009_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_NUTRITION",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_NUTRITION/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_NUTRITION/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/FOOD_NUTRITION/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "FOOD_NUTRITION_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT010",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT010_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT010/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT010_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT010/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT010_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT010/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT010_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BUSINESS",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BUSINESS/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BUSINESS/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BUSINESS/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BUSINESS_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT011",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT011_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT011/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT011_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT011/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT011_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT011/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT011_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MARKETING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MARKETING/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MARKETING/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/MARKETING/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "MARKETING_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT012",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT012_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT012/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT012_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT012/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT012_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT012/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT012_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BANKING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BANKING/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BANKING/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/BANKING/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "BANKING_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT013",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT013_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT013/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT013_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT013/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT013_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT013/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT013_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ACCOUNTING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ACCOUNTING/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ACCOUNTING/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ACCOUNTING/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ACCOUNTING_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT014",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT014_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT014/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT014_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT014/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT014_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT014/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT014_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/LAW",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/LAW/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/LAW/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/LAW/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "LAW_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT015",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT015_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT015/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT015_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT015/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT015_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT015/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT015_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ENGLISH",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ENGLISH/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ENGLISH/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/ENGLISH/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "ENGLISH_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT016",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT016_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT016/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT016_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT016/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT016_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT016/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT016_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/HOTEL",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/HOTEL/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/HOTEL/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/HOTEL/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HOTEL_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT017",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT017_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT017/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT017_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT017/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT017_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT017/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT017_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/TOURISM",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/TOURISM/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/TOURISM/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/TOURISM/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "TOURISM_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT018",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT018_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT018/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT018_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT018/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT018_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT018/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT018_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/PHARMACY",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/PHARMACY/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/PHARMACY/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/PHARMACY/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "PHARMACY_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT019",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT019_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT019/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT019_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT019/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT019_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT019/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT019_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Nine_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Career_Coverage",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/NURSING",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/NURSING/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/NURSING/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/NURSING/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "NURSING_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT020",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT020_Major",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT020/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT020_Skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT020/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT020_Careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/v25/majors/EAUT020/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "EAUT020_Bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_UNKNOWN_MAJOR",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_UNKNOWN_MAJOR/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_UNKNOWN_MAJOR/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_UNKNOWN_MAJOR/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_EAUT999",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_EAUT999/skills",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_EAUT999/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Reject_EAUT999/bundle",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/health",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/academic/analyze",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/eaut/it/roadmap",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/eaut/thermal/roadmap",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/eaut/cluster",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/api/k14/health",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/api/eaut/programs",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Contract_/api/eaut/multimajor/{major_id}/roadmap",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/health",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/careers",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/k14/health",
+      "Status": "PASS"
+    },
+    {
+      "Test": "HTTP_200_/api/eaut/programs",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Catalog_20",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_V25_Program_Codes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_No_Missing",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_No_Changed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Only_Known_Extra_File",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Saved_Webpage_Resource",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Extra_File_Path_Safe",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Extra_File_SHA256_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Extra_File_Backup_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Extra_File_Quarantined",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Exact_V24_Match",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Backend_Modules_Preserved",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Only_Expected_Backend_Additions",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup_Repository_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup_Backend_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup_Reports_SHA256",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backend_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Repository_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Frontend_Final_Match",
+      "Status": "PASS"
+    },
+    {
+      "Test": "All_20_Majors_Passed",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Backup_Manifest_Verified",
+      "Status": "PASS"
+    }
+  ]
+}

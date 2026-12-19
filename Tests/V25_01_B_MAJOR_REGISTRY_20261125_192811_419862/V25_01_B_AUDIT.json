@@ -1,0 +1,135 @@
+{
+  "Version": "25.01.B",
+  "Status": "WARN",
+  "Pass": 27,
+  "Warn": 1,
+  "Fail": 0,
+  "Total": 28,
+  "SourceFiles": 257,
+  "ParsedSourceFiles": 67,
+  "EvidenceRecords": 70,
+  "MajorCandidates": 2,
+  "NamedCandidates": 0,
+  "CodeOnlyCandidates": 2,
+  "NameConflicts": 0,
+  "ParseErrors": 0,
+  "OfficialRegistryConfirmed": false,
+  "ProductionRegistryInstalled": false,
+  "SourceWriteOperations": 0,
+  "PreviousAudit": "D:\\EduPath_AI\\Tests\\V25_01_A_DATA_INVENTORY_20261125_192549_530634",
+  "OutputPath": "D:\\EduPath_AI\\Tests\\V25_01_B_MAJOR_REGISTRY_20261125_192811_419862",
+  "Tests": [
+    {
+      "Test": "Project_Root",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Tests_Directory",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Marker",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Stable_Status",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Verified_Files",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Report_Found",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Audit_Exists",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Version",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_No_Fail",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Source_Read_Only",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Candidate_File",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Inventory_Provenance_File",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Candidate_Sources_Loaded",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Evidence_Extracted",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Major_Candidates_Discovered",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Named_Major_Candidates",
+      "Status": "WARN"
+    },
+    {
+      "Test": "Unique_Candidate_Codes",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Name_Conflicts_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Source_Parse_Errors_Absent",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_REGISTRY_CANDIDATES.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_NAME_CONFLICTS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SOURCE_RANKING.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_SOURCE_PARSE_ERRORS.json",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_EVIDENCE.csv",
+      "Status": "PASS"
+    },
+    {
+      "Test": "Export_MAJOR_REGISTRY_CANDIDATES.csv",
+      "Status": "PASS"
+    },
+    {
+      "Test": "SQLite_Main_File_Unchanged",
+      "Status": "PASS"
+    },
+    {
+      "Test": "V24_Marker_Unchanged",
+      "Status": "PASS"
+    }
+  ]
+}
